@@ -165,7 +165,7 @@ Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 
 | --- | --- | --- | --- |
 | Backend (Maven en Jenkins) | 242 | **260** | Política de recompensa, manejador, ensamblador y codificación del seed |
 | BDD (Cucumber, dentro del backend) | 33 escenarios | **37** | `simulation-rewards.feature` reescrito para la regla del 70 % y la mitad por repetición |
-| API (Karate) | 36 escenarios | 36 | Se actualizó el ayudante que completa una simulación con un número de aciertos. **No se volvió a ejecutar** contra la API en marcha |
+| API (Karate) | 36 escenarios | 36 | Se actualizó el ayudante que completa una simulación con un número de aciertos. El 11 de noviembre se ejecutó de nuevo contra una API con base de datos propia: 36 de 36 aprobados (reporte en 5.2.1.5.5) |
 | Sistema web (Selenium y Cucumber) | 0 | **15** | Autenticación, catálogos, recompensa, canje de cupón y administración de cupones |
 | Android, unitarias | 0 | **25** | Cliente de la API, sesión, flujo de simulación, carrito y validación |
 | Android, instrumentadas | 0 | **9** | Seis escenarios de sistema, dos de interfaz y el recorrido de 21 capturas |
@@ -249,7 +249,6 @@ Además de lo ya mencionado:
 
 - **Los experimentos no se ejecutaron** y el seguimiento de eventos (17 eventos planificados) no se construyó.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
-- **Karate** no se volvió a ejecutar tras cambiar el ayudante de recompensas.
 - **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
 - **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.
 - **APK firmado y `ASSETS_BASE_URL` de publicación** de la aplicación Android.

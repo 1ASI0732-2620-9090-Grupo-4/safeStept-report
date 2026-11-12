@@ -199,6 +199,12 @@ En esta sección se presenta el conjunto de Unit Tests, Integration Tests y Acce
   <p><i><b>Fuente</b>: Elaboración propia.</i></p>
 </div>
 
+<div align="center">
+  <p><b>Captura:</b> Reporte HTML de Karate generado el 11 de noviembre de 2026, ya con la regla de recompensa del servidor, contra una API con base de datos propia: 5 features y 36 escenarios aprobados, 0 fallidos.</p>
+  <img src="../../assets/images/chapter-5/sprint5-test-karate-reporte.png" alt="Reporte HTML de Karate: 36 escenarios aprobados y 0 fallidos" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
 **Unit Tests.** Las 209 pruebas unitarias y de integración con contexto de Spring se relacionan con las siguientes clases y comportamientos:
 
 <table align="center" border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
