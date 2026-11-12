@@ -70,7 +70,6 @@
 </div>
 
 ### [Registro de Versiones del Informe](#toc-registro-de-versiones-del-informe)
-### [Project Report Collaboration Insights](#toc-project-report-collaboration-insights)
 ### [Student Outcome](#toc-student-outcome)
 
 **Capítulo I: Introducción**
@@ -237,7 +236,7 @@
       - [5.2.5.1. Alcance respecto a las historias de usuario](#toc-5-2-5-1-alcance-respecto-a-las-historias-de-usuario)
       - [5.2.5.2. Arquitectura y stack](#toc-5-2-5-2-arquitectura-y-stack)
       - [5.2.5.3. Evidencia de pruebas](#toc-5-2-5-3-evidencia-de-pruebas)
-      - [5.2.5.4. Capturas del flujo](#toc-5-2-5-4-capturas-del-flujo)
+      - [5.2.5.4. Capturas de la aplicación](#toc-5-2-5-4-capturas-de-la-aplicacion)
       - [5.2.5.5. Limitaciones](#toc-5-2-5-5-limitaciones)
     - [5.2.6. Implemented RESTful API and/or Serverless Backend Evidence](#toc-5-2-6-implemented-restful-api-and-or-serverless-backend-evidence)
       - [5.2.6.1. Arquitectura del backend](#toc-5-2-6-1-arquitectura-del-backend)
@@ -425,96 +424,42 @@
         <td>Melgarejo Quiroz, Josep Eliu</td>
         <td>Capítulo V: 5.2.4 Acuerdo de Servicio - SaaS, 5.2.6 Backend y 5.2.7 Documentación de la API. Avance de Conclusiones y Bibliografía, y actualización del Student Outcome 4 para el TB1, de los anexos, de la portada y del Performance Report TB1.</td>
     </tr>
+    <tr>
+        <td align="center">3.0</td>
+        <td>Palacios Jáuregui, Kalid Jesus</td>
+        <td>Capítulo VIII: 8.1 Experiment Planning (resumen del estado actual, material bruto, preguntas listas para el experimento, backlog de preguntas con su matriz de priorización y diez tarjetas de experimento).</td>
+    </tr>
+    <tr>
+        <td align="center">3.1</td>
+        <td>Melgarejo Quiroz, Josep Eliu</td>
+        <td>Capítulo VIII: 8.2 Experiment Design (hipótesis con su hipótesis nula, catálogo cerrado de 24 métricas, medidas, condiciones, cálculos de escala, selección de métodos, metas y KPIs, y plan de seguimiento).</td>
+    </tr>
+    <tr>
+        <td align="center">3.2</td>
+        <td>Sanchez Arenas, Manuel Angel</td>
+        <td>Capítulo VIII: 8.3.1 To-Be User Stories y 8.3.2 To-Be Product Backlog. Capítulo VI: 6.1.4 Core System Tests (pruebas de sistema de la aplicación web con Selenium y Cucumber).</td>
+    </tr>
+    <tr>
+        <td align="center">3.3</td>
+        <td>Tello Palacios, Fabrizio Rafael</td>
+        <td>Capítulo VI: 6.2.1.1 Coding standard &amp; Code conventions (limpieza de Checkstyle por tandas, de 8,128 observaciones a 0). Capítulo VII: 7.1 y 7.2 con la compuerta de estilo, la imagen Docker publicada en Docker Hub y las ejecuciones #4 a #7 de Jenkins.</td>
+    </tr>
+    <tr>
+        <td align="center">3.4</td>
+        <td>Aylas De La Cruz, Paulo Smit</td>
+        <td>Capítulo VI: 6.2.1.2 Code Quality &amp; Code Security (reconstrucción de la evolución de la calidad, perfil <i>Sonar way extended</i> y correcciones), 6.2.2 Reviews y corrección de los datos del curso en 6.3.3. Actualización de las cifras de 6.1, 6.2, 7.1, 7.2, 8.1, 5.2.5 y de las conclusiones con la ejecución #7 de Jenkins (260 pruebas).</td>
+    </tr>
+    <tr>
+        <td align="center">3.5</td>
+        <td>Melgarejo Quiroz, Josep Eliu</td>
+        <td>Capítulo IV: 4.4 Mobile Applications UX/UI Design y 4.5 Mobile Applications Prototyping. Capítulo V: 5.2.5 reescrita para la aplicación Android 1.0.0 y Sprint 6 (5.2.1.6). Actualización de 1.2, 2.1, 4.1.3, 4.2 y 8.2, que decían que no existía una aplicación nativa.</td>
+    </tr>
+    <tr>
+        <td align="center">3.6</td>
+        <td>Melgarejo Quiroz, Josep Eliu</td>
+        <td>Actualización del Student Outcome 4 para el AV2, del Registro de Versiones, de la portada (noviembre de 2026), del Performance Report AV2 y de los términos que el Anexo E penaliza. Se retira la sección Project Report Collaboration Insights.</td>
+    </tr>
 </table>
-
-<div style="page-break-before: always;"></div>
-
-<!-- Source: markdown/content/report-collaboration.md -->
-<a id="toc-project-report-collaboration-insights"></a>
-# Project Report Collaboration Insights
-
-**Nombre de la organización**: Chronos
-
-**Nombre del producto**: SafeStep
-
-**URL de la organización**: 
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4">https://github.com/1ASI0732-2620-9090-Grupo-4</a>
-
-**URL del reporte de SafeStep**:
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-report.git">https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-report.git</a>
-
-**URL del landing page de SafeStep**:
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-landing-page.git">https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-landing-page.git</a>
-
-**URL del frontend de SafeStep**:
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-frontend.git">https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-frontend.git</a>
-
-**URL del backend de SafeStep**:
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend.git">https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend.git</a>
-
-**URL de la aplicación móvil Android de SafeStep**:
-
-<a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git">https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git</a>
-
-<a id="toc-trabajo-1-av1"></a>
-## Trabajo 1 (AV1)
-
-
-<div align="center">
-  <p>
-    <b>Gráfico 2</b>: Analytics AV1
-  </p>
-  <img src="markdown/assets/images/chapter-1/AV1commits.png" alt="Analytics AV1" width="500" />
-  <p>
-    <i><b>Fuente</b>: Elaboración propia.</i>
-  </p>
-</div>
-
-<a id="toc-trabajo-2-tb1"></a>
-## Trabajo 2 (TB1)
-
-
-<div align="center">
-  <p>
-    <b>Gráfico 2</b>: Analytics TB1
-  </p>
-  <img src="markdown/assets/images/chapter-5/" alt="Analytics TB1" width="500" />
-  <p>
-    <i><b>Fuente</b>: Elaboración propia.</i>
-  </p>
-</div>
-
-<a id="toc-trabajo-3-av2"></a>
-## Trabajo 3 (AV2)
-
-<div align="center">
-  <p>
-    <b>Gráfico 2</b>: Analytics AV2
-  </p>
-  <img src="markdown/assets/images/chapter-5/" alt="Analytics AV2" width="500" />
-  <p>
-    <i><b>Fuente</b>: Elaboración propia.</i>
-  </p>
-</div>
-
-<a id="toc-trabajo-4-tb2"></a>
-## Trabajo 4 (TB2)
-
-
-<div align="center">
-  <p>
-    <b>Gráfico 2</b>: Analytics TB2
-  </p>
-  <img src="markdown/assets/images/chapter-5/" alt="Analytics TB2" width="500" />
-  <p>
-    <i><b>Fuente</b>: Elaboración propia.</i>
-  </p>
-</div>
 
 <div style="page-break-before: always;"></div>
 
@@ -527,7 +472,7 @@
 
 **Criterio:** La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales, económicos, ambientales y sociales.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, y el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII).
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII), y el Avance 2 (AV2), que suma la limpieza de estilo y de análisis estático, las pruebas de sistema, la aplicación Android, la regla de recompensa en el servidor y la planificación y el diseño de los experimentos.
 
 <table>
     <tr>
@@ -545,12 +490,16 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al redactar el Startup Profile y el Solution Profile (capítulo I), documenté explícitamente que SafeStep es una herramienta educativa complementaria que <b>no sustituye</b> la capacitación práctica de profesionales acreditados, la evaluación médica ni la comunicación con servicios de emergencia, para evitar que el producto sea percibido como una fuente de decisiones clínicas.</p>
             <i>TB1</i>
             <p>En el TB1 escribí las pruebas unitarias de los bounded contexts y configuré JaCoCo con el umbral de 80 % y las mismas exclusiones del proyecto de referencia del curso. Verifiqué reglas que protegen a las personas usuarias (por ejemplo, que un cupón de otra persona o ya usado se rechace) y reporté la cobertura real de cada contexto, incluido el 62.1 % del módulo de perfiles, en lugar de mostrar solo el promedio general.</p>
+            <i>AV2</i>
+            <p>En el AV2 formateé el backend con google-java-format, separé las declaraciones y mejoré los nombres hasta pasar de 8,128 observaciones de estilo a 0, y dejé escrito en el informe lo que ese resultado no cubre: Checkstyle no revisa los 54 archivos de pruebas. Reparé además los datos semilla, que tenían tildes dañadas por una codificación incorrecta, y agregué una prueba que falla si reaparecen, para que las personas hispanohablantes lean los escenarios de primeros auxilios sin errores que cambien su sentido. Redacté la planificación de los experimentos (8.1) a partir de preguntas y no de soluciones, para no probar ideas cuyas premisas nadie contrastó.</p>
         </td>
         <td rowspan="5">
             <i>AV1</i>
             <p>El equipo reconoció que trabajar sobre un dominio sensible como primeros auxilios exige límites éticos explícitos en el propio producto y en el informe: deslindar responsabilidad médica, no presentar el modelo de negocio como validado cuando aún es una hipótesis, tratar los datos de las personas entrevistadas con consentimiento y resguardo de su identidad, y documentar honestamente las limitaciones técnicas y de seguridad detectadas en lugar de ocultarlas para mostrar un avance más completo del que realmente existe. Estas decisiones se reflejan de forma trazable en los capítulos I a V del informe y en el código de los repositorios de SafeStep.</p>
             <i>TB1</i>
             <p>En el TB1 el equipo reconoció que afirmar la calidad del producto exige evidencia verificable: las suites automatizadas, la cobertura, el reporte de estilo y el análisis estático se publican con sus resultados reales, incluidos los desfavorables (observaciones de estilo, vulnerabilidades pendientes y el módulo de perfiles por debajo del umbral de cobertura), y las limitaciones se documentan como deuda técnica en lugar de omitirse. También se protegieron las credenciales, los permisos y los datos de las personas usuarias al diseñar los roles, los cupones y los entornos de prueba.</p>
+            <i>AV2</i>
+            <p>En el AV2 el equipo sostuvo el criterio del AV1 y del TB1 y lo llevó a los resultados desfavorables y a las correcciones propias: el estilo del backend pasó de 8,128 observaciones a 0 con sus límites declarados, SonarQube en perfil extendido mostró 97 incidencias que el Quality Gate no veía y se corrigieron, la evolución de la calidad se presentó como reconstrucción y la sección de revisiones declaró que no hay revisiones por pares en los repositorios de producto. También se corrigieron afirmaciones inexactas del propio informe (el curso de una sección, la inexistencia de la aplicación nativa y las cifras desactualizadas) tras contrastarlo con el enunciado, y los experimentos figuran como planificados y diseñados, no como ejecutados.</p>
         </td>
     </tr>
     <tr>
@@ -560,6 +509,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el capítulo II (Needfinding y entrevistas) apliqué el resguardo de la identidad de las personas entrevistadas usando resúmenes en lugar de transcripciones completas, y evité atribuir citas o conclusiones que los entrevistados no expresaron, para no distorsionar los hallazgos usados como base del producto.</p>
             <i>TB1</i>
             <p>En el TB1 configuré Checkstyle con las reglas de Google sin modificarlas, medí la línea base real (8,128 observaciones) y la dejé en modo reporte en lugar de desactivar reglas para que el conteo pareciera menor. En las pruebas BDD y de API verifiqué los permisos (401 sin sesión, 403 para jugadores en rutas de administrador y 422 cuando un administrador intenta quitarse su propio rol) y etiqueté cada escenario con la historia de usuario que respalda.</p>
+            <i>AV2</i>
+            <p>En el AV2 escribí las pruebas de sistema de la aplicación web y de la aplicación Android, y reporté también sus límites en lugar de presentarlas como una garantía total: no corren en Jenkins, no cubren el pago real con Stripe y las de Android no están redactadas en la sección 6.1.4. Cada escenario crea su propio jugador con un nombre aleatorio, de modo que las pruebas nunca dependen de los datos de personas reales. Documenté también las pruebas de la regla de recompensa con sus casos límite, para que el cambio se pueda verificar y no solo afirmar.</p>
         </td>
     </tr>
     <tr>
@@ -569,6 +520,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al construir el Product Backlog (capítulo III) evité priorizar arbitrariamente historias técnicas de seguridad o autenticación por encima de historias de valor para el usuario, siguiendo el criterio de priorización por valor de negocio indicado en el statement, para no simular un avance orientado solo a infraestructura interna.</p>
             <i>TB1</i>
             <p>En el TB1 configuré el pipeline de Jenkins y el análisis de SonarQube de modo que el Quality Gate detenga la ejecución si el código nuevo tiene incidencias: la ejecución #6 falló a propósito por una incidencia java:S1452 y la dejé documentada en lugar de ocultarla. Las contraseñas de Jenkins y de SonarQube se generan en cada instalación y no se guardan en el repositorio.</p>
+            <i>AV2</i>
+            <p>En el AV2 hice que Checkstyle detenga el build ante cualquier infracción y comprobé la compuerta con una ejecución roja a propósito (la #4), que descarté sin publicarla. Cambié SonarQube al perfil extendido y dejé a la vista las 97 incidencias de mantenibilidad que el Quality Gate no mostraba porque solo evalúa el código nuevo. Las credenciales de Docker Hub y de SonarQube se definen como credenciales de Jenkins, tomadas de un archivo `.env` que no se versiona, de modo que ninguna clave queda en el repositorio.</p>
         </td>
     </tr>
     <tr>
@@ -578,6 +531,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al diseñar el modelo de base de datos (capítulo IV) apliqué las tres formas de normalización y documenté los archivos SQL como artefactos de diseño, no como scripts de migración listos para producción, para no dar a entender que existe una base de datos productiva con información real de usuarios.</p>
             <i>TB1</i>
             <p>En el TB1 implementé la gestión de roles con las reglas que evitan abusos de poder: un administrador no puede quitarse su propio rol, el sistema siempre conserva al menos un administrador y el registro público siempre asigna el rol de usuario. Protegí el panel con la guardia de administrador en el frontend y con autorización por rol en el backend, y validé el rediseño del cupón (porcentaje entre 1 y 100 y compra mínima solo en el tipo que la usa) para que no se definan descuentos con datos inválidos.</p>
+            <i>AV2</i>
+            <p>En el AV2 reconstruí en SonarQube la evolución de la calidad del backend y del frontend y la presenté como lo que es, una reconstrucción ejecutada el 30 de octubre sobre commits reales y no el orden cronológico original. Al escribir la sección de revisiones (6.2.2) declaré que los repositorios de producto no tienen pull requests ni revisiones por pares, y que la única revisión técnica documentada la hizo su autor con apoyo de una herramienta de inteligencia artificial, en lugar de presentarla como una revisión independiente.</p>
         </td>
     </tr>
     <tr>
@@ -587,6 +542,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al preparar la configuración y el despliegue (capítulo V), identifiqué una credencial de base de datos que había quedado versionada en el historial de Git y documenté que debe rotarse en el proveedor en lugar de solo eliminarla del archivo actual; también detecté que cuentas con rol de usuario común podían ver controles de administración en la web y agregué restricciones de rol (<code>@PreAuthorize</code> en el backend y un <code>adminGuard</code> en el frontend) antes de reportar el avance como funcional.</p>
             <i>TB1</i>
             <p>En el TB1 diseñé el canje de cupones con SafeCoins para que la persona nunca quede en una situación injusta: el saldo solo se descuenta si alcanza, el cupón es de un solo uso y vuelve a estar disponible si el pago con Stripe falla o se cancela. En la documentación de los capítulos V a VII dejé escritas las limitaciones reales, como la caducidad de la base de datos gratuita de Render el 7 de noviembre de 2026 y el CSRF deshabilitado por diseño, en lugar de omitirlas.</p>
+            <i>AV2</i>
+            <p>En el AV2 reconstruí la aplicación Android con la seguridad como requisito: los tokens se guardan cifrados con una clave del Android Keystore, se desactivó la copia de seguridad, el tráfico sin cifrar solo se permite en la variante de depuración y la aplicación no contiene claves de Stripe ni credenciales. Documenté sus límites sin maquillarlos: el pago real con Stripe se verificó solo con un servidor simulado, no hay APK firmado y las imágenes dependen de un origen que falta definir para la publicación. También corregí en el informe afirmaciones que ya no eran ciertas, como que no existía una aplicación nativa.</p>
         </td>
     </tr>
     <tr>
@@ -599,12 +556,16 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el Solution Profile documenté el modelo de negocio de SafeStep (venta de productos de primeros auxilios y posibles servicios digitales) explícitamente como una <b>hipótesis por validar</b>, no como ingresos comprobados, para no sustentar decisiones de producto sobre supuestos económicos no verificados.</p>
             <i>TB1</i>
             <p>Al escribir las pruebas de gamificación y de simulaciones consideré el impacto de un error en las recompensas sobre la confianza de quienes usan SafeStep para aprender: las pruebas cubren que un mismo intento no se premie dos veces y que se rechacen puntajes fuera del rango de 0 a 100.</p>
+            <i>AV2</i>
+            <p>Al implementar en Android el progreso y el acceso consideré el impacto social de que la aplicación llegue a más personas: la interfaz está en español y en inglés, el texto respeta el tamaño de letra que la persona eligió en el sistema y funciona desde Android 8.0. La pestaña de monedas muestra la exactitud y el multiplicador de cada movimiento, de modo que la persona entiende por qué ganó o no monedas que luego puede canjear por un descuento real.</p>
         </td>
         <td rowspan="5">
             <i>AV1</i>
             <p>El equipo emitió juicios informados al reconocer que el modelo de negocio de SafeStep todavía es una hipótesis económica sin validar, que los segmentos de usuario (estudiantes, comunidades vecinales y brigadistas) enfrentan contextos sociales y de acceso distintos entre sí, que el idioma por defecto debe ampliarse a inglés para no limitar el alcance social del producto, y que el diseño de datos debe evitar exponer información personal entre bounded contexts. En conjunto, estas decisiones muestran que el equipo considera el impacto económico, social y de protección de datos de sus decisiones de ingeniería antes de presentarlas como parte del producto, en lugar de evaluarlas únicamente desde un criterio técnico.</p>
             <i>TB1</i>
             <p>Al automatizar las pruebas y el pipeline el equipo emitió juicios informados sobre el impacto de sus decisiones: aislar los datos de prueba para no afectar a usuarios reales, garantizar que el sistema de recompensas y cupones no cause pérdidas a la persona usuaria, restringir el acceso a la API a los orígenes autorizados y declarar como pendientes los hallazgos de seguridad que se mantienen, en lugar de presentar la calidad del producto como resuelta.</p>
+            <i>AV2</i>
+            <p>En el AV2 el equipo evaluó el impacto de sus decisiones sobre las personas usuarias: llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo y para que los descuentos solo se ganen aprendiendo; diseñó los experimentos con datos mínimos, retención de 90 días y sin exponer a la misma persona a dos experimentos; mantuvo el pago fuera de la aplicación móvil para no manejar datos de tarjeta; amplió el acceso con una interfaz en dos idiomas y soporte desde Android 8.0, y declaró en los términos que el producto es un piloto académico que no sustituye la atención médica. El equipo reconoce que el monitoreo del servicio en producción, la ejecución de los experimentos y la matriz formal de evaluación ética y de impacto quedan para la entrega final.</p>
         </td>
     </tr>
     <tr>
@@ -614,6 +575,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al analizar los segmentos objetivo (estudiantes universitarios, comunidades vecinales y brigadistas) en el capítulo I y II, consideré diferencias de contexto social y de acceso a la preparación en primeros auxilios entre estos grupos, en lugar de asumir un único perfil de usuario homogéneo para todo el país.</p>
             <i>TB1</i>
             <p>Al diseñar las pruebas BDD y de API consideré el impacto sobre datos de personas reales: los escenarios BDD usan una base H2 en memoria y los de Karate crean usuarios con nombres aleatorios en una instancia con su propia base de datos, de modo que ninguna prueba toca datos de desarrollo ni de producción.</p>
+            <i>AV2</i>
+            <p>Al escribir las pruebas de la regla de recompensa cubrí los límites (69 % no paga monedas y 70 % sí) porque un error en ese borde habría dado o negado descuentos reales a las personas. En las historias To-Be de los experimentos (8.3.1) incluí escenarios de error para que ningún cambio de la experiencia deje a la persona sin salida, y consideré el impacto económico de los cupones, cuyo costo es el objeto de uno de los experimentos (Q7).</p>
         </td>
     </tr>
     <tr>
@@ -623,6 +586,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al redactar los criterios de aceptación de las historias de usuario, incluí historias relacionadas con el cambio de idioma (español/inglés) de la aplicación, reconociendo que el statement exige inglés como idioma por defecto para ampliar el alcance social del producto más allá de un único idioma.</p>
             <i>TB1</i>
             <p>Al corregir los hallazgos de SonarQube consideré el impacto de seguridad sobre las personas usuarias: restringí CORS a los orígenes configurados en lugar de aceptar cualquier sitio web, hice que un JSON mal formado reciba un 400 sin revelar el mensaje interno del analizador, y mantuve abierta y documentada la desactivación de CSRF porque la API no tiene estado y autentica con JWT.</p>
+            <i>AV2</i>
+            <p>Al construir el pipeline y la tienda de la aplicación Android consideré el impacto económico y de seguridad: la imagen se publica en Docker Hub y cualquier integrante puede levantar el sistema con un comando, sin servicios pagados, y las claves se entregan al contenedor por variables de entorno y no dentro de la imagen. En la aplicación, el pago se completa en la página de Stripe, de modo que la aplicación nunca ve los datos de la tarjeta de la persona.</p>
         </td>
     </tr>
     <tr>
@@ -632,6 +597,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al diseñar el diagrama de base de datos evité incluir columnas o relaciones que expusieran innecesariamente datos personales entre bounded contexts (por ejemplo, referencias lógicas en vez de llaves foráneas físicas entre usuario y otros contextos), como medida orientada a la protección de datos de los futuros usuarios.</p>
             <i>TB1</i>
             <p>Al definir las reglas de roles consideré el impacto de que un error de configuración deje a la plataforma sin administración o con privilegios indebidos: el primer administrador se crea solo si no existe ninguno y con credenciales tomadas de variables de entorno, no del repositorio, y solo un administrador puede cambiar los roles de otras personas.</p>
+            <i>AV2</i>
+            <p>Al llevar la regla de recompensa al servidor consideré su efecto económico y social: las monedas se canjean por descuentos reales, así que solo pagan los intentos aprobados (70 % o más), cada repetición aprobada paga la mitad para que no se acumulen descuentos repitiendo una simulación, y la experiencia se otorga aunque no se apruebe para no desalentar a quien está aprendiendo. En los términos y condiciones retiré una cifra que el producto no podía sostener («+50,000 estudiantes capacitados») y declaré que SafeStep es un piloto académico que no sustituye la atención médica, para no generar una confianza indebida en una situación de emergencia.</p>
         </td>
     </tr>
     <tr>
@@ -641,11 +608,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Documenté en el capítulo V que el puntaje y los pasos correctos de un intento de simulación son calculados por el cliente y que el backend todavía no los valida contra las respuestas reales, dejando explícito que esos datos <b>no deben usarse aún</b> como medición confiable para recompensas ni para futuras decisiones experimentales, evitando así un impacto negativo por decisiones basadas en datos no verificados.</p>
             <i>TB1</i>
             <p>Al decidir cómo se obtienen los descuentos consideré el impacto económico sobre la persona usuaria: hay solo dos tipos de cupón (porcentaje simple y porcentaje con compra mínima), el costo en SafeCoins es visible antes de canjear y el descuento se aplica a toda la compra y se ve reflejado en el total antes de pagar con Stripe. También consideré el contexto económico del proyecto al desplegar en planes gratuitos y documenté sus límites, como la suspensión del backend por inactividad.</p>
+            <i>AV2</i>
+            <p>Al diseñar las métricas y el plan de seguimiento de los experimentos (8.2) consideré el impacto sobre las personas: se registra solo un identificador seudónimo, el texto libre del motivo de abandono no se guarda en la tabla de eventos, los datos se eliminan a los 90 días y no se ejecutan dos experimentos sobre el mismo tema con la misma persona. Los cálculos de escala fijan antes de empezar la significancia, la potencia y el efecto mínimo detectable, para no exponer a más personas de las necesarias.</p>
         </td>
     </tr>
 </table>
 
-Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. Esta autocrítica se mantendrá y profundizará en las siguientes entregas del curso conforme el producto y sus validaciones avancen.
+Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1 y en el AV2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. Esta autocrítica se mantendrá y profundizará en las siguientes entregas del curso conforme el producto y sus validaciones avancen.
 
 <div style="page-break-before: always;"></div>
 
@@ -703,7 +672,7 @@ Ser una plataforma latinoamericana de referencia en educación preventiva digita
       <h3>Desarrollador frontend</h3>
       <h4>Palacios Jáuregui, Kalid Jesus U201913639</h4>
       <p>
-        Soy estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Tengo conocimientos en Especificación y Análisis de Requerimientos, desarrollo UI/UX y desarrollo Frontend aplicaré lo aprendido para aportar en UX, diseño de interfaces y prototipado dentro del proyecto.
+        Soy estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Tengo conocimientos en Especificación y Análisis de Requisitos, desarrollo UI/UX y desarrollo Frontend aplicaré lo aprendido para aportar en UX, diseño de interfaces y prototipado dentro del proyecto.
       </p>
     </td>
   </tr>
@@ -715,7 +684,7 @@ Ser una plataforma latinoamericana de referencia en educación preventiva digita
       <h3>Desarrollador backend</h3>
       <h4>Sanchez Arenas, Manuel Angel U201817507</h4>
       <p>
-        Soy estudiante de Ingeniería de Software. Tengo conocimientos en Diseño y Patrones de Software, Especificación y Análisis de Requerimientos y desarrollo de Base de Datos.
+        Soy estudiante de Ingeniería de Software. Tengo conocimientos en Diseño y Patrones de Software, Especificación y Análisis de Requisitos y desarrollo de Base de Datos.
       </p>
     </td>
   </tr>
@@ -835,7 +804,7 @@ La siguiente tabla delimita el estado As-Is del producto y evita presentar como 
 | Progreso, estadísticas y certificados internos | Implementados | Son reconocimientos de la plataforma, no certificaciones profesionales. |
 | Tienda, carrito y pedidos | Implementados | Incluye integración con Stripe Checkout. |
 | Recomendaciones de productos | Implementadas de forma inicial | Su utilidad y aceptación todavía deben medirse. |
-| Aplicación móvil nativa | No implementada | La solución disponible es una aplicación web responsiva. |
+| Aplicación móvil nativa | Implementada para Android (versión 1.0.0, noviembre de 2026) | Cubre los flujos del jugador sobre la misma API; no incluye iOS ni la administración (5.2.5). |
 | Funcionamiento offline | No implementado | Se mantiene como posibilidad futura. |
 | Suscripción premium | No implementada | Es una hipótesis del modelo de negocio. |
 | Portal operativo para instructores | No implementado | El rol existe conceptualmente, pero no hay una experiencia completa. |
@@ -866,7 +835,7 @@ Evaluar y evolucionar SafeStep como plataforma web de aprendizaje de primeros au
 - La tienda debe priorizar insumos no farmacológicos y cumplir las normas peruanas de comercio electrónico, protección al consumidor y protección de datos.
 - Las recomendaciones de compra no deben presentarse como prescripciones médicas.
 - Los experimentos deben aplicar consentimiento informado cuando corresponda, minimizar datos personales y evitar patrones manipulativos.
-- La solución As-Is es web responsiva; cualquier aplicación móvil nativa u operación offline requiere diseño e implementación adicional.
+- La solución As-Is es la aplicación web responsiva más una aplicación Android; una aplicación para iOS u operación offline requiere diseño e implementación adicional.
 - El alcance está condicionado por el tiempo del ciclo académico, el acceso a participantes y los servicios gratuitos o de bajo costo disponibles para despliegue y monitoreo.
 
 <a id="toc-tecnica-de-the-5-w-s-y-2-h-s"></a>
@@ -1309,7 +1278,7 @@ Estas ofertas no equivalen automáticamente a SafeStep. La comparación se centr
   </tr>
   <tr>
     <th align="left">Canales de distribución (Web y/o Móvil)</th>
-    <td>Web responsiva. No hay aplicación móvil nativa ni funcionamiento offline implementados.</td>
+    <td>Web responsiva y aplicación móvil nativa para Android. No hay aplicación para iOS ni funcionamiento offline implementados.</td>
     <td>Aplicación móvil y recursos web de la institución.</td>
     <td>Aplicación móvil y recursos web de la institución.</td>
     <td>Aplicación móvil con contenido precargado.</td>
@@ -1389,7 +1358,7 @@ No se declara como táctica vigente una alianza con la Cruz Roja, MINSA u otra i
 
 Las diez entrevistas documentadas se realizaron previamente con un guion exploratorio. Para no alterar el registro histórico, la siguiente **guía revisada** organiza las preguntas que deben emplearse en nuevas sesiones o entrevistas complementarias. Los resúmenes de 2.2.2 se redactaron a partir de los registros originales y solo usan respuestas disponibles; no afirman que estas nuevas preguntas se hayan aplicado. La ausencia de respuesta se registra como dato no documentado.
 
-**Objetivo:** comprender comportamientos actuales de aprendizaje y práctica, barreras, dispositivos, fuentes de confianza y contexto personal antes de presentar SafeStep. Primero se preguntan experiencias pasadas y tareas concretas; al final se exploran reacciones a una posible solución, sin asumir interés, pago o eficacia. La persona puede omitir preguntas. Se debe explicar el propósito, solicitar autorización para grabar y para publicar imágenes o nombres, y separar ese permiso del consentimiento para participar. La fecha, modalidad, duración y permiso deben quedar en una ficha de campo; no se reconstruyen retroactivamente.
+**Objetivo:** comprender comportamientos actuales de aprendizaje y práctica, barreras, dispositivos, fuentes de confianza y contexto personal antes de presentar SafeStep. Primero se preguntan experiencias pasadas y tareas concretas; al final se exploran reacciones a una posible solución, sin asumir interés, pago o eficacia. La persona puede omitir preguntas. Se debe explicar el propósito, solicitar autorización para grabar y para publicar imágenes o nombres, y separar ese permiso del consentimiento para participar. La fecha, modalidad, duración y permiso deben quedar en una ficha de campo; no se completan retroactivamente.
 
 <a id="toc-guia-revisada-estudiantes-universitarios"></a>
 ### Guía revisada: estudiantes universitarios
@@ -1942,7 +1911,7 @@ Se analizaron diez entrevistas semiestructuradas: cuatro estudiantes (E01–E04)
 <a id="toc-2-3-needfinding"></a>
 # 2.3. Needfinding
 
-Esta sección sintetiza necesidades de aprendizaje y preparación en primeros auxilios **antes de utilizar SafeStep**. La evidencia primaria son diez entrevistas del apartado 2.2: cuatro estudiantes universitarios (E01–E04), tres miembros de comunidades vecinales (C01–C03) y tres personas con experiencia actual o previa como brigadistas (B01–B03). El análisis competitivo de 2.1 aporta contexto: existen aplicaciones gratuitas con guías, cuestionarios y, en algunos casos, progreso, insignias o acceso offline. Por ello, ninguno de estos elementos se presenta como ventaja exclusiva de SafeStep.
+Esta sección sintetiza necesidades de aprendizaje y preparación en primeros auxilios **antes de utilizar SafeStep**. La evidencia primaria son diez entrevistas de la sección 2.2: cuatro estudiantes universitarios (E01–E04), tres miembros de comunidades vecinales (C01–C03) y tres personas con experiencia actual o previa como brigadistas (B01–B03). El análisis competitivo de 2.1 aporta contexto: existen aplicaciones gratuitas con guías, cuestionarios y, en algunos casos, progreso, insignias o acceso offline. Por ello, ninguno de estos elementos se presenta como ventaja exclusiva de SafeStep.
 
 El recorrido metodológico es: respuestas y resúmenes de entrevistas → patrones por segmento → arquetipos compuestos → tareas independientes de la solución → journeys, empathy maps y escenarios As-Is. Se indica cuando un rasgo es una inferencia de síntesis y cuando faltan datos. **No se observó el comportamiento real de toda la población**, no se midió competencia clínica y los porcentajes de 2.2.3 solo describen a las personas entrevistadas.
 
@@ -2213,7 +2182,7 @@ Este mapa plantea de forma gráfica una comparación de la experiencia de nuestr
 <a id="toc-3-2-user-stories"></a>
 # 3.2. User Stories
 
-En esta sección se presentan las épicas, user stories y technical stories que guían el desarrollo de SafeStep. Las historias se redactan desde la perspectiva del usuario o del equipo de desarrollo, siguiendo la estructura **Como [rol], quiero [necesidad], para [beneficio]**, con el fin de relacionar cada requerimiento con un valor concreto para el producto.
+En esta sección se presentan las épicas, user stories y technical stories que guían el desarrollo de SafeStep. Las historias se redactan desde la perspectiva del usuario o del equipo de desarrollo, siguiendo la estructura **Como [rol], quiero [necesidad], para [beneficio]**, con el fin de relacionar cada requisito con un valor concreto para el producto.
  
 Los criterios de aceptación se expresan bajo el formato **Gherkin**, utilizando la estructura **Dado que / Cuando / Entonces**. De esta manera, cada historia cuenta con condiciones verificables que permiten validar su cumplimiento durante el desarrollo, las pruebas funcionales y la revisión de cada Sprint. Las filas identificadas como épicas no incluyen criterios de aceptación específicos, debido a que funcionan como agrupadores de historias relacionadas.
 
@@ -2347,7 +2316,7 @@ En la columna **Priority**, `#1` indica la mayor prioridad y cada número corres
     <tr><th colspan="4">Description</th></tr>
     <tr><td colspan="4"><b>Como</b> usuario, <b>quiero</b> ver mis errores mas repetidos <b>para</b> mejorar en pasos concretos.</td></tr>
     <tr><th colspan="4">Acceptance Criteria</th></tr>
-    <tr><td colspan="4">- <b>Dado que</b> el usuario cometio errores en intentos anteriores, <b>Cuando</b> abre el apartado de errores, <b>Entonces</b> el sistema muestra los errores mas frecuentes y una recomendacion asociada<br><br>- <b>Dado que</b> el usuario no tiene errores registrados, <b>Cuando</b> abre el apartado de errores, <b>Entonces</b> el sistema muestra un mensaje positivo o de estado vacio</td></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el usuario cometio errores en intentos anteriores, <b>Cuando</b> abre la sección de errores, <b>Entonces</b> el sistema muestra los errores mas frecuentes y una recomendacion asociada<br><br>- <b>Dado que</b> el usuario no tiene errores registrados, <b>Cuando</b> abre la sección de errores, <b>Entonces</b> el sistema muestra un mensaje positivo o de estado vacio</td></tr>
     <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
     <tr><td>US21</td><td>usuario</td><td>#40</td><td>EP04</td></tr>
     <tr><th>Title</th><td colspan="3">Recibir recomendaciones accionables</td></tr>
@@ -2375,7 +2344,7 @@ En la columna **Priority**, `#1` indica la mayor prioridad y cada número corres
     <tr><th colspan="4">Description</th></tr>
     <tr><td colspan="4"><b>Como</b> usuario, <b>quiero</b> ver mi nivel, XP, racha, ranking y monedas <b>para</b> conocer mi estado competitivo.</td></tr>
     <tr><th colspan="4">Acceptance Criteria</th></tr>
-    <tr><td colspan="4">- <b>Dado que</b> el usuario tiene datos de gamificacion, <b>Cuando</b> ingresa a Gamificacion, <b>Entonces</b> el sistema muestra nivel, XP, racha, ranking semanal y SafeCoins<br><br>- <b>Dado que</b> el sistema no puede cargar gamificacion, <b>Cuando</b> el usuario ingresa al apartado, <b>Entonces</b> se muestra un mensaje de error comprensible</td></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el usuario tiene datos de gamificacion, <b>Cuando</b> ingresa a Gamificacion, <b>Entonces</b> el sistema muestra nivel, XP, racha, ranking semanal y SafeCoins<br><br>- <b>Dado que</b> el sistema no puede cargar gamificacion, <b>Cuando</b> el usuario ingresa a la sección, <b>Entonces</b> se muestra un mensaje de error comprensible</td></tr>
     <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
     <tr><td>US24</td><td>usuario</td><td>#43</td><td>EP05</td></tr>
     <tr><th>Title</th><td colspan="3">Ver misiones activas resumidas</td></tr>
@@ -3723,7 +3692,7 @@ La meta web es cumplir **WCAG 2.2 nivel AA**: navegación por teclado, orden de 
 <a id="toc-4-1-3-mobile-style-guidelines"></a>
 ## 4.1.3. Mobile Style Guidelines
 
-Estas guías definen una **propuesta To-Be** para aplicaciones nativas. No describen pantallas ya desarrolladas. Se conservan marca, lenguaje, colores con contraste comprobado y estructura de contenido, pero controles, medidas y navegación se adaptarán a cada plataforma. La arquitectura de información móvil de 4.2 es igualmente propuesta.
+Estas guías conservan marca, lenguaje, colores con contraste comprobado y estructura de contenido, pero controles, medidas y navegación se adaptan a cada plataforma. La plataforma **Android** ya está implementada (aplicación `com.safestep.mobile` 1.0.0; diseño en 4.4, prototipo en 4.5 y evidencia en 5.2.5); la de **iOS** sigue siendo una **propuesta To-Be** sin pantallas desarrolladas.
 
 | Elemento compartido | Decisión para las dos plataformas |
 |---|---|
@@ -3735,7 +3704,7 @@ Estas guías definen una **propuesta To-Be** para aplicaciones nativas. No descr
 <div align="center">
   <p><b>Gráfico 4.</b> Patrones móviles propuestos por plataforma</p>
   <img src="markdown/assets/images/chapter-4/style-guidelines-mobile-platforms.svg" alt="Esquema comparativo de navegación móvil propuesta para iOS y Android" />
-  <p><i>Fuente: elaboración propia basada en las guías oficiales de Apple y Android. No representa una app implementada.</i></p>
+  <p><i>Fuente: elaboración propia basada en las guías oficiales de Apple y Android. Representa patrones propuestos; la aplicación Android implementada se muestra en 4.4.</i></p>
 </div>
 
 <a id="toc-4-1-3-1-ios-mobile-style-guidelines"></a>
@@ -3755,6 +3724,8 @@ Referencias: [Apple Human Interface Guidelines: Layout](https://developer.apple.
 - Usar navegación principal adaptable: barra para un conjunto pequeño de destinos y, en pantallas amplias, evaluar rail o drawer. El comportamiento de **Back** debe volver de manera predecible desde detalles y flujos.
 - Permitir escalado de fuentes y lectura por TalkBack. El área táctil propuesta para controles es al menos **48 × 48 dp**, incluso si el icono visible es menor.
 - Usar componentes y patrones Material como referencia Android, manteniendo la identidad de SafeStep sin copiar una pantalla iOS.
+
+**Aplicación en la app Android.** La aplicación usa Material 3 con la paleta de la web (azul `#0369a1`), barra inferior de cinco destinos con Navigation Compose, tipografía en `sp` que respeta el tamaño de letra del sistema, áreas táctiles de al menos 48 dp que impone Material 3, y estados que no dependen solo del color (4.4). Queda pendiente verificar la lectura con TalkBack y el comportamiento *edge-to-edge* con barras del sistema.
 
 Referencias: [Android: System bars](https://developer.android.com/design/ui/mobile/guides/foundations/system-bars), [Accessibility](https://developer.android.com/design/ui/mobile/guides/foundations/accessibility) y [Layouts and navigation patterns](https://developer.android.com/design/ui/mobile/guides/layout-and-content/layout-and-nav-patterns).
 
@@ -3776,7 +3747,7 @@ Referencias: [Android: System bars](https://developer.android.com/design/ui/mobi
 
 La arquitectura de información organiza el contenido para que visitantes y usuarios encuentren una forma de conocer SafeStep, practicar y revisar su progreso. Se basa en los segmentos de 1.3, en la necesidad de fuentes y práctica descrita en 2.2–2.3 y en las historias de la landing (US47–US56) y de la aplicación (US01–US46). La prioridad es hacer visible la práctica sin confundir una puntuación de simulación con competencia clínica.
 
-**Alcance:** se distinguen la landing HTML/CSS/JavaScript y la aplicación web autenticada actual. Las decisiones de aplicación nativa son **propuestas To-Be**, porque no hay una app iOS o Android en los repositorios revisados. Cuando una función descrita aquí no está implementada, se etiqueta como pendiente y no se presenta como evidencia de producto terminado.
+**Alcance:** se distinguen la landing HTML/CSS/JavaScript y la aplicación web autenticada actual. La aplicación nativa de **Android** ya está implementada (4.4, 4.5 y 5.2.5); las decisiones para **iOS** siguen siendo **propuestas To-Be**, porque no hay una app iOS. Cuando una función descrita aquí no está implementada, se etiqueta como pendiente y no se presenta como evidencia de producto terminado.
 
 <div align="center">
   <p><b>Gráfico 1.</b> Mapa de contenidos y destinos principales</p>
@@ -3796,7 +3767,7 @@ La arquitectura de información organiza el contenido para que visitantes y usua
 | Web: inicio y práctica | Jerárquica: dashboard → catálogo de simulaciones → detalle → respuesta y resultado | Por tópico/tipo de emergencia; el filtro de catálogo usa `emergencyType` | Implementado en la aplicación web. |
 | Web: progreso y gamificación | Jerárquica desde el menú principal; vistas de datos y logros | Cronológica cuando se revisan intentos o actividad; por tópico para estadísticas e insignias | Implementado parcialmente; revisar en cada vista las agrupaciones reales. |
 | Web: tienda | Catálogo → producto/kit → carrito y flujo de compra | Por categoría y búsqueda textual; no se presupone un orden alfabético fijo | Implementado en la aplicación web. |
-| Móvil nativo | Destinos principales equivalentes, con disposición adaptable a cada sistema | Mantener las mismas categorías y términos, revalidando su prioridad con cada segmento | Propuesta pendiente de diseño y desarrollo. |
+| Móvil nativo | Destinos principales equivalentes, con disposición adaptable a cada sistema | Mantener las mismas categorías y términos, revalidando su prioridad con cada segmento | Implementado en Android (barra inferior de cinco destinos); propuesta pendiente en iOS. |
 
 La organización **matricial** se reserva como propuesta para cruces de tipo de emergencia, dificultad y estado cuando los datos y controles lo permitan. La organización **por audiencia** —estudiante, miembro de comunidad vecinal y persona con experiencia brigadista— sirve para analizar pertinencia de ejemplos y contenidos; **no se presenta como personalización o roles ya implementados**. Las listas alfabéticas podrían ayudar en un catálogo amplio, mientras las cronológicas son apropiadas para historial; ninguna se atribuye a todas las pantallas sin comprobarlo.
 
@@ -3831,7 +3802,8 @@ El etiquetado utiliza nombres breves y consistentes para relacionar **etiqueta �
 | Web | Gamificación | Misiones, insignias y recompensas | `/app/gamification`. |
 | Web | Tienda | Catálogo y compra | `/app/store`. |
 | Web | Perfil | Información y opciones personales | Acceso desde shell a `/app/profile`. |
-| Móvil nativo | Inicio / Práctica / Progreso / Tienda | Destinos candidatos de primer nivel | Propuesta; validar mediante pruebas con usuarios. |
+| Android | Inicio / Simulaciones / Progreso / Tienda / Perfil | Destinos de primer nivel de la barra inferior | Implementado; validar mediante pruebas con usuarios. |
+| iOS | Inicio / Práctica / Progreso / Tienda | Destinos candidatos de primer nivel | Propuesta; validar mediante pruebas con usuarios. |
 
 <a id="toc-4-2-2-2-reglas-para-contenido-y-acciones"></a>
 ### 4.2.2.2. Reglas para contenido y acciones
@@ -3899,7 +3871,7 @@ El shell dispone de los destinos Dashboard, Simulaciones, Progreso, Gamificació
 <a id="toc-4-2-5-3-experiencia-movil-propuesta"></a>
 ### 4.2.5.3. Experiencia móvil propuesta
 
-Para iOS y Android se conservarán las categorías de contenido, pero la navegación se decidirá mediante pruebas de tareas con los tres segmentos. Se propone acceso visible a inicio, práctica y progreso, con tienda como destino diferenciado; una barra inferior se evaluará solo para destinos principales y el resto podrá ir a menú o perfil. El retorno respetará el comportamiento de cada sistema. **No hay evidencia de barra inferior o gestos nativos implementados actualmente.**
+En Android se conservaron las categorías de contenido de la web y la navegación se resolvió con una barra inferior de cinco destinos (Inicio, Simulaciones, Progreso, Tienda y Perfil), pestañas superiores dentro de Progreso y Tienda, y pantallas de detalle con flecha de retorno; el gesto «atrás» del sistema vuelve a la pantalla anterior. Los wireframes, wireflows y user flows están en 4.4. Para iOS la navegación sigue propuesta y se decidirá mediante pruebas de tareas con los tres segmentos, y la validación de la navegación de Android con participantes sigue pendiente (4.2.5.4).
 
 <a id="toc-4-2-5-4-accesibilidad-y-validacion-de-navegacion"></a>
 ### 4.2.5.4. Accesibilidad y validación de navegación
@@ -4438,48 +4410,519 @@ El mock-up aplica diseño responsivo a través de:
 <div style="page-break-before: always;"></div>
 
 <!-- Source: markdown/content/chapter-4/4-4-Mobile-Applications-UX-UI-Design.md -->
+<br>
+<br>
+
+<div align="center">
+    <img src="markdown/assets/images/chapter-4/capitulo-4.png" alt="Capitulo 4" />
+</div>
+
+<br>
+<br>
+
 <a id="toc-4-4-mobile-applications-ux-ui-design"></a>
 # 4.4. Mobile Applications UX/UI Design
 
-Pendiente.
+Esta sección presenta la propuesta visual y de interacción de la aplicación nativa de SafeStep para Android (Kotlin y Jetpack Compose, `com.safestep.mobile`, versión 1.0.0). La aplicación está dirigida al mismo jugador que la aplicación web (ver 4.1 y 4.2) y reutiliza su API REST, de modo que cubre los mismos flujos de práctica y recompensa: registro e ingreso, recuperación de contraseña, simulaciones, progreso, tienda, cupones, carrito y pago. La administración del catálogo queda solo en la aplicación web porque es una tarea de escritorio que no necesita estar en el teléfono.
+
+**Decisiones de diseño que se mantienen en todas las pantallas** (derivan de la guía de estilo de 4.1 y de la arquitectura de información de 4.2):
+
+| Decisión | Aplicación en la aplicación móvil |
+| --- | --- |
+| Sistema de diseño | Material Design 3 con la paleta de la web: azul `#0369a1` como color primario, verde para el estado activo y para el acierto, rojo solo para errores. Hay tema claro y oscuro. |
+| Navegación | Barra inferior con cinco destinos fijos (Inicio, Simulaciones, Progreso, Tienda, Perfil), al alcance del pulgar. Las pantallas de detalle (simulación, producto, carrito) muestran flecha de retorno y mantienen la barra para no perder el contexto. |
+| Una tarea por pantalla | Cada paso de la simulación ocupa toda la pantalla: una pregunta y sus opciones, sin otros elementos que distraigan durante una emergencia simulada. |
+| Retroalimentación inmediata | Al responder, la opción correcta se marca con un ícono de verificación, la elegida incorrectamente con un borde distinto y debajo aparece la explicación; el resultado final muestra la recompensa que acreditó el servidor. |
+| Diseño inclusivo | Ningún estado depende solo del color (ícono, borde y texto acompañan al color); las áreas de toque respetan el mínimo de 48 dp que impone Material 3; los errores de formulario se muestran como texto junto al campo; la interfaz está en español e inglés; los textos usan escala tipográfica del sistema, que respeta el tamaño de letra que el usuario eligió. |
+| Estados de espera y error | Los botones muestran un indicador de progreso y se desactivan mientras esperan al servidor, para evitar envíos dobles; cada pantalla de datos indica si está cargando, vacía o con error, y el error ofrece «Reintentar». |
 
 <a id="toc-4-4-1-mobile-applications-wireframes"></a>
 ## 4.4.1. Mobile Applications Wireframes
 
-Pendiente.
+Los wireframes de la aplicación móvil definen la estructura de cada pantalla antes del tratamiento visual. Se dibujaron en escala de grises, con una trama de líneas en lugar de texto largo y de imágenes, y sobre un marco de 360 × 720 dp (el ancho de referencia de un teléfono Android). Los círculos rojos numerados señalan los elementos clave que se describen debajo de cada lámina. El nombre de cada wireframe (W-01 a W-16) se usa en los wireflows y en los mock-ups para poder seguir una pantalla a lo largo de las tres etapas.
+
+Los textos de los wireframes están en inglés porque la captura final se tomó con el emulador en ese idioma; la aplicación incluye ambos idiomas.
+
+<a id="toc-4-4-1-1-acceso-y-recuperacion-de-contrasena-w-01-a-w-03"></a>
+### 4.4.1.1. Acceso y recuperación de contraseña (W-01 a W-03)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.1</b>: Wireframes de ingreso, registro y recuperación de contraseña
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireframes-acceso.png" alt="Wireframes de acceso" width="800" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+**Elementos clave**
+
+- **W-01 Ingreso**: (1) marca y aviso del piloto; (2) usuario; (3) contraseña oculta; (4) botón principal «Iniciar sesión»; (5) enlace a recuperar contraseña; (6) enlace a crear una cuenta.
+- **W-02 Registro**: (1) usuario; (2) contraseña; (3) confirmación de contraseña; (4) aviso de términos; (5) botón «Crear cuenta»; (6) enlace para volver a ingresar.
+- **W-03 Recuperar contraseña** (dos etapas en la misma pantalla): (1) texto que explica qué se pide en esa etapa; (2) usuario, luego código; (3) nueva contraseña; (4) botón de confirmación.
+
+<a id="toc-4-4-1-2-inicio-y-catalogo-de-simulaciones-w-04-a-w-06"></a>
+### 4.4.1.2. Inicio y catálogo de simulaciones (W-04 a W-06)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.2</b>: Wireframes de inicio, lista de simulaciones y detalle
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireframes-inicio-simulaciones.png" alt="Wireframes de inicio y simulaciones" width="800" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+**Elementos clave**
+
+- **W-04 Inicio**: (1) saludo; (2) nivel y experiencia que falta para el siguiente; (3) tres indicadores (SafeCoins, racha y simulaciones completadas); (4) «Sigue practicando», con la simulación sugerida; (5) misiones del día con su recompensa.
+- **W-05 Simulaciones**: (1) búsqueda; (2) filtros por nivel y por tema que se desplazan en horizontal; (3) tarjetas con imagen, título, tema, nivel, duración y recompensa.
+- **W-06 Detalle de simulación**: (1) imagen de portada; (2) descripción; (3) recompensa y duración; (4) lo que se practica; (5) botón «Iniciar simulación».
+
+<a id="toc-4-4-1-3-simulacion-retroalimentacion-y-resultado-w-07-a-w-09"></a>
+### 4.4.1.3. Simulación, retroalimentación y resultado (W-07 a W-09)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.3</b>: Wireframes de un paso, de la respuesta y del resultado
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireframes-simulacion.png" alt="Wireframes de la simulación" width="800" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+**Elementos clave**
+
+- **W-07 Paso**: (1) número de paso y barra de avance; (2) enunciado de la situación; (3) opciones de respuesta, cada una de ancho completo.
+- **W-08 Respuesta**: (1) avance actualizado; (2) mismo enunciado; (3) opción correcta marcada con verificación y la elegida por error con borde discontinuo, más la explicación; (4) botón «Siguiente paso» (en el último paso, «Finalizar simulación»).
+- **W-09 Resultado**: (1) porcentaje de aciertos; (2) experiencia y SafeCoins que acreditó el servidor; (3) mensaje que explica la recompensa (por ejemplo, que se necesita 70 % para ganar monedas o que una repetición paga la mitad); (4) accesos a productos sugeridos y al progreso; (5) regreso a la lista.
+
+<a id="toc-4-4-1-4-progreso-y-tienda-w-10-a-w-12"></a>
+### 4.4.1.4. Progreso y tienda (W-10 a W-12)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.4</b>: Wireframes de progreso, tienda y cupones
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireframes-progreso-tienda.png" alt="Wireframes de progreso y tienda" width="800" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+**Elementos clave**
+
+- **W-10 Progreso**: (1) cinco pestañas (Resumen, Misiones, Insignias, Ranking y Monedas); (2) nivel, experiencia y SafeCoins; (3) actividad semanal en barras; (4) certificados obtenidos. Las demás pestañas repiten la estructura de lista de tarjetas.
+- **W-11 Tienda**: (1) accesos al carrito y a los pedidos; (2) pestañas Productos, Kits y Cupones; (3) búsqueda; (4) productos recomendados según las simulaciones jugadas; (5) tarjeta de producto con imagen, nombre, categoría y precio.
+- **W-12 Cupones**: (1) saldo de SafeCoins; (2) cupones que se pueden canjear, con el botón de canje activo solo si alcanza el saldo; (3) «Mis cupones»; (4) confirmación del canje.
+
+<a id="toc-4-4-1-5-compra-y-perfil-w-13-w-14-y-w-16"></a>
+### 4.4.1.5. Compra y perfil (W-13, W-14 y W-16)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.5</b>: Wireframes de producto, carrito y perfil
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireframes-compra-perfil.png" alt="Wireframes de compra y perfil" width="800" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+**Elementos clave**
+
+- **W-13 Producto**: (1) imagen; (2) precio; (3) botón «Agregar al carrito».
+- **W-14 Carrito**: (1) líneas con cantidad y botón para quitar; (2) selector de cupón (solo uno a la vez); (3) total ya con el descuento; (4) botón «Pagar con tarjeta»; (5) aviso de que el pago se hace en una página segura del procesador de pagos.
+- **W-16 Perfil**: (1) usuario; (2) datos personales y dirección; (3) botón «Guardar»; (4) botón «Cerrar sesión».
+- **W-15 Pago pendiente** (se muestra en 4.4.2 y 4.4.4): es la pantalla de espera mientras el pago se completa en el navegador.
 
 <a id="toc-4-4-2-mobile-applications-wireflow-diagrams"></a>
 ## 4.4.2. Mobile Applications Wireflow Diagrams
 
-Pendiente.
+Los wireflows combinan los wireframes de 4.4.1 con flechas que indican la interacción que lleva de una pantalla a la siguiente. Se elaboró uno por cada meta del jugador (la misma lista de metas que usa 4.6.2 para la aplicación web), con el camino principal. Los caminos alternos se detallan en los user flows de 4.4.4.
+
+<a id="toc-4-4-2-1-meta-1-crear-una-cuenta-y-entrar"></a>
+### 4.4.2.1. Meta 1: crear una cuenta y entrar
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.6</b>: Wireflow para crear una cuenta
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-1-crear-cuenta.png" alt="Wireflow crear cuenta" width="700" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+Desde Ingreso (W-01), el enlace «Crear una cuenta» lleva a Registro (W-02). Al completar el formulario con datos válidos, la aplicación guarda la sesión y abre Inicio (W-04) sin pedir que se ingrese de nuevo.
+
+<a id="toc-4-4-2-2-meta-2-recuperar-la-contrasena"></a>
+### 4.4.2.2. Meta 2: recuperar la contraseña
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.7</b>: Wireflow para recuperar la contraseña
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-2-recuperar.png" alt="Wireflow recuperar contraseña" width="900" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+El enlace «¿Olvidaste tu contraseña?» abre W-03. En la primera etapa se escribe el usuario y se solicita el código; en la segunda se escribe el código con la nueva contraseña y su confirmación. Al terminar, el botón vuelve a Ingreso.
+
+<a id="toc-4-4-2-3-meta-3-completar-una-simulacion-y-recibir-la-recompensa"></a>
+### 4.4.2.3. Meta 3: completar una simulación y recibir la recompensa
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.8</b>: Wireflow de una simulación
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-3-simular.png" alt="Wireflow simulación" width="1000" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+La lista (W-05) lleva al detalle (W-06) y este al primer paso (W-07). Cada respuesta muestra su retroalimentación (W-08) y el botón avanza hasta el último paso, tras el cual aparece el resultado (W-09) con la recompensa. Este es el flujo central del producto y el que alimenta el ciclo SafeCoins → cupones que se evalúa en el capítulo 8.
+
+<a id="toc-4-4-2-4-meta-4-revisar-el-avance-las-misiones-y-las-monedas"></a>
+### 4.4.2.4. Meta 4: revisar el avance, las misiones y las monedas
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.9</b>: Wireflow del progreso
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-4-progreso.png" alt="Wireflow progreso" width="900" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+Desde cualquier pantalla, el destino «Progreso» de la barra inferior abre W-10; las pestañas superiores cambian entre resumen, misiones, insignias, ranking y movimientos de monedas sin salir de la pantalla.
+
+<a id="toc-4-4-2-5-meta-5-canjear-un-cupon-y-pagar-la-compra"></a>
+### 4.4.2.5. Meta 5: canjear un cupón y pagar la compra
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.10</b>: Wireflow de canje y pago
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-5-canjear.png" alt="Wireflow canje y pago" width="1000" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+En Tienda (W-11) la pestaña Cupones (W-12) permite canjear SafeCoins por un cupón. Al agregar un producto y abrir el carrito (W-14), el cupón se elige y el total se recalcula. «Pagar con tarjeta» abre la página de pago del procesador en una pestaña del navegador (la aplicación nunca recibe datos de tarjeta) y deja la pantalla de espera (W-15). Al volver, la aplicación pregunta al servidor si el pago se confirmó y muestra la confirmación.
 
 <a id="toc-4-4-3-mobile-applications-mock-ups"></a>
 ## 4.4.3. Mobile Applications Mock-ups
 
-Pendiente.
+<a id="toc-4-4-3-1-introduccion-a-los-mock-ups"></a>
+### 4.4.3.1. Introducción a los mock-ups
+
+Los mock-ups son capturas de la aplicación implementada, tomadas en un emulador Android (API 37, 1080 × 2400 px) contra el backend real con datos de ejemplo, de modo que las cifras que se ven (recompensas, saldos, descuentos) son las que calculó el servidor y no valores de relleno. La captura se automatizó con una prueba instrumentada (`EvidenceTourTest`) que recorre las 21 pantallas, de manera que puede repetirse después de cada cambio visual.
+
+Cada mock-up conserva la estructura del wireframe que lo origina. Una particularidad se debe a que la captura se tomó con datos de ejemplo: los textos del servidor (simulaciones, misiones, insignias) están en español aunque la interfaz esté en inglés. Las imágenes se descargan de forma asíncrona, por lo que la prueba espera unos segundos antes de cada captura.
+
+<a id="toc-4-4-3-2-acceso-de-w-01-a-w-03"></a>
+### 4.4.3.2. Acceso (de W-01 a W-03)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.11</b>: Mock-ups de ingreso, registro y recuperación de contraseña
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/01-sign-in.png" alt="Ingreso" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/02-register.png" alt="Registro" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/03-forgot-password.png" alt="Recuperar contraseña" width="240" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+El título «SafeStep» en azul primario y un solo botón de acción por pantalla mantienen el foco en completar el formulario. Los campos usan la apariencia contorneada de Material 3, que deja el borde visible aun con el campo vacío, y los mensajes de validación aparecen debajo del campo.
+
+<a id="toc-4-4-3-3-inicio-y-simulaciones-de-w-04-a-w-06"></a>
+### 4.4.3.3. Inicio y simulaciones (de W-04 a W-06)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.12</b>: Mock-ups de inicio, lista de simulaciones y detalle
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/04-home.png" alt="Inicio" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/05-simulations.png" alt="Simulaciones" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/06-simulation-intro.png" alt="Detalle de simulación" width="240" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+Las tarjetas de simulación resumen en una línea lo que el jugador necesita para decidir (duración, experiencia y SafeCoins). La barra de la tarjeta aparece cuando el jugador ya avanzó en esa simulación e indica su porcentaje completado. El destino activo de la barra inferior se resalta con una cápsula verde y su etiqueta en el mismo color.
+
+<a id="toc-4-4-3-4-simulacion-de-w-07-a-w-09"></a>
+### 4.4.3.4. Simulación (de W-07 a W-09)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.13</b>: Mock-ups de un paso, de la respuesta y del resultado
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/07-simulation-step.png" alt="Paso de la simulación" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/08-simulation-feedback.png" alt="Retroalimentación" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/09-simulation-result.png" alt="Resultado" width="240" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+La pregunta usa el tamaño de título; las opciones, ancho completo y área de toque amplia. En la respuesta, la opción correcta se distingue por el ícono de verificación y no solo por el color. El resultado muestra el porcentaje de aciertos en grande y, debajo, la experiencia y las monedas que el servidor registró.
+
+<a id="toc-4-4-3-5-progreso-w-10"></a>
+### 4.4.3.5. Progreso (W-10)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.14</b>: Mock-ups de las cinco pestañas de Progreso
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/10-progress-summary.png" alt="Resumen" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/11-progress-missions.png" alt="Misiones" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/12-progress-badges.png" alt="Insignias" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/13-progress-ranking.png" alt="Ranking" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/14-progress-coins.png" alt="Monedas" width="190" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+Las cinco pestañas se desplazan en horizontal para que ninguna se corte en pantallas estrechas. La pestaña Monedas muestra cada movimiento con su simulación y su exactitud, de modo que el jugador entiende por qué ganó o no monedas.
+
+<a id="toc-4-4-3-6-tienda-producto-y-carrito-de-w-11-a-w-14"></a>
+### 4.4.3.6. Tienda, producto y carrito (de W-11 a W-14)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.15</b>: Mock-ups de productos, kits, cupones y cupón canjeado
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/15-store-products.png" alt="Productos" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/16-store-kits.png" alt="Kits" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/17-store-coupons.png" alt="Cupones" width="190" />
+  <img src="markdown/assets/images/chapter-4/mobile/18-coupon-redeemed.png" alt="Cupón canjeado" width="190" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.16</b>: Mock-ups del detalle de producto y del carrito con cupón
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/19-product-detail.png" alt="Detalle de producto" width="240" />
+  <img src="markdown/assets/images/chapter-4/mobile/20-cart-with-coupon.png" alt="Carrito con cupón" width="240" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+El botón de canje solo se activa cuando el saldo alcanza; en el carrito, el total a pagar ya incluye el descuento del cupón elegido, de manera que el jugador ve el efecto de sus SafeCoins antes de pagar.
+
+<a id="toc-4-4-3-7-perfil-w-16"></a>
+### 4.4.3.7. Perfil (W-16)
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.4.17</b>: Mock-up del perfil
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/21-profile.png" alt="Perfil" width="240" />
+  <p>
+    <i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0.</i>
+  </p>
+</div>
+
+<a id="toc-4-4-3-8-aplicacion-del-sistema-de-diseno"></a>
+### 4.4.3.8. Aplicación del sistema de diseño
+
+| Elemento | Definición | Dónde se ve |
+| --- | --- | --- |
+| Color primario | `#0369a1` (azul) | Títulos de marca, botones principales, barras de avance |
+| Color de estado activo | Verde (contenedor y texto) | Destino de la barra inferior, filtro seleccionado, acierto |
+| Superficies | Fondo gris muy claro con tarjetas blancas de esquinas redondeadas y sombra suave | Listas de simulaciones, productos y cupones |
+| Tipografía | Escala tipográfica de Material 3: título grande para el resultado, título para encabezados, cuerpo para descripciones | Todas las pantallas |
+| Iconos | Material Icons con etiqueta de texto | Barra inferior, duración, búsqueda |
+| Componentes | Campos contorneados, botones rellenos y de texto, chips de filtro, pestañas desplazables, tarjetas | Formularios, filtros y listas |
 
 <a id="toc-4-4-4-mobile-applications-user-flow-diagrams"></a>
 ## 4.4.4. Mobile Applications User Flow Diagrams
 
-Pendiente.
+Los user flows describen, por meta, el camino feliz (*happy path*) y los caminos infelices (*unhappy paths*), es decir, lo que ocurre cuando algo no sale como se espera. Los comportamientos descritos son los que implementa la aplicación y los que verifican las pruebas de 5.2.5.
+
+<a id="toc-4-4-4-1-user-flow-registro-e-ingreso"></a>
+### 4.4.4.1. User flow: registro e ingreso
+
+**Happy path**
+
+1. El jugador abre la aplicación y ve Ingreso.
+2. Toca «Crear una cuenta», escribe usuario y contraseña (dos veces) y toca «Crear cuenta».
+3. La aplicación guarda la sesión cifrada y abre Inicio.
+4. En los siguientes arranques, la sesión se recupera sin pedir los datos de nuevo.
+
+**Unhappy paths**
+
+| Situación | Respuesta de la aplicación |
+| --- | --- |
+| Usuario demasiado corto o largo, o contraseña corta | Mensaje debajo del campo; no se envía nada al servidor. |
+| La confirmación no coincide con la contraseña | Mensaje «las contraseñas no coinciden» debajo del campo de confirmación. |
+| Usuario ya existe o credenciales incorrectas | La línea de error bajo los campos muestra el mensaje que devolvió el servidor. |
+| El token de acceso venció durante el uso | La aplicación pide uno nuevo con el token de renovación y repite la solicitud sin que el jugador lo note; si la renovación también falla, cierra la sesión y vuelve a Ingreso. |
+
+<a id="toc-4-4-4-2-user-flow-recuperar-la-contrasena"></a>
+### 4.4.4.2. User flow: recuperar la contraseña
+
+**Happy path**: el jugador toca «¿Olvidaste tu contraseña?», escribe su usuario, recibe un código, lo escribe con la nueva contraseña y su confirmación, y vuelve a Ingreso con la contraseña cambiada.
+
+**Unhappy paths**
+
+| Situación | Respuesta |
+| --- | --- |
+| Usuario vacío o inválido | Mensaje de validación; no se pide el código. |
+| Código vacío | El campo se marca con error. |
+| Contraseña corta o confirmación distinta | Mensaje debajo del campo correspondiente. |
+| Código inválido o vencido | Se muestra el mensaje del servidor y el jugador puede volver a Ingreso y pedir un código nuevo. |
+| Sin conexión | La línea de error indica el fallo y el botón vuelve a habilitarse. |
+
+<a id="toc-4-4-4-3-user-flow-completar-una-simulacion"></a>
+### 4.4.4.3. User flow: completar una simulación
+
+**Happy path**
+
+1. En Simulaciones, el jugador filtra o busca y abre una simulación.
+2. Lee el detalle y toca «Iniciar simulación».
+3. En cada paso elige una opción, lee la explicación y toca «Siguiente paso».
+4. Al terminar, la aplicación envía el intento y muestra el resultado con la experiencia y las monedas que acreditó el servidor.
+5. El jugador sigue a los productos sugeridos, al progreso o regresa a la lista.
+
+**Unhappy paths**
+
+| Situación | Respuesta |
+| --- | --- |
+| Aciertos por debajo de 70 % | No se acreditan SafeCoins, pero sí experiencia; el resultado lo explica. |
+| Repetir una simulación ya aprobada | Cada repetición aprobada paga la mitad de la anterior; el resultado muestra la cifra real. |
+| Falla el envío del intento | Vuelve al último paso con un mensaje de error; las respuestas se conservan y el jugador reintenta con «Finalizar simulación». |
+| Falla la carga de la simulación | Se muestra el mensaje de error con el botón «Reintentar». |
+| El jugador sale a mitad de la simulación | No se envía un intento incompleto; al abrirla de nuevo comienza desde el principio. |
+
+<a id="toc-4-4-4-4-user-flow-canjear-un-cupon-y-pagar"></a>
+### 4.4.4.4. User flow: canjear un cupón y pagar
+
+**Happy path**
+
+1. En Tienda, pestaña Cupones, el jugador canjea un cupón con sus SafeCoins.
+2. Agrega un producto desde su detalle y abre el carrito.
+3. Elige el cupón; el total se recalcula.
+4. Toca «Pagar con tarjeta»; el pedido se crea con el cupón y se abre la página de pago en una pestaña del navegador.
+5. Paga y vuelve a la aplicación, que verifica el pago con el servidor y muestra la confirmación; el pedido aparece en «Mis pedidos».
+
+**Unhappy paths**
+
+| Situación | Respuesta |
+| --- | --- |
+| Saldo insuficiente para un cupón | El botón de canje queda deshabilitado y la fila indica «SafeCoins insuficientes». |
+| Cupón no válido al pagar | El servidor rechaza el pedido y la aplicación muestra su mensaje. |
+| El jugador vuelve sin pagar | La pantalla de espera ofrece verificar de nuevo, abrir otra vez la página de pago o cancelar el pago. |
+| El pago se confirma tarde | El botón «Ya pagué, verificar» consulta el servidor en el momento. |
+| Producto sin stock | El detalle muestra «Sin stock» y el botón «Agregar al carrito» queda deshabilitado. |
+
+<a id="toc-4-4-4-5-consideraciones"></a>
+### 4.4.4.5. Consideraciones
+
+- Las metas 1, 3 y 5 forman el camino que más valor entrega: registrarse, practicar y convertir las monedas en un descuento real. Por eso se priorizó que cada una se pueda completar en pocas pantallas y con una sola acción principal por pantalla.
+- Los caminos infelices se apoyan en dos reglas: nunca perder lo que el jugador ya escribió o respondió, y siempre mostrar el mensaje en texto junto al elemento que falló.
+- Las verificaciones automáticas de estos flujos están en `SystemFlowTest` (flujos con el backend real) y `ViewModelsTest` (validaciones y errores); se detallan en 5.2.5.
 
 <div style="page-break-before: always;"></div>
 
 <!-- Source: markdown/content/chapter-4/4-5-Mobile-Applications-Prototyping.md -->
+<br>
+<br>
+
+<div align="center">
+    <img src="markdown/assets/images/chapter-4/capitulo-4.png" alt="Capitulo 4" />
+</div>
+
+<br>
+<br>
+
 <a id="toc-4-5-mobile-applications-prototyping"></a>
 # 4.5. Mobile Applications Prototyping
 
-Pendiente.
+Esta sección presenta el prototipo de la aplicación móvil de SafeStep. A diferencia de un prototipo de diseño con pantallas enlazadas, el de Android es una aplicación nativa funcional: cada interacción que se muestra ocurre contra la API real del proyecto (los mismos servicios que usa la aplicación web), por lo que el prototipo ya valida la navegación, los estados de espera y de error y las cifras de recompensa antes de pasar a un diseño de producción.
 
 <a id="toc-4-5-1-android-mobile-applications-prototyping"></a>
 ## 4.5.1. Android Mobile Applications Prototyping
 
-Pendiente.
+<a id="toc-4-5-1-1-criterios-de-interaccion"></a>
+### 4.5.1.1. Criterios de interacción
+
+Las decisiones de interacción siguen los criterios de 4.7.1.2 (facilidad de uso, consistencia, eficiencia y retroalimentación) y la arquitectura de información de 4.2:
+
+| Decisión de arquitectura de información | Interacción que la implementa |
+| --- | --- |
+| Sistema de navegación global con cinco destinos | Barra inferior (Inicio, Simulaciones, Progreso, Tienda, Perfil): un toque cambia de destino y cada destino conserva su pila; es la forma de navegar esperada en Android y queda al alcance del pulgar. |
+| Jerarquía de dos niveles (lista → detalle) | Tocar una tarjeta abre el detalle con flecha de retorno; el gesto «atrás» del sistema regresa a la lista. |
+| Contenido agrupado en secciones de una misma pantalla | Pestañas superiores (Progreso: cinco; Tienda: tres) que se cambian con un toque (las de Progreso también se desplazan en horizontal si no caben); los filtros por nivel y tema son chips que se desplazan en horizontal. |
+| Una tarea principal por pantalla | Un solo botón relleno por pantalla para la acción principal (Iniciar sesión, Iniciar simulación, Siguiente paso, Pagar con tarjeta); las acciones secundarias son botones contorneados o de texto. |
+| Entrada de datos con el teclado adecuado | Los campos de contraseña usan el teclado de contraseña y ocultan el texto; el resto usa el teclado de texto. |
+| Salida controlada a otras aplicaciones | El pago se completa en la página del procesador, que se abre en una pestaña del navegador (Custom Tabs); al volver, la aplicación recupera el estado y verifica el pago por su cuenta. |
+
+**Retroalimentación y estados.** Los botones de formularios y acciones que esperan al servidor se desactivan mientras tanto, y los de ingreso y registro muestran un indicador de progreso; las listas muestran cargando, vacío o error con «Reintentar»; la respuesta de cada paso de la simulación se marca de inmediato, y el resultado informa la recompensa que el servidor acreditó. La sesión se mantiene entre usos y el token de acceso se renueva sin intervención del jugador.
+
+<a id="toc-4-5-1-2-prototipo-en-funcionamiento"></a>
+### 4.5.1.2. Prototipo en funcionamiento
+
+La aplicación (`com.safestep.mobile`, versión 1.0.0, mínimo Android 8.0 / API 26) se ejecuta en emulador o dispositivo. Los flujos que cubre son los cinco wireflows de 4.4.2. El repositorio es `https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git` y las instrucciones para compilar y ejecutarla están en su `README`.
+
+| Flujo del prototipo | Pantallas (4.4.1) | Qué se demuestra |
+| --- | --- | --- |
+| Crear cuenta e ingresar | W-01, W-02, W-04 | Validación de formulario, sesión cifrada, entrada directa a Inicio |
+| Recuperar contraseña | W-01, W-03 | Solicitud de código y cambio de contraseña en dos etapas |
+| Completar una simulación | W-05 a W-09 | Filtros, retroalimentación por respuesta, recompensa calculada por el servidor |
+| Revisar progreso | W-10 | Resumen, misiones, insignias, ranking y movimientos de monedas |
+| Canjear un cupón y pagar | W-11 a W-15 | Canje con SafeCoins, carrito con descuento, pago en el navegador y verificación al volver |
+
+<div align="center">
+  <p>
+    <b>Gráfico 4.5.1</b>: Lista de simulaciones del prototipo Android (fotograma del video)
+  </p>
+  <img src="markdown/assets/images/chapter-4/mobile/prototype-android-video.png" alt="Prototipo Android" width="300" />
+  <p>
+    <i><b>Fuente</b>: Elaboración propia.</i>
+  </p>
+</div>
+
+<a id="toc-4-5-1-3-video-del-prototipo"></a>
+### 4.5.1.3. Video del prototipo
+
+El video recorre la aplicación sobre un emulador Android con el backend real: ingreso, registro con validación, lista y detalle de simulaciones, un paso con su retroalimentación, el progreso en sus cinco pestañas y la tienda con productos, kits y cupones. Se grabó mientras se ejecutaba la suite de pruebas de sistema (5.2.5), por lo que las acciones las realiza la automatización y el video no lleva narración.
+
+Enlace del video: **pendiente de subir a la plataforma que indique el curso** (el archivo `prototipo-android-recorrido-pruebas.mp4`, 1:45 min, está listo en la carpeta de capturas del equipo).
+
+<a id="toc-4-5-1-4-herramientas-utilizadas"></a>
+### 4.5.1.4. Herramientas utilizadas
+
+| Herramienta | Uso |
+| --- | --- |
+| Kotlin y Jetpack Compose (Material 3) | Construcción de la interfaz nativa |
+| Navigation Compose | Navegación entre pantallas y pila por destino |
+| Emulador de Android Studio (API 37) | Ejecución y captura del prototipo |
+| `adb screenrecord` | Grabación del video |
+| Prueba instrumentada `EvidenceTourTest` | Captura reproducible de las 21 pantallas |
 
 <a id="toc-4-5-2-ios-mobile-applications-prototyping"></a>
 ## 4.5.2. iOS Mobile Applications Prototyping
 
-Pendiente.
+El proyecto SafeStep entrega aplicación móvil solo para Android en esta etapa, por lo que no se desarrolló un prototipo para iOS. La decisión responde al alcance de la planificación del equipo (un solo lenguaje y una sola base de código móvil) y se mantiene abierta como línea futura: la API REST, las reglas de recompensa del servidor y los wireframes de 4.4.1 no dependen de la plataforma, de manera que un prototipo para iOS reutilizaría la misma estructura de pantallas y cambiaría la barra inferior y los componentes por sus equivalentes de las guías de interfaz de Apple.
 
 <div style="page-break-before: always;"></div>
 
@@ -4660,8 +5103,8 @@ La página de configuración y perfil del usuario.
 
 Esta sección presenta la propuesta de Wireflows. Debe considerarse un Wireflow para cada User goal, considerando los User Persona para cada aplicación que forma parte del alcance. Es recomendable que el equipo elabore previamente los correspondientes Task Flows, para establecer un consenso sobre las rutas típicas de steps para cada User goal. Es importante recordar que la forma como se refleja un cambio en una pantalla (Wireframe) como resultado de la interacción en un flujo es agregar un paso con un Wireframe con la representación del nuevo estado. Utilizar para los Wireflows las herramientas indicadas. Cada Wireflow diagram requiere que se redacte el User goal y se complemente con una explicación del flujo especificado.
 
-<a id="toc-4-6-2-1-metodologia-de-wireflows"></a>
-### 4.6.2.1. Metodología de Wireflows
+<a id="toc-4-6-2-1-metodo-de-wireflows"></a>
+### 4.6.2.1. Método de Wireflows
 
 SafeStep utiliza wireflows para documentar los flujos de interacción entre pantallas. Un wireflow representa una secuencia de pantallas relacionadas por las acciones del usuario, ilustrando cómo los cambios en una pantalla lead a estados diferentes.
 
@@ -4943,8 +5386,8 @@ Cada mock-up evidencia la aplicación del Design System:
 
 Esta sección presenta la propuesta de User Flows. Debe considerarse un User Flow para cada User goal, considerando los User Persona para cada aplicación que forma parte del alcance. Estos User Flows deben ser consistentes con los Wireflows de los cuales se derivan. Debe recordarse que en el User Flow se incluyen los Mock-ups de las vistas o pantallas de las aplicaciones, junto con los flujos que constituyen la ruta esperada (happy path) y las rutas alternativas (unhappy paths). Utilizar para los User Flows las herramientas indicadas. Cada User Flow diagram requiere que se redacte el User goal y se complemente con una explicación de los flujos y condiciones especificados.
 
-<a id="toc-4-6-4-1-metodologia-de-user-flows"></a>
-### 4.6.4.1. Metodología de User Flows
+<a id="toc-4-6-4-1-metodo-de-user-flows"></a>
+### 4.6.4.1. Método de User Flows
 
 Los User Flows de SafeStep documentan las rutas completas que los usuarios siguen para lograr objetivos específicos. A diferencia de los wireflows que muestran la estructura técnica, los user flows muestran la experiencia desde la perspectiva del usuario.
 
@@ -6069,7 +6512,7 @@ El diccionario describe las clases representadas en los diagramas anteriores y a
 | Persistencia y servicios externos | `UserRepository`, `ProfileRepository`, `MedicalSimulationRepository`, `SimulationAttemptRepository`, `BadgeRepository`, `MissionRepository`, `PlayerProgressRepository`, `CoinTransactionRepository`, `CertificateRepository`, `ProductRepository`, `OrderRepository`, `CouponRepository`, `ShoppingCartRepository`, `StripeCheckoutClient` y sus implementaciones | Definir contratos de almacenamiento o integración y adaptarlos a JPA/Stripe. |
 | Compartido y eventos | `AbstractDomainAggregateRoot`, `SimulationAttemptCompletedEvent`, `SimulationAttemptCompletedIntegrationEvent` y sus manejadores | Registrar y publicar hechos del dominio para que Gamification y Analytics reaccionen sin acoplar directamente sus agregados. |
 
-En conjunto, el UML describe estructura y colaboración entre clases, mientras que el ERD del apartado 4.10 describe persistencia. Por ello el número de clases no coincide con el de tablas.
+En conjunto, el UML describe estructura y colaboración entre clases, mientras que el ERD de la sección 4.10 describe persistencia. Por ello el número de clases no coincide con el de tablas.
 
 <div style="page-break-before: always;"></div>
 
@@ -6169,7 +6612,7 @@ A continuación se presentan las herramientas y tecnologías seleccionadas para 
 |-------------|-----------|------------------|------|
 | Trello | Gestión del Product Backlog, Sprint Boards y seguimiento de tareas del proyecto | <a href="https://trello.com/b/UHs6EvyH/safestep-team-3">https://trello.com/b/UHs6EvyH/safestep-team-3</a> | SaaS |
 | GitHub Projects | Gestión de Issues y seguimiento del progreso del desarrollo en sincronización con los repositorios | <a href="https://github.com/1ASI0732-2620-9090-Grupo-4">https://github.com/1ASI0732-2620-9090-Grupo-4</a> | SaaS |
-| Google Drive | Almacenamiento y colaboración documentos de análisis y requerimientos | <a href="https://drive.google.com">https://drive.google.com</a> | SaaS |
+| Google Drive | Almacenamiento y colaboración documentos de análisis y requisitos | <a href="https://drive.google.com">https://drive.google.com</a> | SaaS |
 | Discord | Comunicación en tiempo real del equipo y reuniones virtuales | <a href="https://discord.com">https://discord.com</a> | SaaS |
 
 <a id="toc-5-1-1-2-herramientas-de-diseno-ux-ui"></a>
@@ -6219,7 +6662,7 @@ A continuación se presentan las herramientas y tecnologías seleccionadas para 
 | Prettier | Formateador de código Opinionated para mantener consistencia en el código | <a href="https://prettier.io">https://prettier.io</a> | Descargable (npm) |
 | Markdown | Lenguaje de formato para documentación técnica | <a href="https://www.markdownguide.org">https://www.markdownguide.org</a> | Referencia |
 | OpenAPI (Swagger) | Especificación para documentar APIs REST | <a href="https://swagger.io/specification">https://swagger.io/specification</a> | Referencia |
-| Checkstyle 14.3 | Análisis estático de estilo del código Java con las reglas de Google (`google_checks.xml`), configurado en modo reporte | <a href="https://checkstyle.org">https://checkstyle.org</a> | Descargable (plugin Maven) |
+| Checkstyle 14.3 | Análisis estático de estilo del código Java con las reglas de Google (`google_checks.xml`), configurado como compuerta que falla el pipeline ante cualquier infracción | <a href="https://checkstyle.org">https://checkstyle.org</a> | Descargable (plugin Maven) |
 | JaCoCo 0.8.15 | Medición de cobertura de pruebas y verificación del umbral mínimo de 80 % | <a href="https://www.jacoco.org/jacoco">https://www.jacoco.org/jacoco</a> | Descargable (plugin Maven) |
 | SonarQube (Community Build) | Análisis de calidad y seguridad del código con Quality Gate integrado al pipeline | <a href="https://www.sonarsource.com/products/sonarqube">https://www.sonarsource.com/products/sonarqube</a> | Descargable (contenedor Docker) |
 
@@ -6416,7 +6859,7 @@ El equipo sigue las "HTML Style Guide and Coding Conventions" ampliamente acepta
 
 El equipo adopta las directrices del "Google HTML/CSS Style Guide" como base para las convenciones de CSS, complementadas con prácticas específicas del ecosistema Angular.
 
-**Organización del Código CSS:** El código CSS se organiza siguiendo metodologías modernas como BEM (Block Element Modifier) para la nomenclatura de clases, lo que facilita el mantenimiento y la escalabilidad de los estilos. Cada componente en Angular debe tener su propio archivo de estilos encapsulado, utilizando preferentemente SCSS para aprovechar características como variables y mixins.
+**Organización del Código CSS:** El código CSS se organiza siguiendo convenciones modernas como BEM (Block Element Modifier) para la nomenclatura de clases, lo que facilita el mantenimiento y la escalabilidad de los estilos. Cada componente en Angular debe tener su propio archivo de estilos encapsulado, utilizando preferentemente SCSS para aprovechar características como variables y mixins.
 
 **Convenciones de Nomenclatura:** Las clases CSS siguen el patrón BEM: `bloque__elemento--modificador`. Por ejemplo: `button--primary`, `card__title--highlighted`. Los nombres deben ser descriptivos y en inglés. Se evita el uso de IDs para estilos, prefiriendo clases para permitir la reutilización.
 
@@ -6452,7 +6895,7 @@ El equipo adopta el "Google Java Style Guide" como referencia principal para el 
 
 **Anotaciones:** Las anotaciones se colocan en la línea anterior al elemento que anotan. Se evita la anotación redundante. Las anotaciones de Spring se ordenan primero, seguidas de anotaciones personalizadas.
 
-**Verificación automática del estilo:** Desde el Trabajo Parcial el estilo se mide con Checkstyle usando las reglas de Google sin modificaciones (`google_checks.xml`). El análisis sobre las 378 clases del backend reporta 8,128 observaciones en 367 archivos (5,582 de indentación, 732 de longitud de línea y 827 de Javadoc faltante); la línea base inicial era de 8,034 y el aumento de 94 proviene de las anotaciones de documentación que se añadieron a los controladores. El conteo es alto porque el código se escribió con sangría de 4 espacios y Google exige 2. Por ello el equipo decidió ejecutar Checkstyle en modo reporte: el pipeline lo archiva en cada ejecución pero no detiene el build, y el código nuevo debe evitar incrementar el conteo.
+**Verificación automática del estilo:** Desde la TB1 el estilo se mide con Checkstyle usando las reglas de Google sin modificaciones (`google_checks.xml`). La primera medición sobre el backend dio 8,128 observaciones en 367 de sus 377 archivos de `src/main` (5,582 de indentación, 732 de longitud de línea y 827 de Javadoc faltante), porque el código se escribió con sangría de 4 espacios y Google exige 2. El equipo lo corrigió por tandas (formato automático, importaciones y llaves, y documentación Javadoc) hasta llegar a **cero** infracciones, y la etapa `Validate Checkstyle` del pipeline ejecuta `checkstyle:check`, que detiene el build si reaparece una sola (ver 6.2.1.1 y 7.1.2).
 
 <a id="toc-5-1-3-6-convenciones-para-gherkin-specifications"></a>
 ### 5.1.3.6. Convenciones para Gherkin (Specifications)
@@ -6497,7 +6940,7 @@ Para el repositorio de Web Services (Spring Boot), el pipeline incluye: verifica
 
 Para el repositorio de Landing Page, se implementa un pipeline simplificado que incluye build estático y despliegue automático a GitHub Pages.
 
-A partir del Trabajo Parcial el backend cuenta además con un pipeline de Jenkins definido en el `Jenkinsfile` de la raíz del repositorio. Jenkins y SonarQube se ejecutan como contenedores Docker en la red `spring-postgres-net` (Jenkins en el puerto 9089 y SonarQube en el 9000, con el webhook `http://jenkins-master:9089/sonarqube-webhook/`), y toda su configuración (servidor SonarQube, credencial del token y el job `safestep-backend`) se versiona como código en la carpeta `ci/`. Las etapas, su orden y los reportes que archiva cada una se describen en el capítulo 7.1.
+A partir de la TB1 el backend cuenta además con un pipeline de Jenkins definido en el `Jenkinsfile` de la raíz del repositorio. Jenkins y SonarQube se ejecutan como contenedores Docker en la red `spring-postgres-net` (Jenkins en el puerto 9089 y SonarQube en el 9000, con el webhook `http://jenkins-master:9089/sonarqube-webhook/`), y toda su configuración (servidor SonarQube, credencial del token y el job `safestep-backend`) se versiona como código en la carpeta `ci/`. Las etapas, su orden y los reportes que archiva cada una se describen en el capítulo 7.1.
 
 <a id="toc-5-1-4-2-configuracion-de-plataformas-de-despliegue"></a>
 ### 5.1.4.2. Configuración de Plataformas de Despliegue
@@ -6548,7 +6991,7 @@ El Backend API se despliega en Render como un Web Service con runtime Docker con
 | Plan | Free |
 | Auto-Deploy | On Commit |
 
-La configuración se realiza mediante `application-prod.properties`, que lee la conexión a PostgreSQL, el secreto JWT y las claves de Stripe de variables de entorno; si falta alguna variable obligatoria, la aplicación no arranca. El perfil `prod` se activa con `SPRING_PROFILES_ACTIVE=prod` y el puerto lo toma la aplicación de la variable `PORT` que asigna Render. Desde el Trabajo Parcial el backend solo acepta peticiones de navegador desde los orígenes listados en `SAFESTEP_CORS_ALLOWED_ORIGINS`. La tabla completa de variables está en 5.2.1.5.8.
+La configuración se realiza mediante `application-prod.properties`, que lee la conexión a PostgreSQL, el secreto JWT y las claves de Stripe de variables de entorno; si falta alguna variable obligatoria, la aplicación no arranca. El perfil `prod` se activa con `SPRING_PROFILES_ACTIVE=prod` y el puerto lo toma la aplicación de la variable `PORT` que asigna Render. Desde la TB1 el backend solo acepta peticiones de navegador desde los orígenes listados en `SAFESTEP_CORS_ALLOWED_ORIGINS`. La tabla completa de variables está en 5.2.1.5.8.
 
 La URL pública de la documentación del backend desplegado es: <a href="https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html">https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html</a>
 
@@ -6602,7 +7045,7 @@ El equipo implementa capacidades de monitoreo y logging para mantener visibilida
 <a id="toc-5-2-1-sprint-backlogs"></a>
 ## 5.2.1. Sprint Backlogs
 
-El desarrollo de SafeStep se organizó en cinco Sprints. Cada Sprint se documenta con la misma estructura: Sprint Planning, matriz de líderes y colaboradores (LACX), Sprint Backlog, Development Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. El Sprint 5 incorpora además el Testing Suite Evidence for Sprint Review, que documenta las suites de pruebas automatizadas.
+El desarrollo de SafeStep se organizó en seis Sprints. Los Sprints 1 a 5 se documentan con la misma estructura: Sprint Planning, matriz de líderes y colaboradores (LACX), Sprint Backlog, Development Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. El Sprint 5 incorpora además el Testing Suite Evidence for Sprint Review, que documenta las suites de pruebas automatizadas. El Sprint 6 se documenta de forma narrativa, frente por frente, con una tabla de cifras, una línea de tiempo, los hallazgos y la lista completa de commits.
 
 | Sprint | Fecha del Sprint Planning | Enfoque |
 |--------|---------------------------|---------|
@@ -6610,7 +7053,8 @@ El desarrollo de SafeStep se organizó en cinco Sprints. Cada Sprint se document
 | Sprint 2 | 2026-04-15 | Aplicación frontend Angular con todos los bounded contexts bajo Domain-Driven Design y json-server como fuente de datos de prueba. |
 | Sprint 3 | 2026-05-03 | Backend real con Spring Boot, Java, PostgreSQL y documentación OpenAPI; el frontend pasa a consumir los servicios REST. |
 | Sprint 4 | 2026-06-16 | Identity and Access Management (registro, inicio de sesión, JWT y rutas protegidas) y pagos con Stripe. |
-| Sprint 5 | <b>[POR COMPLETAR POR EL EQUIPO]</b> | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
+| Sprint 5 | 2026-10-01 | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
+| Sprint 6 | 2026-10-09 al 2026-11-10 | Calidad de código (estilo de Google y SonarQube sin incidencias), imagen Docker publicada desde Jenkins, pruebas de sistema de la aplicación web, aplicación Android, recompensa aplicada en el servidor y planificación y diseño de los experimentos. |
 
 Las secciones 5.2.2 a 5.2.7 consolidan, por producto, la evidencia que cada Sprint fue construyendo: la Landing Page (5.2.2), la aplicación web (5.2.3), el acuerdo de servicio (5.2.4), la aplicación móvil (5.2.5), el backend (5.2.6) y la documentación de su API (5.2.7).
 
@@ -6783,7 +7227,7 @@ La organización de líderes y colaboradores tiene relación directa con las for
 
 - **Melgarejo Quiroz, Josep Eliu (UI/UX Lead):** Responsable del diseño visual de la Landing Page, incluyendo la creación de mockups en Figma, definición de la paleta de colores basada en la identidad de marca de SafeStep, selección de tipografía adecuada, y diseño de componentes reutilizables. Colabora con el equipo de desarrollo para asegurar que la implementación respete el diseño propuesto.
 
-- **Ayala Fernandez, Jorge Brayan (Development Lead):** Responsable de la implementación técnica de la Landing Page, incluyendo la creación de la estructura HTML semántica, estilos CSS con metodología BEM, y funcionalidades JavaScript básicas. Coordina con el líder de UI/UX para resolver dudas sobre el diseño y garantizar su correcta implementación.
+- **Ayala Fernandez, Jorge Brayan (Development Lead):** Responsable de la implementación técnica de la Landing Page, incluyendo la creación de la estructura HTML semántica, estilos CSS con la convención BEM, y funcionalidades JavaScript básicas. Coordina con el líder de UI/UX para resolver dudas sobre el diseño y garantizar su correcta implementación.
 
 - **Sanchez Espinoza, Mathias Enrique (Development Collaborator):** Responsable de apoyar la implementación técnica de la Landing Page, enfocándose en la sección de simulaciones y la integración de contenido dinámico. Colabora estrechamente con el Development Lead para asegurar la consistencia del código y contribuye en la implementación de componentes específicos.
 
@@ -7040,7 +7484,7 @@ Durante el Sprint 1, el equipo SafeStep logró completar la implementación de l
 La Landing Page implementada durante el Sprint 1 cuenta con las siguientes características técnicas y funcionales:
 
 - **Estructura HTML semántica:** Utilización de etiquetas HTML5 apropiadas (header, nav, main, section, article, footer) para garantizar accesibilidad y mejor posicionamiento en motores de búsqueda.
-- **Hojas de estilo CSS:** Implementación de estilos utilizando metodología BEM (Block Element Modifier) para mantener un código CSS organizado y reutilizable. Soporte para modo oscuro (dark mode) basado en las preferencias del sistema operativo del usuario.
+- **Hojas de estilo CSS:** Implementación de estilos utilizando la convención BEM (Block Element Modifier) para mantener un código CSS organizado y reutilizable. Soporte para modo oscuro (dark mode) basado en las preferencias del sistema operativo del usuario.
 - **Diseño responsivo:** Implementación de breakpoints en 768px (tablet) y 480px (móvil) utilizando CSS Grid y Flexbox para asegurar una experiencia consistente en todos los dispositivos.
 - **Optimización de rendimiento:** Imágenes optimizadas en formato WebP con fallbacks PNG, carga diferida (lazy loading) de imágenes secundarias, y código JavaScript minificado.
 - **Accesibilidad web:** Cumplimiento de estándares WCAG 2.1 nivel AA, incluyendo contraste de colores adecuado, navegación por teclado funcional, y etiquetas ARIA donde fue necesario.
@@ -10903,6 +11347,44 @@ En esta sección se presenta el conjunto de Unit Tests, Integration Tests y Acce
 | Pruebas unitarias y BDD del backend | [1ASI0732-2620-9090-Grupo-4/safestept-backend](https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend) | `src/test` |
 | Pruebas de integración de API (Karate) | [1ASI0732-2620-9090-Grupo-4/safestept-backend](https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend) | `api-tests` |
 
+**Evidencia de la ejecución de las suites.** Capturas de las cuatro suites tomadas durante su ejecución local; los reportes completos y la cobertura se presentan en 6.1.
+
+<div align="center">
+  <p><b>Captura:</b> Estructura de la carpeta <code>src/test</code> del backend: las pruebas se organizan por bounded context y los features de BDD viven en <code>resources/features</code>.</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-estructura-src-test.png" alt="Estructura de la carpeta src/test del backend" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <p><b>Captura:</b> Ejecución de <code>mvn test</code> sobre el backend: pruebas unitarias y escenarios BDD aprobados, sin fallos.</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-maven-build-success.png" alt="Resultado de mvn test: 242 pruebas aprobadas" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <p><b>Captura:</b> Ejecución de <code>CommerceCouponRedemptionCommandServiceTest</code> en el IDE: las cinco pruebas del canje de cupones aprobadas.</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-ide-canje-cupones.png" alt="Pruebas de canje de cupones en el IDE" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <p><b>Captura:</b> Salida de consola de Cucumber: pasos <code>Given/When/Then</code> de un escenario de canje de cupones, todos aprobados (✔).</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-cucumber-consola.png" alt="Consola de Cucumber: pasos aprobados de un escenario" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <p><b>Captura:</b> Ejecución de la suite de Karate contra la API: 5 features y 36 escenarios aprobados.</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-karate-consola.png" alt="Resumen de Karate: 36 escenarios aprobados" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <p><b>Captura:</b> Reporte HTML de Karate generado el 11 de noviembre de 2026, ya con la regla de recompensa del servidor, contra una API con base de datos propia: 5 features y 36 escenarios aprobados, 0 fallidos.</p>
+  <img src="markdown/assets/images/chapter-5/sprint5-test-karate-reporte.png" alt="Reporte HTML de Karate: 36 escenarios aprobados y 0 fallidos" width="700" />
+  <p><i><b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
 **Unit Tests.** Las 209 pruebas unitarias y de integración con contexto de Spring se relacionan con las siguientes clases y comportamientos:
 
 <table align="center" border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
@@ -10948,7 +11430,7 @@ En esta sección se presenta el conjunto de Unit Tests, Integration Tests y Acce
         <tr><td>simulation</td><td><b>Clase de prueba:</b><br><code>SimulationCommandServiceImplTest</code><br><b>Clase bajo prueba:</b><br><code>SimulationCommandServiceImpl</code></td><td align='center'>3</td><td>• Crear una simulación rechaza un slug repetido<br>• Actualizar una simulación conserva el id de base de datos y el slug de la ruta<br>• Eliminar una simulación que no existe devuelve no encontrado</td></tr>
         <tr><td>simulation</td><td><b>Clase de prueba:</b><br><code>SimulationDomainTest</code><br><b>Clase bajo prueba:</b><br><code>MedicalSimulation</code>, <code>Score</code>, <code>SimulationSlug</code>, <code>SimulationReward</code></td><td align='center'>5</td><td>• <code>markCompleted</code> publica un evento de finalización con la recompensa de la simulación<br>• <code>markCompleted</code> toma el puntaje como precisión cuando no hay pasos<br>• Los objetos de valor validan puntajes, slugs y recompensas<br>• Los enums tolerantes entienden las etiquetas en español y usan valores por defecto<br>• <code>MedicalSimulation</code> usa listas vacías cuando faltan las colecciones</td></tr>
         <tr><td>simulation</td><td><b>Clase de prueba:</b><br><code>CreateAttemptResourceValidationTest</code><br><b>Clase bajo prueba:</b><br><code>CreateAttemptResource</code></td><td align='center'>2</td><td>• Rechaza un intento con datos inválidos<br>• Acepta un intento con datos válidos</td></tr>
-        <tr><td>simulation</td><td><b>Clase de prueba:</b><br><code>SimulationResourceAssemblerTest</code><br><b>Clase bajo prueba:</b><br><code>SimulationResourceAssembler</code></td><td align='center'>6</td><td>• <code>toResource(MedicalSimulation)</code> convierte todos los campos, incluidos los pasos y las sugerencias<br>• <code>toSimulation(SimulationResource)</code> reconstruye el agregado a partir del recurso<br>• <code>toSimulation(SimulationResource)</code> tolera colecciones nulas<br>• <code>toCommand</code> convierte el recurso del intento y sus errores en un comando<br>• <code>toCommand</code> usa una lista de errores vacía cuando el recurso no trae ninguno<br>• <code>toResource(SimulationAttempt)</code> expone el intento con el modo en minúsculas</td></tr>
+        <tr><td>simulation</td><td><b>Clase de prueba:</b><br><code>SimulationResourceAssemblerTest</code><br><b>Clase bajo prueba:</b><br><code>SimulationResourceAssembler</code></td><td align='center'>6</td><td>• <code>toResource(MedicalSimulation)</code> convierte todos los campos, incluidos los pasos y las sugerencias<br>• <code>toSimulation(SimulationResource)</code> crea el agregado a partir del recurso<br>• <code>toSimulation(SimulationResource)</code> tolera colecciones nulas<br>• <code>toCommand</code> convierte el recurso del intento y sus errores en un comando<br>• <code>toCommand</code> usa una lista de errores vacía cuando el recurso no trae ninguno<br>• <code>toResource(SimulationAttempt)</code> expone el intento con el modo en minúsculas</td></tr>
     </tbody>
 </table>
 
@@ -11776,7 +12258,7 @@ Los commits se asocian a cada integrante según las tareas del Sprint Backlog 5 
 
 <div style="page-break-before: always;"></div>
 
-<!-- Source: markdown/content/chapter-5/5-2-2-Implemented-Landing-Page-Evidence.md -->
+<!-- Source: markdown/content/chapter-5/5-2-1-6-Sprint-6.md -->
 <br>
 <br>
 
@@ -11788,6 +12270,420 @@ Los commits se asocian a cada integrante según las tareas del Sprint Backlog 5 
 <br>
 
 <a id="toc-5-2-landing-page-services-applications-implementation-7"></a>
+# 5.2. Landing Page, Services & Applications Implementation.
+
+<a id="toc-5-2-1-6-sprint-6"></a>
+### 5.2.1.6. Sprint 6
+
+Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo lo que el equipo hizo entre el 9 de octubre y el 10 de noviembre de 2026**. El orden lo da el trabajo: primero las cifras, después la línea de tiempo, luego cada frente con su motivo, su resultado y su evidencia, y al final los hallazgos, lo que no se hizo y la lista completa de commits.
+
+<a id="toc-1-resumen-en-cifras"></a>
+## 1. Resumen en cifras
+
+| Frente | Antes del Sprint | Al cierre del Sprint |
+| --- | --- | --- |
+| Observaciones de estilo (Checkstyle, reglas de Google) | 8,128 en 367 archivos | **0**, y el build falla ante cualquier infracción |
+| Incidencias de mantenibilidad (SonarQube, perfil *Sonar way extended*) | 86 en el backend y 11 en el frontend | **0** en ambos; queda solo la vulnerabilidad CSRF, que es una decisión de diseño |
+| Pruebas del backend | 242 | **260** (223 unitarias y de integración y 37 escenarios BDD) |
+| Cobertura del backend | 93.8 % (JaCoCo) | 93.9 % (JaCoCo) y 91.6 % (SonarQube, líneas) |
+| Pruebas de sistema de la aplicación web | Ninguna (la suite se había retirado el 8 de octubre) | **15 de 15** escenarios de Selenium y Cucumber |
+| Aplicación Android | Prototipo de una pantalla | Versión **1.0.0** con todos los flujos del jugador: 25 pruebas unitarias y 9 instrumentadas aprobadas, 21 capturas |
+| Pipeline de Jenkins | 3 ejecuciones del pipeline anterior | **7 ejecuciones**; la #7 aprueba las 10 etapas y publica la imagen en Docker Hub |
+| Regla de recompensa (70 % y mitad por repetición) | Solo en el frontend web | **En el servidor**, con una sola fuente de verdad para web y móvil |
+| Experimentos | Sin planificar | **10 experimentos planificados y diseñados** (capítulo 8); ninguno ejecutado |
+| Informe | Capítulos 6 a 8 y diseño móvil sin escribir | Capítulos 6, 7 y 8 (hasta 8.3.2), 4.4, 4.5, 5.2.5 y 6.2.2 escritos |
+
+<a id="toc-2-linea-de-tiempo"></a>
+## 2. Línea de tiempo
+
+| Fecha | Qué pasó |
+| --- | --- |
+| 9 de octubre | Se publica la página de términos y condiciones en el frontend y se enlaza desde el registro. |
+| 19 de octubre | La Landing Page recibe su propia página de términos y política de privacidad, y se corrigen afirmaciones que el producto no podía sostener (por ejemplo, «+50,000 estudiantes capacitados» pasa a «Piloto académico de aprendizaje»). |
+| 25 al 28 de octubre | El pipeline aprende a construir y publicar imágenes: el job compila `main`, se crean la imagen de PostgreSQL y el stack de Docker Compose, Jenkins recibe el cliente de Docker, se agrega la etapa de la imagen, se corrige el webhook de SonarQube y se publica en Docker Hub. Jenkins ejecuta las compilaciones #1 a #3. |
+| 28 al 30 de octubre | Se documentan la entrega continua con Docker y el despliegue en Render (7.2 y 7.3), se capturan las evidencias de pruebas, de Docker y de CI, se renombra «Trabajo Parcial» a TB1 y se redactan 6.2.1.1 y 6.2.1.2. |
+| 30 de octubre | A pedido del profesor se reconstruye en SonarQube cómo evolucionó la calidad: 12 etapas del backend y 3 del frontend. |
+| 7 de noviembre | Limpieza de estilo del backend en cinco tandas (de 8,128 a 0 observaciones) y compuerta de Checkstyle en el build. |
+| 8 de noviembre | Se cambia SonarQube al perfil extendido y se corrigen 97 incidencias. Jenkins #4 (roja a propósito), #5 y #6. Se restaura y amplía la suite de Selenium. Se redactan 8.1 a 8.3.2. Se detecta que la recompensa solo se aplicaba en la web y se mueve al servidor. Se repara el seed. Se reconstruye la aplicación Android, con sus pruebas y capturas. Se redactan 4.4, 4.5 y 5.2.5. |
+| 9 de noviembre | Jenkins #7 con 260 pruebas. Revisión del informe contra el enunciado, redacción de 6.2.2, corrección del curso en 6.3.3, de la portada y de los términos que el Anexo E penaliza. |
+| 10 de noviembre | Se documenta el Sprint 6 con la estructura habitual y se agrega la captura de la línea base de Checkstyle a 6.2.1.1. |
+
+<a id="toc-3-frentes-de-trabajo"></a>
+## 3. Frentes de trabajo
+
+<a id="toc-3-1-docker-y-publicacion-de-la-imagen"></a>
+### 3.1. Docker y publicación de la imagen
+
+**Para qué.** Que cada cambio aprobado por el pipeline termine en un artefacto ejecutable, y que cualquiera pueda levantar la API con su base de datos con un solo comando.
+
+**Qué se hizo.**
+
+- **Imagen de PostgreSQL** (`a30e086`): `postgres:18-alpine` con el script que crea la base `safestep`; las tablas las genera la aplicación. Se publica en el puerto 5435 del anfitrión porque el 5432 estaba ocupado.
+- **Stack de Docker Compose** (`d782a20`): levanta la API junto con su base de datos, con un volumen para los datos.
+- **Jenkins con Docker** (`c940acf`): el contenedor de Jenkins recibe el cliente de Docker y acceso al motor del anfitrión.
+- **Etapa «Build Docker Image»** (`949483a`): construye la imagen del backend con el `Dockerfile` multietapa que ya existía (Temurin 26).
+- **Webhook de SonarQube** (`a8b895c`): SonarQube no podía avisar a Jenkins dentro de la red de Docker, y por eso la compilación #1 se abortó tras esperar 10 minutos el Quality Gate. Se habilitó el aviso y el resto de las ejecuciones lo recibió.
+- **Job sobre `main`** (`709bacf`): el job de Jenkins compila la rama `main` del repositorio.
+- **Publicación en Docker Hub** (`793e367`): la última etapa publica `melga135/safestep-backend` con la etiqueta de la ejecución y con `latest`, con una credencial de Jenkins definida como código.
+
+**Decisión.** El frontend en Docker se descartó por ahora: sigue desplegándose en Render y se consultará al profesor si lo exige.
+
+**Resultado.** Las ejecuciones #3, #5, #6 y #7 publicaron imagen. Las capturas están en 7.1 y 7.2.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/dockerhub-tags.png" alt="Etiquetas de la imagen en Docker Hub" width="680" />
+  <p><i><b>Figura.</b> Etiquetas de la imagen publicada por el pipeline en Docker Hub. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<a id="toc-3-2-estilo-de-codigo-de-8-128-observaciones-a-cero"></a>
+### 3.2. Estilo de código: de 8,128 observaciones a cero
+
+**Punto de partida.** La primera medición con las reglas de Google dio 8,128 observaciones en 367 de los 377 archivos del backend. Eran diferencias de estilo y no defectos: sangría de 4 espacios en lugar de 2 (5,582), líneas de más de 100 caracteres (732), Javadoc ausente (827) y orden de las importaciones (267), entre otras.
+
+**Cómo se corrigió, en tandas medidas con la caché de Checkstyle limpia.**
+
+| Tanda | Commit | Cambio | Observaciones |
+| --- | --- | --- | --- |
+| 1 | `487a8a7` | Formato automático con google-java-format | 8,128 → 1,280 |
+| 2 | `2a72367`, `d69a1e6` | Importaciones explícitas, llaves, declaraciones separadas y nombres descriptivos | → 873 |
+| 3 | `e1b022f` | Javadoc de `iam` y `profiles` | → 698 |
+| 4 | `7e0cff3` | Javadoc de `commerce` y `gamification` | → 183 |
+| 5 | `0a34209` | Javadoc de `simulation`, `analytics` y el shared kernel | → **0** |
+| Compuerta | `1103ccf` | `checkstyle:check` falla el build ante cualquier infracción | — |
+
+**La compuerta se probó.** La ejecución #4 de Jenkins falló a propósito con un import desordenado en un archivo, y se detuvo en la etapa de estilo sin ejecutar las siguientes; ese commit temporal se descartó y nunca se publicó. La #5, sin infracciones, pasó las diez etapas.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/linea-base-intellij.png" alt="Línea base de Checkstyle en IntelliJ" width="680" />
+  <p><i><b>Figura.</b> Línea base: plugin Checkstyle de IntelliJ con la regla Google Checks, 8,128 observaciones en 367 archivos. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-5-javadoc-resto-cero.png" alt="Informe de Checkstyle con cero advertencias" width="680" />
+  <p><i><b>Figura.</b> Informe de Checkstyle tras la tanda 5: 377 archivos, 0 advertencias y 0 errores. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+**Qué no cubre.** Checkstyle no revisa `src/test` (el plugin lo excluye por defecto: 54 archivos sin medir).
+
+<a id="toc-3-3-sonarqube-reconstruccion-de-la-evolucion-y-perfil-extendido"></a>
+### 3.3. SonarQube: reconstrucción de la evolución y perfil extendido
+
+**La reconstrucción (30 de octubre).** El profesor pidió ver cómo empezó el trabajo y cómo mejoró. Como los análisis reales empezaron tarde y varios cambios del historial venían mezclados en un mismo commit, se analizaron en orden **12 estados del backend y 3 del frontend**, construidos con archivos de commits reales y validados antes (compilan y pasan sus pruebas: de 41 pruebas en la base a 242 en el estado final). El informe la presenta como reconstrucción y no como el orden cronológico original.
+
+| Etapa del backend | Qué se agrega | Cobertura (SonarQube) | Quality Gate |
+| --- | --- | --- | --- |
+| 00 | Base importada del curso anterior | 43.2 % | Passed |
+| 01 | Cupones (estado previo al TB1) | 47.3 % | **Failed** (cobertura nueva 52.5 %, duplicación nueva 6.1 %, 7 incidencias nuevas) |
+| 02 | JaCoCo, Checkstyle y plugin de SonarQube | 47.3 % | Passed |
+| 03 a 05 | Pruebas unitarias por contexto | 67.8 %, 80.8 % y 90.9 % | Passed, Passed y **Failed** (1 incidencia nueva) |
+| 06 | BDD, Karate e integración continua | 91.7 % | Passed |
+| 07 | Corrección de CORS (`java:S5122`) | 91.7 % | Passed |
+| 08 | Dos bugs (`java:S2184`, `java:S2637`) | 91.7 % | Passed |
+| 09 | 400 ante un JSON mal formado | 91.7 % | **Failed** (aparece `java:S1452`) |
+| 10 y 11 | Corrección de `java:S1452` y estado final | 91.7 % | Passed |
+
+Lo que mostró: el Quality Gate hizo su trabajo tres veces, deteniendo código nuevo sin pruebas o con una incidencia. En el frontend, la cobertura real es de 0.04 % y el 100 % que Angular muestra por defecto es engañoso.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/activity-cobertura.png" alt="Evolución de la cobertura en SonarQube" width="680" />
+  <p><i><b>Figura.</b> Evolución de la cobertura del backend a lo largo de las 12 etapas. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+**El perfil extendido (8 de noviembre).** Con el perfil *Sonar way core* el backend tenía 0 incidencias de mantenibilidad, pero el Quality Gate solo evalúa el código nuevo, así que ocultaba la deuda anterior. Al pasar los proyectos reales a *Sonar way extended* (337 reglas de Java y 251 de TypeScript) aparecieron 86 incidencias en el backend y 11 en el frontend, que se corrigieron sin cambiar el comportamiento:
+
+| Repositorio | Commit | Incidencias corregidas |
+| --- | --- | --- |
+| Backend | `7daa9dd` | 65 `java:S1452`: `ResponseEntity<Object>` en lugar del comodín |
+| Backend | `f105e82` | 16 `java:S1192`, 2 `java:S1186` y 1 `java:S2696`: constantes y métodos vacíos documentados |
+| Backend | `d6afc1a` | 2 `java:S3776`: creación de órdenes y datos de comercio divididos en métodos más pequeños |
+| Frontend | `f68acea` | 9 `typescript:S9383` (promesas ignoradas marcadas con `void`) y `typescript:S7723` |
+| Frontend | `deeba5c` | `typescript:S8786`: `formatPrice` sin expresión regular con retroceso, comparada con la anterior sobre 50,018 valores, con 4 pruebas nuevas |
+
+Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 0.9 % de duplicación, el Quality Gate aprobado y la misma vulnerabilidad documentada (CSRF deshabilitado a propósito, aceptable en una API con JWT). Se creó el proyecto `safestep-frontend` con el perfil extendido: de 12 incidencias a 0 y de 0.4 % a 0.7 % de cobertura.
+
+<a id="toc-3-4-jenkins-siete-ejecuciones"></a>
+### 3.4. Jenkins: siete ejecuciones
+
+| Ejecución | Resultado | Qué ocurrió |
+| --- | --- | --- |
+| #1 | Abortada | SonarQube no podía enviar el aviso del Quality Gate; Jenkins esperó 10 minutos |
+| #2 | Éxito | Nueve etapas con la construcción de la imagen |
+| #3 | Éxito | Diez etapas: se agrega la publicación en Docker Hub |
+| #4 | Fallo (a propósito) | Infracción de Checkstyle: el pipeline se detiene en la etapa de estilo |
+| #5 | Éxito | Backend sin infracciones; compuerta de estilo en verde |
+| #6 | Éxito | Perfil extendido y 86 incidencias corregidas: 242 pruebas, 3 min 58 s |
+| #7 | Éxito | Recompensa en el servidor: **260 pruebas**, JaCoCo 93.9 %, 5 min 8 s |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-ejecucion-7.png" alt="Jenkins tras la ejecución 7" width="760" />
+  <p><i><b>Figura.</b> Job <code>safestep-backend</code> tras la ejecución #7: tendencia de pruebas (de 242 a 260) y las diez etapas en verde. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<a id="toc-3-5-cambios-de-producto"></a>
+### 3.5. Cambios de producto
+
+**La recompensa pasó al servidor (`c79a1be`).** Al comparar los dos clientes se encontró que el umbral de aprobación de 70 % y el pago de la mitad por cada repetición aprobada solo existían en el frontend web; el backend acreditaba siempre la recompensa completa. Eso hacía que la aplicación móvil no pudiera mostrar los mismos valores y que el capítulo 8 describiera como vigentes reglas que el servidor no aplicaba. Ahora `RewardPolicy` decide: un intento es exitoso con 70 % o más de aciertos; las monedas son `floor(base × exactitud × 0.5^k)`, con `k` los intentos aprobados previos de esa simulación por ese jugador; la experiencia es proporcional a la exactitud aunque no se apruebe. La bandera `successful` de los movimientos de monedas se deriva de la exactitud. Tienen prueba la política (`RewardPolicyTest`), el manejador, el ensamblador y ocho escenarios de BDD (uno con dos ejemplos).
+
+**Datos semilla reparados (`b6707df`).** El seed tenía tildes dañadas por una codificación incorrecta (por ejemplo «Ã¡» en lugar de «á»). Se reparó con un script y se agregó `SeedDataEncodingTest`, que falla si reaparecen esos caracteres.
+
+**Título de la página de cupones (`fd35c88`).** Al escribir las pruebas de sistema se vio que el panel de administración mostraba «Titulo» (el nombre de una columna) como encabezado de la página de cupones; se separó la clave de traducción.
+
+**Términos y condiciones (`138a384`, `5a1b778`).** Página de términos en el frontend, enlazada desde el registro, y página de términos y de privacidad en la Landing Page, enlazadas desde su pie. Se ajustaron los textos al alcance real: piloto académico, que no sustituye la atención médica, y sin cifras de estudiantes capacitados que no existían.
+
+<a id="toc-3-6-pruebas"></a>
+### 3.6. Pruebas
+
+| Suite | Antes | Ahora | Qué se agregó |
+| --- | --- | --- | --- |
+| Backend (Maven en Jenkins) | 242 | **260** | Política de recompensa, manejador, ensamblador y codificación del seed |
+| BDD (Cucumber, dentro del backend) | 33 escenarios | **37** | `simulation-rewards.feature` reescrito para la regla del 70 % y la mitad por repetición |
+| API (Karate) | 36 escenarios | 36 | Se actualizó el ayudante que completa una simulación con un número de aciertos. El 11 de noviembre se ejecutó de nuevo contra una API con base de datos propia: 36 de 36 aprobados (reporte en 5.2.1.5.5) |
+| Sistema web (Selenium y Cucumber) | 0 | **15** | Autenticación, catálogos, recompensa, canje de cupón y administración de cupones |
+| Android, unitarias | 0 | **25** | Cliente de la API, sesión, flujo de simulación, carrito y validación |
+| Android, instrumentadas | 0 | **9** | Seis escenarios de sistema, dos de interfaz y el recorrido de 21 capturas |
+
+**Pruebas de sistema web.** Se recuperó del historial la suite que se había retirado el 8 de octubre, con la configuración `e2e` de Angular (`5d88d26`): los 12 escenarios originales pasaron sin cambios. Se agregaron tres escenarios (`731b98c`): una simulación completada que paga la recompensa completa, el canje de un cupón con las monedas ganadas y un cupón creado por el administrador que ven los jugadores. Se ejecutaron contra el backend y el frontend reales con una base de datos desechable: **15 de 15** en unos 2 minutos, con Chrome 156, Selenium 4.50.0 y Cucumber 8.0.4. No corren en Jenkins.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/reporte-cupones-simulaciones.png" alt="Reporte de Cucumber de las pruebas de sistema" width="680" />
+  <p><i><b>Figura.</b> Reporte de las pruebas de sistema de la aplicación web. <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<a id="toc-3-7-aplicacion-android-1-0-0"></a>
+### 3.7. Aplicación Android 1.0.0
+
+**Punto de partida.** Un prototipo de 500 líneas: una sola pantalla con pestañas, sin navegación ni `ViewModel`, token solo en memoria y HTTP manual.
+
+**Qué se construyó** (Kotlin, Jetpack Compose y Material 3; 3,300 líneas de producción):
+
+- **Arquitectura:** una carpeta por contexto (`iam`, `profile`, `home`, `simulation`, `gamification`, `commerce`), `ViewModel` con `StateFlow`, navegación con barra inferior de cinco destinos y un contenedor de dependencias creado a mano.
+- **Red y sesión:** Retrofit con `kotlinx-serialization`, tokens cifrados con AES-GCM con una clave del Android Keystore y renovación automática del token ante un 401.
+- **Flujos:** registro, ingreso, recuperación de contraseña, perfil; catálogo de simulaciones con filtros, pasos con retroalimentación y resultado con la recompensa que acreditó el servidor; progreso en cinco pestañas (resumen, misiones, insignias, ranking, monedas); tienda con productos, kits y cupones; carrito con descuento, pedidos y pago con Stripe en una pestaña del navegador, con verificación del pago al volver. La aplicación consume 36 operaciones de la API.
+- **Decisiones:** la administración queda solo en la web; la recompensa la calcula el servidor y la aplicación solo la muestra; el pago real con Stripe se verificó con un servidor simulado.
+- **Pruebas y capturas:** 25 unitarias y 9 instrumentadas; una prueba recorre las 21 pantallas contra el backend real y guarda una captura de cada una (con una espera de 3 segundos para que carguen las imágenes). Se grabó un video de 1:45 mientras corría la suite.
+
+Problemas que hubo que resolver: la ruta del proyecto contiene una «ñ» y JUnit no encontraba las clases (se monta en una unidad con ruta ASCII); una interfaz del sistema que tapaba las capturas con el emulador de renderizado por software (se arregló con `-gpu host`); una incompatibilidad de Espresso con la API 37.
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/04-home.png" alt="Inicio" width="170" /><br><i>Inicio</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/08-simulation-feedback.png" alt="Retroalimentación" width="170" /><br><i>Retroalimentación</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/09-simulation-result.png" alt="Resultado" width="170" /><br><i>Resultado</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/20-cart-with-coupon.png" alt="Carrito con cupón" width="170" /><br><i>Carrito con cupón</i></td>
+</tr>
+</table>
+<p><i><b>Fuente</b>: SafeStep Android 1.0.0 en el emulador. Las 21 capturas están en 5.2.5.</i></p>
+</div>
+
+<a id="toc-3-8-diseno-y-documentacion-movil"></a>
+### 3.8. Diseño y documentación móvil
+
+Se redactaron las secciones que faltaban de la parte móvil:
+
+- **4.4 Diseño UX/UI móvil:** 16 wireframes numerados (W-01 a W-16), 5 wireflows (uno por meta del jugador), mock-ups con las capturas reales, y user flows con caminos felices e infelices. Los diagramas se generaron como SVG con un script, no con Figma.
+- **4.5 Prototipado:** el prototipo Android y su video; el prototipo para iOS se declara fuera de alcance.
+- **5.2.5 Evidencia de la aplicación nativa:** cobertura por historia de usuario (US01 a US61), arquitectura, endpoints, resultados de pruebas y las 21 figuras.
+- **Textos desactualizados:** 1.2, 2.1, 4.1.3, 4.2 y 8.2 decían que no existía una aplicación nativa y se corrigieron.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-4/mobile/wireflow-3-simular.png" alt="Wireflow de una simulación" width="800" />
+  <p><i><b>Figura.</b> Wireflow de la meta «completar una simulación y recibir la recompensa». <b>Fuente</b>: Elaboración propia.</i></p>
+</div>
+
+<a id="toc-3-9-experimentos-capitulo-8"></a>
+### 3.9. Experimentos (capítulo 8)
+
+Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo central del producto: ganar SafeCoins con las simulaciones y cambiarlas por cupones.
+
+- **8.1 Planificación:** resumen del estado actual, material bruto (ideas, afirmaciones, suposiciones y brechas de conocimiento), 10 preguntas listas para el experimento, un backlog priorizado con confianza, riesgo, impacto e interés (desempata el riesgo) y **10 tarjetas de experimento**. Las tres de mayor prioridad: motivo del abandono de una simulación (Q5), costo del primer cupón (Q7) y guía de bienvenida (Q1).
+- **8.2 Diseño:** hipótesis alternativa y nula para cada pregunta, un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, medidas, condiciones de control y experimentales, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
+- **8.3.1 y 8.3.2:** historias To-Be (US62 a US65 y TS32 a TS35, con escenarios de error) y backlog To-Be (elementos #89 a #96, 32 puntos). Las siete tarjetas restantes quedan diseñadas y en espera.
+
+**Estado honesto.** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. El alcance es solo la aplicación web: la aplicación móvil no emite eventos.
+
+<a id="toc-3-10-informe"></a>
+### 3.10. Informe
+
+Además de lo ya mencionado:
+
+- **Capítulo 6:** 6.1.4 (pruebas de sistema web), 6.2.1.1 (estilo, con el cuadro por tandas), 6.2.1.2 (SonarQube: 38 capturas de la reconstrucción y las correcciones) y 6.2.2 (revisiones).
+- **Capítulo 7:** 7.1 (integración continua con las ejecuciones #1 a #7), 7.2 (entrega continua con Docker) y 7.3 (despliegue continuo en Render).
+- **Revisión contra el enunciado (9 de noviembre).** Se revisó el enunciado completo y el informe desde el capítulo 6. Se corrigió el curso y el NRC de 6.3.3, que decían otra materia, la fecha de la portada, las palabras que el Anexo E penaliza y las cifras de los capítulos 5 a 8 con la ejecución #7.
+- **6.2.2 Reviews:** se declara con honestidad que los repositorios de producto no tienen pull requests (solo el del informe tiene tres, sin revisiones), y se documenta una revisión técnica del cambio de recompensas, hecha por el autor con apoyo de una herramienta de inteligencia artificial, con cuatro hallazgos y un plan de mejora.
+
+<a id="toc-4-hallazgos-y-lecciones"></a>
+## 4. Hallazgos y lecciones
+
+1. **La cobertura alta no bastaba.** El Quality Gate de SonarQube solo evalúa el código nuevo: con 93.8 % de cobertura y el gate aprobado convivían 8,128 observaciones de estilo y 86 incidencias de mantenibilidad.
+2. **Los dos clientes se contradecían.** La regla de recompensa vivía solo en el frontend; el servidor no la aplicaba. Construir la aplicación móvil lo dejó en evidencia.
+3. **Las pruebas de sistema encuentran lo que las de API no.** Mostraron el encabezado incorrecto de la página de cupones del administrador.
+4. **Los datos de ejemplo tenían errores.** Las tildes dañadas del seed llegaban hasta las pantallas.
+5. **El informe afirmaba cosas que no eran ciertas.** 5.1.2 dice que cada rama se integra con un pull request con revisión, y no se hizo; 6.3.3 tenía el curso equivocado; varias secciones decían que no había aplicación nativa.
+6. **El 100 % de cobertura que Angular muestra por defecto engaña:** el frontend real tiene 0.7 %.
+
+<a id="toc-5-que-no-se-hizo"></a>
+## 5. Qué no se hizo
+
+- **Los experimentos no se ejecutaron** y el seguimiento de eventos (17 eventos planificados) no se construyó.
+- **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
+- **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
+- **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.
+- **APK firmado y `ASSETS_BASE_URL` de publicación** de la aplicación Android.
+- **Checkstyle sobre `src/test`:** 54 archivos sin medir.
+- **Wireframes en Figma:** los de móvil son diagramas generados por un script.
+- **Datos que solo conoce el equipo y no se registraron en este documento:** fecha y datos de la reunión de planificación, tablero de Trello, video de ejecución de la aplicación web y analíticos de colaboración de GitHub.
+
+<a id="toc-6-trazabilidad-con-las-historias-de-usuario"></a>
+## 6. Trazabilidad con las historias de usuario
+
+| Frente | Historias del Product Backlog | Historias propias del Sprint |
+| --- | --- | --- |
+| Recompensa en el servidor | US15, US16 | US15 (ajuste) |
+| Cupones | US59, US60, US61 | Ajuste del título del administrador |
+| Aplicación Android | US01 a US08 (US04 y US05 parciales), US10 a US19, US22 a US32, US34 a US42, US44, US46, US59 a US61 (ver 5.2.5.1) | US67, TS41, TS42 |
+| Términos y condiciones | — (requisito de ética y responsabilidad del enunciado) | US66 |
+| Pruebas, estilo y CI | TS25 a TS31 | TS36 a TS40 |
+| Experimentos | — | SP-01 (spike); US62 a US65 y TS32 a TS35 reservadas para los experimentos |
+
+<a id="toc-7-donde-esta-la-evidencia"></a>
+## 7. Dónde está la evidencia
+
+| Tema | Sección del informe |
+| --- | --- |
+| Pruebas unitarias, de integración, BDD y de sistema | 6.1 |
+| Estilo y calidad estática | 6.2.1.1 y 6.2.1.2 |
+| Revisiones | 6.2.2 |
+| Integración, entrega y despliegue continuos | 7.1, 7.2 y 7.3 |
+| Planificación y diseño de los experimentos | 8.1 y 8.2 |
+| Historias y backlog To-Be | 8.3.1 y 8.3.2 |
+| Diseño móvil y prototipo | 4.4 y 4.5 |
+| Aplicación Android | 5.2.5 |
+
+<a id="toc-8-anexo-todos-los-commits-del-periodo"></a>
+## 8. Anexo: todos los commits del periodo
+
+Commits sin fusiones entre el 9 de octubre y el 10 de noviembre de 2026, tomados del historial de cada repositorio.
+Total: 74 commits.
+
+<a id="toc-backend-safestept-backend-19-commits"></a>
+### Backend (`safestept-backend`): 19 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 25/10/2026 | `709bacf` | chore(ci): build the main branch in the Jenkins job |
+| 27/10/2026 | `a30e086` | feat(docker): add the PostgreSQL image with the SafeStep database init script |
+| 27/10/2026 | `d782a20` | feat(docker): add the compose stack that runs the API with its PostgreSQL database |
+| 27/10/2026 | `c940acf` | feat(ci): give Jenkins the Docker client and the host Docker socket to build images |
+| 27/10/2026 | `949483a` | feat(ci): build the application Docker image in the pipeline |
+| 27/10/2026 | `a8b895c` | fix(ci): allow SonarQube webhooks to the Jenkins container on the Docker network |
+| 28/10/2026 | `793e367` | feat(ci): publish the application image to Docker Hub from the pipeline |
+| 07/11/2026 | `487a8a7` | style: format the main sources with google-java-format (Google Java Style) |
+| 07/11/2026 | `2a72367` | style: use explicit imports and braces on every control statement |
+| 07/11/2026 | `d69a1e6` | style: split variable declarations, group overloaded methods and use descriptive names |
+| 07/11/2026 | `e1b022f` | docs: document the iam and profiles bounded contexts with Javadoc |
+| 07/11/2026 | `7e0cff3` | docs: document the commerce and gamification bounded contexts with Javadoc |
+| 07/11/2026 | `0a34209` | docs: document the simulation and analytics contexts and the shared kernel with Javadoc |
+| 07/11/2026 | `1103ccf` | ci: fail the build when Checkstyle finds violations |
+| 08/11/2026 | `7daa9dd` | refactor: return ResponseEntity<Object> instead of a wildcard type in the REST layer (java:S1452) |
+| 08/11/2026 | `f105e82` | refactor: extract repeated literals into constants and document intentionally empty or static members (java:S1192, S1186, S2696) |
+| 08/11/2026 | `d6afc1a` | refactor: split order creation and commerce seeding into smaller methods (java:S3776) |
+| 08/11/2026 | `c79a1be` | feat(gamification): apply the 70 percent pass threshold and the halving reward on the server |
+| 08/11/2026 | `b6707df` | fix(seed): repair accented characters damaged by a wrong encoding in the seed data |
+
+<a id="toc-frontend-safestept-frontend-6-commits"></a>
+### Frontend (`safestept-frontend`): 6 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 09/10/2026 | `138a384` | feat(shared): publish the terms and conditions page and link it from sign-up |
+| 08/11/2026 | `f68acea` | fix: mark ignored navigation promises with void and use new Array (typescript:S9383, S7723) |
+| 08/11/2026 | `deeba5c` | refactor: format prices without a backtracking regex and cover formatPrice with unit tests (typescript:S8786) |
+| 08/11/2026 | `5d88d26` | test(e2e): restore the Selenium and Cucumber system tests with the e2e Angular configuration |
+| 08/11/2026 | `731b98c` | test(e2e): cover the simulation reward, coupon redemption and administrator coupon flows |
+| 08/11/2026 | `fd35c88` | fix(i18n): show the coupons heading instead of the column title on the coupon admin page |
+
+<a id="toc-landing-page-safestept-landing-page-1-commits"></a>
+### Landing Page (`safestept-landing-page`): 1 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 19/10/2026 | `5a1b778` | feat: updae indexhtml |
+
+<a id="toc-aplicacion-android-safestept-android-5-commits"></a>
+### Aplicación Android (`safeStept-android`): 5 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 08/11/2026 | `ae8ccbb` | feat: rebuild the app with navigation, session, simulations, progress, store and checkout |
+| 08/11/2026 | `8a80008` | test: cover the API client, session refresh, simulation flow, cart totals and validation |
+| 08/11/2026 | `af560dd` | test: add system tests that drive the app against the real API on the emulator |
+| 08/11/2026 | `d9fcc3c` | test: add the screenshot tour, share the system test set-up and document the app in the README |
+| 08/11/2026 | `e379c06` | test: wait for images and lists to settle before each evidence screenshot |
+
+<a id="toc-informe-documentacion-safestept-report-43-commits"></a>
+### Informe (documentación) (`safeStept-report`): 43 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 09/10/2026 | `b598fa9` | docs: update report |
+| 28/10/2026 | `118a35d` | docs(ch7): document continuous delivery with Docker and update continuous integration |
+| 28/10/2026 | `16b11d3` | docs(tests): add screenshot placeholders to the testing sections |
+| 29/10/2026 | `a8cf38d` | docs: rename Trabajo Parcial to TB1 in the report |
+| 29/10/2026 | `722f7b4` | docs(tests): add the JaCoCo profiles coverage screenshot and the Swagger method for the 400 capture |
+| 29/10/2026 | `fd01b43` | docs(tests): add test evidence screenshots to chapters 5 and 6 |
+| 29/10/2026 | `e05be5e` | docs(tests): add the Cucumber console screenshot |
+| 30/10/2026 | `7a63bc3` | docs(ch7): add the local Docker environment screenshots to continuous delivery |
+| 30/10/2026 | `7144a92` | docs(ch7): add the Docker Desktop containers screenshot |
+| 30/10/2026 | `2f7eb6c` | docs(ch7): refine the screenshot instructions with the real console output |
+| 30/10/2026 | `1a2b632` | docs(ch7): add the CI and Docker Hub screenshots to chapter 7 |
+| 30/10/2026 | `c63d058` | docs(ch6): document the SonarQube code quality and security analysis in 6.2.1.2 |
+| 30/10/2026 | `74d8962` | docs(ch6): cite the course reference configuration for the coverage exclusions |
+| 30/10/2026 | `051944f` | docs(ch5): set the Sprint 5 date in the sprint backlogs table |
+| 30/10/2026 | `e69c57d` | docs(ch6): document coding standards with Checkstyle and Prettier results |
+| 30/10/2026 | `3394012` | docs(ch7): document continuous deployment on Render |
+| 30/10/2026 | `faef462` | docs: update the chapter VI and VII status labels in the README |
+| 07/11/2026 | `7b2e737` | docs(ch6): use the IntelliJ Checkstyle plugin result as main evidence in 6.2.1.1 |
+| 08/11/2026 | `7a964a5` | docs(report): document the Checkstyle cleanup by batches in 6.2.1.1 |
+| 08/11/2026 | `a6a3e44` | docs(report): describe the Checkstyle quality gate and its Jenkins evidence in 7.1 |
+| 08/11/2026 | `a5ae21f` | docs(report): update the Checkstyle status in 5.1 and the conclusions |
+| 08/11/2026 | `d10210d` | docs(report): remove the word 'reconstruido' and its variants from the whole report |
+| 08/11/2026 | `113210b` | docs(report): add the IntelliJ Checkstyle plugin evidence (0 problems) to 6.2.1.1 |
+| 08/11/2026 | `08028af` | docs(report): document the SonarQube corrections with the extended profile in 6.2.1.2 |
+| 08/11/2026 | `14d9421` | docs(report): document Jenkins build 6 with the extended profile in 7.1 and 7.2 |
+| 08/11/2026 | `9338428` | docs(report): document the Selenium and Cucumber system tests in 6.1.4 |
+| 08/11/2026 | `bdc088e` | docs(report): write 8.1 Experiment Planning with ten questions, backlog matrix and experiment cards |
+| 08/11/2026 | `7c7f446` | docs(report): write 8.2 Experiment Design for the ten experiment cards |
+| 08/11/2026 | `6bdb1c5` | docs(report): write 8.3.1 To-Be user stories and 8.3.2 To-Be product backlog |
+| 08/11/2026 | `bbaad8f` | docs(report): define a closed metric catalog in 8.2.2 and make every experiment card cite it |
+| 08/11/2026 | `b2bb125` | docs(report): add business and user outcomes to the raw material in 8.1.2 |
+| 08/11/2026 | `de51106` | docs(report): add the belief and the null-hypothesis template to each hypothesis in 8.2.1 |
+| 08/11/2026 | `438e6c4` | docs(report): add decision rules to the scale decisions in 8.2.5 |
+| 08/11/2026 | `c189ecc` | docs(report): compare data collection tools and justify the choice in 8.2.6 |
+| 08/11/2026 | `031d704` | docs(report): add error scenarios to the To-Be user stories in 8.3.1 |
+| 08/11/2026 | `6ec9a9a` | docs(report): write 4.4 mobile UX/UI design with wireframes, wireflows, mock-ups and user flows |
+| 08/11/2026 | `4ae348b` | docs(report): write 4.5 mobile prototyping with the Android prototype and the iOS scope |
+| 08/11/2026 | `24794d2` | docs(report): rewrite 5.2.5 for the Android app 1.0.0 with story coverage, tests and screenshots |
+| 08/11/2026 | `d5a57db` | docs(report): update the earlier sections that said there was no native mobile app |
+| 09/11/2026 | `5b6dfbb` | docs(report): write 6.2.2 reviews, fix the course data in 6.3.3, the cover date and terms to avoid |
+| 09/11/2026 | `2afe537` | docs(report): update the test, coverage and pipeline figures to Jenkins build 7 |
+| 10/11/2026 | `350f857` | docs(report): document Sprint 6 with planning, backlog, evidence and collaboration |
+| 10/11/2026 | `8640c13` | docs(report): add the IntelliJ Checkstyle baseline screenshot to 6.2.1.1 and renumber the figures |
+
+<div style="page-break-before: always;"></div>
+
+<!-- Source: markdown/content/chapter-5/5-2-2-Implemented-Landing-Page-Evidence.md -->
+<br>
+<br>
+
+<div align="center">
+    <img src="markdown/assets/images/chapter-5/capitulo-5.png" alt="Capitulo 5" />
+</div>
+
+<br>
+<br>
+
+<a id="toc-5-2-landing-page-services-applications-implementation-8"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-2-implemented-landing-page-evidence"></a>
@@ -11897,7 +12793,7 @@ La Landing Page se publica en GitHub Pages a partir de la rama `gh-pages`, con H
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-8"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-9"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-3-implemented-frontend-web-application-evidence"></a>
@@ -12049,7 +12945,7 @@ El historial de commits de la rama `main` del repositorio, tal como está public
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-9"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-10"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-4-acuerdo-de-servicio-saas"></a>
@@ -12217,33 +13113,66 @@ El enunciado indica que este acuerdo debe integrarse públicamente en la secció
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-10"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-11"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-5-implemented-native-mobile-application-evidence"></a>
 ## 5.2.5. Implemented Native-Mobile Application Evidence
 
-Esta sección reúne la evidencia de la aplicación móvil nativa de SafeStep, un cliente Android escrito en Kotlin que consume la misma API REST que la aplicación web (5.2.7). Es un piloto académico: cubre el recorrido principal de práctica (iniciar sesión, resolver una simulación, ver el progreso y consultar el catálogo) y deja la administración en la aplicación web. El código está en el repositorio <a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git" style="word-break: break-all; overflow-wrap: anywhere;">https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git</a>. La verificación se realizó el 8 de octubre de 2026 con la versión `0.1.0`.
+Esta sección reúne la evidencia de la aplicación móvil nativa de SafeStep, un cliente Android escrito en Kotlin con Jetpack Compose que consume la misma API REST que la aplicación web (5.2.7). Cubre todos los flujos del jugador: registro e ingreso con renovación automática de la sesión, recuperación de contraseña, perfil, simulaciones con retroalimentación por respuesta y recompensa, progreso (resumen, misiones, insignias, ranking y movimientos de monedas), tienda con productos, kits y cupones, carrito, pedidos y pago con Stripe. La administración del catálogo y de los roles sigue siendo solo de la aplicación web. El código está en el repositorio <a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git" style="word-break: break-all; overflow-wrap: anywhere;">https://github.com/1ASI0732-2620-9090-Grupo-4/safeStept-android.git</a>. La verificación se realizó el 8 de noviembre de 2026 con la versión `1.0.0` (`versionCode` 2). El diseño de las pantallas está en 4.4 y el prototipo en 4.5.
 
 <a id="toc-5-2-5-1-alcance-respecto-a-las-historias-de-usuario"></a>
 ### 5.2.5.1. Alcance respecto a las historias de usuario
 
-La aplicación implementa las siguientes historias del Product Backlog (3.3). «Parcial» indica que la app cubre la parte principal de la historia, pero no todos sus criterios.
+La tabla muestra la cobertura de cada historia del Product Backlog (3.3) en la aplicación móvil. «Cubierta» significa que la aplicación implementa la historia completa; «Parcial», que implementa lo principal pero no todos sus criterios.
 
 | Historia | Título | Estado | Qué hace la aplicación |
 |----------|--------|--------|------------------------|
-| US01 | Iniciar sesión en la aplicación | Cubierta | Pantalla de usuario y contraseña; el token de acceso queda solo en memoria |
-| US02 | Registrarse en SafeStep | Cubierta | Botón «Create account»; registra al usuario e inicia sesión de inmediato |
-| US10 | Visualizar catálogo de simulaciones | Cubierta | Lista las simulaciones con su título y dificultad |
-| US12 | Revisar detalle de una simulación antes de iniciar | Parcial | Muestra título, descripción y pasos al abrir la simulación; no hay una pantalla previa separada |
-| US13 | Responder pasos de una simulación | Cubierta | Una opción por paso, con selección única |
-| US14 | Finalizar una simulación | Cubierta | El botón «Finish simulation» se habilita solo cuando todos los pasos tienen respuesta |
-| US15 | Recibir SafeCoins por completar una simulación | Parcial | La app envía el intento y el backend otorga las SafeCoins; la app las muestra en «Progress», pero no informa la recompensa al terminar |
-| US16 | Ver resumen final de simulación | Parcial | Muestra el puntaje y los pasos correctos (por ejemplo, 100 % y 4/4); no muestra el retorno por paso |
-| US18 | Visualizar resumen general de progreso | Parcial | Muestra nivel, XP, SafeCoins y simulaciones completadas; no muestra la racha ni gráficos |
-| US30 | Visualizar productos relevantes en tienda | Parcial | Lista los productos con categoría y precio; no tiene búsqueda, filtros ni detalle |
+| US01 | Iniciar sesión en la aplicación | Cubierta | Usuario y contraseña; los tokens se guardan cifrados con una clave del Android Keystore y se renuevan solos |
+| US02 | Registrarse en SafeStep | Cubierta | Registro con confirmación de contraseña e ingreso inmediato |
+| US03 | Visualizar perfil de usuario | Cubierta | Pantalla Perfil con datos personales y dirección, editables y con guardado |
+| US04 | Cambiar idioma de la aplicación | Parcial | La interfaz está en español e inglés y sigue el idioma del dispositivo; no hay selector dentro de la aplicación |
+| US05 | Ver saldo de SafeCoins en la navegación | Parcial | El saldo se ve en Inicio, Progreso y Tienda; no hay un indicador fijo en la barra superior |
+| US06 | Visualizar resumen general de entrenamiento | Cubierta | Inicio muestra nivel, experiencia, SafeCoins, racha y simulaciones completadas |
+| US07 | Continuar con el siguiente entrenamiento | Cubierta | «Sigue practicando» en Inicio abre la simulación sugerida |
+| US08 | Ver misiones activas desde el dashboard | Cubierta | Inicio muestra las misiones del día con su avance y recompensa |
+| US10 | Visualizar catálogo de simulaciones | Cubierta | Lista con imagen, tema, nivel, duración y recompensa |
+| US11 | Buscar simulaciones por nombre | Cubierta | Búsqueda por texto y filtros por nivel y tema |
+| US12 | Revisar detalle de una simulación antes de iniciar | Cubierta | Pantalla de detalle con descripción, recompensa, duración y lo que se practica |
+| US13 | Responder pasos de una simulación | Cubierta | Una opción por paso, con retroalimentación inmediata; la respuesta no se puede cambiar |
+| US14 | Finalizar una simulación | Cubierta | «Finalizar simulación» envía el intento al servidor |
+| US15 | Recibir SafeCoins por completar una simulación | Cubierta | La recompensa la calcula el servidor (70 % o más de aciertos; cada repetición aprobada paga la mitad) y la aplicación muestra lo que se acreditó |
+| US16 | Ver resumen final de simulación | Parcial | Muestra porcentaje, pasos correctos, experiencia, monedas y saldo; no detalla el resultado de cada paso |
+| US17 | Ver productos sugeridos según errores | Parcial | «Ver productos sugeridos» lleva a la tienda, que lista recomendaciones según las simulaciones practicadas |
+| US18 | Visualizar resumen general de progreso | Cubierta | Pestaña Resumen con nivel, experiencia, SafeCoins, racha y actividad semanal |
+| US19 | Revisar rendimiento por simulación | Parcial | El resumen muestra el rendimiento por dificultad y las habilidades; no hay un detalle por simulación |
+| US22 | Consultar progreso de gamificación desde Progreso | Cubierta | Destino Progreso de la barra inferior |
+| US23 | Visualizar resumen de gamificación | Cubierta | Pestaña Resumen |
+| US24 | Ver misiones activas resumidas | Cubierta | Inicio y pestaña Misiones |
+| US25 | Revisar inventario de misiones | Cubierta | Pestaña Misiones con todas las misiones, su avance y recompensa |
+| US26 | Consultar ranking semanal | Cubierta | Pestaña Ranking con posición, experiencia y racha |
+| US27 | Ver insignias desbloqueadas | Cubierta | Pestaña Insignias, con las desbloqueadas resaltadas |
+| US28 | Ver inventario completo de insignias | Cubierta | Pestaña Insignias con las bloqueadas y su condición |
+| US29 | Consultar historial de SafeCoins | Cubierta | Pestaña Monedas con cada movimiento, su exactitud y el multiplicador aplicado |
+| US30 | Visualizar productos relevantes en tienda | Cubierta | Productos recomendados y catálogo completo |
+| US31 | Buscar productos o kits | Cubierta | Búsqueda por texto en la pestaña Productos |
+| US32 | Filtrar productos por categoría | Cubierta | Chips de categoría |
+| US34 | Ver detalle de producto | Cubierta | Imagen, precio, valoración, descripción y existencias |
+| US35 | Ver detalle de kit de emergencia | Parcial | La pestaña Kits muestra cada kit con su descripción, precio y descuento; no abre una pantalla de detalle propia |
+| US36 | Agregar productos al carrito | Cubierta | «Agregar al carrito» desde el detalle (deshabilitado sin stock) |
+| US37 | Modificar cantidades en carrito | Cubierta | Botones de más y menos por línea |
+| US38 | Quitar productos del carrito | Cubierta | Botón de quitar por línea |
+| US39 | Revisar resumen de compra | Cubierta | Subtotal, descuento del cupón y total a pagar |
+| US40 | Completar pago ficticio | Cubierta con otra pasarela | El pago se hace con Stripe en la página del procesador; la aplicación nunca recibe datos de tarjeta. Se verificó con un servidor simulado, no con una cuenta real de Stripe |
+| US41 | Consultar historial de compras | Cubierta | «Mis pedidos» |
+| US42 | Canjear puntos por cupones | Cubierta | Pestaña Cupones de la tienda |
+| US44 | Navegar por los módulos principales | Cubierta | Barra inferior con cinco destinos |
+| US46 | Usar la aplicación en pantallas pequeñas | Cubierta | Aplicación nativa; diseño probado en 1080 × 2400 px |
+| US59 | Canjear un cupón con SafeCoins | Cubierta | Botón «Canjear», habilitado solo si el saldo alcanza |
+| US60 | Aplicar un cupón canjeado en el checkout | Cubierta | Selector de cupón en el carrito; el total se recalcula |
+| US61 | Consultar mis cupones canjeados | Cubierta | «Mis cupones» en la pestaña Cupones |
 
-No forman parte de la aplicación móvil: el perfil de usuario (US03), la búsqueda de simulaciones (US11), los productos sugeridos según errores (US17), la búsqueda, el filtro y el detalle de productos y kits (US31 a US35), el carrito, los cupones, las compras y todo el panel de administración.
+No forman parte de la aplicación móvil: US09 (productos sugeridos desde el dashboard), US20 y US21 (errores frecuentes y recomendaciones accionables), US33 (volver a la vista principal de la tienda, que no existe como pantalla porque la tienda es un destino de la barra), US43 (reseñas de productos), US45 (notificaciones visuales), la landing (US47 a US56) y la administración (US57 y US58).
 
 <a id="toc-5-2-5-2-arquitectura-y-stack"></a>
 ### 5.2.5.2. Arquitectura y stack
@@ -12251,92 +13180,152 @@ No forman parte de la aplicación móvil: el perfil de usuario (US03), la búsqu
 | Aspecto | Decisión |
 |---------|----------|
 | Lenguaje y plataforma | Kotlin sobre Android; `applicationId` `com.safestep.mobile`, `minSdk` 26, `targetSdk` 35, `compileSdk` 37 |
-| Interfaz | Jetpack Compose con Material 3 (Compose BOM 2026.08.00) y una sola actividad, `MainActivity` |
-| Asincronía | Corrutinas de Kotlin (`kotlinx-coroutines-android` 1.10.2); las llamadas de red se ejecutan en `Dispatchers.IO` |
-| Cliente HTTP | `HttpURLConnection` de la plataforma con JSON de `org.json`; no se usan librerías de red adicionales |
-| Construcción | Android Gradle Plugin 9.3.2, Kotlin con el plugin de Compose 2.3.21 y Gradle 9.5.0 |
-| Idiomas | Recursos de texto en inglés y en español (`values` y `values-es`); la verificación se hizo con el dispositivo en inglés |
-| Seguridad | `allowBackup` desactivado; el tráfico HTTP sin cifrar solo se permite en la variante `debug`, para llegar al backend local desde el emulador; la app no contiene claves de Stripe ni credenciales de base de datos |
+| Interfaz | Jetpack Compose con Material 3 (Compose BOM 2026.08.00), una sola actividad y navegación con Navigation Compose (barra inferior con cinco destinos y pila por destino) |
+| Estado | `ViewModel` con `StateFlow` por pantalla; un estado explícito por etapa (cargando, contenido, error), por ejemplo `Intro → Playing → Submitting → Finished` en la simulación |
+| Red | Retrofit 2.11 con `kotlinx-serialization` y OkHttp 4.12; un `Authenticator` renueva el token de acceso ante un 401 y repite la solicitud una vez |
+| Sesión | Los tokens se guardan cifrados con AES-GCM con una clave del Android Keystore; al cerrar sesión se revoca el token de renovación |
+| Imágenes | Coil 2.7, desde el origen configurado en `ASSETS_BASE_URL`; vacío muestra marcadores de posición |
+| Pago | Página de Stripe en una pestaña del navegador (Custom Tabs); al volver, la aplicación pregunta al servidor si el pago se confirmó |
+| Composición | `AppContainer` crea los repositorios a mano; no se usa un framework de inyección |
+| Construcción | Android Gradle Plugin 9.3.2, Kotlin 2.3.21 y Gradle 9.5.0 |
+| Idiomas | Recursos de texto en español e inglés (`values-es` y `values`) |
+| Seguridad | `allowBackup` desactivado; el tráfico HTTP sin cifrar solo se permite en la variante `debug`, para llegar al backend local desde el emulador; la aplicación no contiene claves de Stripe ni credenciales de base de datos |
 
-El código fuente tiene tres archivos principales:
+El código está organizado por contexto, como el backend: `core` (red, sesión, repositorios y `AppContainer`), `iam`, `profile`, `home`, `simulation`, `gamification` y `commerce`, con `ui` para el tema y los componentes comunes. El código de producción suma unas 3 300 líneas de Kotlin.
 
-| Archivo | Líneas | Responsabilidad |
-|---------|--------|-----------------|
-| `MainActivity.kt` | 247 | Interfaz y estado de la pantalla: acceso, pestañas de simulaciones, progreso y catálogo, y resultado |
-| `data/SafeStepApi.kt` | 166 | Cliente de la API, modelos (`Simulation`, `SimulationStep`, `Progress`, `Product`) y lectura del JSON |
-| `data/AttemptScorer.kt` | 37 | Calcula puntaje, aciertos, tiempo y errores de un intento a partir de las respuestas elegidas |
+**La recompensa la calcula el servidor.** La aplicación solo envía el intento (puntaje y pasos); el servidor decide si fue exitoso (70 % o más de aciertos), aplica el multiplicador por repetición y acredita experiencia y monedas. La pantalla de resultado se arma con la diferencia entre el resumen de gamificación antes y después del intento, de modo que muestra exactamente lo que se registró.
 
-La aplicación consume estos *endpoints* de la API REST (5.2.7), con la URL base `http://10.0.2.2:8092/api/v1` por defecto, que es la dirección con la que el emulador llega al backend de la computadora y que se puede cambiar en la pantalla de acceso:
+La aplicación consume estos *endpoints* de la API REST (5.2.7), con la URL base `http://10.0.2.2:8092/api/v1` en la variante de depuración (la dirección con la que el emulador llega al backend de la computadora):
 
-| Función | Método y ruta |
-|---------|---------------|
-| Registro | `POST /authentication/sign-up` |
-| Inicio de sesión | `POST /authentication/sign-in` |
-| Catálogo de simulaciones | `GET /simulations` |
-| Detalle de una simulación | `GET /simulations/{id}` |
-| Envío de un intento | `POST /simulations/{id}/attempts` |
-| Progreso | `GET /gamification/summary/me` |
-| Catálogo de productos | `GET /commerce/products` |
+| Contexto | Método y ruta |
+|----------|---------------|
+| Autenticación | `POST /authentication/sign-in`, `/sign-up`, `/refresh-token`, `/logout`, `/forgot-password`, `/reset-password` |
+| Perfil | `GET` y `PUT /profiles/me` |
+| Simulaciones | `GET /simulations`, `GET /simulations/{id}`, `POST /simulations/{id}/attempts`, `GET /simulations/attempts/me` |
+| Gamificación | `GET /gamification/summary/me`, `/missions`, `/badges/me`, `/leaderboard`, `/coin-transactions/me` |
+| Analítica | `GET /analytics/summary/me`, `/analytics/certificates/me` |
+| Catálogo | `GET /commerce/products`, `/products/{id}`, `/categories`, `/kits`, `/recommendations/me` |
+| Carrito | `GET /commerce/cart/me`, `POST /commerce/cart/items`, `PUT` y `DELETE /commerce/cart/items/{id}` |
+| Cupones | `GET /commerce/coupons`, `POST /commerce/coupons/{id}/redeem`, `GET /commerce/coupons/redeemed/me` |
+| Pedidos y pago | `GET /commerce/orders/me`, `POST /commerce/orders`, `POST /commerce/orders/{id}/payments/stripe-checkout`, `/stripe-confirm`, `/stripe-cancel` |
 
-**Artefacto.** El comando `./gradlew assembleDebug` genera el APK `app/build/outputs/apk/debug/app-debug.apk`, de aproximadamente 11.5 MB, firmado con la clave de depuración de Android y con la versión `0.1.0` (`versionCode` 1). Es el APK que se instaló en el emulador para la verificación. No se generó ni se distribuyó un APK firmado de publicación.
+**Artefacto.** El comando `./gradlew assembleDebug` genera el APK `app/build/outputs/apk/debug/app-debug.apk`, de aproximadamente 20 MB, firmado con la clave de depuración de Android y con la versión `1.0.0` (`versionCode` 2). Es el APK que se instaló en el emulador para la verificación. No se generó ni se distribuyó un APK firmado de publicación.
 
 <a id="toc-5-2-5-3-evidencia-de-pruebas"></a>
 ### 5.2.5.3. Evidencia de pruebas
 
-Las pruebas y el flujo manual se ejecutaron el 8 de octubre de 2026 contra la rama `develop` del backend (242 pruebas aprobadas, 6.1), levantada localmente con una base de datos PostgreSQL 18 temporal y con la URL base por defecto del emulador. El emulador usado fue un Pixel 7 con Android 13.
+Las pruebas se ejecutaron el 8 de noviembre de 2026. Las instrumentadas se corrieron en un emulador de Android Studio (Medium Phone, API 37) contra el backend de `main` (260 pruebas aprobadas, 6.1) levantado localmente, con una base de datos PostgreSQL temporal y la aplicación web sirviendo las imágenes.
 
 | Tipo | Herramienta | Qué verifica | Resultado |
 |------|-------------|--------------|-----------|
 | Compilación | Gradle `assembleDebug` | Que la aplicación compila y empaqueta | Correcta |
-| Unitaria | JUnit 4.13.2 | `AttemptScorerTest`: puntaje al mezclar respuestas correctas e incorrectas (50 %, 1 de 2 pasos, 60 s, error en el paso 2) y simulación sin pasos sin división por cero | 2 de 2 aprobadas |
-| Instrumentada | Compose UI Test en el emulador | `MainActivityTest`: la pantalla sin sesión muestra el título, «Sign in» y «Create account» | 1 de 1 aprobada |
-| Funcional manual | Emulador y `adb` | Recorrido completo contra el backend local (tabla siguiente) | Sin fallos |
+| Unitaria | JUnit 4 y MockWebServer | Cliente de la API (inicio y cierre de sesión, token en cada llamada, renovación una sola vez, fin de sesión si falla la renovación, errores de red legibles, canje de cupón, confirmación del pago con Stripe, campos desconocidos ignorados), sesión, `AttemptScorer`, flujo de simulación, filtros, carrito y cupones, y validación de formularios | 25 de 25 aprobadas |
+| Sistema | Compose UI Test en el emulador, contra la API real | Seis escenarios que se describen abajo | 6 de 6 aprobadas |
+| Instrumentada de interfaz | Compose UI Test en el emulador | `MainActivityTest`: la pantalla sin sesión ofrece ingresar y registrarse, y rechaza credenciales cortas antes de llamar al servidor | 2 de 2 aprobadas |
+| Recorrido de capturas | Compose UI Test en el emulador | `EvidenceTourTest`: recorre las 21 pantallas y guarda una captura de cada una | 1 de 1 aprobada |
 
-Recorrido funcional manual:
+En total son 25 pruebas unitarias y 9 instrumentadas, todas aprobadas.
 
-| Paso | Acción | Resultado observado |
-|------|--------|---------------------|
-| 1 | Crear una cuenta nueva | Se registra, inicia sesión y muestra las simulaciones |
-| 2 | Abrir «RCP básico para adultos» | Muestra la descripción y los 4 pasos con sus opciones |
-| 3 | Responder los 4 pasos y pulsar «Finish simulation» | El botón se habilita solo con todos los pasos respondidos; el intento se envía correctamente |
-| 4 | Ver el resultado | 100 % con 4/4 pasos correctos |
-| 5 | Abrir «Progress» | Nivel 1, 420 XP, 101 SafeCoins y 1 simulación completada |
-| 6 | Abrir «Catalog» | Lista los productos con categoría y precio |
+**Pruebas de sistema.** Usan la aplicación instalada en el emulador y el backend real; cada una crea un jugador nuevo con un nombre aleatorio para no depender de datos previos.
 
-Las pruebas de la aplicación son pocas (tres) y no cubren el cliente de la API ni los errores de red; la garantía funcional del recorrido descansa sobre las suites del backend (6.1).
+| Escenario | Historias |
+|-----------|-----------|
+| Un visitante sin sesión ve el formulario de ingreso | US01 |
+| Un visitante crea una cuenta desde la aplicación y entra | US02 |
+| Una contraseña incorrecta se rechaza y el visitante sigue en el formulario | US01 |
+| Una confirmación de contraseña distinta se rechaza antes de llamar al servidor | US02 |
+| Un jugador completa una simulación y ve la recompensa del servidor | US10 a US16 |
+| Las monedas de dos simulaciones compran un cupón y el carrito lo aplica | US29, US36, US39, US42, US59, US60 |
 
-<a id="toc-5-2-5-4-capturas-del-flujo"></a>
-### 5.2.5.4. Capturas del flujo
+<div align="center">
+  <p>
+    <b>Figura 5.2.5.22</b>: Reporte de las pruebas unitarias (25 de 25 aprobadas)
+  </p>
+  <img src="markdown/assets/images/chapter-5/AndroidApp/android-pruebas-unitarias.png" alt="Reporte de pruebas unitarias" width="600" />
+  <p>
+    <i><b>Fuente</b>: Reporte HTML de Gradle (<code>testDebugUnitTest</code>).</i>
+  </p>
+</div>
 
-Capturas tomadas en el emulador durante el recorrido anterior.
+<div align="center">
+  <p>
+    <b>Figura 5.2.5.23</b>: Reporte de las pruebas instrumentadas en el emulador (9 de 9 aprobadas)
+  </p>
+  <img src="markdown/assets/images/chapter-5/AndroidApp/android-pruebas-sistema.png" alt="Reporte de pruebas instrumentadas" width="600" />
+  <p>
+    <i><b>Fuente</b>: Reporte HTML de Gradle (<code>connectedDebugAndroidTest</code>).</i>
+  </p>
+</div>
+
+<div align="center">
+  <p>
+    <b>Figura 5.2.5.24</b>: Pruebas de sistema por escenario (<code>SystemFlowTest</code>)
+  </p>
+  <img src="markdown/assets/images/chapter-5/AndroidApp/android-pruebas-sistema-flujos.png" alt="Reporte de SystemFlowTest" width="600" />
+  <p>
+    <i><b>Fuente</b>: Reporte HTML de Gradle (<code>connectedDebugAndroidTest</code>).</i>
+  </p>
+</div>
+
+La verificación del pago con Stripe se hizo contra un servidor simulado (pruebas unitarias del cliente); la prueba con una cuenta real de Stripe necesita claves de prueba en el backend y queda pendiente.
+
+<a id="toc-5-2-5-4-capturas-de-la-aplicacion"></a>
+### 5.2.5.4. Capturas de la aplicación
+
+Capturas tomadas por la prueba `EvidenceTourTest` en el emulador, contra el backend real, con una interfaz en inglés. Los textos de simulaciones, misiones, insignias y cupones vienen del servidor y están en español.
 
 <div align="center">
 <table>
 <tr>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-01-inicio-sesion.png" alt="Inicio de sesión" width="230" /><br><i><b>Figura 5.2.5.1.</b> Pantalla de acceso con la URL de la API. <b>Fuente</b>: Elaboración propia.</i></td>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-02-simulaciones.png" alt="Lista de simulaciones" width="230" /><br><i><b>Figura 5.2.5.2.</b> Catálogo de simulaciones. <b>Fuente</b>: Elaboración propia.</i></td>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-03-detalle-simulacion.png" alt="Detalle de una simulación" width="230" /><br><i><b>Figura 5.2.5.3.</b> Pasos de una simulación. <b>Fuente</b>: Elaboración propia.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/01-sign-in.png" alt="Ingreso" width="190" /><br><i><b>Figura 5.2.5.1.</b> Ingreso.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/02-register.png" alt="Registro" width="190" /><br><i><b>Figura 5.2.5.2.</b> Registro.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/03-forgot-password.png" alt="Recuperar contraseña" width="190" /><br><i><b>Figura 5.2.5.3.</b> Recuperar contraseña.</i></td>
 </tr>
 <tr>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-04-resultado.png" alt="Resultado de la simulación" width="230" /><br><i><b>Figura 5.2.5.4.</b> Resultado de la simulación. <b>Fuente</b>: Elaboración propia.</i></td>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-05-progreso.png" alt="Progreso del usuario" width="230" /><br><i><b>Figura 5.2.5.5.</b> Progreso del usuario. <b>Fuente</b>: Elaboración propia.</i></td>
-<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/android-06-catalogo.png" alt="Catálogo de productos" width="230" /><br><i><b>Figura 5.2.5.6.</b> Catálogo de productos. <b>Fuente</b>: Elaboración propia.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/04-home.png" alt="Inicio" width="190" /><br><i><b>Figura 5.2.5.4.</b> Inicio.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/05-simulations.png" alt="Simulaciones" width="190" /><br><i><b>Figura 5.2.5.5.</b> Lista de simulaciones.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/06-simulation-intro.png" alt="Detalle de simulación" width="190" /><br><i><b>Figura 5.2.5.6.</b> Detalle de una simulación.</i></td>
+</tr>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/07-simulation-step.png" alt="Paso" width="190" /><br><i><b>Figura 5.2.5.7.</b> Paso de la simulación.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/08-simulation-feedback.png" alt="Retroalimentación" width="190" /><br><i><b>Figura 5.2.5.8.</b> Retroalimentación de la respuesta.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/09-simulation-result.png" alt="Resultado" width="190" /><br><i><b>Figura 5.2.5.9.</b> Resultado con la recompensa del servidor.</i></td>
+</tr>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/10-progress-summary.png" alt="Resumen" width="190" /><br><i><b>Figura 5.2.5.10.</b> Progreso: resumen.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/11-progress-missions.png" alt="Misiones" width="190" /><br><i><b>Figura 5.2.5.11.</b> Progreso: misiones.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/12-progress-badges.png" alt="Insignias" width="190" /><br><i><b>Figura 5.2.5.12.</b> Progreso: insignias.</i></td>
+</tr>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/13-progress-ranking.png" alt="Ranking" width="190" /><br><i><b>Figura 5.2.5.13.</b> Progreso: ranking.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/14-progress-coins.png" alt="Monedas" width="190" /><br><i><b>Figura 5.2.5.14.</b> Progreso: monedas.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/15-store-products.png" alt="Productos" width="190" /><br><i><b>Figura 5.2.5.15.</b> Tienda: productos.</i></td>
+</tr>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/16-store-kits.png" alt="Kits" width="190" /><br><i><b>Figura 5.2.5.16.</b> Tienda: kits.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/17-store-coupons.png" alt="Cupones" width="190" /><br><i><b>Figura 5.2.5.17.</b> Tienda: cupones.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/18-coupon-redeemed.png" alt="Cupón canjeado" width="190" /><br><i><b>Figura 5.2.5.18.</b> Cupón canjeado.</i></td>
+</tr>
+<tr>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/19-product-detail.png" alt="Detalle de producto" width="190" /><br><i><b>Figura 5.2.5.19.</b> Detalle de producto.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/20-cart-with-coupon.png" alt="Carrito" width="190" /><br><i><b>Figura 5.2.5.20.</b> Carrito con cupón.</i></td>
+<td align="center"><img src="markdown/assets/images/chapter-5/AndroidApp/21-profile.png" alt="Perfil" width="190" /><br><i><b>Figura 5.2.5.21.</b> Perfil.</i></td>
 </tr>
 </table>
+<p><i><b>Fuente</b>: Captura de la aplicación SafeStep Android 1.0.0 en el emulador.</i></p>
 </div>
 
 <a id="toc-5-2-5-5-limitaciones"></a>
 ### 5.2.5.5. Limitaciones
 
-- **Alcance reducido.** Es un piloto de un solo recorrido; no incluye perfil, carrito, cupones, compras ni administración (5.2.5.1).
-- **Arquitectura mínima.** El estado vive dentro de la función composable de `MainActivity` y no hay ViewModel, navegación entre pantallas, ni separación en capas de dominio, aplicación e infraestructura como en el frontend web y el backend. Mantener y ampliar la app exigiría reorganizarla.
-- **Sesión corta.** La app guarda solo el token de acceso, en memoria, y no usa el *refresh token*: al cerrar la aplicación o al expirar el token hay que iniciar sesión de nuevo.
-- **Puntaje calculado en el cliente.** `AttemptScorer` calcula el puntaje con la respuesta correcta que entrega la API y lo envía; el backend solo valida que esté entre 0 y 100.
-- **Errores poco amigables.** Los fallos de red o de la API se muestran como texto técnico (por ejemplo, `HTTP 401` seguido del cuerpo de la respuesta).
-- **Presentación del catálogo.** Los precios se muestran sin símbolo de moneda.
-- **Pocas pruebas.** Hay dos pruebas unitarias y una instrumentada; no hay pruebas del cliente de la API.
-- **Sin distribución.** No existe un APK firmado de publicación ni una publicación en una tienda; el repositorio contenía un único commit inicial al momento de la verificación.
-- **Entorno de Windows.** La ruta del proyecto contiene la letra «ñ», con la que Gradle no localiza las clases de prueba; las pruebas se ejecutaron montando la carpeta en una unidad con ruta ASCII (`subst`), como indica el README del repositorio.
+- **Pago con Stripe sin probar de extremo a extremo.** El cliente se verificó con un servidor simulado; falta una prueba con claves de prueba reales de Stripe en el backend.
+- **Sin distribución.** No existe un APK firmado de publicación ni una publicación en una tienda; el APK generado es el de depuración.
+- **Imágenes.** Se sirven desde la aplicación web (`ASSETS_BASE_URL`). En la variante de publicación el origen está vacío, por lo que se verían marcadores de posición hasta definir el dominio definitivo.
+- **Idioma del contenido.** La interfaz está en español e inglés, pero el contenido que viene del servidor (simulaciones, misiones, insignias, cupones) está solo en español, y el idioma lo fija el dispositivo (US04 parcial).
+- **Sin administración.** La gestión del catálogo, los cupones y los roles es solo de la aplicación web.
+- **Pruebas de interfaz limitadas a flujos clave.** Los seis escenarios de sistema cubren ingreso, registro, simulación con recompensa y cupón con carrito; el resto de las pantallas se verifica con las capturas y con las pruebas unitarias de los `ViewModel`.
+- **Solo Android.** No hay aplicación para iOS (4.5.2).
+- **Entorno de Windows.** La ruta del proyecto contiene la letra «ñ», con la que Gradle no localiza las clases de prueba; las pruebas se ejecutan montando la carpeta en una unidad con ruta ASCII (`subst`), como indica el README del repositorio. En el emulador con renderizado por software, la interfaz del sistema puede tapar las capturas; con `-gpu host` y cuatro núcleos funciona bien.
 
 <div style="page-break-before: always;"></div>
 
@@ -12351,7 +13340,7 @@ Capturas tomadas en el emulador durante el recorrido anterior.
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-11"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-12"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-6-implemented-restful-api-and-or-serverless-backend-evidence"></a>
@@ -12487,7 +13476,7 @@ El historial de commits de la rama `main`, tal como está publicado en GitHub, e
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-12"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-13"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-7-restful-api-documentation"></a>
@@ -12868,19 +13857,30 @@ El video concluye destacando que SafeStep busca mejorar la preparación de las p
 <a id="toc-6-1-testing-suites-validation"></a>
 # 6.1. Testing Suites & Validation
 
-Esta sección documenta las suites de prueba que verifican SafeStep. La estrategia sigue la pirámide de pruebas: muchas pruebas unitarias rápidas sobre las entidades y los servicios de aplicación, pruebas de integración de la API desde fuera del sistema y pruebas de comportamiento (BDD) que automatizan los criterios de aceptación de las historias de usuario. Las pruebas unitarias y las de BDD se ejecutan dentro del pipeline de Jenkins descrito en 7.1; las de integración de la API se ejecutan contra una instancia del backend levantada localmente. Las pruebas de sistema (6.1.4) no forman parte de esta entrega.
+Esta sección documenta las suites de prueba que verifican SafeStep. La estrategia sigue la pirámide de pruebas: muchas pruebas unitarias rápidas sobre las entidades y los servicios de aplicación, pruebas de integración de la API desde fuera del sistema y pruebas de comportamiento (BDD) que automatizan los criterios de aceptación de las historias de usuario. Las pruebas unitarias y las de BDD se ejecutan dentro del pipeline de Jenkins descrito en 7.1; las de integración de la API se ejecutan contra una instancia del backend levantada localmente. Las pruebas de sistema (6.1.4) recorren la aplicación web completa en un navegador real, contra un backend y una base de datos levantados en el equipo del desarrollador.
 
 | Nivel | Herramienta | Repositorio y carpeta | Pruebas | Resultado de la última ejecución |
 |-------|-------------|-----------------------|---------|----------------------------------|
 | Unitarias de entidades y servicios | JUnit Jupiter 6, Mockito 5, AssertJ | `safeStept-backend/src/test/java/com/safestep/platform` | 209 | 209 aprobadas, 0 fallidas |
 | Integración de API | Karate 2.1.2 | `safeStept-backend/api-tests` | 36 escenarios (5 features) | 36 aprobados, 0 fallidos |
 | BDD de aceptación | Cucumber-JVM 8.0.4 + Gherkin | `safeStept-backend/src/test/resources/features` | 33 escenarios (5 features) | 33 aprobados, 0 fallidos |
+| Sistema (web) | Selenium WebDriver 4.50 + Cucumber-JVM 8.0.4 | `safeStept-frontend/e2e-tests` | 15 escenarios (5 features) | 15 aprobados, 0 fallidos |
 
-Las 242 pruebas del backend que ejecuta Maven (209 unitarias y de integración con contexto de Spring, más los 33 escenarios BDD) se ejecutaron en Jenkins (ejecución #8) en 60.2 segundos, sin fallos ni omisiones. Antes del Trabajo Parcial el repositorio contaba con 54 métodos de prueba en 15 clases; las suites actuales reúnen 209 métodos en 41 clases. Entre ellas está `OpenApiDocumentationIntegrationTest`, con cuatro pruebas que verifican la documentación OpenAPI publicada (5.2.7.14).
+Las 260 pruebas del backend que ejecuta Maven (223 unitarias y de integración con contexto de Spring, más los 37 escenarios BDD) se ejecutaron en Jenkins (ejecución #7, 9 de noviembre de 2026) en 54 segundos, sin fallos ni omisiones. Antes de la TB1 el repositorio contaba con 54 métodos de prueba en 15 clases; las suites actuales reúnen 219 métodos en 43 clases. Desde la ejecución #6 (242 pruebas) se agregaron 18 pruebas: las de la política de recompensas (umbral de 70 % y mitad por cada repetición aprobada) y la que impide que los datos semilla vuelvan a tener caracteres dañados. Entre ellas está `OpenApiDocumentationIntegrationTest`, con cuatro pruebas que verifican la documentación OpenAPI publicada (5.2.7.14).
 
 <div align="center">
   <img src="markdown/assets/images/chapter-7/jenkins-test-result.png" alt="Resultado de pruebas en Jenkins"/>
-  <p><i><b>Figura 6.1.1.</b> Resultado de las 242 pruebas del backend en Jenkins (ejecución #8). <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 6.1.1.</b> Resultado de las 260 pruebas del backend en Jenkins (ejecución #7). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/jenkins-tendencia-pruebas.png" alt="Tendencia de resultados de pruebas en Jenkins"/>
+  <p><i><b>Figura 6.1.2.</b> Tendencia de los resultados de pruebas en Jenkins: el salto de 242 a 260 pruebas aprobadas entre las ejecuciones #6 y #7, sin fallos. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/jenkins-test-result-por-paquete.png" alt="Resultado de pruebas por paquete en Jenkins"/>
+  <p><i><b>Figura 6.1.3.</b> Resultado de las pruebas por paquete en Jenkins: cada contexto delimitado con sus pruebas aprobadas. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 <a id="toc-6-1-1-core-entities-unit-tests"></a>
@@ -12921,28 +13921,48 @@ void redeemedCoupon_IsUsedOnlyOnce() {
 }
 ```
 
-**Cobertura.** JaCoCo mide la cobertura de instrucciones y el build exige un mínimo de 80 %. Siguiendo el proyecto de referencia del curso, la medición excluye las clases que no contienen lógica de aplicación: el paquete `domain` completo, la capa `infrastructure`, los recursos y controladores REST, y la clase de arranque (`**/*Application*`). La regla vive en el `pom.xml` (`jacoco:check`, `COVEREDRATIO` mínimo de `0.80`) y por tanto rompe el build si la cobertura baja.
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/ide-openapi-test.png" alt="Pruebas de OpenApiDocumentationIntegrationTest en el IDE"/>
+  <p><i><b>Figura 6.1.4.</b> Ejecución de <code>OpenApiDocumentationIntegrationTest</code> en el IDE: sus cuatro pruebas verifican el contrato OpenAPI publicado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
 
-| Medición | Antes del Trabajo Parcial | Después |
+**Cobertura.** JaCoCo mide la cobertura de instrucciones y el build exige un mínimo de 80 %. Siguiendo la configuración de JaCoCo del proyecto de referencia del curso (`pom.xml` de `learning-center-platform-small`, que excluye `domain`, `infrastructure`, `interfaces/rest/resources`, los controladores y las clases `*Application*`), la medición excluye las clases que el equipo considera sin lógica de aplicación: el paquete `domain` completo, la capa `infrastructure`, los recursos y controladores REST, y las clases cuyo nombre contiene `Application` (`**/*Application*`). En 6.2.1.2 se detalla el alcance y se compara con la cobertura sin exclusiones. La regla vive en el `pom.xml` (`jacoco:check`, `COVEREDRATIO` mínimo de `0.80`) y por tanto rompe el build si la cobertura baja.
+
+| Medición | Antes de la TB1 | Después |
 |----------|---------------------------|---------|
-| Cobertura de instrucciones (clases medidas) | 44.3 % | **93.8 %** (5,169 de 5,512 instrucciones) |
-| Pruebas del backend | 54 métodos | 242 pruebas |
+| Cobertura de instrucciones (clases medidas) | 44.3 % | **93.9 %** (5,237 de 5,580 instrucciones) |
+| Pruebas del backend | 54 métodos | 260 pruebas |
 
 | Bounded context | Clases medidas | Cobertura |
 |-----------------|----------------|-----------|
-| `analytics` | 3 | 100.0 % |
-| `gamification` | 6 | 100.0 % |
-| `commerce` | 3 | 98.6 % |
+| `analytics` | 5 | 100.0 % |
+| `gamification` | 9 | 100.0 % |
+| `commerce` | 7 | 98.6 % |
 | `shared` | 7 | 94.5 % |
-| `iam` | 17 | 92.0 % |
-| `simulation` | 11 | 91.2 % |
-| `profiles` | 7 | 62.1 % |
+| `iam` | 24 | 92.0 % |
+| `simulation` | 15 | 91.2 % |
+| `profiles` | 10 | 62.1 % |
 
-El contexto `profiles` es el único por debajo del 80 % por sí solo; el umbral se evalúa sobre el conjunto de clases medidas, y la cobertura de `profiles` queda como deuda técnica identificada. SonarQube, que cuenta las líneas y no las instrucciones, reporta 91.7 % de cobertura sobre 980 líneas medibles (ver 7.1.2).
+El contexto `profiles` es el único por debajo del 80 % por sí solo; el umbral se evalúa sobre el conjunto de clases medidas, y la cobertura de `profiles` queda como deuda técnica identificada. SonarQube, que cuenta las líneas y no las instrucciones, reporta 91.6 % de cobertura sobre 1,400 líneas medibles (ver 7.1.2).
 
 <div align="center">
   <img src="markdown/assets/images/chapter-6/jacoco-coverage-report.png" alt="Reporte de cobertura JaCoCo"/>
-  <p><i><b>Figura 6.1.2.</b> Reporte HTML de JaCoCo generado por el pipeline. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 6.1.5.</b> Reporte HTML de JaCoCo generado por el pipeline. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/jacoco-paquete-commerce.png" alt="Cobertura por método de CommerceCommandServiceImpl"/>
+  <p><i><b>Figura 6.1.6.</b> Cobertura por método de <code>CommerceCommandServiceImpl</code> en JaCoCo: 98 % de las instrucciones cubiertas (20 de 1,122 sin cubrir). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/jacoco-paquete-profiles.png" alt="Cobertura del contexto profiles en JaCoCo"/>
+  <p><i><b>Figura 6.1.7.</b> Código fuente de <code>CreateProfileCommandFromResourceAssembler</code> en el reporte de JaCoCo: las líneas rojas no están cubiertas por ninguna prueba. El contexto <code>profiles</code> (62.1 %) es la deuda técnica identificada. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/jacoco-check-consola.png" alt="Verificación del umbral de cobertura con jacoco:check"/>
+  <p><i><b>Figura 6.1.8.</b> Verificación del umbral de cobertura: <code>jacoco:check</code> confirma que se cumple el mínimo de 80 %. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 **Cómo ejecutarlas:**
@@ -12980,10 +14000,20 @@ And match response.discountPercentage == 5
 
 <div align="center">
   <img src="markdown/assets/images/chapter-6/karate-summary-report.png" alt="Reporte de Karate"/>
-  <p><i><b>Figura 6.1.3.</b> Resumen del reporte HTML de Karate: 5 features y 36 escenarios aprobados contra una instancia local del backend. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 6.1.9.</b> Resumen del reporte HTML de Karate: 5 features y 36 escenarios aprobados contra una instancia local del backend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/karate-escenario-cupones.png" alt="Reporte de Karate: flujo de cupones"/>
+  <p><i><b>Figura 6.1.10.</b> Detalle del escenario de cupones en el reporte de Karate: solicitudes, respuestas y verificaciones paso a paso. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 **Hallazgo corregido.** Durante el desarrollo de estas pruebas se detectó que la API respondía HTTP 500 (`UNEXPECTED_ERROR`) cuando recibía un cuerpo JSON mal formado, en lugar de un 400, porque el manejador global de excepciones atendía `RuntimeException` de forma genérica y no registraba el error. Se agregó un manejador específico que responde 400 con un error de validación, sin exponer el mensaje interno del analizador, y los errores inesperados ahora se registran. Lo verifican una prueba unitaria y una prueba de integración por HTTP (`ApiRobustnessIntegrationTest`).
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/api-400-json-malformado.png" alt="Respuesta 400 ante un JSON mal formado"/>
+  <p><i><b>Figura 6.1.11.</b> Respuesta 400 de la API desplegada en Render ante un cuerpo JSON mal formado (antes respondía 500): el error de validación no expone mensajes internos del analizador. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
 
 **Cómo ejecutarlas:**
 
@@ -13039,13 +14069,108 @@ public void thePlayerRedeemsTheCoupon(String couponId) {
 
 <div align="center">
   <img src="markdown/assets/images/chapter-6/cucumber-backend-report.png" alt="Reporte Cucumber del backend"/>
-  <p><i><b>Figura 6.1.4.</b> Reporte HTML de Cucumber: 33 de 33 escenarios aprobados. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 6.1.12.</b> Reporte HTML de Cucumber: 33 de 33 escenarios aprobados. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/cucumber-feature-detalle.png" alt="Reporte de Cucumber: feature de canje de cupones"/>
+  <p><i><b>Figura 6.1.13.</b> Detalle de un escenario del feature de canje de cupones en el reporte de Cucumber, con cada paso *Given/When/Then* aprobado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/feature-archivo-ide-etiquetas.png" alt="Archivo coupon-redemption.feature en el IDE"/>
+  <p><i><b>Figura 6.1.14.</b> Archivo <code>coupon-redemption.feature</code> en el editor, con las etiquetas que enlazan cada escenario con su historia de usuario (<code>@US42</code>, <code>@coupons</code>). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/cucumber-reporte-resumen.png" alt="Resumen del reporte de Cucumber"/>
+  <p><i><b>Figura 6.1.15.</b> Resumen del reporte de Cucumber: los cinco features con sus escenarios aprobados. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 <a id="toc-6-1-4-core-system-tests"></a>
 ## 6.1.4. Core System Tests
 
-Pendiente.
+Las pruebas de sistema verifican la aplicación completa tal como la usa una persona: un navegador real (Google Chrome 156, controlado con **Selenium WebDriver 4.50**) recorre el frontend Angular, que a su vez habla con el backend Spring Boot y una base de datos PostgreSQL. Los escenarios se escriben en Gherkin y los ejecuta **Cucumber-JVM 8.0.4** sobre la plataforma JUnit, igual que las pruebas de comportamiento del backend (6.1.3), pero aquí no se simula ninguna capa: cambiar el comportamiento del frontend, de la API o de la base de datos puede hacer fallar un escenario. Se mantienen en el repositorio del frontend, en `safeStept-frontend/e2e-tests`, con su propio `pom.xml`.
+
+**Diseño.** Cada escenario crea su propio jugador con un correo aleatorio a través del formulario de registro, de modo que las pruebas no dependen de datos previos y se pueden repetir sobre la misma base de datos. Las clases se organizan en tres capas: los *page objects* y los localizadores de cada pantalla (`AuthPage`, `AppShellPage`, `CatalogPages`, `SimulationPages`), las clases de pasos (`AuthenticationSteps`, `CatalogSteps`, `SimulationSteps`, `CouponSteps`) y el soporte (`Browser`, con las esperas explícitas, y `Journey`, que guarda lo que un escenario descubre en una pantalla para comprobarlo en otra, como las SafeCoins ganadas). Al terminar cada escenario, un *hook* adjunta una captura de pantalla al reporte y cierra el navegador.
+
+| Feature | Historias | Escenarios |
+|---------|-----------|------------|
+| `authentication.feature` | US01, US02 | 6: ruta protegida, registro, contraseñas distintas, inicio de sesión, contraseña errónea y cierre de sesión |
+| `catalogs.feature` | US30, US31 | 3: catálogo de simulaciones, filtros y catálogo de la tienda |
+| `simulation-rewards.feature` | US15, US16 | 1: el jugador responde bien todas las preguntas de una simulación y gana la recompensa completa |
+| `coupon-redemption.feature` | US42, US59 | 2: un jugador nuevo no puede pagar ningún cupón; un jugador convierte las SafeCoins de una simulación en un cupón |
+| `administration.feature` | US57, US58, US60 | 3: el administrador entra al panel, un jugador es devuelto al dashboard y un cupón creado por el administrador llega a los jugadores y se retira |
+
+Los dos escenarios más largos encadenan varias funciones del sistema. El primero es el flujo central del producto: el jugador completa una simulación que paga al menos 150 SafeCoins y responde correctamente cada pregunta; el panel de resultado anuncia la recompensa; en la página de canje el saldo coincide con lo ganado; el jugador canjea el primer cupón que puede pagar y comprueba que el saldo baja exactamente el costo del cupón y que el cupón aparece entre los suyos. El segundo involucra a dos actores: el administrador crea un cupón desde su panel, cierra sesión, un jugador inicia sesión y ve el cupón ofrecido en la página de canje, y el administrador vuelve a entrar y lo elimina, con lo que la base de datos queda como estaba.
+
+```gherkin
+@system @coupons @US42 @US59
+Scenario: A player turns the SafeCoins of a simulation into a coupon
+  Given a registered player who is signed in
+  When the player completes a simulation worth at least 150 SafeCoins answering every question correctly
+  And the player opens the coupon redemption page
+  Then the balance shown equals the SafeCoins earned
+  When the player redeems the first coupon they can afford
+  Then the balance drops by the cost of that coupon
+  And that coupon is listed among the player's available coupons
+```
+
+El paso que responde la simulación no conoce de antemano las respuestas correctas: elige una opción, la interfaz marca cuál es la correcta y el paso hace clic en esa.
+
+```java
+private void answerEveryQuestionCorrectly() {
+  int questions = browser.waitAll(SimulationPages.STEP_CARD).size();
+  for (int index = 0; index < questions; index++) {
+    WebElement question = browser.driver().findElements(SimulationPages.STEP_CARD).get(index);
+    // Picking any option reveals which one is correct; then the correct one is picked.
+    browser.click(question.findElements(SimulationPages.OPTION).get(0));
+    browser.click(browser.driver().findElements(SimulationPages.STEP_CARD).get(index)
+        .findElement(SimulationPages.CORRECT_OPTION));
+  }
+}
+```
+
+**Cómo se ejecutan.** Las pruebas necesitan tres piezas en marcha: una base de datos PostgreSQL desechable, el backend con un administrador sembrado (puerto 8093) y el frontend servido con la configuración `e2e` de Angular, que apunta a ese backend y por eso nunca toca la base de desarrollo. El `README.md` de la carpeta detalla los tres comandos. Después:
+
+```bash
+cd safeStept-frontend/e2e-tests
+mvn test -De2e.baseUrl=http://localhost:4300 -De2e.admin.username=apitest-admin -De2e.admin.password=<clave>
+```
+
+**Resultado.** El 8 de noviembre de 2026 se ejecutaron los 15 escenarios sobre el código de `main` del backend (con las correcciones de SonarQube) y del frontend: los 15 pasaron, sin fallos ni omisiones, en 1 min 58 s según el reporte de Cucumber. El reporte HTML (`target/cucumber-reports/system-tests.html`) lista cada paso con su duración y adjunta la captura final del escenario.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/reporte-administracion.png" alt="Reporte de Cucumber de las pruebas de sistema: resumen y feature de administración" width="760"/>
+  <p><i><b>Figura 6.1.16.</b> Reporte de las pruebas de sistema: 15 de 15 escenarios aprobados y el feature de administración, con el escenario del cupón que llega a los jugadores y se retira. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/reporte-autenticacion-catalogos.png" alt="Reporte de Cucumber: features de autenticación y catálogos" width="760"/>
+  <p><i><b>Figura 6.1.17.</b> Reporte de las pruebas de sistema: features de autenticación (6 escenarios) y de catálogos (3 escenarios), con la duración de cada paso. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/reporte-cupones-simulaciones.png" alt="Reporte de Cucumber: features de canje de cupones y recompensas" width="760"/>
+  <p><i><b>Figura 6.1.18.</b> Reporte de las pruebas de sistema: features de canje de cupones (2 escenarios) y de recompensas de simulaciones (1 escenario). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/resultado-simulacion.png" alt="Panel de resultado de una simulación completada con la prueba de sistema" width="760"/>
+  <p><i><b>Figura 6.1.19.</b> Captura que adjunta la prueba <i>A player answers every question correctly and earns the full reward</i>: precisión de 100 %, saldo anterior de 0 SafeCoins, +170 ganados y saldo nuevo de 170. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/system-tests/cupon-canjeado.png" alt="Página de canje de cupones después de canjear un cupón con la prueba de sistema" width="760"/>
+  <p><i><b>Figura 6.1.20.</b> Captura final del escenario que convierte las SafeCoins de una simulación en un cupón: tras canjear el cupón de 150 SafeCoins, el saldo pasó de 170 a 20. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Alcance y limitaciones.**
+
+- **No forman parte del pipeline de Jenkins.** Necesitan un navegador, el frontend y una base de datos propios; hoy se ejecutan a mano en el equipo del desarrollador. Incorporarlas a la integración continua exigiría una imagen con Chrome y los tres servicios levantados por `docker compose`.
+- **El pago con Stripe no está cubierto.** Requiere una cuenta de Stripe en modo de prueba y el paso por la página de pago alojada por Stripe, que no es parte de SafeStep; se verifica por separado con pruebas de humo (7.3).
+- **Solo la aplicación web.** La aplicación móvil no tiene pruebas de sistema automatizadas.
+- **Dependen del texto de la interfaz en español en un par de puntos** (por ejemplo, la etiqueta accesible del botón de cierre de sesión), por lo que un cambio de idioma por defecto obligaría a ajustar los localizadores.
 
 <div style="page-break-before: always;"></div>
 
@@ -13053,7 +14178,7 @@ Pendiente.
 <a id="toc-6-2-static-testing-verification"></a>
 # 6.2. Static testing & Verification
 
-Pendiente.
+Las pruebas estáticas verifican el código sin ejecutarlo. En SafeStep se aplican en dos niveles complementarios: el **análisis estático de código** (6.2.1), que comprueba que el código respete un estándar de escritura (6.2.1.1) y que no contenga defectos, vulnerabilidades ni deuda técnica (6.2.1.2); y las **revisiones** (6.2.2), que son la verificación hecha por personas sobre los cambios. El primer nivel se ejecuta de forma automática en el pipeline descrito en 7.1, mientras que el segundo depende del proceso del equipo.
 
 <a id="toc-6-2-1-static-code-analysis"></a>
 ## 6.2.1. Static Code Analysis
@@ -13061,17 +14186,739 @@ Pendiente.
 <a id="toc-6-2-1-1-coding-standard-code-conventions"></a>
 ### 6.2.1.1. Coding standard & Code conventions
 
-Pendiente.
+El estándar de codificación del backend es la **Google Java Style Guide**, verificada con **Checkstyle** y su conjunto de reglas `google_checks.xml`, **sin modificar**. La verificación se hace de dos formas que producen el mismo resultado: durante el desarrollo, con el **plugin Checkstyle-IDEA de IntelliJ IDEA** configurado con la regla *Google Checks*; y desde la línea de comandos, con el `maven-checkstyle-plugin` 3.6.0 (Checkstyle 14.3.0) declarado en el `pom.xml`. El comando `mvn checkstyle:checkstyle` produce el informe `target/reports/checkstyle.html`; el comando `mvn checkstyle:check` **falla si encuentra una sola infracción**, y es el que ejecuta el pipeline como compuerta antes de las pruebas (ver 7.1.2). El análisis cubre los 377 archivos Java de `src/main`; el plugin no revisa `src/test` de forma predeterminada.
+
+**Punto de partida.** El código base proviene del curso anterior y se escribió con otras convenciones. La primera medición (commit `793e367`, 30 de octubre de 2026) dio **8,128 advertencias en 367 de los 377 archivos**, ninguna de severidad error, y en esa etapa la verificación era solo informativa. Siguiendo la exigencia del curso de que el análisis estático quede sin infracciones, el equipo corrigió el backend completo hasta llegar a **cero** y convirtió la verificación en una compuerta del pipeline. Las advertencias del punto de partida se concentraban en pocas reglas, lo que indica diferencias de estilo y no defectos del código:
+
+| Regla de Checkstyle | Advertencias | Qué exige la guía de Google |
+|---------------------|-------------:|-----------------------------|
+| `IndentationCheck` | 5,582 | Sangría de 2 espacios (el proyecto usaba 4) |
+| `LineLengthCheck` | 732 | Líneas de hasta 100 caracteres |
+| `MissingJavadocMethodCheck` | 526 | Javadoc en los métodos públicos |
+| `MissingJavadocTypeCheck` | 301 | Javadoc en las clases e interfaces públicas |
+| `CustomImportOrderCheck` | 267 | Orden de los `import` (estáticos primero, orden ASCII) |
+| `AvoidStarImportCheck` | 189 | Sin importaciones con comodín (`*`) |
+| `NeedBracesCheck` | 160 | Llaves en todos los bloques `if`, `for` y `while` |
+| `EmptyLineSeparatorCheck` | 83 | Línea en blanco entre miembros de la clase |
+| `GoogleRightCurlyCheck` y `LeftCurlyCheck` | 130 | Posición de las llaves |
+| Otras reglas | 158 | Párrafos de Javadoc, declaraciones múltiples y orden de sobrecargas |
+
+La misma línea base se ve en el plugin Checkstyle de IntelliJ IDEA con la regla *Google Checks*: «Checkstyle found 8,128 item(s) in 367 file(s)», con la sangría, la longitud de línea y la documentación Javadoc entre las observaciones.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/linea-base-intellij.png" alt="Plugin Checkstyle de IntelliJ IDEA con 8,128 observaciones" width="760"/>
+  <p><i><b>Figura 6.2.1.</b> Plugin Checkstyle de IntelliJ IDEA con la regla <i>Google Checks</i> sobre el proyecto <code>safestept-backend</code> antes de las correcciones: 8,128 observaciones en 367 archivos. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Corrección por tandas.** Cada tanda es uno o dos commits del repositorio del backend, hechos con el mismo comando y las mismas reglas, y se midió con la caché de Checkstyle limpia para que los conteos sean comparables. Ninguna tanda cambia el comportamiento del código; al terminar, las 242 pruebas del backend pasaron sin fallos y el pipeline las volvió a ejecutar (7.1.2).
+
+| Tanda | Commits | Corrección | Advertencias (antes → después) |
+|:-----:|---------|------------|:------------------------------:|
+| 1 | `487a8a7` | Formato automático con google-java-format 1.37.0 | 8,128 → 1,280 |
+| 2 | `2a72367`, `d69a1e6` | Importaciones explícitas, llaves, declaraciones, nombres y orden de sobrecargas | 1,280 → 873 |
+| 3 | `e1b022f` | Javadoc de los contextos `iam` y `profiles` | 873 → 698 |
+| 4 | `7e0cff3` | Javadoc de los contextos `commerce` y `gamification` | 698 → 183 |
+| 5 | `0a34209` | Javadoc de `simulation`, `analytics` y el núcleo compartido (`shared`) | 183 → 0 |
+| Compuerta | `1103ccf` | El pipeline falla si Checkstyle encuentra una infracción | 0 |
+
+**Tanda 1. Formato automático.** Se aplicó **google-java-format** 1.37.0, el formateador que implementa la guía de Google, a todos los archivos de `src/main`. Solo cambia la presentación (sangría de 2 espacios, ancho de línea, orden de las importaciones, líneas en blanco y posición de las llaves) y eliminó 6,848 advertencias, el 84 % del total.
+
+| Regla | Antes | Después |
+|-------|------:|--------:|
+| `IndentationCheck` | 5,582 | 0 |
+| `LineLengthCheck` | 732 | 1 |
+| `CustomImportOrderCheck` | 267 | 0 |
+| `EmptyLineSeparatorCheck` | 83 | 0 |
+| `GoogleRightCurlyCheck` y `LeftCurlyCheck` | 130 | 0 |
+| `JavadocParagraphCheck` | 50 | 0 |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-1-formato.png" alt="Informe de Checkstyle tras la tanda 1" width="760"/>
+  <p><i><b>Figura 6.2.2.</b> Informe de <code>mvn checkstyle:checkstyle</code> tras la tanda 1 (commit <code>487a8a7</code>): 377 archivos y 1,280 advertencias. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Tanda 2. Importaciones, llaves y nombres.** Lo que el formateador no puede decidir se corrigió con transformaciones sobre el código fuente y revisión posterior: se sustituyeron las 189 importaciones con comodín por importaciones explícitas, se añadieron llaves a los 160 bloques de una sola línea, se separaron 23 declaraciones de varias variables y se agruparon los 21 métodos sobrecargados que estaban dispersos. Además se renombraron 11 campos de una sola letra (`r`) a `repository` en los adaptadores de repositorio y la clase `BCryptHashingService` pasó a `BcryptHashingService`, porque la guía no admite siglas consecutivas en mayúscula. Con esto solo quedaron advertencias de Javadoc.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-2-importaciones-llaves-nombres.png" alt="Informe de Checkstyle tras la tanda 2" width="760"/>
+  <p><i><b>Figura 6.2.3.</b> Informe de Checkstyle tras la tanda 2 (commit <code>d69a1e6</code>): 377 archivos y 873 advertencias, todas de documentación Javadoc. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Tandas 3, 4 y 5. Documentación Javadoc.** Las 873 advertencias restantes pedían documentación en clases, interfaces y métodos públicos (`MissingJavadocTypeCheck`, `MissingJavadocMethodCheck`) y una primera frase completa en cada comentario (`SummaryJavadocCheck`). Se documentó contexto por contexto, en inglés, con una redacción por capa y tipo de clase (comandos, consultas, agregados, repositorios, controladores, etc.) completada a mano donde las reglas de negocio lo requerían:
+
+| Tanda | Contextos | `MissingJavadocMethod` | `MissingJavadocType` | `SummaryJavadoc` | Total |
+|:-----:|-----------|-----------------------:|---------------------:|-----------------:|------:|
+| 2 (fin) | — | 526 | 301 | 46 | 873 |
+| 3 | `iam`, `profiles` | 432 | 257 | 9 | 698 |
+| 4 | `commerce`, `gamification` | 96 | 78 | 9 | 183 |
+| 5 | `simulation`, `analytics`, `shared` | 0 | 0 | 0 | 0 |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-3-javadoc-iam-profiles.png" alt="Informe de Checkstyle tras la tanda 3" width="760"/>
+  <p><i><b>Figura 6.2.4.</b> Informe de Checkstyle tras la tanda 3 (commit <code>e1b022f</code>): 698 advertencias tras documentar los contextos <code>iam</code> y <code>profiles</code>. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-4-javadoc-commerce-gamification.png" alt="Informe de Checkstyle tras la tanda 4" width="760"/>
+  <p><i><b>Figura 6.2.5.</b> Informe de Checkstyle tras la tanda 4 (commit <code>7e0cff3</code>): 183 advertencias tras documentar <code>commerce</code> y <code>gamification</code>. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/tanda-5-javadoc-resto-cero.png" alt="Informe de Checkstyle tras la tanda 5" width="760"/>
+  <p><i><b>Figura 6.2.6.</b> Informe de Checkstyle tras la tanda 5 (commit <code>0a34209</code>): 377 archivos, 0 advertencias y 0 errores. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/checkstyle/plugin-intellij.png" alt="Plugin Checkstyle de IntelliJ IDEA sin problemas" width="420"/>
+  <p><i><b>Figura 6.2.7.</b> Plugin Checkstyle de IntelliJ IDEA con la regla <i>Google Checks</i> sobre el proyecto <code>safestept-backend</code>: «Checkstyle found no problems in the file(s)». <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Compuerta en el pipeline.** El último commit (`1103ccf`) cambia la etapa del `Jenkinsfile` de reporte a validación: `mvn checkstyle:check`, con `failOnViolation` y severidad mínima `warning` en el `pom.xml`, de modo que cualquier advertencia detiene el pipeline antes de ejecutar las pruebas. La evidencia de una ejecución que falla por una infracción deliberada y de otra que la supera se muestra en 7.1.2.
+
+**Convenciones que el equipo sí aplica y se verifican por otros medios**
+
+| Ámbito | Convención | Cómo se verifica |
+|--------|------------|------------------|
+| Mensajes de commit | Conventional Commits (5.1.2.4) | Revisión del historial de Git |
+| Ramas | `feature/<descripcion-corta>`, `hotfix/…`, `develop` y `main` (5.1.2) | Estructura de ramas en el repositorio |
+| Arquitectura del backend | DDD con cuatro capas por bounded context: `domain`, `application`, `infrastructure` e `interfaces` | Estructura de paquetes y reglas de SonarQube sobre el diseño |
+| Nombres en Java | Clases en `PascalCase`, métodos y variables en `camelCase`, constantes en `MAYUSCULAS_CON_GUION_BAJO` | Reglas de nombres de Checkstyle (0 advertencias tras la tanda 2) y de SonarQube |
+| Frontend | Prettier con `printWidth: 100`, comillas simples y analizador `angular` para las plantillas HTML | `npx prettier --check` |
+
+**Frontend.** El frontend en Angular no usa ESLint: su único formateador es **Prettier**, configurado en `.prettierrc`. Al ejecutar `npx prettier --check "src/**/*.{ts,html,css,scss}"` sobre el código final, **136 de los 215 archivos** no cumplen el formato (se tolera la diferencia entre `CRLF` y `LF`, que depende del sistema operativo del desarrollador). Prettier no forma parte del pipeline, por lo que hoy el formato del frontend depende de la disciplina individual.
+
+**Aplicación móvil.** El proyecto Android no tiene una herramienta de estilo configurada; el estilo se apoya en las inspecciones del propio Android Studio.
+
+**Decisión y mejora prevista.** Checkstyle es hoy una compuerta del pipeline del backend, con cero infracciones sobre `src/main`; las pruebas (`src/test`) quedan fuera de su alcance. Como mejora, el equipo puede añadir `prettier --check` al pipeline del frontend y ampliar el análisis de estilo a las pruebas.
 
 <a id="toc-6-2-1-2-code-quality-code-security"></a>
 ### 6.2.1.2. Code Quality & Code Security
 
-Pendiente.
+La calidad y la seguridad del código se verifican con **SonarQube Community Build 26.10** (modo MQR), que analiza el código sin ejecutarlo y clasifica los hallazgos en tres cualidades de software: **seguridad**, **fiabilidad** (bugs) y **mantenibilidad** (*code smells*). Esta sección documenta el análisis del backend en 12 etapas y del frontend en 3 etapas: en cada etapa se indica qué se implementó o se corrigió, qué hallazgos aparecieron o se cerraron y cómo respondió el Quality Gate. Los análisis se ejecutaron el 30 de octubre de 2026 sobre el código de cada etapa; el commit de origen se indica en cada una.
+
+**Configuración del análisis**
+
+| Elemento | Backend | Frontend |
+|----------|---------|----------|
+| Proyecto en SonarQube | `safestep-backend-evolucion` | `safestep-frontend-evolucion` |
+| Lenguajes analizados | Java y XML | TypeScript, HTML y CSS |
+| Perfil de reglas | *Sonar way extended* (337 reglas activas en Java) | *Sonar way extended* (251 reglas en TypeScript y JavaScript) |
+| Quality Gate | *Sonar way* (condiciones sobre el código nuevo) | *Sonar way* |
+| Herramienta de análisis | `sonar-maven-plugin` 5.8.0.7211 con JDK 26 | `sonar-scanner-cli` en Docker |
+| Cobertura | JaCoCo 0.8.15 (informe XML) | Vitest 4 con cobertura V8 (informe `lcov`) |
+| Referencia del código nuevo | Versión anterior (cada etapa se compara con la anterior) | Versión anterior |
+
+El **perfil de reglas** determina qué hallazgos se reportan. Se usó *Sonar way extended*, que activa más reglas que el perfil por defecto de la instancia (*Sonar way core*, 274 reglas en Java). Por esa razón, el conteo de *code smells* que muestra el panel del pipeline de Jenkins (7.1.2), que usa el perfil por defecto, puede diferir del que aparece en esta sección.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/general/perfil-java-extended.png" alt="Perfil Sonar way extended para Java" width="760"/>
+  <p><i><b>Figura 6.2.8.</b> Perfil Sonar way extended para Java en SonarQube: 337 reglas activas. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Quality Gate.** Se usó el Quality Gate *Sonar way*, que evalúa únicamente el **código nuevo** respecto a la versión anterior con cuatro condiciones: cero incidencias nuevas, todos los puntos críticos de seguridad nuevos revisados, cobertura del código nuevo de al menos 80 % y duplicación del código nuevo de a lo sumo 3 %. Por eso un estado puede tener muchas incidencias antiguas y aun así aprobar, y un cambio pequeño con una sola incidencia nueva puede hacer fallar el gate.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/general/quality-gate-sonar-way.png" alt="Condiciones del Quality Gate Sonar way" width="760"/>
+  <p><i><b>Figura 6.2.9.</b> Condiciones del Quality Gate Sonar way sobre el código nuevo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Alcance del análisis y exclusiones de cobertura**
+
+En el backend **no se excluyó ninguna carpeta del análisis de calidad**: SonarQube revisó los 369 archivos Java de `src/main` y las pruebas de `src/test`. Prueba de ello es que se detectaron incidencias también en las capas que se excluyen de la cobertura: 59 en controladores, 7 en `infrastructure` (entre ellas CORS, CSRF y el desbordamiento de Stripe) y 1 en `domain`. Lo que se excluye es solo el **cálculo del porcentaje de cobertura**, con las mismas reglas en JaCoCo (`pom.xml`), en el `Jenkinsfile` (`sonar.coverage.exclusions`) y en este análisis, de modo que las tres herramientas midan el mismo código. Siguiendo la configuración de JaCoCo del proyecto de referencia del curso (`pom.xml` de `learning-center-platform-small`, que excluye `domain`, `infrastructure`, `interfaces/rest/resources`, los controladores y la clase de arranque), el equipo considera que estas capas no contienen lógica de aplicación: entidades y objetos de valor, configuración y conexión con frameworks, objetos de transferencia de datos, capa HTTP delgada y clase de arranque.
+
+Para que el efecto de esta decisión sea transparente, se midió además la cobertura del estado final **sin ninguna exclusión**:
+
+| Capa | Archivos Java | Cobertura de instrucciones sin exclusiones | ¿Se mide en la cobertura reportada? |
+|------|---------------|--------------------------------------------|--------------------------------------|
+| `domain` | 140 | 90.9 % | No |
+| `infrastructure` | 105 | 77.7 % | No |
+| `interfaces/rest/resources` | 41 | 84.5 % | No |
+| Controladores (`*Controller*`) | 9 | 27.9 % | No |
+| Clases cuyo nombre contiene `Application` | 3 | 93.9 % | No |
+| Resto (`application`, `shared`, etc.) | 54 clases medidas | 93.8 % | **Sí** |
+| **Total** | 319 clases | **82.1 %** (14,533 de 17,697 instrucciones) | 93.8 % reportado (5,169 de 5,512) |
+
+El patrón `**/*Application*` coincide, por su nombre, con tres archivos (`SafeStepPlatformApplication`, `ApplicationReadyEventHandler` y `ApplicationError`) y no solo con la clase de arranque. Sin exclusiones la cobertura seguiría superando el mínimo de 80 %. La única capa claramente baja son los controladores (27.9 %): su lógica se ejercita por HTTP con las pruebas BDD y Karate, pero JaCoCo no la mide por completo. SonarQube calcula la cobertura sobre líneas y condiciones, por lo que reporta 91.7 % para el mismo código en lugar del 93.8 % por instrucciones de JaCoCo. En el frontend se excluyen del análisis `node_modules`, `dist`, `coverage` y los archivos `*.spec.ts` (se tratan como pruebas), y la cobertura se mide sobre todo `src/**/*.ts`.
+
+**Backend: evolución de las 12 etapas**
+
+La tabla resume el resultado de cada análisis. *Seguridad*, *Fiabilidad* y *Mantenibilidad* son los conteos de incidencias abiertas que muestra el Summary de SonarQube; la cobertura es la que calcula SonarQube con las exclusiones descritas.
+
+| Etapa | Qué se implementó o corrigió | Líneas | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Quality Gate |
+|-------|------------------------------|--------|---------|-----------|-----------|------------|----------------|--------------|
+| 00 | Código base heredado | 8953 | 41 | 43.2 % | 2 | 2 | 80 | Passed |
+| 01 | Canje de cupones (estado previo al TB1) | 9754 | 54 | 47.3 % | 2 | 3 | 85 | Failed |
+| 02 | Herramientas de calidad: JaCoCo, Checkstyle y SonarQube | 9830 | 54 | 47.3 % | 2 | 3 | 85 | Passed |
+| 03 | Pruebas unitarias de commerce e iam | 9830 | 126 | 67.8 % | 2 | 3 | 85 | Passed |
+| 04 | Pruebas unitarias de gamification y simulation | 9830 | 172 | 80.8 % | 2 | 3 | 85 | Passed |
+| 05 | Pruebas unitarias de analytics, profiles y shared | 9830 | 201 | 90.9 % | 2 | 3 | 86 | Failed |
+| 06 | BDD con Cucumber, pruebas de API con Karate e integración continua | 9854 | 234 | 91.7 % | 2 | 3 | 86 | Passed |
+| 07 | Corrección de la política CORS (java:S5122) | 9858 | 234 | 91.7 % | 1 | 3 | 86 | Passed |
+| 08 | Corrección de dos bugs (java:S2184 y java:S2637) | 9859 | 234 | 91.7 % | 1 | 0 | 86 | Passed |
+| 09 | Respuesta 400 ante un JSON mal formado | 9871 | 238 | 91.7 % | 1 | 0 | 87 | Failed |
+| 10 | Corrección de java:S1452 en el manejador nuevo | 9872 | 238 | 91.7 % | 1 | 0 | 86 | Passed |
+| 11 | Estado final del backend | 9964 | 242 | 91.7 % | 1 | 0 | 86 | Passed |
+
+El Quality Gate falló en tres etapas, siempre por el **código nuevo** respecto a la etapa anterior:
+
+| Etapa | Causa del fallo |
+|-------|-----------------|
+| 01 | Cobertura nueva de 52.5 % (mínimo 80 %), duplicación nueva de 6.1 % (máximo 3 %) y 7 incidencias nuevas |
+| 05 | 1 incidencia nueva (`java:S1186`, método vacío en una prueba) |
+| 09 | 1 incidencia nueva (`java:S1452` en el manejador de errores recién agregado) |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/activity-incidencias.png" alt="Actividad de SonarQube: incidencias del backend" width="760"/>
+  <p><i><b>Figura 6.2.10.</b> Actividad del proyecto en SonarQube: evolución de las incidencias en las 12 etapas del backend, con la versión y los eventos del Quality Gate. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/activity-cobertura.png" alt="Actividad de SonarQube: cobertura del backend" width="760"/>
+  <p><i><b>Figura 6.2.11.</b> Actividad del proyecto en SonarQube: evolución de las líneas a cubrir y las líneas cubiertas del backend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/quality-gate-history.png" alt="Historial del Quality Gate del backend" width="760"/>
+  <p><i><b>Figura 6.2.12.</b> Historial del Quality Gate del backend: 9 de las 12 versiones aprobaron y 3 fallaron (etapas 01, 05 y 09). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Backend: análisis etapa por etapa**
+
+<a id="toc-etapa-00-codigo-base-heredado"></a>
+#### Etapa 00. Código base heredado
+
+**Qué se implementó o corrigió.** Es el punto de partida: el código base heredado del curso anterior, tal como se importó al repositorio. Contiene 350 archivos Java organizados por contextos delimitados, 41 pruebas automáticas y ninguna herramienta de calidad configurada (sin JaCoCo, Checkstyle, SonarQube, BDD ni pipeline).
+
+**Código analizado.** Commit `0222e59` (5 de septiembre de 2026).
+
+**Hallazgos.** SonarQube detecta 84 incidencias abiertas: 2 de seguridad (`java:S4502`, protección CSRF deshabilitada, y `java:S5122`, política CORS abierta a cualquier origen), 2 de fiabilidad (`java:S2637`, dos retornos de `null` en `ErrorResponseAssembler`) y 80 de mantenibilidad (62 `java:S1452` por comodines genéricos en tipos de retorno, 15 `java:S1192` por literales duplicados y una incidencia de cada una de `java:S2696`, `java:S3776` y `java:S1186`). La cobertura es de 43.2 % sobre 842 líneas medibles.
+
+**Quality Gate.** **Passed.** Es el primer análisis del proyecto y todavía no existe una versión anterior con la cual comparar el código nuevo.
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 8953 | 41 | 43.2 % | 2 | 2 | 80 | 0.3 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-00-summary.png" alt="Resumen de SonarQube en la etapa 00" width="760"/>
+  <p><i><b>Figura 6.2.13.</b> Resumen (Summary, código completo) de SonarQube en la etapa 00: Código base heredado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-00-issues.png" alt="Incidencias de SonarQube en la etapa 00" width="760"/>
+  <p><i><b>Figura 6.2.14.</b> Incidencias abiertas en SonarQube en la etapa 00: Código base heredado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-01-canje-de-cupones-estado-previo-al-tb1"></a>
+#### Etapa 01. Canje de cupones (estado previo al TB1)
+
+**Qué se implementó o corrigió.** Se incorpora la funcionalidad de canje de cupones con SafeCoins: 19 archivos Java nuevos (369 en total) y 13 pruebas más (54 en total). Es el estado del repositorio justo antes de comenzar el trabajo de calidad del TB1.
+
+**Código analizado.** Commit `f77dfef` (17 de septiembre de 2026).
+
+**Hallazgos.** Aparecen 7 incidencias nuevas, asociadas al código agregado: `java:S2184` (un bug de aritmética en `StripeCheckoutClientImpl`), `java:S3776` y `java:S1192` en `CommerceCommandServiceImpl`, `java:S1192` en `UserCommandServiceImpl` y tres `java:S1452` en controladores; además se cierra una `java:S1192` anterior. Los bugs pasan de 2 a 3.
+
+**Quality Gate.** **Failed.** El código nuevo incumple tres condiciones: cobertura de 52.5 % (mínimo 80 %), duplicación de 6.1 % (máximo 3 %) y 7 incidencias nuevas (máximo 0). Es un ejemplo de código funcional agregado sin pruebas suficientes.
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9754 | 54 | 47.3 % | 2 | 3 | 85 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-01-summary.png" alt="Resumen de SonarQube en la etapa 01" width="760"/>
+  <p><i><b>Figura 6.2.15.</b> Resumen (Summary, código completo) de SonarQube en la etapa 01: Canje de cupones (estado previo al TB1). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-01-issues.png" alt="Incidencias de SonarQube en la etapa 01" width="760"/>
+  <p><i><b>Figura 6.2.16.</b> Incidencias abiertas en SonarQube en la etapa 01: Canje de cupones (estado previo al TB1). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-02-herramientas-de-calidad-jacoco-checkstyle-y-sonarqube"></a>
+#### Etapa 02. Herramientas de calidad: JaCoCo, Checkstyle y SonarQube
+
+**Qué se implementó o corrigió.** Se incorporan al `pom.xml` JaCoCo (medición de cobertura y verificación del mínimo de 80 %), Checkstyle con las reglas de Google en modo reporte y el plugin de análisis de SonarQube. No cambia el código funcional: se habilita la medición continua. Las líneas adicionales corresponden a la configuración del `pom.xml`.
+
+**Código analizado.** Commit `13728a1` (7 de octubre de 2026).
+
+**Hallazgos.** No aparecen ni se cierran incidencias. La cobertura se mantiene en 47.3 %.
+
+**Quality Gate.** **Passed.** No hay código nuevo con incidencias.
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9830 | 54 | 47.3 % | 2 | 3 | 85 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-02-summary.png" alt="Resumen de SonarQube en la etapa 02" width="760"/>
+  <p><i><b>Figura 6.2.17.</b> Resumen (Summary, código completo) de SonarQube en la etapa 02: Herramientas de calidad: JaCoCo, Checkstyle y SonarQube. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-02-issues.png" alt="Incidencias de SonarQube en la etapa 02" width="760"/>
+  <p><i><b>Figura 6.2.18.</b> Incidencias abiertas en SonarQube en la etapa 02: Herramientas de calidad: JaCoCo, Checkstyle y SonarQube. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-03-pruebas-unitarias-de-commerce-e-iam"></a>
+#### Etapa 03. Pruebas unitarias de commerce e iam
+
+**Qué se implementó o corrigió.** Se agregan 72 pruebas unitarias (de 54 a 126): en `commerce`, reglas de carrito y órdenes, sesión de pago con Stripe, catálogo y canje de cupones; en `iam`, gestión de roles, semilla del administrador y fachada ACL.
+
+**Código analizado.** Commits `d0e6e94` y `78aaf5d` (7 de octubre de 2026).
+
+**Hallazgos.** Las pruebas no introducen incidencias. La cobertura sube de 47.3 % a 67.8 %.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9830 | 126 | 67.8 % | 2 | 3 | 85 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-03-summary.png" alt="Resumen de SonarQube en la etapa 03" width="760"/>
+  <p><i><b>Figura 6.2.19.</b> Resumen (Summary, código completo) de SonarQube en la etapa 03: Pruebas unitarias de commerce e iam. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-03-issues.png" alt="Incidencias de SonarQube en la etapa 03" width="760"/>
+  <p><i><b>Figura 6.2.20.</b> Incidencias abiertas en SonarQube en la etapa 03: Pruebas unitarias de commerce e iam. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-04-pruebas-unitarias-de-gamification-y-simulation"></a>
+#### Etapa 04. Pruebas unitarias de gamification y simulation
+
+**Qué se implementó o corrigió.** Se agregan 46 pruebas unitarias (de 126 a 172): reglas de misiones e insignias, gasto de SafeCoins y manejador del evento de intento completado en `gamification`; registro de intentos, CRUD de simulaciones y eventos de dominio en `simulation`.
+
+**Código analizado.** Commits `c60f963` y `1c9d1ed` (7 de octubre de 2026).
+
+**Hallazgos.** Sin incidencias nuevas. La cobertura sube de 67.8 % a 80.8 %, por encima del mínimo de 80 % que exige el Quality Gate para el código nuevo.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9830 | 172 | 80.8 % | 2 | 3 | 85 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-04-summary.png" alt="Resumen de SonarQube en la etapa 04" width="760"/>
+  <p><i><b>Figura 6.2.21.</b> Resumen (Summary, código completo) de SonarQube en la etapa 04: Pruebas unitarias de gamification y simulation. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-04-issues.png" alt="Incidencias de SonarQube en la etapa 04" width="760"/>
+  <p><i><b>Figura 6.2.22.</b> Incidencias abiertas en SonarQube en la etapa 04: Pruebas unitarias de gamification y simulation. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-05-pruebas-unitarias-de-analytics-profiles-y-shared"></a>
+#### Etapa 05. Pruebas unitarias de analytics, profiles y shared
+
+**Qué se implementó o corrigió.** Se agregan 29 pruebas unitarias (de 172 a 201): resumen, progreso y emisión de certificados en `analytics`; comandos, consultas y fachada ACL en `profiles`; y el tipo `Result` y el manejador global de excepciones en `shared`.
+
+**Código analizado.** Commits `1aa5aaf`, `2e17510` y `15f374c` (7 de octubre de 2026).
+
+**Hallazgos.** La cobertura sube de 80.8 % a 90.9 %. Aparece una incidencia nueva: `java:S1186` (método vacío) en `GlobalExceptionHandlerTest`, código de las propias pruebas.
+
+**Quality Gate.** **Failed.** Una incidencia nueva (máximo 0), a pesar de que la cobertura del código nuevo cumple.
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9830 | 201 | 90.9 % | 2 | 3 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-05-summary.png" alt="Resumen de SonarQube en la etapa 05" width="760"/>
+  <p><i><b>Figura 6.2.23.</b> Resumen (Summary, código completo) de SonarQube en la etapa 05: Pruebas unitarias de analytics, profiles y shared. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-05-issues.png" alt="Incidencias de SonarQube en la etapa 05" width="760"/>
+  <p><i><b>Figura 6.2.24.</b> Incidencias abiertas en SonarQube en la etapa 05: Pruebas unitarias de analytics, profiles y shared. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-06-bdd-con-cucumber-pruebas-de-api-con-karate-e-integracion-continua"></a>
+#### Etapa 06. BDD con Cucumber, pruebas de API con Karate e integración continua
+
+**Qué se implementó o corrigió.** Se agregan 33 escenarios de Cucumber (cinco archivos `.feature` con criterios de aceptación en Gherkin, etiquetados con sus historias de usuario) que levantan la aplicación completa sobre una base H2 aislada: 234 pruebas en total. El mismo estado incluye la suite de integración de la API con Karate (36 escenarios, que SonarQube no mide) y el pipeline de Jenkins con SonarQube descrito en 7.1.
+
+**Código analizado.** Commit `ffc7a6c` (8 de octubre de 2026), que integra los cambios de BDD, Karate y del pipeline.
+
+**Hallazgos.** La cobertura sube de 90.9 % a 91.7 %. No hay incidencias nuevas. Este es el estado previo a las correcciones: sus hallazgos (2 vulnerabilidades y 3 bugs) coinciden con el primer análisis del pipeline que se describe en 7.1.2 y son los que se corrigen en las etapas siguientes.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9854 | 234 | 91.7 % | 2 | 3 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-06-summary.png" alt="Resumen de SonarQube en la etapa 06" width="760"/>
+  <p><i><b>Figura 6.2.25.</b> Resumen (Summary, código completo) de SonarQube en la etapa 06: BDD con Cucumber, pruebas de API con Karate e integración continua. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-06-issues.png" alt="Incidencias de SonarQube en la etapa 06" width="760"/>
+  <p><i><b>Figura 6.2.26.</b> Incidencias abiertas en SonarQube en la etapa 06: BDD con Cucumber, pruebas de API con Karate e integración continua. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-07-correccion-de-la-politica-cors-java-s5122"></a>
+#### Etapa 07. Corrección de la política CORS (java:S5122)
+
+**Qué se implementó o corrigió.** `WebSecurityConfiguration` deja de aceptar cualquier origen (`*`) y lee los orígenes permitidos de la propiedad `safestep.cors.allowed-origins` (variable de entorno `SAFESTEP_CORS_ALLOWED_ORIGINS`), con el frontend local y los frontends publicados por defecto. La configuración de pruebas declara la misma propiedad.
+
+**Código analizado.** Cambios de los commits `5dfcbdb` y `c95ca77` (8 de octubre de 2026) correspondientes a CORS.
+
+**Hallazgos.** Se cierra `java:S5122`: las incidencias de seguridad pasan de 2 a 1. Queda abierta únicamente `java:S4502` (CSRF deshabilitado), que se mantiene a propósito porque la API es *stateless* y autentica con JWT, como se explica en 7.1.2.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9858 | 234 | 91.7 % | 1 | 3 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-07-summary.png" alt="Resumen de SonarQube en la etapa 07" width="760"/>
+  <p><i><b>Figura 6.2.27.</b> Resumen (Summary, código completo) de SonarQube en la etapa 07: Corrección de la política CORS (java:S5122). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-07-issues.png" alt="Incidencias de SonarQube en la etapa 07" width="760"/>
+  <p><i><b>Figura 6.2.28.</b> Incidencias abiertas en SonarQube en la etapa 07: Corrección de la política CORS (java:S5122). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-08-correccion-de-dos-bugs-java-s2184-y-java-s2637"></a>
+#### Etapa 08. Corrección de dos bugs (java:S2184 y java:S2637)
+
+**Qué se implementó o corrigió.** En `StripeCheckoutClientImpl` el cálculo del descuento usa aritmética `long` (`100L - discountPercentage`) para evitar un posible desbordamiento (`java:S2184`). En `ErrorResponseAssembler` los métodos que pueden devolver `null` se anotan como `@Nullable` (`java:S2637`, dos incidencias).
+
+**Código analizado.** Cambios del commit `5dfcbdb` (8 de octubre de 2026) en `StripeCheckoutClientImpl` y `ErrorResponseAssembler`.
+
+**Hallazgos.** Se cierran `java:S2184` y las dos `java:S2637`: las incidencias de fiabilidad pasan de 3 a 0.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9859 | 234 | 91.7 % | 1 | 0 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-08-summary.png" alt="Resumen de SonarQube en la etapa 08" width="760"/>
+  <p><i><b>Figura 6.2.29.</b> Resumen (Summary, código completo) de SonarQube en la etapa 08: Corrección de dos bugs (java:S2184 y java:S2637). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-08-issues.png" alt="Incidencias de SonarQube en la etapa 08" width="760"/>
+  <p><i><b>Figura 6.2.30.</b> Incidencias abiertas en SonarQube en la etapa 08: Corrección de dos bugs (java:S2184 y java:S2637). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-09-respuesta-400-ante-un-json-mal-formado"></a>
+#### Etapa 09. Respuesta 400 ante un JSON mal formado
+
+**Qué se implementó o corrigió.** Al desarrollar las pruebas de integración se detectó que la API respondía HTTP 500 ante un cuerpo JSON mal formado. Se agrega en `GlobalExceptionHandler` un manejador para `HttpMessageNotReadableException` que responde 400 con un error de validación sin exponer el mensaje interno del analizador, se registran los errores inesperados y se agregan los mensajes en español e inglés. Se suman 4 pruebas (238 en total): tres de integración por HTTP (JSON mal formado, origen CORS permitido y origen ajeno) y una unitaria.
+
+**Código analizado.** Cambios de los commits `5dfcbdb` y `c95ca77` (8 de octubre de 2026) en el manejador global de excepciones.
+
+**Hallazgos.** Aparece una incidencia nueva, `java:S1452`, en el manejador recién agregado (devolvía `ResponseEntity<?>`).
+
+**Quality Gate.** **Failed.** Una incidencia nueva (máximo 0). Es el caso en que el Quality Gate detiene el pipeline por código nuevo con una incidencia, tal como ocurrió en la ejecución #6 de Jenkins (7.1.2).
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9871 | 238 | 91.7 % | 1 | 0 | 87 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-09-summary.png" alt="Resumen de SonarQube en la etapa 09" width="760"/>
+  <p><i><b>Figura 6.2.31.</b> Resumen (Summary, código completo) de SonarQube en la etapa 09: Respuesta 400 ante un JSON mal formado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-09-issues.png" alt="Incidencias de SonarQube en la etapa 09" width="760"/>
+  <p><i><b>Figura 6.2.32.</b> Incidencias abiertas en SonarQube en la etapa 09: Respuesta 400 ante un JSON mal formado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-10-correccion-de-java-s1452-en-el-manejador-nuevo"></a>
+#### Etapa 10. Corrección de java:S1452 en el manejador nuevo
+
+**Qué se implementó o corrigió.** El método `handleHttpMessageNotReadable` pasa de devolver `ResponseEntity<?>` a devolver `ResponseEntity<ErrorResource>`, con lo que el tipo de retorno queda explícito.
+
+**Código analizado.** Cambio del commit `d5faeed` (8 de octubre de 2026).
+
+**Hallazgos.** Se cierra la `java:S1452` del manejador. Las incidencias de mantenibilidad vuelven de 87 a 86.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9872 | 238 | 91.7 % | 1 | 0 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-10-summary.png" alt="Resumen de SonarQube en la etapa 10" width="760"/>
+  <p><i><b>Figura 6.2.33.</b> Resumen (Summary, código completo) de SonarQube en la etapa 10: Corrección de java:S1452 en el manejador nuevo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-10-issues.png" alt="Incidencias de SonarQube en la etapa 10" width="760"/>
+  <p><i><b>Figura 6.2.34.</b> Incidencias abiertas en SonarQube en la etapa 10: Corrección de java:S1452 en el manejador nuevo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-11-estado-final-del-backend"></a>
+#### Etapa 11. Estado final del backend
+
+**Qué se implementó o corrigió.** Se documentan con OpenAPI las respuestas exitosas de la API (se anotaron 49 operaciones cuya respuesta no tenía esquema) y se agregan 4 pruebas de contrato que verifican el documento publicado, hasta llegar a 242 pruebas. El estado incluye además el README actualizado y los archivos de contenerización y de integración continua (Dockerfile, Docker Compose, imagen de PostgreSQL y Jenkinsfile), que SonarQube no mide.
+
+**Código analizado.** Commit `793e367` (28 de octubre de 2026), estado actual de la rama `main`.
+
+**Hallazgos.** Sin incidencias nuevas. Quedan 87 incidencias abiertas (1 de seguridad y 86 de mantenibilidad), que se describen en la sección de hallazgos abiertos.
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Pruebas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|---------|-----------|-----------|------------|----------------|-------------|
+| 9964 | 242 | 91.7 % | 1 | 0 | 86 | 1.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-11-summary.png" alt="Resumen de SonarQube en la etapa 11" width="760"/>
+  <p><i><b>Figura 6.2.35.</b> Resumen (Summary, código completo) de SonarQube en la etapa 11: Estado final del backend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/backend/paso-11-issues.png" alt="Incidencias de SonarQube en la etapa 11" width="760"/>
+  <p><i><b>Figura 6.2.36.</b> Incidencias abiertas en SonarQube en la etapa 11: Estado final del backend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Backend: hallazgos abiertos y deuda técnica**
+
+Al cierre del análisis quedan 87 incidencias abiertas en el backend. Ninguna impide el Quality Gate, que evalúa solo el código nuevo, pero constituyen deuda técnica identificada y se corrigieron después, como se documenta más abajo:
+
+| Regla | Cantidad | Descripción | Situación |
+|-------|----------|-------------|-----------|
+| `java:S1452` | 65 | Los comodines genéricos no deben usarse en tipos de retorno (`ResponseEntity<?>`) | Código anterior en controladores. **Corregido** el 8 de noviembre (tanda 1 de la corrección) |
+| `java:S1192` | 16 | Los literales de texto no deben duplicarse | **Corregido** (tanda 2) |
+| `java:S3776` | 2 | La complejidad cognitiva de los métodos no debe ser demasiado alta | **Corregido** (tanda 3) |
+| `java:S1186` | 2 | Los métodos no deben estar vacíos | **Corregido** (tanda 2) |
+| `java:S2696` | 1 | Los métodos de instancia no deben escribir en campos estáticos | **Corregido** (tanda 2) |
+| `java:S4502` | 1 | Las protecciones CSRF no deben deshabilitarse | **Se mantiene a propósito**: la API es *stateless*, autentica con JWT en el encabezado `Authorization` y no usa cookies de sesión (7.1.2) |
+
+**Frontend: análisis en 3 etapas**
+
+El frontend (Angular 21) se analizó con el mismo procedimiento. Un detalle de la medición: por defecto, el ejecutor de pruebas de Angular solo mide los archivos que importan las pruebas, por lo que informaba 100 % sobre 2 líneas; para obtener un valor real se configuró la medición sobre todo `src/**/*.ts`. El frontend solo cuenta con una prueba de arranque (`app.spec.ts`, 2 pruebas), de modo que su cobertura es prácticamente nula.
+
+| Etapa | Qué se implementó | Líneas | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Quality Gate |
+|-------|-------------------|--------|-----------|-----------|------------|----------------|--------------|
+| F0 | Código base heredado | 11939 | 0.4 % | 0 | 12 | 3 | Passed |
+| F1 | Panel de administración y canje de cupones | 12891 | 0.4 % | 0 | 11 | 1 | Failed |
+| F2 | Estado final del frontend | 13147 | 0.4 % | 0 | 11 | 1 | Passed |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/activity-incidencias.png" alt="Actividad de SonarQube: incidencias del frontend" width="760"/>
+  <p><i><b>Figura 6.2.37.</b> Actividad del proyecto del frontend en SonarQube: evolución de las incidencias en las 3 etapas. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/activity-cobertura.png" alt="Actividad de SonarQube: cobertura del frontend" width="760"/>
+  <p><i><b>Figura 6.2.38.</b> Actividad del proyecto del frontend en SonarQube: evolución de las líneas a cubrir y las líneas cubiertas. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/quality-gate-history.png" alt="Historial del Quality Gate del frontend" width="760"/>
+  <p><i><b>Figura 6.2.39.</b> Historial del Quality Gate del frontend: la etapa F1 falló por código nuevo sin pruebas. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-f0-codigo-base-heredado"></a>
+#### Etapa F0. Código base heredado
+
+**Qué se implementó o corrigió.** Es el punto de partida del frontend: el código base heredado del curso anterior, con 140 archivos TypeScript y una sola prueba de arranque.
+
+**Código analizado.** Commit `b86d1bc` (5 de septiembre de 2026).
+
+**Hallazgos.** Se detectan 12 incidencias abiertas: 8 de `typescript:S9383` (promesas que no se esperan ni se manejan), 2 de `typescript:S7773` (usar las funciones estáticas de `Number` en lugar de las globales), 1 de `typescript:S7723` (llamar a los constructores nativos de forma consistente con o sin `new`) y 1 de `typescript:S8786` (expresión regular con retroceso no lineal). La cobertura es de 0.4 %.
+
+**Quality Gate.** **Passed.** Es el primer análisis del proyecto y no hay una versión anterior con la cual comparar.
+
+| Líneas de código | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|-----------|-----------|------------|----------------|-------------|
+| 11939 | 0.4 % | 0 | 12 | 3 | 0.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F0-summary.png" alt="Resumen de SonarQube en la etapa F0" width="760"/>
+  <p><i><b>Figura 6.2.40.</b> Resumen (Summary, código completo) de SonarQube en la etapa F0: Código base heredado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F0-issues.png" alt="Incidencias de SonarQube en la etapa F0" width="760"/>
+  <p><i><b>Figura 6.2.41.</b> Incidencias abiertas en SonarQube en la etapa F0: Código base heredado. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-f1-panel-de-administracion-y-canje-de-cupones"></a>
+#### Etapa F1. Panel de administración y canje de cupones
+
+**Qué se implementó o corrigió.** Se agregan el panel de administración, la gestión de roles, el rediseño de cupones, la página de canje de cupones, el selector de cupón en el checkout y la vista de los cupones canjeados del jugador.
+
+**Código analizado.** Commit `be56a72` (17 de septiembre de 2026): 56 archivos modificados.
+
+**Hallazgos.** Se cierran dos incidencias `typescript:S7773` en `ecommerce-store.ts` y aparece una `typescript:S9383` nueva en `user-roles-form.ts`: las abiertas pasan de 12 a 11.
+
+**Quality Gate.** **Failed.** El código nuevo no tiene cobertura (0 %, mínimo 80 %) y agrega 1 incidencia nueva: se incorporó funcionalidad sin pruebas.
+
+| Líneas de código | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|-----------|-----------|------------|----------------|-------------|
+| 12891 | 0.4 % | 0 | 11 | 1 | 0.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F1-summary.png" alt="Resumen de SonarQube en la etapa F1" width="760"/>
+  <p><i><b>Figura 6.2.42.</b> Resumen (Summary, código completo) de SonarQube en la etapa F1: Panel de administración y canje de cupones. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F1-issues.png" alt="Incidencias de SonarQube en la etapa F1" width="760"/>
+  <p><i><b>Figura 6.2.43.</b> Incidencias abiertas en SonarQube en la etapa F1: Panel de administración y canje de cupones. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-etapa-f2-estado-final-del-frontend"></a>
+#### Etapa F2. Estado final del frontend
+
+**Qué se implementó o corrigió.** Se agrega la página pública de Términos y Condiciones (`/terms`), enlazada desde el registro, y se apunta el entorno de producción al backend desplegado en Render. Las pruebas de sistema con Selenium se agregaron y se retiraron sin efecto neto sobre el código.
+
+**Código analizado.** Commit `960947d` (9 de octubre de 2026), estado actual de la rama `main`.
+
+**Hallazgos.** Sin incidencias nuevas ni cerradas: quedan 11 abiertas (9 `typescript:S9383`, 1 `typescript:S7723` y 1 `typescript:S8786`).
+
+**Quality Gate.** **Passed.**
+
+| Líneas de código | Cobertura | Seguridad | Fiabilidad | Mantenibilidad | Duplicación |
+|------------------|-----------|-----------|------------|----------------|-------------|
+| 13147 | 0.4 % | 0 | 11 | 1 | 0.0 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F2-summary.png" alt="Resumen de SonarQube en la etapa F2" width="760"/>
+  <p><i><b>Figura 6.2.44.</b> Resumen (Summary, código completo) de SonarQube en la etapa F2: Estado final del frontend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/frontend/paso-F2-issues.png" alt="Incidencias de SonarQube en la etapa F2" width="760"/>
+  <p><i><b>Figura 6.2.45.</b> Incidencias abiertas en SonarQube en la etapa F2: Estado final del frontend. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Frontend: hallazgos abiertos y deuda técnica**
+
+| Regla | Cantidad | Descripción | Situación |
+|-------|----------|-------------|-----------|
+| `typescript:S9383` | 9 | Las promesas no deben quedar sin manejar | **Corregido** el 8 de noviembre |
+| `typescript:S7723` | 1 | Los constructores nativos deben llamarse de forma consistente con o sin `new` | **Corregido** |
+| `typescript:S8786` | 1 | Las expresiones regulares no deben provocar retroceso no lineal | **Corregido** |
+
+La **cobertura de pruebas del frontend es de 0.4 %**: solo existe la prueba de arranque del componente raíz. Es la principal limitación de calidad del frontend y la prioridad de mejora.
+
+**Corrección de la deuda técnica sobre los proyectos reales**
+
+El 8 de noviembre de 2026 se corrigieron los hallazgos abiertos de las dos secciones anteriores, esta vez sobre los proyectos reales de SonarQube y no sobre los de las etapas: `safestep-backend`, que es el que alimenta el pipeline de Jenkins, y `safestep-frontend`, creado para analizar el código actual de `main`. A ambos se les asignó el perfil *Sonar way extended* (337 reglas en Java y 251 en TypeScript y JavaScript), que reemplazó al perfil por defecto (*Sonar way core*). Con el perfil por defecto el backend no tenía ninguna incidencia de mantenibilidad; con *extended* aparecen las 86 que se enumeraron arriba. Cada tanda es un commit, con las pruebas completas y Checkstyle en cero antes de analizar.
+
+*Backend*
+
+| Tanda | Commit | Corrección | Mantenibilidad abierta |
+|:-----:|--------|------------|:----------------------:|
+| Inicio | `1103ccf` | Perfil *Sonar way extended* aplicado al proyecto real | 86 |
+| 1 | `7daa9dd` | `java:S1452` (65): los métodos de la capa REST devuelven `ResponseEntity<Object>` en lugar de un tipo con comodín | 21 |
+| 2 | `f105e82` | `java:S1192` (16): textos repetidos pasan a constantes; `java:S1186` (2): comentario que explica el constructor vacío de JPA y el método de apoyo de una prueba; `java:S2696` (1): la escritura del campo estático de Stripe pasa a un método estático | 2 |
+| 3 | `d6afc1a` | `java:S3776` (2): la creación de pedidos y la carga inicial de datos de `commerce` se dividen en métodos más pequeños | 0 |
+
+En las cuatro mediciones las 242 pruebas pasaron sin fallos, la cobertura se mantuvo en 91.5 % o 91.6 %, el Quality Gate quedó en *Passed* y la única incidencia de seguridad es la protección CSRF deshabilitada a propósito (7.1.2). La corrección de `java:S1452` es mecánica: el mismo método devuelve el recurso en caso de éxito o un objeto de error, por lo que `Object` es el tipo común más preciso sin rediseñar la API, y las pruebas de contrato del documento OpenAPI siguen aprobadas.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/backend-0-inicio-summary.png" alt="SonarQube del backend con el perfil extended: 86 incidencias" width="760"/>
+  <p><i><b>Figura 6.2.46.</b> Resumen de <code>safestep-backend</code> con el perfil <i>Sonar way extended</i> antes de corregir: 86 incidencias de mantenibilidad. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/backend-1-s1452-summary.png" alt="SonarQube del backend tras la tanda 1" width="760"/>
+  <p><i><b>Figura 6.2.47.</b> Resumen tras la tanda 1 (<code>java:S1452</code>): 21 incidencias de mantenibilidad. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/backend-2-s1192-summary.png" alt="SonarQube del backend tras la tanda 2" width="760"/>
+  <p><i><b>Figura 6.2.48.</b> Resumen tras la tanda 2 (<code>java:S1192</code>, <code>java:S1186</code> y <code>java:S2696</code>): 2 incidencias de mantenibilidad. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/backend-3-s3776-summary.png" alt="SonarQube del backend tras la tanda 3" width="760"/>
+  <p><i><b>Figura 6.2.49.</b> Resumen tras la tanda 3 (<code>java:S3776</code>): 0 incidencias de mantenibilidad. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+*Frontend*
+
+| Tanda | Commits | Corrección | Fiabilidad | Mantenibilidad | Cobertura |
+|:-----:|---------|------------|:----------:|:--------------:|:---------:|
+| Inicio | `960947d` | Perfil *Sonar way extended* aplicado al nuevo proyecto `safestep-frontend` | 11 | 1 | 0.4 % |
+| 1 | `f68acea`, `deeba5c` | `typescript:S9383` (9): las navegaciones cuya promesa se ignora se marcan con `void`; `typescript:S7723` (1): `new Array(...)`; `typescript:S8786` (1): el formato de precios deja de usar una expresión regular con retroceso | 0 | 0 | 0.7 % |
+
+Para la regla `typescript:S8786` se reescribió `formatPrice` sin esa expresión regular, se comparó su resultado con el de la versión anterior sobre 50,018 valores (incluidos negativos, `NaN`, infinito y números en notación exponencial) sin ninguna diferencia, y se añadieron 4 pruebas unitarias (el frontend pasó de 2 a 6 pruebas). La cobertura sigue siendo baja (0.7 %): es la limitación principal de calidad del frontend y se aborda con nuevas pruebas, no con correcciones puntuales.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/frontend-0-inicio-summary.png" alt="SonarQube del frontend con el perfil extended antes de corregir" width="760"/>
+  <p><i><b>Figura 6.2.50.</b> Resumen de <code>safestep-frontend</code> con el perfil <i>Sonar way extended</i> antes de corregir: 11 incidencias de fiabilidad y 1 de mantenibilidad. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/frontend-0-inicio-issues.png" alt="Incidencias del frontend antes de corregir" width="760"/>
+  <p><i><b>Figura 6.2.51.</b> Incidencias abiertas del frontend antes de corregir (<code>typescript:S9383</code>, <code>typescript:S7723</code> y <code>typescript:S8786</code>). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-6/sonarqube/correccion/frontend-1-correcciones-summary.png" alt="SonarQube del frontend tras las correcciones" width="760"/>
+  <p><i><b>Figura 6.2.52.</b> Resumen del frontend tras las correcciones: 0 incidencias abiertas y 0.7 % de cobertura. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Conclusiones**
+
+- En el backend, la cobertura pasó de 43.2 % a 91.7 % entre la base y el estado final gracias a las pruebas unitarias por contexto (etapas 03 a 05) y a las pruebas BDD (etapa 06); las pruebas de las etapas 03 a 06 no introducen incidencias, salvo un método vacío en una prueba.
+- Las vulnerabilidades pasaron de 2 a 1 (CORS corregido en la etapa 07) y los bugs de 3 a 0 (etapa 08). La incidencia de seguridad que permanece (`java:S4502`) es una decisión de diseño documentada.
+- El Quality Gate cumplió su función: detuvo el código nuevo sin pruebas (etapa 01 y F1) y el código nuevo con una incidencia (etapas 05 y 09), y aprobó las etapas siguientes una vez corregido.
+- Las 86 incidencias de mantenibilidad del backend y las 11 incidencias del frontend se corrigieron el 8 de noviembre con el perfil *Sonar way extended*, en cuatro mediciones con las 242 pruebas del backend en verde. Del backend solo permanece la incidencia de seguridad que es una decisión de diseño.
+- Una medición posterior, hecha el 9 de noviembre con el backend que ya aplica la política de recompensas en el servidor (ejecución #7), confirmó que el estado se mantiene: 260 pruebas aprobadas, 91.6 % de cobertura según SonarQube, 0 *code smells*, 0 bugs, la misma incidencia de seguridad documentada y Quality Gate aprobado (7.1.2).
+- Queda como limitación del frontend su cobertura de pruebas (0.7 %).
 
 <a id="toc-6-2-2-reviews"></a>
 ## 6.2.2. Reviews
 
-Pendiente.
+Una revisión es una verificación estática del trabajo por una persona distinta de quien lo produjo o, cuando eso no es posible, por una lectura estructurada con criterios fijos. Esta sección declara qué revisiones existen hoy en SafeStep, qué evidencia hay de ellas y qué hallazgos produjo la única revisión técnica documentada.
+
+<a id="toc-6-2-2-1-mecanismos-de-revision-del-proyecto"></a>
+### 6.2.2.1. Mecanismos de revisión del proyecto
+
+| Mecanismo | Qué revisa | Evidencia |
+| --- | --- | --- |
+| Compuertas automáticas (Checkstyle, Quality Gate de SonarQube, pruebas en Jenkins) | Estilo, calidad y comportamiento de cada cambio que llega a la rama principal | Resultados en 6.1, 6.2.1 y 7.1 |
+| Integración por GitFlow (feature → `develop` → `main`) | Que solo llegue a `main` lo que ya integró `develop` | Commits de integración: 13 en el backend, 5 en el frontend y 6 en el informe |
+| Pull requests | Lectura del cambio por otra persona antes de integrarlo | Solo el repositorio del informe tiene 3 pull requests (17 de septiembre de 2026), todos sin revisiones registradas. Los repositorios del backend, el frontend y la aplicación Android no tienen ninguno |
+
+**Limitación declarada.** La convención de 5.1.2 indica que cada rama de característica se integra mediante un pull request con revisión. En los repositorios de producto eso no se aplicó: los cambios se integraron con fusiones directas entre ramas, por lo que no hay revisiones por pares registradas en GitHub. Las compuertas automáticas sustituyen parte de la revisión (estilo, calidad y regresiones), pero no la lectura de la lógica de negocio por otra persona. La acción correctiva está en 6.2.2.3.
+
+<a id="toc-6-2-2-2-revision-tecnica-del-cambio-de-reglas-de-recompensa"></a>
+### 6.2.2.2. Revisión técnica del cambio de reglas de recompensa
+
+**Alcance.** Los commits `c79a1be` y `b6707df` del backend (9 de noviembre de 2026): `RewardPolicy`, el manejador `SimulationAttemptCompletedIntegrationEventHandler`, el ensamblador de transacciones de monedas y la reparación de los datos semilla. Son 13 archivos, con 333 líneas agregadas y 57 eliminadas.
+
+**Tipo de revisión.** Lectura estructurada del cambio con la lista de criterios de la tabla siguiente. La hizo quien escribió el cambio con apoyo de una herramienta de inteligencia artificial; **no es una revisión por pares** y se registra como tal.
+
+| Criterio | Resultado |
+| --- | --- |
+| La regla coincide con lo documentado en 8.1.1 (umbral de 70 % y mitad por cada repetición aprobada) | Cumple; `RewardPolicyTest` cubre los límites (69 %, 70 % y 100 %) y las repeticiones |
+| Los intentos no aprobados no pagan monedas pero sí experiencia | Cumple; verificado en el manejador y en el BDD `simulation-rewards.feature` |
+| El resultado que ve la persona usuaria coincide con lo que se acreditó | Cumple; la bandera de éxito de la transacción se deriva de la exactitud con la misma política |
+| Los datos históricos siguen siendo coherentes | Con reserva (hallazgo 3) |
+| Nombres, comentarios y pruebas siguen las convenciones de 6.2.1.1 | Cumple; Checkstyle sin observaciones y 259 pruebas aprobadas |
+
+| N.º | Hallazgo | Severidad | Disposición |
+| --- | --- | --- | --- |
+| 1 | El número de intentos aprobados previos se cuenta leyendo todas las transacciones de monedas de la persona; con muchos intentos la consulta crece sin límite | Baja | Aceptado: el volumen por jugador es pequeño. Mejora futura: una consulta de conteo en el repositorio |
+| 2 | Dos intentos que terminan casi al mismo tiempo podrían leer el mismo conteo y pagar ambos la recompensa completa | Media | Aceptado como riesgo conocido: el cliente envía un intento a la vez y el efecto es una recompensa extra puntual. Mitigación futura: bloqueo por jugador o restricción única por intento |
+| 3 | Las transacciones creadas antes de la regla se cuentan según su exactitud, sin multiplicador histórico | Baja | Aceptado: la base de producción es de demostración y se reinicia con los datos semilla |
+| 4 | Los datos semilla tenían tildes dañadas por una codificación incorrecta | Media | Corregido en `b6707df` y protegido con `SeedDataEncodingTest`, que falla si reaparecen esos caracteres |
+
+<a id="toc-6-2-2-3-plan-de-mejora"></a>
+### 6.2.2.3. Plan de mejora
+
+- Integrar todo cambio de los repositorios de producto con pull request y al menos una aprobación de otro integrante, con la protección de ramas de GitHub activada en `main` y `develop`.
+- Dejar el resultado de cada revisión en el propio pull request, para que quede evidencia verificable y no solo lo declarado en el informe.
+- Repetir la revisión técnica de esta sección sobre los cambios del capítulo 8 cuando se construya el seguimiento de eventos.
 
 <div style="page-break-before: always;"></div>
 
@@ -13632,8 +15479,8 @@ Esta sección presenta la evaluación de la experiencia de usuario de SafeStep a
 | Elemento | Información |
 | --- | --- |
 | Carrera | Ingeniería de Software |
-| Curso | Desarrollo de Aplicaciones Open Source |
-| Sección | 1ASI0729 |
+| Curso | Diseño de Experimentos de Ingeniería de Software |
+| NRC | 9090 |
 | Auditor | Chronos Team - SafeStep |
 | Clientes | Participantes de las entrevistas de validación registradas en la sección 6.3.2 |
 | Site o App a evaluar | SafeStep Landing Page y SafeStep Web Application |
@@ -13827,7 +15674,7 @@ Pendiente.
 <a id="toc-7-1-continuous-integration"></a>
 # 7.1. Continuous Integration
 
-La integración continua de SafeStep se implementa con **Jenkins**, siguiendo la arquitectura del material del curso: Jenkins y SonarQube se ejecutan como contenedores Docker en una red compartida y el pipeline se define como código en un `Jenkinsfile` versionado junto al backend. Cada ejecución del pipeline parte del código de la rama `develop`, lo compila, mide su estilo, ejecuta las pruebas unitarias y de comportamiento (BDD), verifica la cobertura, lo analiza con SonarQube y genera el artefacto.
+La integración continua de SafeStep se implementa con **Jenkins**, siguiendo la arquitectura del material del curso: Jenkins y SonarQube se ejecutan como contenedores Docker en una red compartida y el pipeline se define como código en un `Jenkinsfile` versionado junto al backend. Cada ejecución del pipeline parte del código de una rama del repositorio del backend (`develop` en las ejecuciones #1 a #8 que se documentan abajo y `main` en el entorno actual, ver 7.2), lo compila, valida su estilo (y se detiene si encuentra una sola infracción), ejecuta las pruebas unitarias y de comportamiento (BDD), verifica la cobertura, lo analiza con SonarQube y genera el artefacto. La construcción y publicación de la imagen Docker se documentan en 7.2.
 
 <a id="toc-7-1-1-tools-and-practices"></a>
 ## 7.1.1. Tools and Practices
@@ -13840,64 +15687,83 @@ La integración continua de SafeStep se implementa con **Jenkins**, siguiendo la
 | Docker y Docker Compose | 29.6 | Ejecutan Jenkins y SonarQube como contenedores en la red compartida `spring-postgres-net` |
 | Maven | 3.9.11 | Compilación, pruebas, cobertura y análisis |
 | JDK Eclipse Temurin | 26 | Compila y prueba el backend (se instala en la imagen de Jenkins y se selecciona con `JAVA_HOME_26`) |
-| Checkstyle | 14.3.0 (reglas de Google) | Reporte de estilo |
+| Checkstyle | 14.3.0 (reglas de Google) | Compuerta de estilo: `checkstyle:check` falla el pipeline ante cualquier infracción |
 | JUnit Jupiter, Mockito, Cucumber | ver 6.1 | Suites de prueba que ejecuta el pipeline |
 | JaCoCo | 0.8.15 | Cobertura y umbral de 80 % |
-| SonarQube Community Build | 26.9 | Análisis de calidad y seguridad con Quality Gate |
+| SonarQube Community Build | 26.10 | Análisis de calidad y seguridad con Quality Gate |
 
 **Prácticas**
 
 - **Pipeline como código.** El `Jenkinsfile` está en la raíz de `safeStept-backend`; los cambios al pipeline se revisan y versionan como cualquier otro cambio.
 - **Infraestructura como código.** La carpeta `ci/` contiene el `Dockerfile` de Jenkins, `plugins.txt`, el `docker-compose.yml` y `casc.yaml`, que configura Jenkins con *Configuration as Code*: usuario administrador, servidor SonarQube (`MiSonarServer`), credencial del token (`sonarqube-token-id`) y el job `safestep-backend`, que se crea solo al iniciar. El script `ci/start-ci.sh` levanta ambos servicios, genera el token de análisis, registra el webhook y arranca Jenkins; las claves generadas se guardan en `ci/.env`, que Git ignora.
 - **Fallar rápido.** Las etapas están ordenadas de la más barata a la más costosa y una etapa fallida detiene las siguientes.
+- **Estilo como compuerta.** El código debe cumplir las reglas de Google sin ninguna infracción antes de ejecutar las pruebas; la validación tarda segundos y evita gastar el resto del pipeline en código que no cumple el estándar (6.2.1.1).
 - **Un único origen de verdad para las reglas de calidad.** Las exclusiones de cobertura de JaCoCo y de SonarQube son las mismas.
 - **Pruebas aisladas.** Las pruebas BDD usan H2 en memoria, de modo que nunca tocan datos de desarrollo ni producción.
 - **Evidencia conservada.** Cada etapa archiva sus reportes (resultados JUnit, Checkstyle, JaCoCo, Cucumber y el JAR) como artefactos de la ejecución.
 - **Secretos fuera del repositorio.** Las credenciales de Jenkins y SonarQube se generan en cada instalación, y la clave de Stripe se lee de la variable `STRIPE_SECRET_KEY`.
-- **Flujo de ramas.** Jenkins construye `develop`; los cambios llegan desde ramas `feature/*` con Conventional Commits, tal como se describe en 5.1.2.
+- **Flujo de ramas.** El job de Jenkins construye la rama que declara `casc.yaml` (`develop` en las ejecuciones #1 a #8 y `main` en el entorno actual); los cambios llegan con Conventional Commits, tal como se describe en 5.1.2.
 
 <a id="toc-7-1-2-build-test-suite-pipeline-components"></a>
 ## 7.1.2. Build & Test Suite Pipeline Components
 
-El pipeline completo tiene las etapas siguientes. Los tiempos corresponden a la ejecución #8 en Jenkins (4 min 11 s de principio a fin, resultado **SUCCESS**).
+El pipeline completo tiene las etapas siguientes. Los tiempos corresponden a la ejecución #6 del entorno actual (3 min 58 s de principio a fin, resultado **SUCCESS**, rama `main`).
 
 | # | Etapa | Comando | Qué verifica o produce | Si falla | Tiempo |
 |---|-------|---------|------------------------|----------|--------|
-| 1 | Checkout SCM | Git | Descarga el `Jenkinsfile` y el código de `develop` | Se detiene | 1 s ||
-| 2 | Compile Project | `mvn clean compile` | El proyecto compila con JDK 26 | Se detiene | 28 s ||
-| 3 | Checkstyle Report | `mvn checkstyle:checkstyle` | Reporte de estilo con reglas de Google (`checkstyle-result.xml`) | No detiene (modo reporte, ver 6.1 y 5.1.3.5) | 22 s ||
-| 4 | Unit and BDD Tests | `mvn test` | 209 pruebas unitarias y de integración más 33 escenarios Cucumber; resultados JUnit y reporte Cucumber | Se detiene | 1 min 27 s ||
-| 5 | Validate Test Coverage | `mvn jacoco:check` | Cobertura de instrucciones ≥ 80 % sobre las clases medidas (resultado: 93.8 %) | Se detiene | 7 s ||
-| 6 | SonarQube Analysis | `mvn sonar:sonar` + `waitForQualityGate()` | Envía el análisis y espera el webhook de SonarQube con el resultado del Quality Gate | Se detiene si el gate no es `OK` | 1 min 21 s ||
-| 7 | Package Project | `mvn package -DskipTests` | Genera `safestep-platform-1.0.0.jar`, que se archiva con huella digital | Se detiene | 15 s ||
+| 1 | Checkout SCM | Git | Descarga el `Jenkinsfile` y el código de `main` | Se detiene | 1 s |
+| 2 | Compile Project | `mvn clean compile` | El proyecto compila con JDK 26 | Se detiene | 24 s |
+| 3 | Validate Checkstyle | `mvn checkstyle:check` | El código cumple las reglas de Google sin ninguna infracción; archiva `checkstyle-result.xml` | Se detiene (ver abajo y 6.2.1.1) | 13 s |
+| 4 | Unit and BDD Tests | `mvn test` | 209 pruebas unitarias y de integración más 33 escenarios Cucumber; resultados JUnit y reporte Cucumber | Se detiene | 56 s |
+| 5 | Validate Test Coverage | `mvn jacoco:check` | Cobertura de instrucciones ≥ 80 % sobre las clases medidas (resultado: 93.8 %) | Se detiene | 3 s |
+| 6 | SonarQube Analysis | `mvn sonar:sonar` + `waitForQualityGate()` | Envía el análisis y espera el webhook de SonarQube con el resultado del Quality Gate | Se detiene si el gate no es `OK` | 36 s |
+| 7 | Package Project | `mvn package -DskipTests` | Genera `safestep-platform-1.0.0.jar`, que se archiva con huella digital | Se detiene | 5 s |
+| 8 | Build Docker Image | `docker build` | Construye la imagen del backend (entrega continua, 7.2.2) | Se detiene | 1 min 21 s |
+| 9 | Publish Docker Image | `docker push` | Publica la imagen en Docker Hub (entrega continua, 7.2.2) | Se detiene | 15 s |
+
+Jenkins muestra además las entradas *Declarative: Checkout SCM* y *Declarative: Post Actions*, que no son etapas del `Jenkinsfile`; con ellas la vista de etapas tiene diez columnas.
 
 <div align="center">
   <img src="markdown/assets/images/chapter-7/jenkins-pipeline-stage-view.png" alt="Stage View del pipeline de Jenkins"/>
-  <p><i><b>Figura 7.1.1.</b> Vista de etapas del job <code>safestep-backend</code> en Jenkins (ejecuciones #5 a #8). <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.1.1.</b> Vista de etapas del job <code>safestep-backend</code> en Jenkins del entorno anterior (ejecuciones #5 a #8, con siete etapas). <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
-**Historial de ejecuciones.** La ejecución #1 falló porque Jenkins bloquea por seguridad los checkouts de repositorios locales; se habilitó explícitamente (`hudson.plugins.git.GitSCM.ALLOW_LOCAL_CHECKOUT`) porque el job lee el repositorio montado desde el anfitrión. Las ejecuciones #2 a #4 terminaron en SUCCESS e incluían además etapas de construcción de imagen y pruebas de API en contenedor; esas etapas se retiraron porque la entrega y el despliegue continuos no forman parte de esta entrega. La ejecución #5 fue la primera del pipeline de integración continua actual. Después de corregir los hallazgos de SonarQube (ver abajo), la ejecución #6 **falló a propósito del Quality Gate**: el código nuevo tenía una incidencia de estilo (`java:S1452`, un tipo genérico `ResponseEntity<?>` en el manejador nuevo) y el pipeline se detuvo en la etapa de SonarQube sin generar el JAR. Se corrigió el tipo de retorno y la ejecución #7 terminó en SUCCESS. La ejecución #8, con la documentación OpenAPI corregida y las pruebas que la protegen, también terminó en SUCCESS, ahora con 242 pruebas.
+**Historial de ejecuciones.** La ejecución #1 falló porque Jenkins bloquea por seguridad los checkouts de repositorios locales; se habilitó explícitamente (`hudson.plugins.git.GitSCM.ALLOW_LOCAL_CHECKOUT`) porque el job lee el repositorio montado desde el anfitrión. Las ejecuciones #2 a #4 terminaron en SUCCESS e incluían además etapas de construcción de imagen y pruebas de API en contenedor; esas etapas se retiraron en esa entrega porque la entrega y el despliegue continuos quedaron fuera de su alcance; se reincorporaron después y se documentan en 7.2. La ejecución #5 fue la primera del pipeline de integración continua actual. Después de corregir los hallazgos de SonarQube (ver abajo), la ejecución #6 **falló a propósito del Quality Gate**: el código nuevo tenía una incidencia de estilo (`java:S1452`, un tipo genérico `ResponseEntity<?>` en el manejador nuevo) y el pipeline se detuvo en la etapa de SonarQube sin generar el JAR. Se corrigió el tipo de retorno y la ejecución #7 terminó en SUCCESS. La ejecución #8, con la documentación OpenAPI corregida y las pruebas que la protegen, también terminó en SUCCESS, ahora con 242 pruebas.
 
 **Integración con SonarQube.** La primera instalación usó la imagen `sonarqube:lts-community` (9.9) del material del curso. Su analizador de Java no puede leer la sintaxis moderna que usa el backend (`switch` con patrones y variables sin nombre `_`) y registró errores de análisis en tres archivos, por lo que el equipo cambió a la imagen vigente `sonarqube:community`, con la que el análisis termina sin errores de lectura. SonarQube notifica a Jenkins mediante el webhook `http://jenkins-master:9089/sonarqube-webhook/`, y `waitForQualityGate()` retoma el pipeline cuando llega el resultado.
 
+**El webhook y las direcciones privadas.** Al levantar de nuevo el entorno de CI con SonarQube 26.10, la primera ejecución del job (#1 del entorno actual) se abortó en la etapa de SonarQube. El análisis terminó correctamente (`ANALYSIS SUCCESSFUL`) y SonarQube lo procesó, pero Jenkins esperó 10 minutos —el `timeout` del paso `waitForQualityGate()`— sin recibir el resultado. El registro de SonarQube explicaba la causa: `Invalid URL: loopback, wildcard, link-local, site-local, multicast, cloud metadata addresses ... are not allowed for webhooks`. Con su validación de webhooks activa (`sonar.validateWebhooks=true`, el valor por defecto), SonarQube rechaza las direcciones privadas, y el nombre `jenkins-master` se resuelve a una dirección privada de la red de Docker (`172.18.0.2`). Se descartó un problema de red: ambos contenedores comparten `spring-postgres-net` y el puerto 9089 de Jenkins respondía desde el contenedor de SonarQube. La solución fue desactivar esa validación únicamente en el SonarQube local, con la variable `SONAR_VALIDATEWEBHOOKS: "false"` en el servicio `sonarqube-server` de `ci/docker-compose.yml`; en la ejecución siguiente el aviso llegó y la espera del Quality Gate fue de 4 segundos. En la interfaz de SonarQube, la entrega fallida se muestra solo como «Server Unreachable»; el mensaje completo del error consta en el registro del servidor.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/sonarqube-webhook-delivery-log.png" alt="Entregas del webhook de SonarQube hacia Jenkins"/>
+  <p><i><b>Figura 7.1.2.</b> Registro de entregas del webhook <code>Jenkins-CI-Webhook</code> en SonarQube (hora local): la primera entrega falló (<i>Server Unreachable</i>, 11 ms) y las siguientes tuvieron éxito. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-ejecucion-1-abortada.png" alt="Registro de la ejecución 1 de Jenkins abortada por tiempo de espera"/>
+  <p><i><b>Figura 7.1.3.</b> Registro de la ejecución #1 del entorno actual: <code>waitForQualityGate</code> espera el resultado de SonarQube, vence el tiempo de espera de 10 minutos, las etapas siguientes se omiten y la ejecución termina en <code>ABORTED</code>. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
 <div align="center">
   <img src="markdown/assets/images/chapter-7/sonarqube-dashboard.png" alt="Panel de SonarQube del backend"/>
-  <p><i><b>Figura 7.1.2.</b> Panel de SonarQube del backend SafeStep (código completo). <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.1.4.</b> Panel de SonarQube del backend SafeStep (código completo) tras la ejecución #6 de Jenkins, con el perfil <i>Sonar way extended</i>. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 | Métrica de SonarQube | Valor |
 |----------------------|-------|
-| Líneas de código | 9,964 en 370 archivos |
+| Perfil de calidad de Java | *Sonar way extended* (337 reglas) |
+| Líneas de código | 12,885 (17,376 líneas en total) en 371 archivos |
 | Quality Gate (Sonar way) | **Aprobado** |
-| Cobertura | 91.7 % sobre 980 líneas medibles |
-| Duplicación | 1.0 % |
+| Cobertura | 91.6 % sobre 1,400 líneas medibles |
+| Duplicación | 0.9 % |
 | Vulnerabilidades | 1 (calificación de seguridad D; es el CSRF deshabilitado a propósito) |
 | Bugs | 0 (calificación de fiabilidad A) |
-| Code smells | 207 (calificación de mantenibilidad A) |
-| Incidencias con impacto en fiabilidad | 4, de severidad informativa (`java:S8688`); no son bugs |
+| Code smells | 0 (calificación de mantenibilidad A) |
 | Hotspots de seguridad | 0 |
 
-El Quality Gate «Sonar way» evalúa únicamente el **código nuevo**. En el primer análisis del proyecto no existía código nuevo que evaluar y el gate aprobó, por lo que las incidencias existentes se trataron como deuda técnica y se listaron en lugar de ocultarse. En los análisis posteriores sí hay código nuevo, y el gate lo evalúa con tres condiciones: cobertura del código nuevo de al menos 80 % (resultado: 100 %), duplicación menor a 3 % (0 %) y ninguna incidencia nueva (0).
+Estas cifras corresponden a la ejecución #7 del entorno actual (versión `1.0.0` en SonarQube, 9 de noviembre de 2026) y reemplazan a las de la ejecución #8 del entorno anterior (9,964 líneas, 91.7 % de cobertura y 207 *code smells*), que se tomaron con otra versión del código y del servidor. Las líneas de código aumentaron porque la limpieza de Checkstyle (6.2.1.1) partió líneas largas con *google-java-format*, y los *code smells* bajaron a cero porque se corrigieron las 86 incidencias que aparecieron al cambiar al perfil *extended* (6.2.1.2).
+
+El Quality Gate «Sonar way» evalúa únicamente el **código nuevo**. En el primer análisis del proyecto no existía código nuevo que evaluar y el gate aprobó, por lo que las incidencias existentes se trataron como deuda técnica y se listaron en lugar de ocultarse. En los análisis posteriores el gate evalúa el código nuevo con tres condiciones: cobertura de al menos 80 %, duplicación menor a 3 % y ninguna incidencia nueva. En la ejecución #6 el commit analizado es el mismo que ya había analizado SonarQube en la tercera tanda de correcciones (6.2.1.2), de modo que no hay código nuevo: el gate evalúa solo la condición de incidencias nuevas (0) y aprueba.
 
 **Hallazgos de seguridad y fiabilidad (6.2.1.2).** El primer análisis reportó 2 vulnerabilidades y 3 bugs. El equipo corrigió los hallazgos que eran reales y dejó, documentada, la que es una decisión de diseño:
 
@@ -13910,7 +15776,7 @@ El Quality Gate «Sonar way» evalúa únicamente el **código nuevo**. En el pr
 
 <div align="center">
   <img src="markdown/assets/images/chapter-7/sonarqube-issues.png" alt="Incidencias de seguridad y fiabilidad en SonarQube"/>
-  <p><i><b>Figura 7.1.3.</b> Vulnerabilidades y bugs que SonarQube mantiene abiertos tras las correcciones (solo el CSRF deshabilitado). <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.1.5.</b> Única incidencia que SonarQube mantiene abierta en el backend tras las correcciones: el CSRF deshabilitado a propósito. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 La corrección se verificó de tres formas: pruebas nuevas (una unitaria y tres de integración por HTTP sobre el cuerpo ilegible y las reglas de CORS), la ejecución completa de Jenkins con las 238 pruebas de entonces (ejecución #7) y una consulta real al backend levantado, que respondió 400 al JSON mal formado, aceptó la petición previa (*preflight*) del frontend publicado y rechazó con 403 la de un origen desconocido.
@@ -13919,7 +15785,38 @@ La corrección se verificó de tres formas: pruebas nuevas (una unitaria y tres 
 
 <div align="center">
   <img src="markdown/assets/images/chapter-7/jenkins-build-artifacts.png" alt="Artefactos de la ejecución en Jenkins"/>
-  <p><i><b>Figura 7.1.4.</b> Página de la ejecución #8 con sus artefactos archivados (JAR, Checkstyle, JaCoCo, Cucumber). <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.1.6.</b> Página de la ejecución #8 con sus artefactos archivados (JAR, Checkstyle, JaCoCo, Cucumber). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Compuerta de estilo (Checkstyle).** Desde el 8 de noviembre de 2026 la etapa 3 es una validación y no un reporte. Para comprobar que de verdad detiene el pipeline se creó, solo en el repositorio local, un commit temporal con una única infracción deliberada (una importación fuera de orden en `PaymentMethod.java`) y se ejecutó el job. La ejecución #4 falló en `Validate Checkstyle` con `You have 1 Checkstyle violation` y la consola indica que `Unit and BDD Tests` y las etapas siguientes se omitieron por el fallo anterior. Ese commit se descartó antes de publicar el repositorio, por lo que no consta en su historial. La ejecución #5, sobre el commit `1103ccf` con el backend sin infracciones (6.2.1.1), pasó todas las etapas, incluida `Validate Checkstyle`, con `You have 0 Checkstyle violations`.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-checkstyle-rojo-consola.png" alt="Consola de la ejecución 4 de Jenkins con la compuerta de Checkstyle fallida"/>
+  <p><i><b>Figura 7.1.7.</b> Consola de la ejecución #4: <code>mvn checkstyle:check</code> detecta la importación fuera de orden (<code>CustomImportOrder</code>) y falla con <code>BUILD FAILURE</code>; la etapa <code>Unit and BDD Tests</code> se omite. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-checkstyle-verde-consola.png" alt="Consola de la ejecución 5 de Jenkins con la compuerta de Checkstyle superada"/>
+  <p><i><b>Figura 7.1.8.</b> Consola de la etapa <code>Validate Checkstyle</code> de la ejecución #5: <code>You have 0 Checkstyle violations</code> y <code>BUILD SUCCESS</code>. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-checkstyle-etapas-rojo-verde.png" alt="Vista de etapas de Jenkins con las ejecuciones 4 y 5"/>
+  <p><i><b>Figura 7.1.9.</b> Vista de etapas del job <code>safestep-backend</code>: la ejecución #5 (arriba) pasa las diez etapas y la ejecución #4 (abajo) aparece en rojo por la compuerta de estilo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Ejecución con el perfil *Sonar way extended*.** El 8 de noviembre de 2026 se cambió el proyecto `safestep-backend` al perfil *Sonar way extended* y se corrigieron las incidencias que aparecieron (6.2.1.2). La ejecución #6, sobre `main` con las tres confirmaciones de esas correcciones (`7daa9dd`, `f105e82` y `d6afc1a`), pasó las diez entradas de la vista de etapas: 242 pruebas aprobadas sin fallos ni omisiones, cobertura de JaCoCo de 93.8 %, Quality Gate **Passed** y la imagen publicada en Docker Hub. Dura 3 min 58 s, y la etapa de SonarQube, que ahora no encuentra incidencias de mantenibilidad, tarda 36 s.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-ejecucion-6-extended.png" alt="Vista de etapas de Jenkins con la ejecución 6 en verde y el Quality Gate aprobado"/>
+  <p><i><b>Figura 7.1.10.</b> Vista de etapas del job <code>safestep-backend</code>: la ejecución #6 (arriba) pasa todas las etapas con el perfil <i>Sonar way extended</i>, con el Quality Gate <i>Passed</i> y las pruebas sin fallos; la #5 es la ejecución verde de la compuerta de estilo y la #4 la ejecución roja. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Ejecución tras la política de recompensas.** El 9 de noviembre de 2026 el backend incorporó en el servidor el umbral de aprobación de 70 % y la reducción a la mitad por cada repetición aprobada (`c79a1be`) y la reparación de los datos semilla (`b6707df`). La ejecución #7, sobre `main` con esas dos confirmaciones, pasó las diez etapas: 260 pruebas aprobadas (18 más que en la #6) sin fallos ni omisiones, cobertura de JaCoCo de 93.9 %, Quality Gate **Passed**, 0 *code smells* y la imagen publicada de nuevo en Docker Hub. Dura 5 min 8 s, más que la #6 porque hay más pruebas y la etapa de construcción de la imagen tardó 1 min 37 s.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-ejecucion-7.png" alt="Vista de etapas de Jenkins con la ejecución 7 en verde"/>
+  <p><i><b>Figura 7.1.11.</b> Página del job <code>safestep-backend</code> tras la ejecución #7: tendencia de pruebas (de 242 a 260 aprobadas) y vista de etapas con todas las etapas en verde. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 **Cómo reproducir el entorno de CI:**
@@ -13929,7 +15826,7 @@ cd safeStept-backend/ci
 bash start-ci.sh          # SonarQube :9000, Jenkins :9089 (usuario admin, clave en ci/.env)
 ```
 
-Jenkins ejecuta el job `safestep-backend` sobre la rama `develop`; también puede iniciarse manualmente desde la interfaz con *Build Now*.
+Jenkins ejecuta el job `safestep-backend` sobre la rama que declara `ci/jenkins/casc.yaml` (`main` en el entorno actual); también puede iniciarse manualmente desde la interfaz con *Build Now*.
 
 <div style="page-break-before: always;"></div>
 
@@ -13937,18 +15834,327 @@ Jenkins ejecuta el job `safestep-backend` sobre la rama `develop`; también pued
 <a id="toc-7-2-continuous-delivery"></a>
 # 7.2. Continuous Delivery
 
-Pendiente.
+La entrega continua extiende el pipeline de integración continua (7.1) con tres pasos: construir una **imagen Docker** de la aplicación, **versionarla** con el número de la ejecución que la produjo y **publicarla** en un registro. El resultado de cada ejecución exitosa deja de ser solo un archivo JAR y pasa a ser un artefacto autocontenido que cualquier equipo con Docker puede descargar y ejecutar sin instalar Java, Maven ni configurar el entorno.
 
+La misma entrega incluye un **entorno local contenedorizado** de la aplicación: el backend y su base de datos PostgreSQL se levantan juntos con un único comando, de modo que cualquier integrante puede reproducir el sistema completo en su equipo. Las imágenes se construyen desde el mismo `Dockerfile` que utiliza Render para desplegar el backend (5.2.1.5.8).
+
+El entorno de CI se volvió a levantar con el script `ci/start-ci.sh`, por lo que el historial de ejecuciones de Jenkins que se cita en esta sección parte de la ejecución #1 y es independiente del historial citado en 7.1.
 
 <a id="toc-7-2-1-tools-and-practices"></a>
 ## 7.2.1. Tools and Practices
 
-Pendiente.
+**Herramientas**
+
+| Herramienta | Versión | Rol en la entrega continua |
+|-------------|---------|----------------------------|
+| Docker Desktop (motor Docker) | 4.96.0 (motor 29.9.1) | Construye y ejecuta las imágenes y los contenedores del equipo |
+| Docker CLI y Buildx dentro de Jenkins | 29.9.2 y Buildx 0.38.1 | Permiten que el pipeline construya y publique imágenes usando el motor del anfitrión |
+| Docker Compose | integrado en Docker Desktop | Define y levanta la aplicación (API y base de datos) y el entorno de CI |
+| Jenkins | 2.580.1 (imagen `safestep-jenkins:1.0`) | Ejecuta las etapas de construcción y publicación |
+| Jenkins Configuration as Code (JCasC) | plugin de la imagen de Jenkins | Declara la credencial de Docker Hub como código |
+| Docker Hub | servicio en línea | Registro público donde se publica `melga135/safestep-backend` |
+| Imagen `postgres:18-alpine` | PostgreSQL 18.6 | Base de datos del entorno local, con un script de inicialización propio |
+| Imágenes `eclipse-temurin:26-jdk` y `26-jre` | Temurin 26 | Etapa de compilación y etapa de ejecución del `Dockerfile` del backend |
+
+**Prácticas**
+
+- **Un artefacto inmutable y versionado.** Cada ejecución publica la imagen con dos etiquetas: el número de la ejecución de Jenkins (por ejemplo `3`), que identifica de forma única qué código la produjo, y `latest`, que apunta a la más reciente.
+- **Imagen construida en dos etapas.** La etapa de compilación usa el JDK 26 con Maven 3.9.11; la etapa de ejecución parte del JRE 26 y solo copia el JAR. La imagen final no contiene el código fuente, Maven ni el JDK.
+- **Contexto de construcción mínimo.** El archivo `.dockerignore` excluye `target/`, `ci/`, `api-tests/`, `docker/`, `.git`, los archivos `.env` y el propio `Jenkinsfile`, de modo que Jenkins no envía carpetas pesadas ni secretos al motor de Docker.
+- **Configuración por variables de entorno.** La imagen no contiene contraseñas ni claves: la conexión a la base de datos, el secreto de los tokens JWT y las claves de Stripe se inyectan al ejecutar el contenedor, tal como se hace en Render (5.2.1.5.8).
+- **Secretos fuera del repositorio.** Las claves del entorno local viven en archivos `.env` que Git ignora; el repositorio solo incluye plantillas sin valores (`.env.example`). El token de Docker Hub nunca aparece en el `Jenkinsfile`: Jenkins lo entrega al paso de publicación como credencial y los registros de la ejecución lo ocultan.
+- **Mínimo privilegio.** El token de Docker Hub tiene el permiso *Repo Read & Write*: puede subir imágenes, pero no borrarlas ni administrar la cuenta.
+- **Cierre de sesión tras publicar.** La etapa de publicación ejecuta `docker logout` aunque falle, para no dejar la sesión guardada en el directorio de Jenkins.
+- **Entorno reproducible como código.** El `docker-compose.yml` de la aplicación y el de CI, el `Dockerfile` de cada imagen y `casc.yaml` están versionados; levantar el entorno en otro equipo requiere solo completar el archivo `.env` de ese equipo.
+- **Arranque ordenado.** La API espera a que PostgreSQL pase su verificación de salud antes de iniciarse, lo que evita errores de conexión durante el arranque.
+- **Redes separadas.** La aplicación usa su propia red (`safestep_default`) y las herramientas de CI usan `spring-postgres-net`. Jenkins no necesita comunicarse con la API ni con la base de datos, porque las pruebas del pipeline usan una base en memoria y la construcción de imágenes se hace a través del socket de Docker.
+
+**Entorno local contenedorizado de la aplicación**
+
+El archivo `docker-compose.yml`, en la raíz de `safeStept-backend`, define dos servicios:
+
+| Servicio | Imagen | Contenedor | Puerto en el equipo | Descripción |
+|----------|--------|------------|---------------------|-------------|
+| `postgres` | `safestep-postgres:1.0` (desde `docker/postgres/Dockerfile`) | `safestep-postgres` | `5435` | PostgreSQL 18 sobre Alpine. El script `init-scripts/01-create-database.sql` crea la base `safestep` la primera vez que arranca; las tablas las genera la aplicación (`ddl-auto=update`) |
+| `api` | `safestep-backend:1.0` (desde el `Dockerfile` del backend) | `safestep-api` | `8092` | API REST de SafeStep con el perfil `prod` |
+
+El puerto `5435` evita el conflicto con un PostgreSQL instalado directamente en el equipo (puerto `5432`). Los datos de la base se conservan en el volumen `safestep_pgdata`. Fragmento esencial del archivo:
+
+```yaml
+services:
+  postgres:
+    build: ./docker/postgres
+    image: safestep-postgres:1.0
+    container_name: safestep-postgres
+    environment:
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?copy .env.example to .env and set POSTGRES_PASSWORD}"
+    ports:
+      - "5435:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d safestep"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: .
+    image: safestep-backend:1.0
+    container_name: safestep-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DATABASE_URL: postgres          # el nombre del servicio se resuelve dentro de la red de Compose
+      DATABASE_NAME: safestep
+      JWT_SECRET: "${JWT_SECRET:?copy .env.example to .env and set JWT_SECRET}"
+    ports:
+      - "8092:8092"
+```
+
+Las claves se leen del archivo `.env`. Si falta alguna obligatoria, Compose se detiene con un mensaje que indica qué completar.
+
+| Variable (`.env`) | Uso | Secreto |
+|-------------------|-----|---------|
+| `POSTGRES_PASSWORD` | Contraseña del usuario `postgres`; la API la recibe como `DATABASE_PASSWORD` | Sí |
+| `JWT_SECRET` | Clave de firma de los tokens, de al menos 40 caracteres | Sí |
+| `SAFESTEP_ADMIN_USERNAME` y `SAFESTEP_ADMIN_PASSWORD` | Primer administrador, que se crea solo si ambas variables tienen valor (opcionales) | Sí |
+| `STRIPE_SECRET_KEY` y `STRIPE_WEBHOOK_SECRET` | Claves de prueba de Stripe para el pago con tarjeta (opcionales) | Sí |
+
+**Cómo levantarlo:**
+
+```bash
+cd safeStept-backend
+copy .env.example .env            # en Linux o macOS: cp .env.example .env ; luego completar los valores
+docker compose up -d --build
+```
+
+**Verificación realizada.** Con el entorno levantado desde cero (contenedores y volumen nuevos):
+
+| Comprobación | Resultado |
+|--------------|-----------|
+| Base de datos | El servicio `postgres` pasó a `healthy` en unos 6 segundos |
+| Arranque de la API | `Started SafeStepPlatformApplication in 10.947 seconds` |
+| Esquema | 33 tablas creadas automáticamente en la base `safestep` |
+| Administrador inicial | `Bootstrap admin user 'admin' created` (la variable de administrador estaba definida) |
+| Documentación de la API | `http://localhost:8092/swagger-ui/index.html` responde HTTP 200 |
+| Contrato OpenAPI | 73 operaciones publicadas en `/v3/api-docs` |
+| Nueva construcción de las imágenes con caché | 2.6 s |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/compose-ps.png" alt="Servicios de la aplicación en ejecución con docker compose ps"/>
+  <p><i><b>Figura 7.2.1.</b> Servicios de la aplicación en ejecución: <code>postgres</code> en estado <code>healthy</code> y <code>api</code> activo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/compose-logs-api.png" alt="Registro de arranque de la API"/>
+  <p><i><b>Figura 7.2.2.</b> Registro de arranque de la API (líneas filtradas del registro): la aplicación inicia y crea el administrador inicial. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/postgres-tablas.png" alt="Las 33 tablas de la base safestep"/>
+  <p><i><b>Figura 7.2.3.</b> Tablas creadas por la aplicación en la base <code>safestep</code> del contenedor. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/swagger-contenedor.png" alt="Swagger servido por la API en el contenedor"/>
+  <p><i><b>Figura 7.2.4.</b> Documentación Swagger servida por la API que corre en el contenedor. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/docker-desktop-contenedores.png" alt="Contenedores de la aplicación y de CI en Docker Desktop"/>
+  <p><i><b>Figura 7.2.5.</b> Contenedores del equipo en Docker Desktop: la aplicación (<code>safestep</code>) y las herramientas de CI (<code>safestep-ci</code>). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Docker dentro de Jenkins**
+
+Para que el pipeline construya imágenes, el contenedor de Jenkins necesita dos cosas, ambas versionadas en `ci/`:
+
+1. **El cliente de Docker.** El `Dockerfile` de Jenkins instala `docker-ce-cli` y `docker-buildx-plugin` desde el repositorio oficial de Docker para Debian. Se instala solo el cliente, no un motor adicional.
+2. **El socket del motor del anfitrión.** El `docker-compose.yml` de `ci/` monta `/var/run/docker.sock` dentro de `jenkins-master`. Así, los comandos `docker` que ejecuta el pipeline los atiende el motor de Docker Desktop y las imágenes construidas quedan disponibles en el equipo.
+
+**Riesgo asumido.** Montar el socket otorga al contenedor control casi total del motor de Docker del equipo. Se acepta en este entorno porque es local, de uso exclusivo del equipo, y porque es el procedimiento que describe el material del curso; no debe replicarse en un servidor compartido.
+
+**Verificación.** Desde el contenedor, `docker version` muestra el cliente 29.9.2 de Jenkins y el servidor de Docker Desktop (motor 29.9.1), `docker buildx version` responde con la versión 0.38.1 y `docker ps` lista los contenedores del equipo, incluidos `safestep-api`, `safestep-postgres` y el propio Jenkins. Volver a construir la imagen de Jenkins tardó 33.6 s, porque Maven y el JDK 26 quedaron en caché.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-docker-version.png" alt="docker version ejecutado dentro del contenedor de Jenkins"/>
+  <p><i><b>Figura 7.2.6.</b> Cliente de Docker dentro de Jenkins conectado al motor del anfitrión a través del socket. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Credencial de Docker Hub como código**
+
+La credencial `DOCKER_HUB_CREDENTIALS` (tipo *Username with password*) se declara en `ci/jenkins/casc.yaml` y toma sus valores de las variables `DOCKER_HUB_USER` y `DOCKER_HUB_TOKEN` del archivo `ci/.env`, que Git ignora:
+
+```yaml
+credentials:
+  system:
+    domainCredentials:
+      - credentials:
+          - usernamePassword:
+              scope: GLOBAL
+              id: "DOCKER_HUB_CREDENTIALS"
+              description: "Docker Hub access token"
+              username: "${DOCKER_HUB_USER:-}"
+              password: "${DOCKER_HUB_TOKEN:-}"
+```
+
+El token se generó en Docker Hub (*Account Settings → Personal access tokens*) con la descripción `jenkins-token` y el permiso *Repo Read & Write*. Se eligió declarar la credencial en `casc.yaml` en lugar de crearla a mano en la interfaz de Jenkins para que se aplique en cada arranque y pueda reproducirse en otro equipo completando solo su `.env`. Se asume, sin haberlo comprobado, que una credencial creada manualmente podría perderse al volver a crear Jenkins, porque JCasC reaplica su configuración. La verificación se hizo en dos niveles: dentro del contenedor, `DOCKER_HUB_USER` vale `melga135` y el token tiene los 36 caracteres propios de un token de Docker Hub; y en Jenkins, la credencial aparece junto con `sonarqube-token-id`.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-credencial-dockerhub.png" alt="Credenciales globales de Jenkins"/>
+  <p><i><b>Figura 7.2.7.</b> Credenciales globales de Jenkins: el token de SonarQube y el de Docker Hub (sin mostrar sus valores). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
 
 <a id="toc-7-2-2-stages-deployment-pipeline-components"></a>
 ## 7.2.2. Stages Deployment Pipeline Components
 
-Pendiente.
+A las siete etapas de integración continua (7.1.2) se suman dos etapas de entrega. El flujo completo, desde el repositorio hasta el registro, es el siguiente:
+
+```text
+Repositorio (main)
+   └─► Jenkins ─► [1-7: compilar, estilo, pruebas, cobertura, SonarQube, empaquetar]
+                  └─► 8. Build Docker Image ─► imagen safestep-backend:<n> y :latest (en el motor local)
+                       └─► 9. Publish Docker Image ─► Docker Hub: melga135/safestep-backend:<n> y :latest
+```
+
+| # | Etapa | Comando | Qué verifica o produce | Si falla | Tiempo (ejecución #3) |
+|---|-------|---------|------------------------|----------|-----------------------|
+| 8 | Build Docker Image | `docker buildx build --platform linux/amd64 -t safestep-backend:<n> -t safestep-backend:latest --load .` | Construye la imagen con el `Dockerfile` del repositorio (compila y empaqueta el proyecto en su propia etapa de construcción) y la deja en el motor de Docker local | Se detiene; no se publica nada | 2 min 21 s |
+| 9 | Publish Docker Image | `docker login`, `docker tag` y `docker push` | Inicia sesión con la credencial `DOCKER_HUB_CREDENTIALS`, etiqueta la imagen como `melga135/safestep-backend:<n>` y `:latest` y las sube a Docker Hub | Se detiene; la imagen queda solo en el equipo | 15 s |
+
+Las etapas se definen en el `Jenkinsfile` del backend. La variable `REGISTRY_USER` identifica la cuenta de Docker Hub, y el secreto se entrega como variable de entorno al shell, sin pasar por la interpolación de Groovy:
+
+```groovy
+environment {
+  IMAGE_NAME    = 'safestep-backend'
+  TAG           = "${env.BUILD_NUMBER}"
+  REGISTRY_USER = 'melga135'
+}
+
+stage('Build Docker Image') {
+  steps {
+    sh 'docker version --format "Docker engine: {{.Server.Version}}"'
+    sh "docker buildx build --platform linux/amd64 -t ${IMAGE_NAME}:${TAG} -t ${IMAGE_NAME}:latest --load ."
+    sh "docker image ls ${IMAGE_NAME}"
+  }
+}
+
+stage('Publish Docker Image') {
+  steps {
+    withCredentials([usernamePassword(credentialsId: 'DOCKER_HUB_CREDENTIALS',
+                                      usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
+      sh '''
+        echo "$DOCKER_PASS" | docker login -u "$DOCKER_USER" --password-stdin
+        docker tag "$IMAGE_NAME:$TAG" "$REGISTRY_USER/$IMAGE_NAME:$TAG"
+        docker tag "$IMAGE_NAME:latest" "$REGISTRY_USER/$IMAGE_NAME:latest"
+        docker push "$REGISTRY_USER/$IMAGE_NAME:$TAG"
+        docker push "$REGISTRY_USER/$IMAGE_NAME:latest"
+      '''
+    }
+  }
+  post {
+    always {
+      sh 'docker logout || true'
+    }
+  }
+}
+```
+
+El `Jenkinsfile` se validó con el verificador declarativo de Jenkins antes de cada cambio. Como el job lee la versión **confirmada** (commit) de la rama `main`, cada cambio al pipeline se confirmó antes de probarlo.
+
+**Resultado de la ejecución #3 (SUCCESS, 5 min 4 s).** Las diez entradas de la vista de etapas terminaron en verde, incluidas las dos etapas nuevas:
+
+| Etapa | Duración |
+|-------|----------|
+| Declarative: Checkout SCM | 427 ms |
+| Compile Project | 38 s |
+| Checkstyle Report | 16 s |
+| Unit and BDD Tests | 42 s |
+| Validate Test Coverage | 2 s |
+| SonarQube Analysis | 26 s (5 s de espera del Quality Gate) |
+| Package Project | 8 s |
+| **Build Docker Image** | **2 min 21 s** |
+| **Publish Docker Image** | **15 s** |
+| Declarative: Post Actions | 58 ms |
+
+El Quality Gate de `SafeStep-Backend` quedó en `Passed` y las 242 pruebas del backend se aprobaron, sin fallos ni omisiones.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-ejecucion-3-etapas.png" alt="Vista de etapas de la ejecución 3 con el Quality Gate aprobado"/>
+  <p><i><b>Figura 7.2.8.</b> Vista de etapas del job <code>safestep-backend</code> (ejecución #3) con las etapas de construcción y publicación de la imagen. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-build-docker-image-consola.png" alt="Final de la etapa Build Docker Image en la consola de Jenkins"/>
+  <p><i><b>Figura 7.2.9.</b> Registro del final de la etapa <i>Build Docker Image</i>: la imagen se nombra <code>safestep-backend:3</code> y <code>latest</code>, y <code>docker image ls</code> lista las etiquetas. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/jenkins-publish-docker-image-consola.png" alt="Etapa Publish Docker Image en la consola de Jenkins"/>
+  <p><i><b>Figura 7.2.10.</b> Registro de la etapa <i>Publish Docker Image</i>: el token aparece enmascarado (<code>****</code>), el inicio de sesión es exitoso y comienza la subida de las etiquetas a Docker Hub. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Evidencia de la publicación.** El repositorio `melga135/safestep-backend` se creó de forma manual en Docker Hub **antes** de la primera subida, con visibilidad **pública**: si se sube una imagen a un repositorio inexistente, Docker Hub lo crea público por defecto, por lo que se prefirió elegir la visibilidad de forma explícita. Después de la ejecución #3, la pestaña *Tags* muestra las etiquetas `3` y `latest` (imágenes para Linux, subidas minutos antes) y el repositorio ocupa 187.1 MB. El *digest* que Docker Hub muestra para cada etiqueta (`7bf35420ffc6`) es el del manifiesto específico de la plataforma `linux/amd64`, mientras que el que registran la consola de Jenkins y `docker pull` (`e489ef3efd67`) es el del índice de manifiestos que lo contiene; ambos corresponden a la misma imagen. Localmente, `docker image ls` muestra la imagen con un tamaño de contenido de 196 MB (645 MB de espacio en disco), mientras que Docker Hub informa 187.1 MB para el repositorio.
+
+| Imagen local | Origen |
+|--------------|--------|
+| `safestep-backend:1.0` | Construida con Docker Compose para el entorno local |
+| `safestep-backend:2` | Construida por Jenkins en la ejecución #2 con `--load`; no se publicó |
+| `safestep-backend:3` y `safestep-backend:latest` | Construidas por Jenkins en la ejecución #3 (la etiqueta `latest` pasa a apuntar a la imagen más reciente) |
+| `melga135/safestep-backend:3` y `melga135/safestep-backend:latest` | La misma imagen de la ejecución #3 con el nombre del repositorio de Docker Hub; es lo que se publica |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/dockerhub-tags.png" alt="Etiquetas del repositorio en Docker Hub"/>
+  <p><i><b>Figura 7.2.11.</b> Etiquetas publicadas en Docker Hub por el pipeline (<code>3</code> y <code>latest</code>). El resumen que muestra Docker Hub (<code>7bf35420ffc6</code>) es el del manifiesto <code>linux/amd64</code>. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/dockerhub-repositorio.png" alt="Repositorio público melga135/safestep-backend en Docker Hub"/>
+  <p><i><b>Figura 7.2.12.</b> Repositorio público <code>melga135/safestep-backend</code> en Docker Hub. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/docker-image-ls.png" alt="Imágenes locales del backend con docker image ls"/>
+  <p><i><b>Figura 7.2.13.</b> Imágenes del backend en el equipo: la del entorno local y las construidas por Jenkins. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Consumo de la imagen publicada.** Cualquier persona puede descargar la imagen sin iniciar sesión, porque el repositorio es público:
+
+```bash
+docker pull melga135/safestep-backend:latest
+```
+
+Para ejecutarla necesita una base PostgreSQL y las mismas variables de entorno del perfil `prod` que usa el entorno local (`DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER`, `DATABASE_PASSWORD` y `JWT_SECRET`). Una prueba equivalente se realizó con la imagen construida localmente, conectada a un contenedor de PostgreSQL en la misma red.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-7/docker-pull-imagen-publicada.png" alt="docker pull de la imagen publicada"/>
+  <p><i><b>Figura 7.2.14.</b> Descarga de la imagen publicada desde Docker Hub: se descargan las capas nuevas (<code>Pull complete</code>) y las que ya existían en el equipo no se repiten (<code>Already exists</code>). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Historial de ejecuciones del entorno actual:**
+
+| Ejecución | Resultado | Qué ocurrió |
+|-----------|-----------|-------------|
+| #1 | ABORTED | Las etapas de compilación, estilo, pruebas y cobertura terminaron en verde. En la etapa de SonarQube, el análisis terminó bien, pero Jenkins esperó 10 minutos el resultado del Quality Gate porque SonarQube no pudo entregar el aviso (*webhook*): rechaza por defecto direcciones privadas y `jenkins-master` resuelve a una dirección privada de la red de Docker. Se resolvió con `SONAR_VALIDATEWEBHOOKS: "false"` en el servicio de SonarQube del `docker-compose.yml` de `ci/` (7.1.2) |
+| #2 | SUCCESS | Nueve entradas en la vista de etapas, incluida *Build Docker Image* con `--load`. Quality Gate aprobado |
+| #3 | SUCCESS | Diez entradas en la vista de etapas: se agrega *Publish Docker Image*. Imagen publicada en Docker Hub |
+| #4 | FAILURE | Commit temporal con una infracción deliberada de Checkstyle: el pipeline se detiene en *Validate Checkstyle* y omite las etapas siguientes (7.1.2) |
+| #5 | SUCCESS | Backend sin infracciones de Checkstyle: las diez entradas en verde (7.1.2) |
+| #6 | SUCCESS | Perfil *Sonar way extended* y 86 incidencias corregidas (6.2.1.2): 242 pruebas, Quality Gate aprobado y la imagen publicada de nuevo en Docker Hub, en 3 min 58 s (7.1.2) |
+| #7 | SUCCESS | Política de recompensas en el servidor y datos semilla reparados: 260 pruebas, Quality Gate aprobado y la imagen publicada de nuevo en Docker Hub, en 5 min 8 s (7.1.2) |
+
+**Limitaciones y mejoras identificadas.**
+
+- **La imagen vuelve a compilar y a probar el código.** El `Dockerfile` ejecuta `mvn clean package` en su etapa de construcción, de modo que las pruebas corren una segunda vez dentro de la imagen y la etapa tarda 2 min 21 s. Una mejora sería reutilizar el JAR que ya generó la etapa *Package Project*.
+- **Se publica en cada ejecución exitosa,** sin una aprobación manual intermedia. Es coherente con una entrega continua, pero para un entorno productivo convendría publicar solo desde ramas o etiquetas de liberación.
+- **El token de Docker Hub no tiene fecha de vencimiento.** Se mitiga con el permiso mínimo y con la posibilidad de revocarlo en cualquier momento desde Docker Hub.
+- **Sin análisis de vulnerabilidades de la imagen.** Docker Scout está inactivo en el repositorio; activarlo sería el siguiente paso de seguridad.
+- **Una sola plataforma (`linux/amd64`).** Equipos con procesadores ARM ejecutarían la imagen mediante emulación.
+- **La publicación no despliega.** El backend en producción se construye en Render a partir del repositorio y su `Dockerfile` (5.2.1.5.8); la imagen de Docker Hub no alimenta ese despliegue. El despliegue continuo se trata en 7.3.
+- **El frontend y la landing page no están contenedorizados.** El frontend se publica como sitio estático en Render y la landing page en GitHub Pages.
 
 <div style="page-break-before: always;"></div>
 
@@ -13956,18 +16162,98 @@ Pendiente.
 <a id="toc-7-3-continuous-deployment"></a>
 # 7.3. Continuous deployment
 
-Pendiente.
-
+El despliegue continuo lleva a producción, de forma automática, cada cambio que llega a la rama principal. En SafeStep el entorno de producción vive en **Render**, en la región de Frankfurt, y publica los tres componentes del producto: la base de datos PostgreSQL, el backend (API REST) y el frontend (aplicación Angular). La Landing Page se publica por separado en GitHub Pages. El detalle de la puesta en marcha inicial, con los comandos y capturas del Sprint 5, está en 5.2.1.5.8; esta sección describe las herramientas, las prácticas y los componentes del flujo de despliegue.
 
 <a id="toc-7-3-1-tools-and-practices"></a>
 ## 7.3.1. Tools and Practices
 
-Pendiente.
+**Herramientas**
+
+| Herramienta | Uso en el despliegue |
+|-------------|----------------------|
+| Render | Plataforma de alojamiento: ejecuta el backend, sirve el frontend y gestiona la base de datos |
+| GitHub | Repositorios `safestept-backend` y `safestept-frontend`; la rama `main` es la fuente de cada despliegue |
+| Docker | El backend se construye en Render a partir del `Dockerfile` del repositorio (el mismo que usa el pipeline de integración continua, 7.1) |
+| Maven | Compila el backend y ejecuta sus pruebas dentro de la construcción de la imagen |
+| npm y Angular CLI | Compilan el frontend (`npm ci && npm run build`) |
+| PostgreSQL 18 | Base de datos gestionada por Render (`safestep-db`) |
+| Swagger UI / OpenAPI | Se usa como verificación posterior al despliegue de que la API quedó publicada |
+
+**Prácticas**
+
+1. **La rama `main` es la de producción.** Solo se integra a `main` el código que ya pasó por `develop` (estrategia de ramas de 5.1.2). Render observa `main` en los dos repositorios.
+2. **Despliegue automático al recibir un commit** (*Auto-Deploy: On Commit*) en el backend y en el frontend. No se copian archivos a mano ni se sube un paquete: el único gesto de publicación es integrar en `main`.
+3. **Las pruebas se ejecutan antes de publicar.** El `Dockerfile` del backend compila con `mvn clean package`, que ejecuta toda la batería de pruebas. Si una prueba falla, la imagen no se construye y **Render conserva la versión anterior en línea**, de modo que un cambio roto no reemplaza al que funciona. En el despliegue del Sprint 5 se ejecutaron 238 pruebas sin fallos; la batería actual tiene 242 (6.1).
+4. **La configuración sale del repositorio.** Las contraseñas, el secreto de firma de los tokens (`JWT_SECRET`), el usuario administrador inicial y la clave secreta de Stripe se definen como variables de entorno en Render y nunca se guardan en el código. El perfil de Spring `prod` activa la configuración de producción.
+5. **CORS restringido por entorno.** El backend solo acepta peticiones de los orígenes listados en `SAFESTEP_CORS_ALLOWED_ORIGINS` (`http://localhost:4200` y la URL del frontend desplegado), práctica introducida al corregir la regla `java:S5122` de SonarQube (6.2.1.2).
+6. **Verificación posterior al despliegue.** Después de cada despliegue grande se ejecutan pruebas de humo contra las URL públicas: carga del frontend y de sus rutas internas, publicación de Swagger y `/v3/api-docs`, respuesta 401 sin token, 400 ante JSON mal formado y comportamiento de CORS con un origen permitido y uno desconocido.
+7. **Un solo origen de verdad para la imagen.** La misma definición (`Dockerfile`) produce la imagen que se construye en el pipeline de Jenkins, la que se publica en Docker Hub (`melga135/safestep-backend`) y la que construye Render, lo que reduce las diferencias entre los entornos.
 
 <a id="toc-7-3-2-production-deployment-pipeline-components"></a>
 ## 7.3.2. Production Deployment Pipeline Components
 
-Pendiente.
+El flujo de producción está formado por las siguientes etapas; Jenkins y SonarQube (7.1) verifican la calidad del código en el equipo del desarrollador, mientras que Render ejecuta el despliegue.
+
+| # | Etapa | Dónde ocurre | Qué hace |
+|---|-------|--------------|----------|
+| 1 | Integración en `main` | GitHub | Se fusiona `develop` en `main` y se envía la rama al repositorio remoto |
+| 2 | Detección del cambio | Render | El webhook de GitHub avisa a Render, que inicia un despliegue por cada servicio cuyo repositorio cambió |
+| 3 | Construcción del backend | Render (runtime Docker) | Construye la imagen en dos fases: compila con Maven, **ejecuta las pruebas** y empaqueta el JAR; luego copia el JAR a una imagen mínima con JRE |
+| 4 | Construcción del frontend | Render (Static Site) | Con Node.js 22 ejecuta `npm ci && npm run build` y genera `dist/safestep-frontend-v2/browser` |
+| 5 | Publicación | Render | Arranca el backend con la configuración del entorno y publica los archivos estáticos del frontend; el estado pasa a *Deploy succeeded, Live* |
+| 6 | Conexión con la base de datos | Render (red interna) | El backend se conecta a `safestep-db` mediante el hostname interno, accesible solo desde la misma región |
+| 7 | Verificación | Equipo | Pruebas de humo contra las URL públicas (tabla de 5.2.1.5.8) |
+
+**Recursos del entorno de producción**
+
+| Componente | Recurso en Render | Tipo | Plan |
+|------------|-------------------|------|------|
+| Base de datos | `safestep-db` | PostgreSQL 18 (1 GB) | Free |
+| Backend | `safestept-backend-experimentos` | Web Service, runtime Docker | Free |
+| Frontend | `safestept-frontend-experimentos` | Static Site | Free |
+
+**Reglas del frontend en producción.** El Static Site aplica una regla de reescritura de `/*` hacia `/index.html`; sin ella, las rutas internas de Angular (por ejemplo `/app/dashboard`) devolverían 404 al recargar la página. La compilación usa `NODE_VERSION=22`.
+
+**Resultado de los primeros despliegues** (8 de octubre de 2026)
+
+| Servicio | Commit | Disparador | Duración | Estado |
+|----------|--------|------------|----------|--------|
+| Frontend | `d9845f5` | Primer despliegue | 47 s | Deploy succeeded, Live |
+| Backend | `e47b082` | Manual desde el panel | 3 min 35 s | Deploy succeeded, Live |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-5/DespliegueMelgarejo/RenderBackendDashboard.png" alt="Despliegue del backend en Render" width="760"/>
+  <p><i><b>Figura 7.3.1.</b> Despliegue del backend en Render: estado Deploy succeeded, Live. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-5/DespliegueMelgarejo/RenderFrontendDashboard.png" alt="Despliegue del frontend en Render" width="760"/>
+  <p><i><b>Figura 7.3.2.</b> Despliegue del frontend en Render: estado Deploy succeeded, Live. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-5/DespliegueMelgarejo/RenderBaseDatosDashboard.png" alt="Base de datos en Render" width="760"/>
+  <p><i><b>Figura 7.3.3.</b> Panel de la base de datos <code>safestep-db</code> en Render. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-5/DespliegueMelgarejo/VariablesEntornoBackend.png" alt="Variables de entorno del backend" width="640"/>
+  <p><i><b>Figura 7.3.4.</b> Variables de entorno del backend en Render; los valores secretos aparecen ocultos. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-5/DespliegueMelgarejo/FrontendDesplegado.png" alt="Frontend desplegado" width="760"/>
+  <p><i><b>Figura 7.3.5.</b> Frontend de SafeStep publicado en Render. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+**Limitaciones del entorno actual**
+
+- **Jenkins no dispara el despliegue.** El pipeline de Jenkins (7.1) corre en el equipo del desarrollador y verifica el código, pero Render despliega por su propio webhook de GitHub. Por eso la publicación no espera el resultado del Quality Gate de SonarQube; la única compuerta previa a producción son las pruebas que ejecuta la construcción de la imagen.
+- **Plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos mientras Spring Boot arranca. La base de datos gratuita **caduca el 7 de noviembre de 2026** y debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
+- **Presupuesto del paquete del frontend.** La compilación advierte que el paquete inicial (736.61 kB) supera en 36.6 kB el presupuesto de 700 kB.
+- **Verificación manual.** Las pruebas de humo posteriores al despliegue se ejecutaron a mano; no forman parte de ninguna automatización.
+
+**Mejoras previstas:** que el despliegue de Render se dispare solo cuando el pipeline de Jenkins apruebe el Quality Gate (por ejemplo, desactivando el despliegue automático y llamando al *deploy hook* de Render desde una etapa final del `Jenkinsfile`); automatizar las pruebas de humo con una etapa que consulte las URL públicas; y desplegar en Render la imagen ya publicada en Docker Hub en lugar de volver a construirla.
 
 <div style="page-break-before: always;"></div>
 
@@ -14004,33 +16290,361 @@ Pendiente.
 <a id="toc-8-1-experiment-planning"></a>
 # 8.1. Experiment Planning
 
-Pendiente.
+Este capítulo aplica el enfoque **Experiment-Driven Product Development (XDPD)** de Paul Rissen a SafeStep. En XDPD la pregunta, y no la solución, es el punto de partida: primero se reúne la materia prima (ideas, afirmaciones, supuestos y vacíos de conocimiento), luego se formulan preguntas que se pueden responder con un experimento, se priorizan y, por cada pregunta, se redacta una **Experiment Card**. La planificación termina ahí; el diseño detallado de cada experimento está en 8.2 y las historias de usuario que se derivan de las preguntas priorizadas en 8.3.
 
+**Eje experimental.** SafeStep ya existe como producto (capítulos 5 a 7), de modo que los experimentos no validan si la aplicación funciona, sino cómo mejorarla. El eje elegido es el **bucle de incentivos SafeCoins → cupones y repetición de práctica**: cómo las monedas, las recompensas y los cupones influyen en que una persona empiece, termine y repita simulaciones de primeros auxilios. Es el eje donde se concentran los hallazgos de las entrevistas de validación (6.3) y donde las reglas del producto contienen supuestos que nunca se han contrastado con comportamiento real.
+
+**Alcance y honestidad de los datos.** Este capítulo planifica y diseña los experimentos y deriva las historias de usuario; no presenta resultados experimentales. Donde aparecen valores de partida (por ejemplo, «tasa base de 50 %») son **supuestos de planificación**, rotulados como tales, que deben sustituirse por mediciones reales antes de ejecutar cada experimento, porque hoy SafeStep no registra el comportamiento de uso (ver 8.1.1).
 
 <a id="toc-8-1-1-as-is-summary"></a>
 ## 8.1.1. As-Is Summary
 
-Pendiente.
+**El producto hoy.** SafeStep es una aplicación web (Angular 21 y Spring Boot, publicada en Render) para practicar primeros auxilios mediante simulaciones con retroalimentación inmediata. El catálogo contiene 18 simulaciones de cuatro pasos cada una (8 de nivel Básico, 6 Intermedio y 4 Avanzado, de 9 a 22 minutos), 14 misiones, 18 insignias, una tienda de 32 productos en 14 categorías y 6 cupones de descuento. Existe un panel de administración y una página de estadísticas personales. La calidad técnica está documentada en el capítulo 6: 260 pruebas automatizadas en el backend, 15 escenarios de pruebas de sistema que recorren el flujo completo, y un pipeline de integración continua (capítulo 7).
+
+**Cómo funciona el bucle de incentivos.** Estas son las reglas vigentes, tomadas del código:
+
+| Elemento | Regla actual |
+| --- | --- |
+| Recompensa de una simulación | Cada simulación tiene una recompensa base de SafeCoins (entre 53 y 179) y de XP |
+| Aprobación | Se gana SafeCoins solo si la precisión es de al menos **70 %** (3 de 4 pasos correctos) |
+| Cálculo | `monedas = ⌊recompensa base × precisión × multiplicador⌋`, con `multiplicador = 1 / 2^k` y `k` = intentos aprobados previos de **esa misma simulación** (el segundo intento aprobado paga la mitad, el tercero un cuarto) |
+| Cupones | 6 cupones; el más barato cuesta 120 monedas (5 % en compras desde S/ 100) y el siguiente 150 (5 % en toda la tienda); los demás llegan a 600 |
+| Uso del cupón | Se canjea con monedas, queda en «Mis cupones» y se aplica en el pago |
+| Misiones y rachas | Misiones diarias y semanales con bonificación de XP y monedas; insignias de racha de 7 y 30 días |
+
+**Qué dicen los usuarios.** Las diez entrevistas exploratorias (2.2) mostraron una necesidad de práctica compartida por los tres segmentos: los estudiantes se sienten parcialmente preparados y valoran practicar; las comunidades vecinales señalan la falta de tiempo; los brigadistas piden más realismo y práctica sin esperar una emergencia. Las entrevistas de validación (6.3) concluyeron que la gamificación se percibe como motivadora, pero la evaluación heurística registró cinco problemas, todos de severidad 1 o 2:
+
+| # | Hallazgo de 6.3 | Severidad |
+| --- | --- | :-: |
+| 1 | Monedas, recompensas y progreso no se explican lo suficiente en el primer uso | 2 |
+| 2 | Algunas simulaciones tienen poca profundidad para quienes ya tienen experiencia | 2 |
+| 3 | Falta reforzar la confianza y el respaldo del contenido médico | 2 |
+| 4 | Algunas opciones de respuesta usan lenguaje demasiado técnico | 2 |
+| 5 | La tienda no explica la relación entre lo practicado y los productos sugeridos | 1 |
+
+**Lo que no sabemos.** SafeStep no tiene hoy datos de comportamiento que permitan calcular una tasa base. Se identificaron cuatro limitaciones concretas:
+
+1. El intento de una simulación se registra **solo al terminar**. No existe registro de inicios ni de abandonos, por lo que la tasa de finalización no se puede calcular.
+2. La hora de inicio y el tiempo empleado de un intento se calculan a partir de la duración nominal de la simulación, no se miden; no hay tiempos reales por paso.
+3. No hay eventos de uso (visitas, clics, aperturas de la guía, vistas de la tienda ni de los cupones) ni identificación de qué variante de una pantalla vio cada persona.
+4. Los datos de las entrevistas son de muestras pequeñas (3 a 4 personas por segmento), de selección por conveniencia y con preguntas que sugerían respuestas; describen percepciones, no conductas.
+
+**Conclusión del As-Is.** El producto funciona y el bucle SafeCoins → cupón está probado de punta a punta, pero las decisiones de diseño del bucle (el umbral de 70 %, la reducción a la mitad por intento, el costo de los cupones, la explicación inicial) se tomaron sin evidencia de uso. Por eso los experimentos de este capítulo son, en su mayoría, de dos clases: *experimentos de línea base y exploratorios*, que miden lo que hoy se ignora, y *experimentos guiados por una creencia*, que contrastan una mejora concreta.
 
 <a id="toc-8-1-2-raw-material-assumptions-knowledge-gaps-ideas-claims"></a>
 ## 8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims
 
-Pendiente.
+La materia prima se clasificó en las cuatro categorías de XDPD. Cada elemento lleva un código (I, C, A, K) y su origen, para que cada pregunta de 8.1.3 sea rastreable.
+
+<a id="toc-business-outcomes-y-user-outcomes"></a>
+### Business Outcomes y User Outcomes
+
+Antes de reunir la materia prima se declara qué esperamos lograr, como negocio y como usuarios. Los resultados de negocio llevan una meta numérica y se vinculan con las métricas que 8.2.2 define; las metas que dependen de una tasa base son supuestos de planificación, rotulados como tales.
+
+**Business Outcomes.** Como startup, tras los experimentos queremos:
+
+| Código | Resultado de negocio | Métrica (8.2.2) | Meta |
+| --- | --- | --- | --- |
+| BO1 | Que los usuarios nuevos empiecen a practicar desde la primera semana | M1 Activación | Al menos 70 % termina una simulación en 7 días (base supuesta: 50 %) |
+| BO2 | Que la práctica sea regular y no un uso aislado | M3 Regularidad | Pasar de 3 a 4 días con práctica en 14 días (base supuesta) |
+| BO3 | Que las SafeCoins mantengan su valor como incentivo | M5 Economía de monedas | Emisión entre 1 y 3 veces el gasto (a calibrar con la línea base) |
+| BO4 | Que las monedas se conviertan en cupones | M6 Canje del primer cupón | Al menos 60 % de los usuarios elegibles canjea su primer cupón en 30 días (base supuesta: 40 %) |
+| BO5 | Que practicar de nuevo enseñe algo | M8 Aprendizaje observable | Mejora de al menos 5 puntos más entre el primer y el segundo intento |
+
+**User Outcomes.** Al terminar los experimentos esperamos que cada segmento de 1.3 consiga lo siguiente, según lo que dijeron en las entrevistas (2.2 y 6.3):
+
+| Segmento | Resultado esperado |
+| --- | --- |
+| Estudiantes universitarios | Entender cómo funciona SafeStep desde el primer uso, terminar su primera simulación sin ayuda y volver a practicar con regularidad; usan principalmente laptop (4/4 en las entrevistas), por lo que el eje es la aplicación web |
+| Comunidades vecinales | Practicar en sesiones cortas, porque la falta de tiempo fue la barrera mencionada por los tres entrevistados (3/3); las simulaciones de 9 a 22 minutos deben poder terminarse o dejarse sin perder lo avanzado ni la recompensa |
+| Brigadistas | Encontrar práctica con más realismo y profundidad, y no abandonar lo básico por falta de reto (hallazgo 2 de 6.3) |
+
+<a id="toc-ideas"></a>
+### Ideas
+
+Soluciones propuestas por el equipo o derivadas de la evaluación heurística. No se prueban como tales: se examinan las premisas que las sostienen.
+
+| Código | Idea | Origen | Premisa subyacente |
+| --- | --- | --- | --- |
+| I1 | Guía de bienvenida de tres pasos que explique XP, SafeCoins y misiones | 6.3, problema 1 | Quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones |
+| I2 | Modo avanzado con más pasos y retroalimentación detallada | 6.3, problema 2 | Las personas con experiencia abandonan antes las simulaciones básicas |
+| I3 | Producto sugerido con una frase contextual tras una simulación aprobada («para practicar lo aprendido en RCP») | 6.3, problema 5 | Un producto relacionado con lo practicado despierta más interés que una lista genérica |
+| I4 | Mostrar antes de empezar cuánto pagará el intento y que repetir paga la mitad | Reglas de recompensa | Conocer la regla orienta a probar simulaciones distintas en lugar de repetir una sola |
+| I5 | Bonificación por racha de días consecutivos de práctica | Insignias de racha | Premiar la continuidad aumenta los días de práctica |
+| I6 | Mensaje de salida no bloqueante al abandonar una simulación a medias | Equipo | Preguntar en el momento del abandono revela la causa real |
+| I7 | Sección de respaldo y fuentes del contenido médico en la landing | 6.3, problema 3 | El respaldo visible aumenta la disposición a crear una cuenta |
+| I8 | Glosario breve dentro de la retroalimentación | 6.3, problema 4 | Un lenguaje más simple mejora la comprensión de quienes no tienen formación |
+
+<a id="toc-claims"></a>
+### Claims
+
+Afirmaciones que se hacen sobre el producto, buenas o malas, dentro y fuera del equipo.
+
+| Código | Afirmación | Origen |
+| --- | --- | --- |
+| C1 | «Las SafeCoins motivan a seguir usando la aplicación» | Validación 6.3: los participantes percibieron la gamificación como motivadora |
+| C2 | «La tienda es una extensión natural del aprendizaje» | 6.3, problema 5: se entiende como complemento útil |
+| C3 | «Practicar con escenarios y retroalimentación prepara mejor que el contenido pasivo» | Propuesta de valor (1.2) |
+| C4 | «Tener interés por aprender no garantiza estar preparado» | Antecedentes de 1.2 (Caicedo Vega y Zumbado Fernández, 2023) |
+
+<a id="toc-assumptions"></a>
+### Assumptions
+
+Supuestos que el equipo da por ciertos y que están incorporados en el producto.
+
+| Código | Supuesto | Dónde está incorporado |
+| --- | --- | --- |
+| A1 | Los usuarios entienden que repetir una simulación paga menos y, aun así, repiten para aprender | Multiplicador `1 / 2^k` |
+| A2 | El umbral de 70 % de precisión es exigente sin desanimar | Regla de aprobación |
+| A3 | El costo de los cupones (desde 120 monedas) es alcanzable y motiva a seguir practicando | Catálogo de cupones |
+| A4 | Las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico | Niveles de dificultad |
+| A5 | Quien inicia una simulación de cuatro pasos la termina | Diseño de simulaciones de 9 a 22 minutos |
+| A6 | Los usuarios llegan a la aplicación principalmente desde laptop | Entrevistas a estudiantes (4/4 usan laptop); web primero |
+
+<a id="toc-knowledge-gaps"></a>
+### Knowledge Gaps
+
+Cosas que el equipo sabe que no sabe.
+
+| Código | Vacío de conocimiento | Por qué no se puede responder hoy |
+| --- | --- | --- |
+| K1 | ¿Qué porcentaje de usuarios nuevos termina su primera simulación? | No se registran inicios ni abandonos |
+| K2 | ¿Qué tipo de emergencia y qué punto de entrada eligen primero? | No hay eventos de navegación |
+| K3 | ¿Por qué se abandona una simulación iniciada? | No hay registro de abandonos ni espacio para preguntar |
+| K4 | ¿Cada cuánto tiempo vuelven los usuarios y cuánto se olvida entre sesiones? | No hay registro de sesiones |
+| K5 | ¿Qué factores de confianza buscan los usuarios en un contenido médico? | Las entrevistas fueron pocas y dirigidas |
 
 <a id="toc-8-1-3-experiment-ready-questions"></a>
 ## 8.1.3. Experiment-Ready Questions
 
-Pendiente.
+Cada pregunta se formuló con las cinco W y una H, se clasificó como **guiada por una creencia** (*belief-led*, hay una premisa que contrastar) o **exploratoria** (no hay creencia previa) y se vinculó con su materia prima. Cubren los cuatro tipos de material y las seis preguntas del método.
+
+| ID | W/H | Tipo | Materia prima | Pregunta |
+| --- | --- | --- | --- | --- |
+| Q1 | How | Belief-led | I1, A1, 6.3 (1) | ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días? |
+| Q2 | What | Belief-led | I4, A1 | ¿Qué efecto tiene mostrar antes de empezar una simulación cuántas monedas pagará ese intento (y que repetir paga la mitad) sobre el número de simulaciones distintas que una persona completa en 14 días? |
+| Q3 | Who | Belief-led | I2, A4, 6.3 (2) | ¿Quiénes abandonan antes una simulación de nivel Básico: las personas con experiencia previa en primeros auxilios o las que no la tienen? |
+| Q4 | Where | Exploratoria | K2 | ¿En qué tipo de emergencia y desde qué punto de entrada (catálogo, filtro, tarjeta «continuar» del dashboard) inician su primera simulación los usuarios nuevos? |
+| Q5 | Why | Exploratoria | K3, A5, I6 | ¿Por qué abandonan los usuarios una simulación después de iniciarla y antes de completar sus cuatro pasos? |
+| Q6 | How | Belief-led | I3, C2, 6.3 (5) | ¿Cómo influye mostrar, tras una simulación aprobada, un producto sugerido con una frase contextual en lugar de la lista genérica sobre la proporción de personas que abren la ficha de un producto? |
+| Q7 | What | Belief-led | A3, C1 | ¿Qué costo del cupón de 5 % en toda la tienda (100, 150 o 200 SafeCoins) maximiza la proporción de usuarios elegibles que canjean su primer cupón en 30 días? |
+| Q8 | What | Belief-led | I5, C1 | ¿Qué impacto tiene una bonificación de +20 % de monedas al practicar tres días consecutivos sobre el número de días con práctica en 14 días? |
+| Q9 | How | Belief-led | A2 | ¿Cómo cambia la mejora de precisión entre el primer y el segundo intento de una misma simulación si el umbral de aprobación es de 60 %, 70 % o 80 %? |
+| Q10 | When | Exploratoria | K4, C4 | ¿Cada cuánto tiempo vuelven los usuarios a practicar y qué relación existe entre el intervalo entre sesiones y la precisión de la sesión siguiente? |
+
+**Ideas que no se convirtieron en pregunta.** I7 (sección de respaldo en la landing) y I8 (glosario) se dejaron fuera de este conjunto porque no pertenecen al eje del bucle de incentivos; quedan registradas en el backlog (8.1.4) como candidatas para una segunda ronda, junto con el vacío K5.
 
 <a id="toc-8-1-4-question-backlog"></a>
 ## 8.1.4. Question Backlog
 
-Pendiente.
+<a id="toc-matriz-de-priorizacion"></a>
+### Matriz de priorización
+
+Cada pregunta se puntuó de 1 a 5 en los cuatro criterios de XDPD, donde un número mayor significa mayor importancia de responderla:
+
+- **Confianza (C):** cuánta certeza tiene el equipo de ya conocer la respuesta.
+- **Riesgo (R):** el daño si la premisa es falsa o si no se responde pronto.
+- **Impacto (I):** el beneficio para el producto y los usuarios si se conoce la respuesta.
+- **Interés (IN):** el apetito del equipo por responderla.
+
+`Stotal = C + R + I + IN`. En un empate se prioriza el mayor Riesgo y, si persiste, el mayor Impacto.
+
+| Prioridad | ID | Pregunta corta | C | R | I | IN | Total | Criterio de orden |
+| :-: | --- | --- | :-: | :-: | :-: | :-: | :-: | --- |
+| 1 | Q5 | Motivo del abandono de una simulación (Why) | 2 | 5 | 5 | 4 | **16** | Empate a 16 con Q7; mayor R (5 > 4) |
+| 2 | Q7 | Costo del primer cupón (What) | 2 | 4 | 5 | 5 | **16** | Empate a 16 con Q5; menor R |
+| 3 | Q1 | Guía de bienvenida y primera simulación (How) | 3 | 3 | 5 | 4 | **15** | Empate a 15 con Q8; mayor I (5 > 4) |
+| 4 | Q8 | Bonificación por racha (What) | 3 | 3 | 4 | 5 | **15** | Empate a 15 con Q1; menor I |
+| 5 | Q3 | Experiencia previa y abandono del nivel Básico (Who) | 4 | 3 | 4 | 3 | **14** | Puntuación única |
+| 6 | Q9 | Umbral de aprobación (How) | 2 | 4 | 4 | 3 | **13** | Empate a 13 con Q2; mayor R (4 > 3) |
+| 7 | Q2 | Recompensa visible antes de empezar (What) | 2 | 3 | 4 | 4 | **13** | Empate a 13 con Q9; menor R |
+| 8 | Q6 | Producto sugerido con frase contextual (How) | 3 | 2 | 4 | 3 | **12** | Puntuación única |
+| 9 | Q4 | Primera simulación y punto de entrada (Where) | 2 | 2 | 3 | 4 | **11** | Puntuación única |
+| 10 | Q10 | Frecuencia de regreso (When) | 3 | 2 | 3 | 2 | **10** | Puntuación única |
+
+**Lectura de la matriz.** Las tres preguntas con mayor prioridad (Q5, Q7 y Q1) pertenecen al bucle de incentivos y comparten una característica: hoy no hay evidencia para responderlas y equivocarse sale caro. Q5 puntúa más alto en riesgo porque, si no se sabe por qué se abandona, todo el bucle de recompensas se diseña a ciegas; Q7 porque un cupón mal calibrado hace que las monedas pierdan valor o que se regalen. Q9 y Q2 tienen confianza baja, pero impacto y riesgo menores que las anteriores. Q4 y Q10 son exploratorias y de bajo riesgo, por lo que quedan al final.
+
+<a id="toc-arquitectura-del-backlog"></a>
+### Arquitectura del backlog
+
+Se mantiene un **backlog ancho** (*broad backlog*): las 10 preguntas sondean áreas distintas del producto (activación, economía de monedas, dificultad, tienda, retención), de modo que descubrir que una premisa es falsa no deja inservible el resto. Cada pregunta puede crecer luego en una rama profunda con preguntas encadenadas; la primera revisión del backlog se documenta en 8.4.2.
 
 <a id="toc-8-1-5-experiment-cards"></a>
 ## 8.1.5. Experiment Cards
 
-Pendiente.
+Se redacta una tarjeta por pregunta, con el formato de XDPD. El **anverso** contiene la pregunta, el motivo (*why*), lo más simple útil que se hará (*what*) y la hipótesis. El **reverso** contiene las medidas, las condiciones y la escala con su método. Las hipótesis alternativas y nulas se desarrollan en 8.2.1, las medidas en 8.2.3, las condiciones en 8.2.4 y los cálculos de escala en 8.2.5; aquí se resumen para que cada tarjeta se pueda leer sola. **Toda medida de una tarjeta es una métrica definida en 8.2.2** y se cita por su código (M1 a M24); no se usan métricas que no estén definidas allí. Las cifras de partida marcadas con «(supuesto)» deben medirse antes de ejecutar el experimento (8.2.5).
+
+<a id="toc-experiment-card-1-prioridad-1-q5-motivo-del-abandono-de-una-simulacion"></a>
+### Experiment Card 1 (Prioridad 1) — Q5: Motivo del abandono de una simulación
+
+**Anverso**
+
+- **Pregunta:** ¿Por qué abandonan los usuarios una simulación después de iniciarla y antes de completar sus cuatro pasos?
+- **Why:** Cada simulación abandonada es práctica perdida y recompensa que nunca se cobra. Si el abandono se debe a la dificultad, a la duración o a no entender el sistema de monedas, las soluciones son distintas; sin saber la causa, cualquier cambio al bucle de incentivos es una apuesta.
+- **What (lo más simple útil):** Un mensaje no bloqueante de una pregunta que aparece cuando el usuario sale de una simulación a medias, con cinco opciones fijas y un campo de texto libre opcional, más entrevistas breves a quienes acepten.
+- **Hipótesis:** Pregunta exploratoria. Se busca descubrir las causas sin imponer una explicación previa.
+
+**Reverso**
+
+- **Medidas.** Principal: M10 (motivos de abandono). Secundarias: M11 (respuesta al mensaje de salida) y M12 (paso de abandono). Salud: M9 (abandono de simulaciones).
+- **Condiciones.** Gatillo: persona que sale de una simulación después de responder al menos un paso y sin terminarla. Herramienta: una pregunta con cinco opciones (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y texto libre.
+- **Escala y método.** Al menos 30 respuestas y 8 entrevistas breves; duración hasta alcanzar esas cifras o 6 semanas. Método mixto: mensaje contextual dentro de la aplicación y entrevistas.
+
+<a id="toc-experiment-card-2-prioridad-2-q7-costo-del-primer-cupon"></a>
+### Experiment Card 2 (Prioridad 2) — Q7: Costo del primer cupón
+
+**Anverso**
+
+- **Pregunta:** ¿Qué costo del cupón de 5 % en toda la tienda (100, 150 o 200 SafeCoins) maximiza la proporción de usuarios elegibles que canjean su primer cupón en 30 días?
+- **Why:** Las monedas solo motivan si tienen un destino alcanzable. El costo actual de 150 monedas se fijó sin datos: si es muy alto, nadie canjea y las monedas pierden sentido; si es muy bajo, los cupones se regalan.
+- **What:** Asignar al azar a cada usuario nuevo uno de tres precios para el cupón de 5 % y medir cuántos canjean su primer cupón.
+- **Hipótesis (H1):** El precio de 100 monedas aumentará en 20 puntos porcentuales (40 % → 60 %, supuesto) la proporción de canje frente al precio actual de 150, y el de 200 la reducirá. **Hipótesis nula (H0):** el precio del cupón no produce diferencias significativas en la proporción de canje (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M6 (canje del primer cupón). Secundarias: M18 (monedas ganadas por usuario) y M19 (saldo sin gastar). Salud: M5 (economía de monedas) y M4 (retención).
+- **Condiciones.** Control (B): 150 monedas. Variante A: 100 monedas. Variante C: 200 monedas. Población: usuarios nuevos que ganaron al menos 100 monedas.
+- **Escala y método.** 115 usuarios elegibles por variante (345 en total), α = 0.025 por comparación (corrección de Bonferroni para dos comparaciones), potencia 0.80, MDE de 20 puntos. Duración: 30 días después de que cada usuario se vuelve elegible. Método: prueba A/B/C.
+
+<a id="toc-experiment-card-3-prioridad-3-q1-guia-de-bienvenida-y-primera-simulacion"></a>
+### Experiment Card 3 (Prioridad 3) — Q1: Guía de bienvenida y primera simulación
+
+**Anverso**
+
+- **Pregunta:** ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días?
+- **Why:** La validación (6.3) mostró que el sistema de monedas no se entiende bien al principio. Si esa falta de comprensión frena la primera simulación, es el punto de mayor pérdida de todo el embudo.
+- **What:** Mostrar a la mitad de los usuarios nuevos una tarjeta breve en el dashboard, con tres pasos y un botón para omitirla; la otra mitad ve el dashboard actual.
+- **Hipótesis (H1):** Los usuarios que ven la guía terminarán su primera simulación en una proporción 20 puntos porcentuales mayor (50 % → 70 %, supuesto) que quienes no la ven. **Hipótesis nula (H0):** la guía no produce diferencias significativas en la proporción de primera simulación terminada (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M1 (activación). Secundarias: M13 (tiempo hasta la primera simulación) y M14 (omisión de la guía). Salud: M4 (retención).
+- **Condiciones.** Control (A): dashboard actual. Experimental (B): dashboard con la guía de tres pasos. Población: usuarios nuevos registrados desde el inicio del experimento.
+- **Escala y método.** 91 usuarios por variante (182 en total), α = 0.05, potencia 0.80, MDE de 20 puntos. Duración: 7 días por usuario. Método: prueba A/B.
+
+<a id="toc-experiment-card-4-prioridad-4-q8-bonificacion-por-racha"></a>
+### Experiment Card 4 (Prioridad 4) — Q8: Bonificación por racha
+
+**Anverso**
+
+- **Pregunta:** ¿Qué impacto tiene una bonificación de +20 % de monedas al practicar tres días consecutivos sobre el número de días con práctica en 14 días?
+- **Why:** SafeStep ya tiene insignias de racha, pero no premia la continuidad con monedas. Los antecedentes (1.2) indican que el aprendizaje de primeros auxilios requiere refuerzo repetido; premiar la regularidad podría sostenerlo.
+- **What:** Activar a la mitad de los usuarios un contador de racha con la bonificación y comparar los días activos.
+- **Hipótesis (H1):** El grupo con bonificación practicará 1 día más en 14 días (3 → 4 días, supuesto). **Hipótesis nula (H0):** la bonificación no produce diferencias significativas en los días con práctica (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M3 (regularidad). Secundarias: M15 (racha de tres días) y M18 (monedas ganadas por usuario). Salud: M16 (precisión promedio), para detectar práctica más frecuente pero peor.
+- **Condiciones.** Control (A): sin bonificación. Experimental (B): contador de racha y bonificación de +20 %. Población: usuarios con al menos una simulación completada.
+- **Escala y método.** 63 usuarios por variante (126 en total), α = 0.05, potencia 0.80, MDE de 1 día con desviación estándar de 2 días (supuesto). Duración: 14 días. Método: prueba A/B de reglas de gamificación.
+
+<a id="toc-experiment-card-5-prioridad-5-q3-experiencia-previa-y-abandono-del-nivel-basico"></a>
+### Experiment Card 5 (Prioridad 5) — Q3: Experiencia previa y abandono del nivel Básico
+
+**Anverso**
+
+- **Pregunta:** ¿Quiénes abandonan antes una simulación de nivel Básico: las personas con experiencia previa en primeros auxilios o las que no la tienen?
+- **Why:** Si quienes ya saben primeros auxilios abandonan lo básico, un modo avanzado (hallazgo 2 de 6.3) retiene a un segmento valioso (brigadistas); si no, no hace falta construirlo.
+- **What:** Preguntar en el registro «¿tienes experiencia previa en primeros auxilios?» y comparar el abandono entre ambos grupos en simulaciones de nivel Básico.
+- **Hipótesis (H1):** Las personas con experiencia previa abandonarán las simulaciones de nivel Básico el doble que las que no la tienen (40 % frente a 20 %, supuesto). **Hipótesis nula (H0):** la experiencia previa no se asocia a diferencias significativas en el abandono (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M9 (abandono de simulaciones, solo nivel Básico). Secundaria: M16 (precisión promedio de quienes terminan). Salud: no aplica, es un estudio observacional.
+- **Condiciones.** Grupo 1: con experiencia previa declarada. Grupo 2: sin experiencia declarada. Población: usuarios que inician al menos una simulación de nivel Básico.
+- **Escala y método.** 79 usuarios por grupo (158 en total), α = 0.05, potencia 0.80, MDE de 20 puntos. Duración: hasta completar la muestra. Método: estudio comparativo de cohortes (observacional; no se asigna el grupo).
+
+<a id="toc-experiment-card-6-prioridad-6-q9-umbral-de-aprobacion"></a>
+### Experiment Card 6 (Prioridad 6) — Q9: Umbral de aprobación
+
+**Anverso**
+
+- **Pregunta:** ¿Cómo cambia la mejora de precisión entre el primer y el segundo intento de una misma simulación si el umbral de aprobación es de 60 %, 70 % o 80 %?
+- **Why:** El umbral de 70 % decide quién cobra monedas. Si es muy bajo, se aprueba sin aprender; si es muy alto, se desanima. Es una decisión educativa y económica a la vez.
+- **What:** Asignar al azar uno de tres umbrales a cada usuario nuevo y comparar cuánto mejora entre el primer y el segundo intento.
+- **Hipótesis (H1):** Con 80 % la mejora de precisión entre intentos será 5 puntos mayor que con 70 % (supuesto). **Hipótesis nula (H0):** el umbral no produce diferencias significativas en la mejora de precisión (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M8 (aprendizaje observable). Secundarias: M17 (tasa de reintento) y M18 (monedas ganadas por usuario). Salud: M20 (abandono tras un intento no aprobado) y M5 (economía de monedas).
+- **Condiciones.** Control (B): 70 %. Variantes A: 60 % y C: 80 %. Población: usuarios nuevos que completan dos intentos de una misma simulación.
+- **Escala y método.** 172 usuarios por variante (516 en total), α = 0.025 por comparación, potencia 0.80, MDE de 5 puntos con desviación estándar de 15 puntos (supuesto). Duración: hasta completar la muestra. Método: prueba A/B/C. Este experimento afecta una regla educativa, por lo que exige vigilar las métricas de salud (8.2.6).
+
+<a id="toc-experiment-card-7-prioridad-7-q2-recompensa-visible-antes-de-empezar"></a>
+### Experiment Card 7 (Prioridad 7) — Q2: Recompensa visible antes de empezar
+
+**Anverso**
+
+- **Pregunta:** ¿Qué efecto tiene mostrar antes de empezar una simulación cuántas monedas pagará ese intento (y que repetir paga la mitad) sobre el número de simulaciones distintas que una persona completa en 14 días?
+- **Why:** Hoy el multiplicador `1 / 2^k` solo se descubre al terminar. Si las personas lo conocen antes, podrían explorar más simulaciones en lugar de repetir la misma, lo que amplía lo que practican.
+- **What:** Mostrar a la mitad de los usuarios, en la tarjeta de cada simulación, la recompensa que pagaría el siguiente intento.
+- **Hipótesis (H1):** Quienes ven la recompensa completarán 0.75 simulaciones distintas más en 14 días (2.0 → 2.75, supuesto). **Hipótesis nula (H0):** mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M2 (amplitud de práctica). Secundarias: M17 (tasa de reintento) y M18 (monedas ganadas por usuario). Salud: M9 (abandono de simulaciones).
+- **Condiciones.** Control (A): tarjeta actual. Experimental (B): tarjeta con la recompensa del próximo intento. Población: usuarios con al menos una simulación completada.
+- **Escala y método.** 63 usuarios por variante (126 en total), α = 0.05, potencia 0.80, MDE de 0.75 simulaciones con desviación estándar de 1.5 (supuesto). Duración: 14 días. Método: prueba A/B.
+
+<a id="toc-experiment-card-8-prioridad-8-q6-producto-sugerido-con-frase-contextual"></a>
+### Experiment Card 8 (Prioridad 8) — Q6: Producto sugerido con frase contextual
+
+**Anverso**
+
+- **Pregunta:** ¿Cómo influye mostrar, tras una simulación aprobada, un producto sugerido con una frase contextual en lugar de la lista genérica sobre la proporción de personas que abren la ficha de un producto?
+- **Why:** La evaluación 6.3 pidió conectar mejor lo practicado con la tienda. Si la frase contextual aumenta el interés, la tienda deja de ser un anexo y pasa a ser parte del aprendizaje.
+- **What:** Cambiar, para la mitad de los usuarios, el encabezado de la sugerencia por una frase del tipo «Producto recomendado para practicar lo aprendido en RCP».
+- **Hipótesis (H1):** La frase contextual aumentará en 10 puntos porcentuales (10 % → 20 %, supuesto) la proporción de personas que abren la ficha de un producto tras una simulación aprobada. **Hipótesis nula (H0):** la frase no produce diferencias significativas en la apertura de fichas (p ≥ 0.05).
+
+**Reverso**
+
+- **Medidas.** Principal: M7 (interés por la tienda). Secundaria: M21 (conversión a carrito desde la sugerencia). Salud: M4 (retención).
+- **Condiciones.** Control (A): sugerencia genérica actual. Experimental (B): sugerencia con frase contextual. Población: usuarios que aprueban una simulación.
+- **Escala y método.** 197 usuarios por variante (394 en total), α = 0.05, potencia 0.80, MDE de 10 puntos. Duración: hasta completar la muestra. Método: prueba A/B de contenido.
+
+<a id="toc-experiment-card-9-prioridad-9-q4-primera-simulacion-y-punto-de-entrada"></a>
+### Experiment Card 9 (Prioridad 9) — Q4: Primera simulación y punto de entrada
+
+**Anverso**
+
+- **Pregunta:** ¿En qué tipo de emergencia y desde qué punto de entrada inician su primera simulación los usuarios nuevos?
+- **Why:** Saber qué atrae primero permite ordenar el catálogo, decidir qué mostrar en el dashboard y elegir con qué contenido empezar una campaña.
+- **What:** Registrar el tipo de emergencia y el punto de entrada de la primera simulación de cada usuario nuevo.
+- **Hipótesis:** Pregunta exploratoria. Se busca la distribución real de preferencias sin intervenir.
+
+**Reverso**
+
+- **Medidas.** Principal: M22 (distribución de la primera simulación por tipo de emergencia, punto de entrada y dificultad). Sin medidas secundarias.
+- **Condiciones.** Población: usuarios nuevos que inician al menos una simulación. No hay grupo de control.
+- **Escala y método.** Al menos 97 primeras simulaciones (margen de error de ±10 puntos al 95 %). Duración: hasta alcanzar la cifra. Método: análisis exploratorio cuantitativo de eventos.
+
+<a id="toc-experiment-card-10-prioridad-10-q10-frecuencia-de-regreso"></a>
+### Experiment Card 10 (Prioridad 10) — Q10: Frecuencia de regreso
+
+**Anverso**
+
+- **Pregunta:** ¿Cada cuánto tiempo vuelven los usuarios a practicar y qué relación existe entre el intervalo entre sesiones y la precisión de la sesión siguiente?
+- **Why:** La retención de habilidades de primeros auxilios decae con el tiempo (1.2). Conocer los intervalos reales indica cuándo conviene recordar a una persona que practique.
+- **What:** Registrar las sesiones de cada usuario durante 45 días y cruzar el intervalo entre sesiones con la precisión de la sesión siguiente.
+- **Hipótesis:** Pregunta exploratoria. Se busca mapear la relación entre la separación de las sesiones y el desempeño.
+
+**Reverso**
+
+- **Medidas.** Principal: M23 (intervalo entre sesiones). Secundaria: M24 (correlación entre el intervalo y la precisión de la sesión siguiente).
+- **Condiciones.** Población: usuarios con al menos tres sesiones. No hay grupo de control.
+- **Escala y método.** Al menos 100 usuarios con tres o más sesiones. Duración: 45 días. Método: análisis exploratorio de cohorte con registro de sesiones.
+
+<a id="toc-resumen-del-plan"></a>
+## Resumen del plan
+
+| Prioridad | Tarjeta | Tipo | Método | Historia de usuario (8.3.1) |
+| :-: | --- | --- | --- | --- |
+| 1 | Q5 — Abandono de una simulación | Exploratoria | Mensaje contextual + entrevistas | Se propone implementarla |
+| 2 | Q7 — Costo del primer cupón | Belief-led | A/B/C | Se propone implementarla |
+| 3 | Q1 — Guía de bienvenida | Belief-led | A/B | Se propone implementarla |
+| 4 a 10 | Q8, Q3, Q9, Q2, Q6, Q4, Q10 | Mixtas | Diversos | Quedan diseñadas y en el backlog |
+
+Siguiendo el consejo del libro de no experimentar con soluciones sin haber contrastado sus premisas, las tres tarjetas de mayor prioridad son las que se convierten en historias de usuario en 8.3.1. Las siete restantes quedan **diseñadas pero no ejecutadas** y esperan en el backlog de preguntas.
 
 <div style="page-break-before: always;"></div>
 
@@ -14038,48 +16652,404 @@ Pendiente.
 <a id="toc-8-2-experiment-design"></a>
 # 8.2. Experiment Design
 
-Pendiente.
+La fase de diseño convierte cada pregunta de 8.1 en un experimento confiable. Siguiendo a Rissen, el diseño descansa en tres pilares: las **hipótesis** (qué creemos que pasará), las **medidas** (cómo detectaremos la evidencia) y las **condiciones** (en qué entorno lo probaremos). A ellos se suman la **escala** (cuánta evidencia hace falta) y el **método** (con qué herramienta se recogerá). Todo se decide antes de escribir una sola línea de código.
 
+Se diseñan las diez preguntas de 8.1.5. Los valores de partida que aparecen como «(supuesto)» no son mediciones: SafeStep no registra hoy el comportamiento de uso (8.1.1), así que cada tasa base es una estimación de planificación que debe reemplazarse por la medición de un experimento de línea base antes de ejecutar el experimento correspondiente.
 
 <a id="toc-8-2-1-hypotheses"></a>
 ## 8.2.1. Hypotheses
 
-Pendiente.
+Una hipótesis es una declaración explícita de una creencia, expresada como una diferencia observable entre el comportamiento actual y el esperado tras una intervención. Para ser utilizable debe ser **testeable** (comprobable con los recursos y el tiempo del equipo), **falseable** (es concebible hallar evidencia que la refute) y **medible** (existe un método tangible para comparar la evidencia con el enunciado). Cada hipótesis se redacta en pareja: la **alternativa (H1)**, que es la apuesta del equipo, y la **nula (H0)**, que asume que el cambio no tiene efecto o que cualquier diferencia es azar. La regla de oro es que el experimento **no busca probar H1, sino reunir evidencia suficiente para rechazar H0**; si el valor p es menor que el nivel de significancia (0.05), se rechaza H0 y se adopta H1.
+
+Las hipótesis se escribieron con la plantilla de XDPD: «Creemos que la respuesta es [creencia], cuya evidencia se reflejará en [medidas], bajo las circunstancias de [condiciones]».
+
+<a id="toc-hipotesis-de-las-preguntas-guiadas-por-una-creencia"></a>
+### Hipótesis de las preguntas guiadas por una creencia
+
+Cada hipótesis muestra la **premisa** (*belief*) que la origina, tomada de la materia prima de 8.1.2, la hipótesis alterna (H1), la nula (H0) y ambas escritas con la plantilla de XDPD. **Criterio común de decisión:** se considera que el experimento respalda H1 cuando el valor p es menor que el nivel de significancia fijado en 8.2.5 y la diferencia observada alcanza al menos el efecto mínimo detectable; en cualquier otro caso se mantiene H0.
+
+**Q7 — Costo del primer cupón**
+
+- **Belief (premisa):** A3: el precio del cupón decide si las monedas se perciben alcanzables y motivan a seguir practicando.
+- **H1:** El precio de 100 SafeCoins aumentará la proporción de usuarios elegibles que canjean su primer cupón en 30 días de 40 % a 60 % frente al precio actual de 150, y el de 200 la reducirá.
+- **H0:** El precio del cupón no produce diferencias significativas en la proporción de canje en 30 días (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que un precio menor para el primer cupón aumenta el canje; la evidencia se reflejará en la proporción de usuarios elegibles que canjean en 30 días, bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
+- **Plantilla de H0:** Creemos que la respuesta es que el precio del primer cupón no cambia el canje; la evidencia se reflejará en una proporción de canje en 30 días sin diferencias significativas entre variantes (M6), bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
+
+**Q1 — Guía de bienvenida**
+
+- **Belief (premisa):** I1 y A1: quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones.
+- **H1:** Los usuarios nuevos que ven la guía de tres pasos terminarán su primera simulación en los primeros 7 días en una proporción 20 puntos mayor (50 % → 70 %) que quienes no la ven.
+- **H0:** La guía no produce diferencias significativas en la proporción de primera simulación terminada en 7 días (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que explicar XP, SafeCoins y misiones al inicio ayuda a terminar la primera simulación; la evidencia se reflejará en la proporción de usuarios nuevos que la terminan en 7 días, bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
+- **Plantilla de H0:** Creemos que la respuesta es que la guía no cambia la primera simulación; la evidencia se reflejará en una activación sin diferencias significativas (M1), bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
+
+**Q8 — Bonificación por racha**
+
+- **Belief (premisa):** I5: premiar la continuidad aumenta los días de práctica.
+- **H1:** Los usuarios con bonificación de +20 % por tres días consecutivos practicarán un día más en 14 días (3 → 4).
+- **H0:** La bonificación no produce diferencias significativas en los días con práctica en 14 días (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que premiar la continuidad aumenta la regularidad; la evidencia se reflejará en los días con al menos una simulación completada en 14 días, bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
+- **Plantilla de H0:** Creemos que la respuesta es que la bonificación no cambia la regularidad; la evidencia se reflejará en días con práctica sin diferencias significativas (M3), bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
+
+**Q3 — Experiencia previa y abandono del nivel Básico**
+
+- **Belief (premisa):** A4: las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico.
+- **H1:** Las personas con experiencia previa declarada abandonarán las simulaciones de nivel Básico en el doble de los casos que las que no tienen experiencia (40 % frente a 20 %).
+- **H0:** La experiencia previa no se asocia a diferencias significativas en el abandono de las simulaciones de nivel Básico (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que quienes ya saben primeros auxilios abandonan lo básico; la evidencia se reflejará en la proporción de simulaciones de nivel Básico iniciadas y no terminadas, bajo las circunstancias de usuarios que declaran o no experiencia previa.
+- **Plantilla de H0:** Creemos que la respuesta es que la experiencia previa no se asocia al abandono del nivel Básico; la evidencia se reflejará en un abandono sin diferencias significativas entre grupos (M9), bajo las circunstancias de usuarios que declaran o no experiencia previa.
+
+**Q9 — Umbral de aprobación**
+
+- **Belief (premisa):** A2: el umbral de aprobación decide cuánto se aprende del primer error.
+- **H1:** Con un umbral de 80 % la mejora de precisión entre el primer y el segundo intento de una misma simulación será 5 puntos mayor que con el umbral actual de 70 %.
+- **H0:** El umbral de aprobación no produce diferencias significativas en la mejora de precisión entre intentos (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que un umbral más exigente impulsa a aprender más del primer error; la evidencia se reflejará en la diferencia de precisión entre el segundo y el primer intento, bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
+- **Plantilla de H0:** Creemos que la respuesta es que el umbral no cambia el aprendizaje entre intentos; la evidencia se reflejará en una mejora de precisión sin diferencias significativas (M8), bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
+
+**Q2 — Recompensa visible antes de empezar**
+
+- **Belief (premisa):** I4: conocer la regla de recompensa orienta a probar simulaciones distintas en lugar de repetir una sola.
+- **H1:** Mostrar antes de empezar cuánto pagará el intento aumentará en 0.75 las simulaciones distintas completadas en 14 días (2.0 → 2.75).
+- **H0:** Mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que conocer la regla de recompensa orienta a probar simulaciones distintas; la evidencia se reflejará en el número de simulaciones distintas completadas en 14 días, bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa del próximo intento.
+- **Plantilla de H0:** Creemos que la respuesta es que ver la recompensa no cambia la amplitud de práctica; la evidencia se reflejará en simulaciones distintas sin diferencias significativas (M2), bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa.
+
+**Q6 — Producto sugerido con frase contextual**
+
+- **Belief (premisa):** I3: un producto relacionado con lo practicado despierta más interés que una lista genérica.
+- **H1:** La frase contextual aumentará en 10 puntos (10 % → 20 %) la proporción de simulaciones aprobadas tras las cuales se abre la ficha de un producto.
+- **H0:** La frase contextual no produce diferencias significativas en la apertura de fichas (p ≥ 0.05).
+- **Plantilla de H1:** Creemos que relacionar el producto con lo practicado despierta interés; la evidencia se reflejará en la proporción de aperturas de ficha tras una simulación aprobada, bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
+- **Plantilla de H0:** Creemos que la respuesta es que la frase contextual no cambia la apertura de fichas; la evidencia se reflejará en una apertura sin diferencias significativas (M7), bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
+
+<a id="toc-preguntas-exploratorias"></a>
+### Preguntas exploratorias
+
+Las preguntas Q5, Q4 y Q10 no parten de una creencia, por lo que no llevan hipótesis alterna ni nula. En su lugar se declara qué se espera descubrir y cuándo se considerará suficiente la evidencia.
+
+| Pregunta | Qué se espera descubrir | Criterio de suficiencia |
+| --- | --- | --- |
+| Q5 | Las causas del abandono de una simulación (duración, dificultad, falta de comprensión del sistema, interrupción u otras) | 30 respuestas y 8 entrevistas, o hasta que las nuevas respuestas dejen de aportar categorías nuevas |
+| Q4 | La distribución real de la primera simulación por tipo de emergencia y por punto de entrada | 97 primeras simulaciones (margen de ±10 puntos al 95 %) |
+| Q10 | El intervalo típico entre sesiones y su relación con la precisión de la sesión siguiente | 100 usuarios con tres o más sesiones |
+
+<a id="toc-verificacion-de-las-hipotesis"></a>
+### Verificación de las hipótesis
+
+| Hipótesis | Testeable | Falseable | Medible |
+| --- | --- | --- | --- |
+| Q7 | Sí: la asignación aleatoria de precio es una configuración del backend | Sí: si la proporción de canje no difiere, H0 se mantiene | Sí: canje registrado en 30 días |
+| Q1 | Sí: una tarjeta en el dashboard con interruptor de variante | Sí: igual proporción en ambos grupos refuta H1 | Sí: primera simulación terminada en 7 días |
+| Q8 | Sí: una regla de bonificación y un contador | Sí: igual cantidad de días activos refuta H1 | Sí: días con simulación completada |
+| Q3 | Sí: una pregunta en el registro y datos de abandono | Sí: igual abandono entre grupos refuta H1 | Sí: simulaciones iniciadas y no terminadas |
+| Q9 | Sí: el umbral es un parámetro de la regla de recompensa | Sí: igual mejora entre intentos refuta H1 | Sí: precisión del segundo menos la del primer intento |
+| Q2 | Sí: un texto adicional en la tarjeta de simulación | Sí: igual cantidad de simulaciones distintas refuta H1 | Sí: simulaciones distintas completadas |
+| Q6 | Sí: un cambio de texto en la sugerencia | Sí: igual apertura de fichas refuta H1 | Sí: apertura de ficha tras una simulación aprobada |
 
 <a id="toc-8-2-2-domain-business-metrics"></a>
 ## 8.2.2. Domain Business Metrics
 
-Pendiente.
+Esta sección alinea la medición de los experimentos con los objetivos del negocio. Aquí se definen **todas** las métricas del dominio de SafeStep que se usarán para evaluar los experimentos, cada una con su **fórmula de cálculo**, su **técnica de recolección** y su **meta deseada**. Es el catálogo cerrado de métricas: las *Experiment Cards* (8.1.5), las medidas (8.2.3) y los indicadores (8.2.7) solo pueden referirse a métricas definidas en esta tabla, por su código. No se permiten métricas ad-hoc ni no definidas previamente; así se evita decidir con *vanity metrics* (visitas totales, clics totales) que no distinguen si la persona aprendió o solo navegó.
+
+**Métrica guía (norte):** **simulaciones aprobadas por usuario activo por semana**. Resume el propósito del producto, que las personas practiquen y mejoren, y es la que se espera que mueva el conjunto de los experimentos.
+
+La **técnica de recolección** indica de dónde sale el dato: *datos existentes* son los que SafeStep ya guarda (intentos terminados, transacciones de monedas, cupones canjeados); *eventos* son los que habilita el plan de seguimiento de 8.2.8, que hoy no existen. Las **metas** que dependen de una tasa base son supuestos de planificación (8.2.5) y se confirman con la línea base; las de preguntas exploratorias son criterios de suficiencia, no de mejora.
+
+| Código | Métrica | Fórmula | Técnica de recolección | Meta deseada | Preguntas |
+| --- | --- | --- | --- | --- | --- |
+| M1 | Activación | Usuarios nuevos que terminan su primera simulación en 7 días ÷ usuarios nuevos | Eventos `account_registered` y `simulation_completed` | ≥ 70 % en la variante con guía (base supuesta 50 %) | Q1 |
+| M2 | Amplitud de práctica | Simulaciones distintas completadas por usuario en 14 días | Datos existentes (intentos terminados) | ≥ 2.75 en la variante con recompensa visible (base supuesta 2.0) | Q2 |
+| M3 | Regularidad | Días con al menos una simulación completada en 14 días | Datos existentes (fecha de finalización de los intentos) | ≥ 4 días con bonificación (base supuesta 3) | Q8 |
+| M4 | Retención | Usuarios de la cohorte que vuelven entre el día 2 y el 7 ÷ usuarios de la cohorte | Evento `session_started` | No bajar más de 5 puntos frente al control (métrica de salud) | Q1, Q6, Q7 |
+| M5 | Economía de monedas | SafeCoins emitidas ÷ SafeCoins gastadas en cupones, por semana | Datos existentes (transacciones de monedas y cupones canjeados) | Entre 1.0 y 3.0 (supuesto, se calibra con la línea base) | Q7, Q9 |
+| M6 | Canje del primer cupón | Usuarios elegibles que canjean su primer cupón en 30 días ÷ usuarios elegibles | Datos existentes (cupones canjeados) y evento `coupon_redeemed` | ≥ 60 % con el precio de 100 monedas (base supuesta 40 %) | Q7 |
+| M7 | Interés por la tienda | Simulaciones aprobadas tras las cuales se abre la ficha de un producto sugerido ÷ simulaciones aprobadas | Eventos `product_suggestion_shown` y `product_opened` | ≥ 20 % con la frase contextual (base supuesta 10 %) | Q6 |
+| M8 | Aprendizaje observable | Precisión del segundo intento menos precisión del primero, en la misma simulación (puntos) | Datos existentes (intentos terminados) | Diferencia de al menos +5 puntos frente al control | Q9 |
+| M9 | Abandono de simulaciones | Simulaciones iniciadas y no terminadas ÷ simulaciones iniciadas | Eventos `simulation_started` y `simulation_completed` | No empeorar más de 5 puntos frente al control; en Q3, describir la diferencia entre grupos (base supuesta 20 % y 40 %) | Q3, Q2, Q5 |
+| M10 | Motivos de abandono | Respuestas por motivo ÷ respuestas totales (%) | Evento `simulation_exit_reason` | 30 respuestas; actuar sobre cualquier motivo que supere 30 % | Q5 |
+| M11 | Respuesta al mensaje de salida | Respuestas al mensaje ÷ veces que se mostró el mensaje | Eventos `simulation_exit_prompted` y `simulation_exit_reason` | ≥ 50 % (supuesto) | Q5 |
+| M12 | Paso de abandono | Distribución de los abandonos por paso (1 a 4) | Evento `simulation_exit_prompted` (propiedad `stepIndex`) | Descriptiva: identificar el paso con más abandonos | Q5 |
+| M13 | Tiempo hasta la primera simulación | Mediana de horas entre el registro y la primera simulación completada | Eventos `account_registered` y `simulation_completed` | Menor que en el control (secundaria de Q1) | Q1 |
+| M14 | Omisión de la guía | Usuarios que omiten la guía sin completarla ÷ usuarios a los que se les mostró | Eventos `welcome_guide_viewed` y `welcome_guide_dismissed` | ≤ 40 % (supuesto) | Q1 |
+| M15 | Racha de tres días | Usuarios que completan simulaciones tres días seguidos ÷ usuarios del grupo | Evento `streak_updated` | Mayor en la variante con bonificación (secundaria de Q8) | Q8 |
+| M16 | Precisión promedio | Promedio de la precisión (%) de las simulaciones completadas | Datos existentes (intentos terminados) | No bajar más de 3 puntos frente al control (métrica de salud) | Q8, Q3 |
+| M17 | Tasa de reintento | Intentos de una simulación ya intentada antes por la misma persona ÷ intentos totales | Datos existentes (intentos terminados) | Descriptiva; no se fija meta | Q2, Q9 |
+| M18 | Monedas ganadas por usuario | SafeCoins ganadas por usuario en la ventana del experimento | Datos existentes (transacciones de monedas) | Descriptiva; vigilar junto con M5 | Q7, Q8, Q9, Q2 |
+| M19 | Saldo sin gastar | Mediana del saldo de monedas al día 30 | Evento `session_started` (propiedad `balance`) | Descriptiva; vigilar junto con M5 | Q7 |
+| M20 | Abandono tras un intento no aprobado | Usuarios con un intento no aprobado que no inician otra simulación en 7 días ÷ usuarios con un intento no aprobado | Eventos `simulation_completed` (propiedad `passed`) y `simulation_started` | No empeorar más de 5 puntos frente al control (métrica de salud) | Q9 |
+| M21 | Conversión a carrito desde la sugerencia | Usuarios que agregan al carrito un producto abierto desde la sugerencia ÷ usuarios que lo abrieron | Eventos `product_opened` y `product_added_to_cart` | Descriptiva (secundaria de Q6) | Q6 |
+| M22 | Distribución de la primera simulación | Primeras simulaciones por tipo de emergencia, por punto de entrada y por dificultad (%) | Evento `simulation_started` (primera de cada usuario) | 97 primeras simulaciones (±10 puntos al 95 %) | Q4 |
+| M23 | Intervalo entre sesiones | Mediana de días entre sesiones consecutivas de un usuario | Evento `session_started` | Descriptiva: 100 usuarios con tres o más sesiones | Q10 |
+| M24 | Correlación intervalo–precisión | Correlación de Spearman entre el intervalo previo y la precisión de la sesión siguiente | Eventos `session_started` y `simulation_completed` | Descriptiva: informar el coeficiente y su intervalo | Q10 |
+
+**Equilibrio entre métricas.** M5 es una métrica de equilibrio de la economía del producto: si las monedas se emiten mucho más rápido de lo que se gastan, pierden valor; si casi no se emiten, no motivan. Los experimentos Q7, Q8 y Q9 modifican las entradas y salidas de esa economía, por lo que M5 se vigila como métrica de salud en ellos.
 
 <a id="toc-8-2-3-measures"></a>
 ## 8.2.3. Measures
 
-Pendiente.
+Las medidas de cada experimento se eligieron con los criterios de XDPD: **representativas** (reflejan el comportamiento y no solo el volumen), **calculadas o proporcionales** cuando una proporción revela mejor la intención que un conteo bruto, y **frugales** (se mide solo lo necesario durante el tiempo necesario). Además de la medida principal se definen **métricas de salud** (*health metrics*) que avisan si el experimento mejora una cosa pero daña otra; son el mecanismo del principio de «no hacer daño». Todas son métricas de 8.2.2 y se citan por su código.
+
+| Pregunta | Medida principal | Medidas secundarias | Métricas de salud |
+| --- | --- | --- | --- |
+| Q5 | M10 Motivos de abandono | M11 Respuesta al mensaje de salida; M12 Paso de abandono | M9 Abandono de simulaciones (que el mensaje no lo aumente) |
+| Q7 | M6 Canje del primer cupón | M18 Monedas ganadas por usuario; M19 Saldo sin gastar | M5 Economía de monedas; M4 Retención |
+| Q1 | M1 Activación | M13 Tiempo hasta la primera simulación; M14 Omisión de la guía | M4 Retención |
+| Q8 | M3 Regularidad | M15 Racha de tres días; M18 Monedas ganadas por usuario | M16 Precisión promedio (para detectar práctica más frecuente pero peor) |
+| Q3 | M9 Abandono de simulaciones (solo nivel Básico) | M16 Precisión promedio | No aplica: es un estudio observacional sin intervención |
+| Q9 | M8 Aprendizaje observable | M17 Tasa de reintento; M18 Monedas ganadas por usuario | M20 Abandono tras un intento no aprobado; M5 Economía de monedas |
+| Q2 | M2 Amplitud de práctica | M17 Tasa de reintento; M18 Monedas ganadas por usuario | M9 Abandono de simulaciones |
+| Q6 | M7 Interés por la tienda | M21 Conversión a carrito desde la sugerencia | M4 Retención |
+| Q4 | M22 Distribución de la primera simulación | — | No aplica: sin intervención |
+| Q10 | M23 Intervalo entre sesiones | M24 Correlación intervalo–precisión | No aplica: sin intervención |
+
+**Medidas descartadas.** No se medirán visitas totales a páginas, clics totales ni tiempo total en la aplicación: son volúmenes que no distinguen si la persona aprendió o solo navegó, y no están definidos en 8.2.2. Tampoco se capturará ningún dato personal; las medidas usan un identificador seudónimo (8.2.8).
 
 <a id="toc-8-2-4-conditions"></a>
 ## 8.2.4. Conditions
 
-Pendiente.
+Las condiciones delimitan el entorno, el grupo y el flujo bajo los cuales opera cada experimento. En una prueba A/B hay una **condición de control** (la experiencia sin cambios, que actúa asumiendo que H0 es cierta) y una o más **condiciones experimentales** (expuestas al cambio, diseñadas para reunir evidencia que permita rechazar H0). En las preguntas exploratorias las condiciones describen el contexto de la observación.
+
+| Pregunta | Control | Condición(es) experimental(es) | Población | Asignación |
+| --- | --- | --- | --- | --- |
+| Q5 | No aplica | Mensaje de salida con cinco opciones al abandonar a medias | Quienes salen de una simulación tras responder al menos un paso | Todos los que cumplen el gatillo |
+| Q7 | B: 150 monedas (precio actual) | A: 100 monedas; C: 200 monedas | Usuarios nuevos que ganaron al menos 100 monedas | Al azar, 1/3 por variante, fija desde el registro |
+| Q1 | A: dashboard actual | B: dashboard con la guía de tres pasos | Usuarios nuevos | Al azar, 1/2 por variante |
+| Q8 | A: sin bonificación | B: contador de racha y bonificación de +20 % | Usuarios con al menos una simulación completada | Al azar, 1/2 por variante |
+| Q3 | Grupo 2: sin experiencia declarada | Grupo 1: con experiencia declarada | Usuarios que inician una simulación de nivel Básico | Autodeclarada en el registro (observacional) |
+| Q9 | B: umbral de 70 % | A: umbral de 60 %; C: umbral de 80 % | Usuarios nuevos | Al azar, 1/3 por variante, fija desde el registro |
+| Q2 | A: tarjeta actual | B: tarjeta con la recompensa del próximo intento | Usuarios con al menos una simulación completada | Al azar, 1/2 por variante |
+| Q6 | A: sugerencia genérica | B: sugerencia con frase contextual | Usuarios que aprueban una simulación | Al azar, 1/2 por variante |
+| Q4 | No aplica | Observación sin intervención | Usuarios nuevos que inician una simulación | Todos |
+| Q10 | No aplica | Observación sin intervención | Usuarios con tres o más sesiones | Todos |
+
+**Reglas comunes de las condiciones.**
+
+1. **Asignación estable.** La variante de un usuario se calcula a partir de su identificador seudónimo y el nombre del experimento, de modo que la misma persona ve siempre la misma variante.
+2. **Exclusiones.** Se excluyen cuentas de administración, cuentas de prueba y usuarios que participaron en otro experimento que interfiere con el mismo recorrido (ver 8.2.6).
+3. **Población realista.** Los grupos se arman con usuarios reales de los tres segmentos objetivo (1.3), no con datos sembrados.
 
 <a id="toc-8-2-5-scale-calculations-and-decisions"></a>
 ## 8.2.5. Scale Calculations and Decisions
 
-Pendiente.
+La escala es la cantidad de evidencia que hay que reunir para que una respuesta sea útil y confiable. Depende de tres parámetros que protegen al producto de los dos errores posibles:
+
+- **Nivel de significancia (α = 0.05):** la probabilidad aceptada de un falso positivo (error tipo I): creer que hay una mejora cuando solo hay ruido.
+- **Poder estadístico (1 − β = 0.80):** la probabilidad de detectar un efecto real; su complemento es el falso negativo (error tipo II): descartar una mejora real porque el experimento no fue lo bastante sensible.
+- **Efecto mínimo detectable (MDE):** el cambio más pequeño, respecto de la métrica base, que justificaría implementar la función. Puede expresarse como diferencia absoluta (de 50 % a 70 % son 20 puntos) o relativa (un aumento de 40 %).
+
+Cuanto menor es el MDE o mayor la certeza exigida, mayor es la muestra y más largo el experimento. Por eso se fijó un MDE que justifica el esfuerzo de construir cada cambio y no uno arbitrariamente pequeño.
+
+<a id="toc-formulas"></a>
+### Fórmulas
+
+Para comparar dos proporciones, con prueba bilateral, el tamaño por variante es:
+
+`n = (Z(1−α/2) + Z(1−β))² · [p₁(1 − p₁) + p₂(1 − p₂)] / (p₂ − p₁)²`
+
+Para comparar dos medias, con desviación estándar σ y diferencia mínima δ:
+
+`n = 2 · σ² · (Z(1−α/2) + Z(1−β))² / δ²`
+
+Con α = 0.05 y potencia 0.80, `Z(0.975) = 1.96` y `Z(0.80) = 0.8416`. En los experimentos con tres variantes se compara cada variante contra el control y se aplica la **corrección de Bonferroni**: α = 0.05 / 2 = 0.025 por comparación (`Z(0.9875) = 2.2414`). Para las preguntas exploratorias se usa el margen de error de una proporción: `n = Z² · 0.25 / e²`, que con e = ±10 puntos y 95 % de confianza da 97.
+
+<a id="toc-resultado-del-calculo"></a>
+### Resultado del cálculo
+
+| Pregunta | Medida | Valor base (supuesto) | MDE | σ (supuesto) | α | n por variante | Total |
+| --- | --- | --- | --- | --- | --- | :-: | :-: |
+| Q1 | Proporción | 50 % | +20 puntos (relativo +40 %) | — | 0.05 | 91 | 182 |
+| Q2 | Media | 2.0 simulaciones | +0.75 (relativo +37 %) | 1.5 | 0.05 | 63 | 126 |
+| Q3 | Proporción | 20 % | +20 puntos (relativo +100 %) | — | 0.05 | 79 | 158 |
+| Q6 | Proporción | 10 % | +10 puntos (relativo +100 %) | — | 0.05 | 197 | 394 |
+| Q7 | Proporción | 40 % | +20 puntos (relativo +50 %) | — | 0.025 | 115 | 345 |
+| Q8 | Media | 3.0 días | +1 día (relativo +33 %) | 2.0 | 0.05 | 63 | 126 |
+| Q9 | Media | +8 puntos de mejora | +5 puntos | 15 | 0.025 | 172 | 516 |
+| Q4 | Proporción (precisión) | — | ±10 puntos | — | 95 % | — | 97 |
+| Q5 | Saturación de categorías | — | — | — | — | — | 30 respuestas + 8 entrevistas |
+| Q10 | Cohorte | — | — | — | — | — | 100 usuarios |
+
+<a id="toc-duracion-estimada"></a>
+### Duración estimada
+
+La duración depende del tráfico que SafeStep reciba, que hoy no se conoce. Se estima en dos escenarios supuestos: **30 usuarios nuevos por semana** (conservador, sin campaña) y **100 por semana** (con una campaña dirigida a universidades, comunidades vecinales y grupos de brigadistas). La duración es el tiempo para reunir la muestra más la ventana de observación; el porcentaje es la fracción de usuarios nuevos que entra a la población del experimento (supuesto).
+
+| Pregunta | Entra a la población | Ventana | Con 30 por semana | Con 100 por semana |
+| --- | :-: | :-: | :-: | :-: |
+| Q1 | 100 % | 7 días | 7.1 semanas | 2.8 semanas |
+| Q2 | 70 % | 14 días | 8.0 semanas | 3.8 semanas |
+| Q3 | 24 % (grupo con experiencia que inicia nivel Básico) | 7 días | 12.0 semanas | 4.3 semanas |
+| Q4 | 80 % | — | 4.0 semanas | 1.2 semanas |
+| Q5 | 16 % (inician, abandonan y responden) | — | 6.2 semanas | 1.9 semanas |
+| Q6 | 60 % | — | 21.9 semanas | 6.6 semanas |
+| Q7 | 50 % | 30 días | 27.3 semanas | 11.2 semanas |
+| Q8 | 70 % | 14 días | 8.0 semanas | 3.8 semanas |
+| Q9 | 40 % | 14 días | 45.0 semanas | 14.9 semanas |
+| Q10 | 20 % | 45 días | 23.1 semanas | 11.4 semanas |
+
+<a id="toc-reglas-de-decision"></a>
+### Reglas de decisión
+
+Un experimento solo vale si cambia lo que el equipo hace después. Por eso se fija de antemano qué se decidirá según el resultado, una vez reunida la muestra completa y sin haber mirado antes.
+
+| Resultado | Decisión |
+| --- | --- |
+| El valor p es menor que α y la diferencia alcanza el efecto mínimo detectable, sin deterioro en las métricas de salud | **Adoptar** la variante para todos los usuarios |
+| El valor p es menor que α, pero la diferencia es menor que el efecto mínimo | **Iterar**: el efecto existe pero es menor que el que justifica el cambio; se adopta solo si su costo de mantenimiento es muy bajo, o se rediseña la variante |
+| El valor p es mayor o igual que α con la muestra completa | **Descartar** la variante, mantener H0 y revisar la premisa que la originó |
+| Alguna métrica de salud empeora más que el margen fijado en 8.2.2 | **No adoptar**, aunque la medida principal mejore, y registrar el daño observado |
+| La muestra no se completó | **Informar como evidencia preliminar**, sin declarar significancia, y decidir si se amplía el plazo |
+
+**Qué se hará con cada pregunta si se rechaza H0:**
+
+| Pregunta | Decisión si se confirma H1 |
+| --- | --- |
+| Q7 | Fijar como precio estándar del primer cupón el de la variante ganadora y recalibrar los demás cupones |
+| Q1 | Mostrar la guía de bienvenida a todos los usuarios nuevos |
+| Q8 | Activar la bonificación por racha para todos los usuarios |
+| Q3 | Construir el modo avanzado para quienes tienen experiencia (hallazgo 2 de 6.3) |
+| Q9 | Cambiar el umbral de aprobación por el de la variante ganadora, con revisión educativa previa |
+| Q2 | Mostrar la recompensa del próximo intento en todas las tarjetas de simulación |
+| Q6 | Usar la frase contextual en todas las sugerencias de producto |
+| Q5, Q4, Q10 | No tienen decisión de adopción: sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas |
+
+<a id="toc-decisiones-de-escala"></a>
+### Decisiones de escala
+
+1. **Medir antes de comparar.** Como las tasas base son supuestos, la primera acción es un **experimento de línea base** de dos semanas, sin intervención, que registre los eventos de 8.2.8. Los cálculos se rehacen con las tasas medidas. Si una tasa base real difiere mucho del supuesto, cambia el tamaño de muestra y la decisión de ejecutar.
+2. **Umbral de ejecutabilidad.** Se considera ejecutable en un periodo académico un experimento que reúna su muestra en **12 semanas o menos**. Con 30 usuarios nuevos por semana lo son Q1, Q2, Q4, Q5, Q8 y, en el límite, Q3; con 100 por semana lo son todos salvo Q9 (14.9 semanas). Q9 queda diseñado pero no se ejecutará salvo que el tráfico supere ese nivel o se acepte un MDE mayor, y por modificar una regla educativa exige además una revisión previa del equipo.
+3. **Corrección por comparaciones múltiples.** Q7 y Q9 usan Bonferroni (α = 0.025) porque comparan dos variantes con el mismo control.
+4. **Qué se hará si no se alcanza la muestra.** No se declarará significancia con menos usuarios que el tamaño calculado. Un resultado con muestra incompleta se informa como evidencia preliminar, con su intervalo de confianza, y no como respuesta a la pregunta.
+5. **Regla de «no mirar».** No se revisan los resultados antes de alcanzar la muestra: solo se verifica, a los pocos días de empezar, que los datos se estén registrando, y después la cantidad de datos, no los resultados. Detener un experimento al ver una ventaja prematura invalida su confiabilidad estadística.
+6. **Experimentos de línea base y exploratorios.** Q4, Q5 y Q10 no calculan poder estadístico porque no hay hipótesis que falsear; su escala se define por precisión (Q4), saturación de categorías (Q5) y tamaño de cohorte (Q10).
 
 <a id="toc-8-2-6-methods-selection"></a>
 ## 8.2.6. Methods Selection
 
-Pendiente.
+El método es el vehículo técnico con el que se recogerán los datos. No todo experimento de software es una prueba A/B, y no toda prueba A/B exige modificar el código en producción. Para cada pregunta se aplicó el filtro de **lo más simple útil** (*simplest useful thing*): el método más económico y rápido que siga siendo capaz de alcanzar el MDE diseñado sin contaminar los datos.
+
+| Pregunta | Objeto de indagación | Método elegido | Por qué es lo más simple útil | Alternativa descartada |
+| --- | --- | --- | --- | --- |
+| Q5 | Causas del abandono | Mensaje contextual en la aplicación más entrevistas breves (método mixto) | Pregunta en el momento exacto del abandono, cuando el motivo está fresco; las entrevistas profundizan | Encuesta posterior por correo: menor respuesta y recuerdo impreciso |
+| Q7 | Efecto del precio del cupón | Prueba A/B/C con asignación aleatoria | El precio es un parámetro del backend; una prueba controlada aísla su efecto | Preguntar a los usuarios cuánto pagarían: las respuestas declaradas no predicen la conducta |
+| Q1 | Efecto de la guía de bienvenida | Prueba A/B | Una tarjeta con interruptor de variante; no cambia la lógica de negocio | Entrevistas de usabilidad: no estiman proporciones |
+| Q8 | Efecto de la bonificación por racha | Prueba A/B de reglas de gamificación | La bonificación es una regla de cálculo de monedas | Simulación con datos sembrados: no refleja el comportamiento real |
+| Q3 | Diferencia entre dos grupos de usuarios | Estudio comparativo de cohortes (observacional) | No se puede asignar la experiencia previa; basta clasificar y comparar | Experimento asignando la experiencia: imposible |
+| Q9 | Efecto del umbral de aprobación | Prueba A/B/C | El umbral es un parámetro de la regla de recompensa | Cambiar el umbral para todos y comparar antes y después: confunde el efecto con el tiempo |
+| Q2 | Efecto de ver la recompensa | Prueba A/B | Un texto adicional en la tarjeta | Prototipo en papel: no mide conducta repetida |
+| Q6 | Efecto de la frase contextual | Prueba A/B de contenido | Cambia únicamente un texto | Entrevistas: no miden clics reales |
+| Q4 | Preferencias iniciales | Análisis exploratorio de eventos | El evento de inicio ya basta | Encuesta de preferencias: sesgo de deseabilidad |
+| Q10 | Frecuencia y desempeño | Análisis exploratorio de cohorte con registro de sesiones | Los eventos de sesión y de simulación ya permiten el cruce | Diario del usuario: carga excesiva |
+
+<a id="toc-herramienta-de-recoleccion-y-analisis"></a>
+### Herramienta de recolección y análisis
+
+Además del método de cada pregunta hay que decidir con qué herramienta se recogerán y analizarán los datos. Se compararon cinco opciones con criterios cualitativos; los planes y precios de cada proveedor cambian, por lo que deben verificarse antes de contratar cualquiera.
+
+| Criterio | Registro propio (eventos en PostgreSQL) | Google Analytics 4 | Mixpanel | PostHog | Matomo |
+| --- | --- | --- | --- | --- | --- |
+| Costo | Sin costo adicional: usa la base de datos existente | Gratuito con límites en los informes | Plan gratuito con límite de eventos | Código abierto; también ofrece servicio alojado | Código abierto autoalojado; el servicio alojado es de pago |
+| Cruce con datos internos (intentos, monedas, cupones) | Directo, con una consulta SQL | Requiere exportar a un almacén de datos externo | Requiere sincronizar datos | Requiere sincronizar datos | Requiere sincronizar datos |
+| Asignación de variantes | La decide el backend y queda en el mismo registro | Depende de herramientas externas de pruebas | Depende de integraciones | Incluye banderas de funcionalidad y experimentos | Complemento o integración externa |
+| Control y privacidad de los datos | Total: los datos no salen de la infraestructura y se pueden borrar a los 90 días | Los datos se procesan en servicios de terceros | Servicio de terceros | Total si se autoaloja | Total si se autoaloja |
+| Esfuerzo de integración | Medio: hay que construir el punto de entrada y el servicio del frontend (TS32 y TS34) | Bajo | Bajo | Medio | Medio |
+| Análisis estadístico | Hay que calcularlo (pruebas de proporciones y de medias) | Informes de exploración, sin prueba de hipótesis | Informes de embudos y retención | Incluye análisis de experimentos | Informes básicos |
+
+**Decisión.** Se adopta el **registro propio** como fuente primaria de datos. Las razones son tres. Primero, las métricas más importantes (M5, M6, M8, M16, M18) combinan datos de uso con intentos, monedas y cupones que ya están en la base de datos de SafeStep, y cruzarlos es inmediato si los eventos viven allí. Segundo, el backend asigna las variantes y debe guardarlas junto al evento, sin depender de un servicio externo. Tercero, los datos de uso de personas que practican primeros auxilios se mantienen bajo control del equipo, de acuerdo con la Ley N.° 29733 de Protección de Datos Personales del Perú, con retención limitada a 90 días tras el experimento. El costo es construir el registro (historias TS32 a TS34) y calcular a mano las pruebas estadísticas, algo asumible porque solo se usan dos fórmulas (8.2.5). Si el volumen o la necesidad de análisis crecen, PostHog es la alternativa que se reevaluaría, porque se puede autoalojar y trae análisis de experimentos.
+
+<a id="toc-principios-que-rigen-todos-los-experimentos"></a>
+### Principios que rigen todos los experimentos
+
+- **No hacer daño.** El riesgo colateral sobre la experiencia de los usuarios debe ser proporcional al aprendizaje esperado. Los experimentos no tocan pagos reales: las SafeCoins no tienen valor monetario y no se modifica el pago con Stripe. Las métricas de salud de 8.2.3 son la alerta temprana; si una de ellas empeora de forma marcada por razones técnicas (por ejemplo, errores del sistema), el experimento se detiene sin revisar la medida principal.
+- **Datos mínimos y seudónimos.** Se registra un identificador seudónimo, nunca nombres, correos ni texto libre que identifique a alguien. Las respuestas libres de Q5 son opcionales y se revisan antes de citarse.
+- **Consentimiento.** Se informa en la aplicación que las pantallas pueden variar para mejorar el producto y que hay registro anónimo de uso; las entrevistas de Q5 requieren aceptación explícita.
+- **Experimentos en paralelo.** Dos experimentos que actúan sobre el mismo recorrido pueden contaminarse. Q1 (primera simulación) y Q7 (primer cupón) comparten a los usuarios nuevos y Q1 modifica cuántas monedas se ganan al principio, lo que afecta quién es elegible para Q7. Por eso se ejecutan en fases: **fase 1** (semanas 1 a 8): línea base, Q5 y Q1; **fase 2**: Q7, con usuarios que se registraron después de cerrar Q1. Q5 no asigna variantes (solo pregunta al abandonar) y puede correr junto a cualquiera de los dos.
+- **Asignación independiente.** Cuando dos experimentos sí coinciden, cada uno usa su propio nombre en el cálculo de la variante, de modo que las asignaciones no estén correlacionadas.
 
 <a id="toc-8-2-7-data-analytics-goals-kpis-and-metrics-selection"></a>
 ## 8.2.7. Data Analytics: Goals, KPIs and Metrics Selection
 
-Pendiente.
+Para no medir «todo» se parte de los objetivos analíticos, se derivan las preguntas que los responden y se eligen los indicadores mínimos: un enfoque Goal–Question–Metric. Medir sin propósito genera deuda técnica, ralentiza la aplicación y aumenta el riesgo de privacidad; por eso cada indicador de la tabla se retirará al terminar el experimento que lo necesita.
+
+| Objetivo analítico | Pregunta | KPI | Meta o umbral de decisión | Fuente | Frecuencia de revisión |
+| --- | --- | --- | --- | --- | --- |
+| Entender por qué se abandona | Q5 | M10 Motivos de abandono (%) | 30 respuestas en total; actuar sobre cualquier motivo que supere 30 % | Evento de motivo de salida | Al cerrar el experimento |
+| Calibrar el valor de las monedas | Q7 | M6 Canje del primer cupón en 30 días, por variante | Diferencia de 20 puntos con p < 0.025 | Cupones canjeados | Al cerrar el experimento |
+| Mejorar la activación | Q1 | M1 Activación | Diferencia de 20 puntos con p < 0.05 | Eventos de inicio y fin de simulación | Al cerrar el experimento |
+| Sostener la regularidad | Q8, Q10 | M3 Regularidad; M23 Intervalo entre sesiones | +1 día con p < 0.05; intervalo descriptivo | Intentos y sesiones | Al cerrar el experimento |
+| Retener a quienes tienen experiencia | Q3 | M9 Abandono de simulaciones (nivel Básico), por grupo | Diferencia de 20 puntos con p < 0.05 | Inicio, fin y perfil | Al cerrar el experimento |
+| Equilibrar la economía | Q7, Q8, Q9 | M5 Economía de monedas | Entre 1.0 y 3.0 (supuesto, a calibrar con la línea base) | Transacciones de monedas | Semanal, como métrica de salud |
+| Medir aprendizaje observable | Q9 | M8 Aprendizaje observable | +5 puntos con p < 0.025 | Intentos | Al cerrar el experimento |
+| Vincular tienda y aprendizaje | Q6 | M7 Interés por la tienda | +10 puntos con p < 0.05 | Eventos de tienda | Al cerrar el experimento |
+
+**Indicadores que no se usarán.** Visitas totales, clics totales y tiempo total en la aplicación (medidas de volumen sin interpretación), y la satisfacción declarada como sustituto del comportamiento: los antecedentes de 1.2 muestran que el interés y la autopercepción no equivalen a estar preparado.
+
+**Qué datos ya existen y cuáles faltan.** Los intentos terminados, las transacciones de monedas y los cupones canjeados ya se guardan y alimentan M2, M3, M5, M8, M16, M17 y M18 (y parte de M6). Faltan los eventos de inicio de simulación, abandono, navegación, sesión, tienda, carrito y asignación de variante, que habilitan el resto de las métricas de 8.2.2 y que se definen en 8.2.8. Hasta que existan, los experimentos que dependen de ellos no pueden ejecutarse.
 
 <a id="toc-8-2-8-web-and-mobile-tracking-plan"></a>
 ## 8.2.8. Web and Mobile Tracking Plan
 
-Pendiente.
+El plan de seguimiento define qué eventos emite la aplicación, cuándo y con qué propiedades. Se limita a lo que necesitan los diez experimentos.
+
+**Propiedades comunes a todos los eventos**
+
+| Propiedad | Tipo | Descripción |
+| --- | --- | --- |
+| `eventId` | texto | Identificador único del evento, para evitar duplicados |
+| `occurredAt` | fecha y hora (UTC) | Momento del evento |
+| `userKey` | texto | Identificador seudónimo del usuario (huella del identificador interno, sin nombre ni correo) |
+| `sessionId` | texto | Identificador de la sesión de uso |
+| `platform` | `web` o `mobile` | Plataforma que emite el evento |
+| `appVersion` | texto | Versión de la aplicación |
+| `assignments` | objeto | Variante asignada en cada experimento activo, por ejemplo `{"welcome-guide": "B"}` |
+
+**Eventos**
+
+| Evento | Se emite cuando | Propiedades propias | Preguntas | Web | Móvil |
+| --- | --- | --- | --- | --- | --- |
+| `account_registered` | Se crea una cuenta | `priorExperience` (sí o no) | Q3 | Se implementa | Pendiente |
+| `session_started` | La persona abre la aplicación con sesión iniciada | `balance` (saldo de SafeCoins) | Q7, Q10 | Se implementa | Pendiente |
+| `welcome_guide_viewed` | Se muestra la guía de bienvenida | — | Q1 | Se implementa | Pendiente |
+| `welcome_guide_step` | Se avanza un paso de la guía | `step` (1 a 3) | Q1 | Se implementa | Pendiente |
+| `welcome_guide_dismissed` | Se omite o se cierra la guía | `completed` (sí o no) | Q1 | Se implementa | Pendiente |
+| `simulation_started` | Se contesta o se abre el primer paso de una simulación | `simulationId`, `emergencyType`, `difficulty`, `entryPoint` | Q1, Q3, Q4, Q5 | Se implementa | Pendiente |
+| `simulation_step_answered` | Se responde un paso | `stepIndex`, `correct` | Q5, Q9 | Se implementa | Pendiente |
+| `simulation_exit_prompted` | Se muestra el mensaje de salida | `stepIndex` | Q5 | Se implementa | Pendiente |
+| `simulation_exit_reason` | La persona elige un motivo | `reason`, `hasFreeText`, `stepIndex` | Q5 | Se implementa | Pendiente |
+| `simulation_completed` | Se termina una simulación | `simulationId`, `accuracy`, `passed`, `attemptNumber`, `earnedCoins`, `multiplier`, `passThreshold` | Q1, Q2, Q3, Q8, Q9, Q10 | Se implementa | Pendiente |
+| `reward_preview_viewed` | Se muestra la recompensa del próximo intento | `previewCoins` | Q2 | Se implementa | Pendiente |
+| `streak_updated` | Cambia la racha de días consecutivos | `streakDays`, `bonusApplied` | Q8 | Se implementa | Pendiente |
+| `coupon_viewed` | Se abre la página de cupones | `balance` | Q7 | Se implementa | Pendiente |
+| `coupon_redeemed` | Se canjea un cupón | `couponId`, `costShown`, `balanceBefore` | Q7 | Se implementa | Pendiente |
+| `product_suggestion_shown` | Se muestra la sugerencia tras una simulación aprobada | `variant`, `productId` | Q6 | Se implementa | Pendiente |
+| `product_opened` | Se abre la ficha de un producto sugerido | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
+| `product_added_to_cart` | Se agrega al carrito un producto abierto desde la sugerencia | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
+
+**Cobertura de las métricas.** Cada métrica de 8.2.2 se puede calcular con los datos que ya existen o con los eventos de esta tabla, y ningún evento queda sin una métrica que lo justifique:
+
+| Evento | Métricas que alimenta |
+| --- | --- |
+| `account_registered` | M1, M13 |
+| `session_started` | M4, M19, M23, M24 |
+| `welcome_guide_viewed`, `welcome_guide_step`, `welcome_guide_dismissed` | M14 |
+| `simulation_started` | M9, M20, M22 |
+| `simulation_step_answered` | Análisis del paso de abandono (apoya a M12) |
+| `simulation_exit_prompted` | M11, M12 |
+| `simulation_exit_reason` | M10, M11 |
+| `simulation_completed` | M1, M9, M13, M16, M17, M18, M20, M24 |
+| `reward_preview_viewed` | Verifica la exposición a la variante de Q2 (M2) |
+| `streak_updated` | M15 |
+| `coupon_viewed`, `coupon_redeemed` | M6 |
+| `product_suggestion_shown`, `product_opened`, `product_added_to_cart` | M7, M21 |
+
+**Reglas de captura**
+
+1. Los eventos se envían en lotes al backend mediante un punto de entrada nuevo (`POST /api/v1/analytics/events`), que los valida y los guarda en una tabla propia, separada de los datos del producto.
+2. Si el envío falla, no se interrumpe la experiencia de la persona: el evento se descarta o se reintenta una vez.
+3. El texto libre de `simulation_exit_reason` no se guarda en la tabla de eventos; si la persona lo escribe, se almacena aparte, solo con el identificador seudónimo.
+4. Los eventos se conservan 90 días después de cerrar el experimento que los necesita y luego se eliminan; la tabla no se usa para ningún otro fin.
+5. **Móvil.** La aplicación Android (5.2.5) todavía no emite eventos de analítica; cuando lo haga usará el mismo esquema con `platform = mobile`, de modo que los resultados de web y móvil se puedan comparar. Esa columna se completará entonces.
 
 <div style="page-break-before: always;"></div>
 
@@ -14087,18 +17057,191 @@ Pendiente.
 <a id="toc-8-3-experimentation"></a>
 # 8.3. Experimentation
 
-Pendiente.
-
+Esta fase lleva a la práctica las tarjetas de experimento de 8.1.5. Siguiendo la indicación del curso, no se implementan las diez preguntas: se toman las de mayor prioridad de la matriz (8.1.4), se redactan sus historias de usuario y se ordenan en un backlog «To-Be», es decir, el backlog del producto tal como queremos que sea después de aprender. Las tres tarjetas de mayor prioridad son Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). Las otras siete quedan diseñadas y en espera.
 
 <a id="toc-8-3-1-to-be-user-stories"></a>
 ## 8.3.1. To-Be User Stories
 
-Pendiente.
+Las historias siguen el formato de 3.2: **Como [rol], quiero [necesidad], para [beneficio]**, con criterios de aceptación en Gherkin (**Dado que / Cuando / Entonces**). Continúan la numeración existente (la última historia de usuario es US61 y la última historia técnica es TS31). Cada historia se vincula con la tarjeta de experimento que la origina, para conservar la trazabilidad entre la pregunta, la hipótesis y el código.
+
+**Trazabilidad entre experimentos e historias**
+
+| Historia | Título | Tarjeta | Hipótesis o propósito | Épica |
+| --- | --- | --- | --- | --- |
+| US62 | Indicar por qué abandono una simulación | Q5 | Exploratoria: descubrir las causas del abandono | EP03 |
+| US63 | Ver el precio del cupón de mi variante de experimento | Q7 | H1: un precio de 100 monedas sube el canje en 20 puntos | EP06 |
+| US64 | Ver una guía de bienvenida | Q1 | H1: la guía sube en 20 puntos la primera simulación terminada | EP02 |
+| US65 | Consultar el avance de recolección de un experimento | Todas | Verificar que se alcanzó la muestra sin mirar resultados | EP07 |
+| TS32 | Registrar eventos de uso | Todas | Habilita las medidas de 8.2.8 | EP09 |
+| TS33 | Asignar variantes de experimento de forma estable | Q7, Q1 | Garantiza la asignación aleatoria y estable de 8.2.4 | EP09 |
+| TS34 | Enviar eventos desde el frontend | Todas | Captura en la aplicación web los eventos de 8.2.8 | EP09 |
+| TS35 | Probar automáticamente cada variante | Q7, Q1, Q5 | Evita que una variante rompa el flujo central | EP09 |
+
+<table border="1" cellpadding="6" cellspacing="0" width="100%">
+  <tbody>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>US62</td><td>usuario</td><td>#92</td><td>EP03</td></tr>
+    <tr><th>Title</th><td colspan="3">Indicar por qué abandono una simulación</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> usuario que sale de una simulación sin terminarla, <b>quiero</b> poder indicar en una pregunta breve por qué la dejo, <b>para</b> que el equipo mejore las simulaciones que me resultan largas, difíciles o confusas.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el usuario respondió al menos un paso de una simulación y no la terminó, <b>Cuando</b> intenta salir de ella, <b>Entonces</b> el sistema muestra una pregunta no bloqueante con cinco opciones fijas (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y un campo de texto opcional<br><br>- <b>Dado que</b> se muestra la pregunta, <b>Cuando</b> el usuario la cierra sin responder, <b>Entonces</b> sale de la simulación sin ninguna demora y la pregunta no vuelve a aparecer para esa simulación durante la misma sesión<br><br>- <b>Dado que</b> el usuario elige un motivo, <b>Cuando</b> confirma, <b>Entonces</b> el sistema registra el motivo y el paso en que abandonó, asociados solo a un identificador seudónimo<br><br>- <b>Dado que</b> el usuario terminó la simulación, <b>Cuando</b> sale de ella, <b>Entonces</b> la pregunta no se muestra<br><br>- <b>Dado que</b> el registro del motivo falla por un problema de red o del servidor, <b>Cuando</b> el usuario confirma, <b>Entonces</b> sale de la simulación sin ver ningún error y el motivo no se guarda</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>US63</td><td>usuario</td><td>#94</td><td>EP06</td></tr>
+    <tr><th>Title</th><td colspan="3">Ver el precio del cupón de mi variante de experimento</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> usuario nuevo, <b>quiero</b> ver y pagar el precio del cupón de 5 % en toda la tienda que me corresponde según la variante del experimento, <b>para</b> que el equipo averigüe qué precio hace que más personas lo canjeen.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el experimento de precio está activo y el usuario es nuevo, <b>Cuando</b> abre la página de cupones, <b>Entonces</b> el cupón de 5 % en toda la tienda muestra el precio de su variante (100, 150 o 200 SafeCoins)<br><br>- <b>Dado que</b> el usuario canjea ese cupón, <b>Cuando</b> tiene saldo suficiente para el precio de su variante, <b>Entonces</b> se descuenta exactamente ese precio de su saldo y el cupón queda disponible en sus cupones<br><br>- <b>Dado que</b> el usuario ya fue asignado a una variante, <b>Cuando</b> vuelve a la página en otro momento o en otra sesión, <b>Entonces</b> ve siempre el mismo precio<br><br>- <b>Dado que</b> el experimento terminó o el usuario no forma parte de él, <b>Cuando</b> abre la página de cupones, <b>Entonces</b> ve el precio estándar de 150 SafeCoins<br><br>- <b>Dado que</b> el usuario no tiene saldo suficiente para el precio de su variante, <b>Cuando</b> mira el cupón, <b>Entonces</b> el botón de canje aparece deshabilitado con el texto de saldo insuficiente y no se descuenta nada<br><br>- <b>Dado que</b> el servicio de asignación no responde, <b>Cuando</b> el usuario abre la página de cupones, <b>Entonces</b> ve el precio estándar de 150 SafeCoins y su canje funciona con normalidad</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>US64</td><td>usuario nuevo</td><td>#93</td><td>EP02</td></tr>
+    <tr><th>Title</th><td colspan="3">Ver una guía de bienvenida</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> usuario nuevo, <b>quiero</b> ver una guía breve de tres pasos que me explique qué son la XP, las SafeCoins y las misiones, <b>para</b> entender cómo funciona SafeStep desde mi primera visita.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el usuario es nuevo, no ha completado ninguna simulación y su variante incluye la guía, <b>Cuando</b> abre el dashboard, <b>Entonces</b> ve una tarjeta con tres pasos: cómo se ganan XP, cómo se ganan y se gastan las SafeCoins y cómo funcionan las misiones<br><br>- <b>Dado que</b> se muestra la guía, <b>Cuando</b> el usuario la omite o la cierra, <b>Entonces</b> desaparece y no se vuelve a mostrar<br><br>- <b>Dado que</b> el usuario ya completó una simulación o su variante no incluye la guía, <b>Cuando</b> abre el dashboard, <b>Entonces</b> el dashboard se muestra sin la guía<br><br>- <b>Dado que</b> el usuario avanza por los pasos, <b>Cuando</b> termina el tercero, <b>Entonces</b> la guía se cierra y se registra que fue completada<br><br>- <b>Dado que</b> la guía no puede cargarse, <b>Cuando</b> el usuario abre el dashboard, <b>Entonces</b> el dashboard se muestra normalmente, sin guía y sin mensaje de error</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>US65</td><td>administrador</td><td>#96</td><td>EP07</td></tr>
+    <tr><th>Title</th><td colspan="3">Consultar el avance de recolección de un experimento</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> administrador, <b>quiero</b> ver cuántos usuarios hay en cada variante de un experimento y qué fracción de la muestra planificada se alcanzó, <b>para</b> saber cuándo puede cerrarse el experimento sin mirar sus resultados antes de tiempo.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> existe un experimento activo, <b>Cuando</b> el administrador abre el panel de experimentos, <b>Entonces</b> ve por cada variante el número de usuarios y el porcentaje de la muestra planificada<br><br>- <b>Dado que</b> el experimento sigue activo, <b>Cuando</b> el administrador consulta el panel, <b>Entonces</b> no se muestra la medida principal ni ninguna comparación entre variantes<br><br>- <b>Dado que</b> el experimento se cerró, <b>Cuando</b> el administrador consulta el panel, <b>Entonces</b> se habilita la exportación de los datos agregados<br><br>- <b>Dado que</b> el usuario no es administrador, <b>Cuando</b> intenta abrir el panel, <b>Entonces</b> es redirigido al dashboard</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>TS32</td><td>developer</td><td>#89</td><td>EP09</td></tr>
+    <tr><th>Title</th><td colspan="3">Registrar eventos de uso</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un punto de entrada del backend que reciba y guarde los eventos de uso definidos en 8.2.8, <b>para</b> poder calcular las medidas de los experimentos sin depender de los datos del producto.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> el cliente envía un lote de eventos válidos, <b>Cuando</b> el backend lo recibe, <b>Entonces</b> los guarda en una tabla propia y responde con éxito<br><br>- <b>Dado que</b> un evento tiene un nombre desconocido o propiedades inválidas, <b>Cuando</b> se recibe, <b>Entonces</b> se rechaza con un error de validación sin afectar a los demás eventos del lote<br><br>- <b>Dado que</b> se recibe dos veces el mismo <code>eventId</code>, <b>Cuando</b> se procesa el segundo, <b>Entonces</b> no se duplica el registro<br><br>- <b>Dado que</b> el evento no trae identificador de usuario, <b>Cuando</b> se recibe, <b>Entonces</b> se rechaza<br><br>- <b>Dado que</b> el evento incluye datos personales en sus propiedades, <b>Cuando</b> se valida, <b>Entonces</b> solo se aceptan las propiedades definidas en el esquema</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>TS33</td><td>developer</td><td>#90</td><td>EP09</td></tr>
+    <tr><th>Title</th><td colspan="3">Asignar variantes de experimento de forma estable</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un servicio que asigne a cada usuario una variante de cada experimento a partir de su identificador y del nombre del experimento, <b>para</b> que la asignación sea aleatoria, estable y reproducible.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> un usuario y un experimento, <b>Cuando</b> se pide su variante varias veces, <b>Entonces</b> el resultado es siempre el mismo<br><br>- <b>Dado que</b> un gran número de usuarios, <b>Cuando</b> se asignan variantes, <b>Entonces</b> la proporción por variante se aproxima a la configurada (por ejemplo, un tercio cada una en un experimento de tres variantes)<br><br>- <b>Dado que</b> dos experimentos distintos, <b>Cuando</b> se asigna al mismo usuario, <b>Entonces</b> las asignaciones son independientes<br><br>- <b>Dado que</b> un experimento está cerrado o desactivado, <b>Cuando</b> se pide la variante, <b>Entonces</b> se devuelve la experiencia estándar</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>TS34</td><td>developer</td><td>#91</td><td>EP09</td></tr>
+    <tr><th>Title</th><td colspan="3">Enviar eventos desde el frontend</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un servicio del frontend que reúna los eventos de uso y los envíe en lotes al backend, <b>para</b> capturar las medidas de los experimentos sin ralentizar ni interrumpir la aplicación.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> ocurre un evento definido en 8.2.8, <b>Cuando</b> el servicio lo recibe, <b>Entonces</b> lo completa con las propiedades comunes (<code>eventId</code>, hora, usuario seudónimo, sesión, plataforma y asignaciones) y lo encola<br><br>- <b>Dado que</b> hay eventos en la cola, <b>Cuando</b> se cumple el intervalo de envío o se cierra la página, <b>Entonces</b> se envían en un solo lote<br><br>- <b>Dado que</b> el envío falla, <b>Cuando</b> el servicio lo detecta, <b>Entonces</b> reintenta una vez y descarta el lote si vuelve a fallar, sin mostrar ningún error al usuario<br><br>- <b>Dado que</b> el usuario no ha iniciado sesión, <b>Cuando</b> ocurre un evento, <b>Entonces</b> no se registra</td></tr>
+    <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+    <tr><td>TS35</td><td>developer</td><td>#95</td><td>EP09</td></tr>
+    <tr><th>Title</th><td colspan="3">Probar automáticamente cada variante</td></tr>
+    <tr><th colspan="4">Description</th></tr>
+    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> pruebas automáticas que recorran el flujo central con cada variante de los experimentos, <b>para</b> evitar que una variante rompa el recorrido de simulación, monedas y cupones.</td></tr>
+    <tr><th colspan="4">Acceptance Criteria</th></tr>
+    <tr><td colspan="4">- <b>Dado que</b> existe una variante de un experimento, <b>Cuando</b> se ejecuta la suite de pruebas de sistema, <b>Entonces</b> hay al menos un escenario Selenium y Cucumber que recorre el flujo central con esa variante<br><br>- <b>Dado que</b> una prueba unitaria evalúa el servicio de asignación, <b>Cuando</b> se ejecuta, <b>Entonces</b> verifica la estabilidad, la proporción y la independencia entre experimentos<br><br>- <b>Dado que</b> se ejecuta el pipeline de integración continua, <b>Cuando</b> falla alguna de estas pruebas, <b>Entonces</b> el pipeline se detiene</td></tr>
+  </tbody>
+</table>
 
 <a id="toc-8-3-2-to-be-product-backlog"></a>
 ## 8.3.2. To-Be Product Backlog
 
-Pendiente.
+El Product Backlog To-Be continúa el de 3.3. Los 88 elementos de 3.3 corresponden al producto ya construido (Sprints 1 a 5); aquí se agregan los elementos nuevos, que ocupan los lugares #89 a #96. La columna **# Orden** indica la prioridad relativa. El orden combina dos criterios: primero las historias técnicas que habilitan todos los experimentos (registro de eventos, asignación de variantes y envío desde el frontend), y después las historias de usuario en el orden de prioridad de la matriz de 8.1.4 (Q5, Q1 y Q7). La prueba automática de variantes se ubica antes del panel de avance, que es el elemento de menor urgencia. Cada elemento incluye su estimación en story points con la escala Fibonacci (1, 2, 3, 5 u 8).
+
+<table align="center" border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+    <thead>
+        <tr>
+            <th align="center"><b># Orden</b></th>
+            <th align="center"><b>User Story Id</b></th>
+            <th align="center"><b>Título</b></th>
+            <th align="center"><b>Descripción</b></th>
+            <th align="center"><b>Origen</b></th>
+            <th align="center"><b>Story Points<br>(1 / 2 / 3 / 5 / 8)</b></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center">89</td>
+            <td align="center">TS32</td>
+            <td>Registrar eventos de uso</td>
+            <td>Como developer, quiero un punto de entrada del backend que reciba y guarde los eventos de uso para calcular las medidas de los experimentos.</td>
+            <td align="center">Todas las tarjetas</td>
+            <td align="center">5</td>
+        </tr>
+        <tr>
+            <td align="center">90</td>
+            <td align="center">TS33</td>
+            <td>Asignar variantes de experimento de forma estable</td>
+            <td>Como developer, quiero un servicio que asigne a cada usuario una variante de forma aleatoria, estable y reproducible.</td>
+            <td align="center">Q7, Q1</td>
+            <td align="center">3</td>
+        </tr>
+        <tr>
+            <td align="center">91</td>
+            <td align="center">TS34</td>
+            <td>Enviar eventos desde el frontend</td>
+            <td>Como developer, quiero un servicio del frontend que reúna los eventos y los envíe en lotes sin interrumpir la aplicación.</td>
+            <td align="center">Todas las tarjetas</td>
+            <td align="center">3</td>
+        </tr>
+        <tr>
+            <td align="center">92</td>
+            <td align="center">US62</td>
+            <td>Indicar por qué abandono una simulación</td>
+            <td>Como usuario que sale de una simulación sin terminarla, quiero indicar en una pregunta breve por qué la dejo para que se mejoren las simulaciones.</td>
+            <td align="center">Q5 (prioridad 1)</td>
+            <td align="center">3</td>
+        </tr>
+        <tr>
+            <td align="center">93</td>
+            <td align="center">US64</td>
+            <td>Ver una guía de bienvenida</td>
+            <td>Como usuario nuevo, quiero ver una guía breve que me explique XP, SafeCoins y misiones para entender cómo funciona SafeStep.</td>
+            <td align="center">Q1 (prioridad 3)</td>
+            <td align="center">3</td>
+        </tr>
+        <tr>
+            <td align="center">94</td>
+            <td align="center">US63</td>
+            <td>Ver el precio del cupón de mi variante de experimento</td>
+            <td>Como usuario nuevo, quiero ver y pagar el precio del cupón que me corresponde según mi variante para que el equipo averigüe qué precio logra más canjes.</td>
+            <td align="center">Q7 (prioridad 2)</td>
+            <td align="center">5</td>
+        </tr>
+        <tr>
+            <td align="center">95</td>
+            <td align="center">TS35</td>
+            <td>Probar automáticamente cada variante</td>
+            <td>Como developer, quiero pruebas automáticas que recorran el flujo central con cada variante para evitar que alguna lo rompa.</td>
+            <td align="center">Q7, Q1, Q5</td>
+            <td align="center">5</td>
+        </tr>
+        <tr>
+            <td align="center">96</td>
+            <td align="center">US65</td>
+            <td>Consultar el avance de recolección de un experimento</td>
+            <td>Como administrador, quiero ver cuántos usuarios hay en cada variante y qué fracción de la muestra se alcanzó, sin ver los resultados antes de tiempo.</td>
+            <td align="center">Todas</td>
+            <td align="center">5</td>
+        </tr>
+    </tbody>
+</table>
+
+**Por qué US63 va después de US64.** El experimento de la guía (Q1) cambia cuántas monedas ganan los usuarios al comienzo, y eso modifica quiénes son elegibles para el experimento del cupón (Q7). Por eso, siguiendo la regla de experimentos en paralelo de 8.2.6, la guía se implementa y se ejecuta primero, y el precio del cupón después, con usuarios que se registran una vez cerrado el de la guía.
+
+**Total de la iteración To-Be:** 32 story points (3 historias de usuario de experimento con 11 puntos, 1 historia de administración con 5 puntos y 4 historias técnicas con 16 puntos).
+
+<a id="toc-preguntas-disenadas-y-en-espera"></a>
+### Preguntas diseñadas y en espera
+
+Las otras siete tarjetas no tienen historia de usuario numerada porque no se implementarán en esta iteración. Se listan aquí con el trabajo que requerirían, para que el backlog conserve el camino no recorrido:
+
+| Tarjeta | Qué habría que construir | Dependencias |
+| --- | --- | --- |
+| Q8 — Bonificación por racha | Contador de racha y regla de bonificación de +20 % en el cálculo de monedas | TS32, TS33, TS34 |
+| Q3 — Experiencia previa | Pregunta de experiencia previa en el registro y evento `account_registered` con ese dato | TS32, TS34 |
+| Q9 — Umbral de aprobación | Umbral configurable por variante en la regla de recompensa y revisión previa por tratarse de una regla educativa | TS32, TS33, TS34 |
+| Q2 — Recompensa visible | Texto adicional en la tarjeta de simulación con la recompensa del próximo intento | TS32, TS33, TS34 |
+| Q6 — Producto con frase contextual | Frase contextual en la sugerencia de producto tras una simulación aprobada | TS32, TS33, TS34 |
+| Q4 — Primera simulación | Solo eventos (`simulation_started` con `entryPoint`) | TS32, TS34 |
+| Q10 — Frecuencia de regreso | Solo eventos (`session_started`, `simulation_completed`) | TS32, TS34 |
+
+Las historias técnicas TS32 a TS34 se construyen una sola vez y sirven a las diez tarjetas, por lo que dejan listo el camino para ejecutar cualquiera de las siete restantes cuando el equipo lo decida.
 
 <a id="toc-8-3-3-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle"></a>
 ## 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
@@ -14225,9 +17368,9 @@ Durante el Sprint 3 se implemento el backend de SafeStep con Spring Boot, Java, 
 
 Durante el Sprint 4 se fortalecio el producto con la implementacion de IAM y pagos con Stripe tanto en frontend como en backend. La autenticacion con JWT, las rutas protegidas, el manejo de perfil de usuario, la integracion con Stripe Checkout y la persistencia en PostgreSQL desplegado en Render hicieron que SafeStep pasara de ser una simulacion academica a una aplicacion web mas cercana a un entorno real. Este sprint tambien permitio validar flujos criticos como registro, inicio de sesion, compra de productos, confirmacion de pago y despliegue publico.
 
-Durante el Sprint 5 el foco se desplazo de construir funcionalidades a demostrar y proteger su calidad. Se incorporaron al Product Backlog el panel de administracion, la gestion de roles y el canje de cupones con SafeCoins (US57 a US61) junto con siete technical stories de pruebas e integracion continua (TS25 a TS31), y se construyeron tres suites automatizadas: 209 pruebas unitarias y de integracion, 33 escenarios BDD con Cucumber y 36 escenarios de API con Karate. La cobertura de instrucciones del codigo de aplicacion paso de 44.3 % a 93.8 % y el build exige ahora un minimo de 80 %. Las pruebas unitarias y BDD se ejecutan dentro de un pipeline de Jenkins que tambien mide el estilo con Checkstyle, verifica la cobertura, analiza el codigo con SonarQube y empaqueta el backend; la ultima ejecucion termino en exito en 3 minutos y 42 segundos. Las pruebas de API se ejecutan contra una instancia local del backend. Ademas, el equipo desplego por su cuenta el frontend, el backend y la base de datos en Render (Static Site, Web Service con Docker y PostgreSQL 18), con CORS restringido al frontend publicado, y verifico los tres con pruebas de humo contra las URL publicas.
+Durante el Sprint 5 el foco se desplazo de construir funcionalidades a demostrar y proteger su calidad. Se incorporaron al Product Backlog el panel de administracion, la gestion de roles y el canje de cupones con SafeCoins (US57 a US61) junto con siete technical stories de pruebas e integracion continua (TS25 a TS31), y se construyeron tres suites automatizadas: 223 pruebas unitarias y de integracion, 37 escenarios BDD con Cucumber y 36 escenarios de API con Karate. La cobertura de instrucciones del codigo de aplicacion paso de 44.3 % a 93.9 % y el build exige ahora un minimo de 80 %. Las pruebas unitarias y BDD se ejecutan dentro de un pipeline de Jenkins que tambien exige el estilo de Google con Checkstyle (falla ante una sola infraccion), verifica la cobertura, analiza el codigo con SonarQube y empaqueta el backend; la ultima ejecucion termino en exito en 5 minutos y 8 segundos. Las pruebas de API se ejecutan contra una instancia local del backend. Ademas, el equipo desplego por su cuenta el frontend, el backend y la base de datos en Render (Static Site, Web Service con Docker y PostgreSQL 18), con CORS restringido al frontend publicado, y verifico los tres con pruebas de humo contra las URL publicas.
 
-El trabajo de verificacion tambien produjo hallazgos que el equipo decidio documentar y, cuando eran reales, corregir: la API respondia HTTP 500 en lugar de 400 ante un JSON mal formado, CORS estaba abierto a cualquier origen y SonarQube senalaba tres bugs menores. Los tres problemas se corrigieron y se verificaron con pruebas nuevas y con el pipeline; el Quality Gate, que evalua el codigo nuevo, llego a fallar una vez por una incidencia de estilo en el codigo recien escrito y volvio a aprobar tras corregirla. Quedan como puntos abiertos que Checkstyle reporta 8,128 observaciones de estilo sobre el codigo existente (en su mayoria de indentacion, porque el proyecto usa cuatro espacios y las reglas de Google exigen dos), que SonarQube mantiene una vulnerabilidad por la proteccion CSRF deshabilitada, aceptable en una API con JWT, que el modulo de perfiles tiene una cobertura de 62.1 %, y que el plan gratuito de la base de datos en Render caduca el 7 de noviembre de 2026 y el backend gratuito se suspende por inactividad y tarda varios minutos en despertar.
+El trabajo de verificacion tambien produjo hallazgos que el equipo decidio documentar y, cuando eran reales, corregir: la API respondia HTTP 500 en lugar de 400 ante un JSON mal formado, CORS estaba abierto a cualquier origen y SonarQube senalaba tres bugs menores. Los tres problemas se corrigieron y se verificaron con pruebas nuevas y con el pipeline; el Quality Gate, que evalua el codigo nuevo, llego a fallar una vez por una incidencia de estilo en el codigo recien escrito y volvio a aprobar tras corregirla. Checkstyle, que al inicio reportaba 8,128 observaciones de estilo, se llevo a cero infracciones en el backend y ahora detiene el pipeline si reaparece alguna. Quedan como puntos abiertos que SonarQube mantiene una vulnerabilidad por la proteccion CSRF deshabilitada, aceptable en una API con JWT, que el modulo de perfiles tiene una cobertura de 62.1 %, y que el plan gratuito de la base de datos en Render caduca el 7 de noviembre de 2026 y el backend gratuito se suspende por inactividad y tarda varios minutos en despertar.
 
 Las entrevistas de validacion y la evaluacion heuristica evidenciaron que SafeStep es percibido como un producto claro, util y coherente con su objetivo. Los usuarios comprendieron la propuesta de valor desde la Landing Page, identificaron las secciones principales de la aplicacion y valoraron especialmente las simulaciones medicas, la retroalimentacion posterior a cada respuesta, el seguimiento del progreso y la relacion entre aprendizaje y productos de emergencia. No se identificaron problemas criticos de severidad alta en la experiencia evaluada.
 
@@ -14258,9 +17401,9 @@ En sintesis, el contraste entre Lean UX y los resultados obtenidos muestra que S
 
 **Mediano plazo:** Se recomienda ampliar las simulaciones con niveles de dificultad, mayor cantidad de pasos y escenarios mas detallados. Esto permitiria atender tanto a usuarios principiantes como a brigadistas o personas con experiencia previa en primeros auxilios.
 
-**Corto plazo:** Se recomienda migrar o recrear la base de datos de Render antes del 7 de noviembre de 2026 si el producto sigue en uso, activar un servicio externo que despierte el backend antes de las demostraciones, subir la cobertura del modulo de perfiles, revisar los 207 code smells que reporta SonarQube y decidir si se migra el codigo a la indentacion de dos espacios de las reglas de Google para que Checkstyle pase a ser una puerta de calidad y no solo un reporte. Tambien conviene marcar en SonarQube como revisada la regla de CSRF, que es una decision de diseno.
+**Corto plazo:** Se recomienda migrar o recrear la base de datos de Render antes del 7 de noviembre de 2026 si el producto sigue en uso, activar un servicio externo que despierte el backend antes de las demostraciones, subir la cobertura del modulo de perfiles, mantener en cero los code smells que reporta SonarQube con el perfil Sonar way extended (hoy 0 tras corregir 86 en el backend y 11 incidencias en el frontend), subir la cobertura de pruebas del frontend (0.7 %) y extender el analisis de estilo de Checkstyle a las pruebas (src/test), que hoy quedan fuera de su alcance. Tambien conviene marcar en SonarQube como revisada la regla de CSRF, que es una decision de diseno.
 
-**Mediano plazo:** Se recomienda ampliar las pruebas a los flujos que hoy quedan fuera (pago con Stripe y finalizacion de simulaciones), incorporar pruebas de sistema de la aplicacion web y movil y extender el pipeline con la entrega y el despliegue continuos.
+**Mediano plazo:** Se recomienda ampliar las pruebas a los flujos que hoy quedan fuera (pago con Stripe), incorporar las pruebas de sistema de la aplicacion web al pipeline de integracion continua y crear las de la aplicacion movil, y encadenar el despliegue de Render al resultado del Quality Gate (7.3).
 
 **Mediano plazo:** Se recomienda realizar nuevas validaciones con usuarios utilizando la aplicacion desplegada durante mas tiempo. Esto permitiria medir indicadores reales como retencion, finalizacion de simulaciones, errores frecuentes, confianza percibida antes y despues del entrenamiento, y conversion en la tienda.
 
@@ -14405,7 +17548,7 @@ Este anexo reune de forma progresiva los videos de exposicion correspondientes a
 - Video About-the-Product - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V</a>
 - Video About-the-Team - SafeStep: <a href="https://www.youtube.com/watch?v=jmA1L_1_8bk" style="word-break: break-all; overflow-wrap: anywhere;">https://www.youtube.com/watch?v=jmA1L_1_8bk</a>
 - Video About-the-Team - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF</a>
-- Video de exposición del Trabajo Parcial (Hito 2, Semana 7): **pendiente de grabar y publicar**; el enlace se agregará en este anexo indicando la entrega a la que corresponde.
+- Video de exposición de la TB1 (Hito 2, Semana 7): **pendiente de grabar y publicar**; el enlace se agregará en este anexo indicando la entrega a la que corresponde.
 
 <div style="page-break-before: always;"></div>
 
@@ -14417,7 +17560,7 @@ Este anexo incluye los reportes de desempeno elaborados para las entregas del pr
 - Performance Report AV1: <a href="markdown/assets/reports/performance-report-av1.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-av1.md</a> (versión PDF: <a href="markdown/assets/reports/upc-pre-202620-1asi0732-9090-Chronos-performance-av1.pdf" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-performance-av1.pdf</a>)
 - Final Report AV1 (informe completo en PDF): <a href="upc-pre-202620-1asi0732-9090-Chronos-report-av1.pdf" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-report-av1.pdf</a>
 - Performance Report TB1: <a href="markdown/assets/reports/performance-report-tb1.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-tb1.md</a>
-- Performance Report AV2: se elaborará en la entrega correspondiente.
+- Performance Report AV2: <a href="markdown/assets/reports/performance-report-av2.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-av2.md</a> (versión Word: <a href="markdown/assets/reports/upc-pre-202620-1asi0732-9090-Chronos-performance-av2.docx" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-performance-av2.docx</a>)
 - Performance Report TB2: se elaborará en la entrega correspondiente.
 
 <div style="page-break-before: always;"></div>
@@ -14488,7 +17631,7 @@ Este anexo centraliza los repositorios oficiales del equipo Chronos y los enlace
 - Pipeline de integración continua (`Jenkinsfile` y carpeta `ci`): <a href="https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend/tree/develop/ci" style="word-break: break-all; overflow-wrap: anywhere;">https://github.com/1ASI0732-2620-9090-Grupo-4/safestept-backend/tree/develop/ci</a>
 - Jenkins y SonarQube del equipo: se ejecutan en contenedores Docker locales (`http://localhost:9089` y `http://localhost:9000`) mediante `ci/start-ci.sh`; no tienen despliegue público.
 
-*Nota:* los enlaces a `tree/develop` funcionarán cuando las ramas locales del Trabajo Parcial se publiquen en GitHub.
+*Nota:* los enlaces a `tree/develop` funcionarán cuando las ramas locales de la TB1 se publiquen en GitHub.
 
 <div style="page-break-before: always;"></div>
 
