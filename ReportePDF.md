@@ -206,6 +206,30 @@
         - [5.2.1.5.7. Services Documentation Evidence for Sprint Review](#toc-5-2-1-5-7-services-documentation-evidence-for-sprint-review)
         - [5.2.1.5.8. Software Deployment Evidence for Sprint Review](#toc-5-2-1-5-8-software-deployment-evidence-for-sprint-review)
         - [5.2.1.5.9. Team Collaboration Insights during Sprint](#toc-5-2-1-5-9-team-collaboration-insights-during-sprint)
+      - [5.2.1.6. Sprint 6](#toc-5-2-1-6-sprint-6)
+        - [5.2.1.6.1. Resumen en cifras](#toc-5-2-1-6-1-resumen-en-cifras)
+        - [5.2.1.6.2. Línea de tiempo](#toc-5-2-1-6-2-linea-de-tiempo)
+        - [5.2.1.6.3. Frentes de trabajo](#toc-5-2-1-6-3-frentes-de-trabajo)
+          - [5.2.1.6.3.1. Docker y publicación de la imagen](#toc-5-2-1-6-3-1-docker-y-publicacion-de-la-imagen)
+          - [5.2.1.6.3.2. Estilo de código: de 8,128 observaciones a cero](#toc-5-2-1-6-3-2-estilo-de-codigo-de-8-128-observaciones-a-cero)
+          - [5.2.1.6.3.3. SonarQube: reconstrucción de la evolución y perfil extendido](#toc-5-2-1-6-3-3-sonarqube-reconstruccion-de-la-evolucion-y-perfil-extendido)
+          - [5.2.1.6.3.4. Jenkins: siete ejecuciones](#toc-5-2-1-6-3-4-jenkins-siete-ejecuciones)
+          - [5.2.1.6.3.5. Cambios de producto](#toc-5-2-1-6-3-5-cambios-de-producto)
+          - [5.2.1.6.3.6. Pruebas](#toc-5-2-1-6-3-6-pruebas)
+          - [5.2.1.6.3.7. Aplicación Android 1.0.0](#toc-5-2-1-6-3-7-aplicacion-android-1-0-0)
+          - [5.2.1.6.3.8. Diseño y documentación móvil](#toc-5-2-1-6-3-8-diseno-y-documentacion-movil)
+          - [5.2.1.6.3.9. Experimentos (capítulo 8)](#toc-5-2-1-6-3-9-experimentos-capitulo-8)
+          - [5.2.1.6.3.10. Informe](#toc-5-2-1-6-3-10-informe)
+        - [5.2.1.6.4. Hallazgos y lecciones](#toc-5-2-1-6-4-hallazgos-y-lecciones)
+        - [5.2.1.6.5. Qué no se hizo](#toc-5-2-1-6-5-que-no-se-hizo)
+        - [5.2.1.6.6. Trazabilidad con las historias de usuario](#toc-5-2-1-6-6-trazabilidad-con-las-historias-de-usuario)
+        - [5.2.1.6.7. Dónde está la evidencia](#toc-5-2-1-6-7-donde-esta-la-evidencia)
+        - [5.2.1.6.8. Anexo: todos los commits del periodo](#toc-5-2-1-6-8-anexo-todos-los-commits-del-periodo)
+          - [5.2.1.6.8.1. Backend (safestept-backend): 19 commits](#toc-5-2-1-6-8-1-backend-safestept-backend-19-commits)
+          - [5.2.1.6.8.2. Frontend (safestept-frontend): 6 commits](#toc-5-2-1-6-8-2-frontend-safestept-frontend-6-commits)
+          - [5.2.1.6.8.3. Landing Page (safestept-landing-page): 1 commits](#toc-5-2-1-6-8-3-landing-page-safestept-landing-page-1-commits)
+          - [5.2.1.6.8.4. Aplicación Android (safeStept-android): 5 commits](#toc-5-2-1-6-8-4-aplicacion-android-safestept-android-5-commits)
+          - [5.2.1.6.8.5. Informe (documentación) (safeStept-report): 43 commits](#toc-5-2-1-6-8-5-informe-documentacion-safestept-report-43-commits)
     - [5.2.2. Implemented Landing Page Evidence](#toc-5-2-2-implemented-landing-page-evidence)
       - [5.2.2.1. Descripción de la Landing Page](#toc-5-2-2-1-descripcion-de-la-landing-page)
       - [5.2.2.2. Correspondencia con las historias de usuario](#toc-5-2-2-2-correspondencia-con-las-historias-de-usuario)
@@ -12277,8 +12301,8 @@ Los commits se asocian a cada integrante según las tareas del Sprint Backlog 5 
 
 Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo lo que el equipo hizo entre el 9 de octubre y el 10 de noviembre de 2026**. El orden lo da el trabajo: primero las cifras, después la línea de tiempo, luego cada frente con su motivo, su resultado y su evidencia, y al final los hallazgos, lo que no se hizo y la lista completa de commits.
 
-<a id="toc-1-resumen-en-cifras"></a>
-## 1. Resumen en cifras
+<a id="toc-5-2-1-6-1-resumen-en-cifras"></a>
+#### 5.2.1.6.1. Resumen en cifras
 
 | Frente | Antes del Sprint | Al cierre del Sprint |
 | --- | --- | --- |
@@ -12293,8 +12317,8 @@ Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo
 | Experimentos | Sin planificar | **10 experimentos planificados y diseñados** (capítulo 8); ninguno ejecutado |
 | Informe | Capítulos 6 a 8 y diseño móvil sin escribir | Capítulos 6, 7 y 8 (hasta 8.3.2), 4.4, 4.5, 5.2.5 y 6.2.2 escritos |
 
-<a id="toc-2-linea-de-tiempo"></a>
-## 2. Línea de tiempo
+<a id="toc-5-2-1-6-2-linea-de-tiempo"></a>
+#### 5.2.1.6.2. Línea de tiempo
 
 | Fecha | Qué pasó |
 | --- | --- |
@@ -12308,11 +12332,11 @@ Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo
 | 9 de noviembre | Jenkins #7 con 260 pruebas. Revisión del informe contra el enunciado, redacción de 6.2.2, corrección del curso en 6.3.3, de la portada y de los términos que el Anexo E penaliza. |
 | 10 de noviembre | Se documenta el Sprint 6 con la estructura habitual y se agrega la captura de la línea base de Checkstyle a 6.2.1.1. |
 
-<a id="toc-3-frentes-de-trabajo"></a>
-## 3. Frentes de trabajo
+<a id="toc-5-2-1-6-3-frentes-de-trabajo"></a>
+#### 5.2.1.6.3. Frentes de trabajo
 
-<a id="toc-3-1-docker-y-publicacion-de-la-imagen"></a>
-### 3.1. Docker y publicación de la imagen
+<a id="toc-5-2-1-6-3-1-docker-y-publicacion-de-la-imagen"></a>
+##### 5.2.1.6.3.1. Docker y publicación de la imagen
 
 **Para qué.** Que cada cambio aprobado por el pipeline termine en un artefacto ejecutable, y que cualquiera pueda levantar la API con su base de datos con un solo comando.
 
@@ -12335,8 +12359,8 @@ Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo
   <p><i><b>Figura.</b> Etiquetas de la imagen publicada por el pipeline en Docker Hub. <b>Fuente</b>: Elaboración propia.</i></p>
 </div>
 
-<a id="toc-3-2-estilo-de-codigo-de-8-128-observaciones-a-cero"></a>
-### 3.2. Estilo de código: de 8,128 observaciones a cero
+<a id="toc-5-2-1-6-3-2-estilo-de-codigo-de-8-128-observaciones-a-cero"></a>
+##### 5.2.1.6.3.2. Estilo de código: de 8,128 observaciones a cero
 
 **Punto de partida.** La primera medición con las reglas de Google dio 8,128 observaciones en 367 de los 377 archivos del backend. Eran diferencias de estilo y no defectos: sangría de 4 espacios en lugar de 2 (5,582), líneas de más de 100 caracteres (732), Javadoc ausente (827) y orden de las importaciones (267), entre otras.
 
@@ -12365,8 +12389,8 @@ Este documento cuenta, sin seguir la plantilla de los Sprints anteriores, **todo
 
 **Qué no cubre.** Checkstyle no revisa `src/test` (el plugin lo excluye por defecto: 54 archivos sin medir).
 
-<a id="toc-3-3-sonarqube-reconstruccion-de-la-evolucion-y-perfil-extendido"></a>
-### 3.3. SonarQube: reconstrucción de la evolución y perfil extendido
+<a id="toc-5-2-1-6-3-3-sonarqube-reconstruccion-de-la-evolucion-y-perfil-extendido"></a>
+##### 5.2.1.6.3.3. SonarQube: reconstrucción de la evolución y perfil extendido
 
 **La reconstrucción (30 de octubre).** El profesor pidió ver cómo empezó el trabajo y cómo mejoró. Como los análisis reales empezaron tarde y varios cambios del historial venían mezclados en un mismo commit, se analizaron en orden **12 estados del backend y 3 del frontend**, construidos con archivos de commits reales y validados antes (compilan y pasan sus pruebas: de 41 pruebas en la base a 242 en el estado final). El informe la presenta como reconstrucción y no como el orden cronológico original.
 
@@ -12401,8 +12425,8 @@ Lo que mostró: el Quality Gate hizo su trabajo tres veces, deteniendo código n
 
 Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 0.9 % de duplicación, el Quality Gate aprobado y la misma vulnerabilidad documentada (CSRF deshabilitado a propósito, aceptable en una API con JWT). Se creó el proyecto `safestep-frontend` con el perfil extendido: de 12 incidencias a 0 y de 0.4 % a 0.7 % de cobertura.
 
-<a id="toc-3-4-jenkins-siete-ejecuciones"></a>
-### 3.4. Jenkins: siete ejecuciones
+<a id="toc-5-2-1-6-3-4-jenkins-siete-ejecuciones"></a>
+##### 5.2.1.6.3.4. Jenkins: siete ejecuciones
 
 | Ejecución | Resultado | Qué ocurrió |
 | --- | --- | --- |
@@ -12419,8 +12443,8 @@ Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 
   <p><i><b>Figura.</b> Job <code>safestep-backend</code> tras la ejecución #7: tendencia de pruebas (de 242 a 260) y las diez etapas en verde. <b>Fuente</b>: Elaboración propia.</i></p>
 </div>
 
-<a id="toc-3-5-cambios-de-producto"></a>
-### 3.5. Cambios de producto
+<a id="toc-5-2-1-6-3-5-cambios-de-producto"></a>
+##### 5.2.1.6.3.5. Cambios de producto
 
 **La recompensa pasó al servidor (`c79a1be`).** Al comparar los dos clientes se encontró que el umbral de aprobación de 70 % y el pago de la mitad por cada repetición aprobada solo existían en el frontend web; el backend acreditaba siempre la recompensa completa. Eso hacía que la aplicación móvil no pudiera mostrar los mismos valores y que el capítulo 8 describiera como vigentes reglas que el servidor no aplicaba. Ahora `RewardPolicy` decide: un intento es exitoso con 70 % o más de aciertos; las monedas son `floor(base × exactitud × 0.5^k)`, con `k` los intentos aprobados previos de esa simulación por ese jugador; la experiencia es proporcional a la exactitud aunque no se apruebe. La bandera `successful` de los movimientos de monedas se deriva de la exactitud. Tienen prueba la política (`RewardPolicyTest`), el manejador, el ensamblador y ocho escenarios de BDD (uno con dos ejemplos).
 
@@ -12430,8 +12454,8 @@ Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 
 
 **Términos y condiciones (`138a384`, `5a1b778`).** Página de términos en el frontend, enlazada desde el registro, y página de términos y de privacidad en la Landing Page, enlazadas desde su pie. Se ajustaron los textos al alcance real: piloto académico, que no sustituye la atención médica, y sin cifras de estudiantes capacitados que no existían.
 
-<a id="toc-3-6-pruebas"></a>
-### 3.6. Pruebas
+<a id="toc-5-2-1-6-3-6-pruebas"></a>
+##### 5.2.1.6.3.6. Pruebas
 
 | Suite | Antes | Ahora | Qué se agregó |
 | --- | --- | --- | --- |
@@ -12449,8 +12473,8 @@ Tras las correcciones, SonarQube reporta en el backend 0 *code smells*, 0 bugs, 
   <p><i><b>Figura.</b> Reporte de las pruebas de sistema de la aplicación web. <b>Fuente</b>: Elaboración propia.</i></p>
 </div>
 
-<a id="toc-3-7-aplicacion-android-1-0-0"></a>
-### 3.7. Aplicación Android 1.0.0
+<a id="toc-5-2-1-6-3-7-aplicacion-android-1-0-0"></a>
+##### 5.2.1.6.3.7. Aplicación Android 1.0.0
 
 **Punto de partida.** Un prototipo de 500 líneas: una sola pantalla con pestañas, sin navegación ni `ViewModel`, token solo en memoria y HTTP manual.
 
@@ -12476,8 +12500,8 @@ Problemas que hubo que resolver: la ruta del proyecto contiene una «ñ» y JUni
 <p><i><b>Fuente</b>: SafeStep Android 1.0.0 en el emulador. Las 21 capturas están en 5.2.5.</i></p>
 </div>
 
-<a id="toc-3-8-diseno-y-documentacion-movil"></a>
-### 3.8. Diseño y documentación móvil
+<a id="toc-5-2-1-6-3-8-diseno-y-documentacion-movil"></a>
+##### 5.2.1.6.3.8. Diseño y documentación móvil
 
 Se redactaron las secciones que faltaban de la parte móvil:
 
@@ -12491,8 +12515,8 @@ Se redactaron las secciones que faltaban de la parte móvil:
   <p><i><b>Figura.</b> Wireflow de la meta «completar una simulación y recibir la recompensa». <b>Fuente</b>: Elaboración propia.</i></p>
 </div>
 
-<a id="toc-3-9-experimentos-capitulo-8"></a>
-### 3.9. Experimentos (capítulo 8)
+<a id="toc-5-2-1-6-3-9-experimentos-capitulo-8"></a>
+##### 5.2.1.6.3.9. Experimentos (capítulo 8)
 
 Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo central del producto: ganar SafeCoins con las simulaciones y cambiarlas por cupones.
 
@@ -12502,8 +12526,8 @@ Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo centr
 
 **Estado honesto.** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. El alcance es solo la aplicación web: la aplicación móvil no emite eventos.
 
-<a id="toc-3-10-informe"></a>
-### 3.10. Informe
+<a id="toc-5-2-1-6-3-10-informe"></a>
+##### 5.2.1.6.3.10. Informe
 
 Además de lo ya mencionado:
 
@@ -12512,8 +12536,8 @@ Además de lo ya mencionado:
 - **Revisión contra el enunciado (9 de noviembre).** Se revisó el enunciado completo y el informe desde el capítulo 6. Se corrigió el curso y el NRC de 6.3.3, que decían otra materia, la fecha de la portada, las palabras que el Anexo E penaliza y las cifras de los capítulos 5 a 8 con la ejecución #7.
 - **6.2.2 Reviews:** se declara con honestidad que los repositorios de producto no tienen pull requests (solo el del informe tiene tres, sin revisiones), y se documenta una revisión técnica del cambio de recompensas, hecha por el autor con apoyo de una herramienta de inteligencia artificial, con cuatro hallazgos y un plan de mejora.
 
-<a id="toc-4-hallazgos-y-lecciones"></a>
-## 4. Hallazgos y lecciones
+<a id="toc-5-2-1-6-4-hallazgos-y-lecciones"></a>
+#### 5.2.1.6.4. Hallazgos y lecciones
 
 1. **La cobertura alta no bastaba.** El Quality Gate de SonarQube solo evalúa el código nuevo: con 93.8 % de cobertura y el gate aprobado convivían 8,128 observaciones de estilo y 86 incidencias de mantenibilidad.
 2. **Los dos clientes se contradecían.** La regla de recompensa vivía solo en el frontend; el servidor no la aplicaba. Construir la aplicación móvil lo dejó en evidencia.
@@ -12522,8 +12546,8 @@ Además de lo ya mencionado:
 5. **El informe afirmaba cosas que no eran ciertas.** 5.1.2 dice que cada rama se integra con un pull request con revisión, y no se hizo; 6.3.3 tenía el curso equivocado; varias secciones decían que no había aplicación nativa.
 6. **El 100 % de cobertura que Angular muestra por defecto engaña:** el frontend real tiene 0.7 %.
 
-<a id="toc-5-que-no-se-hizo"></a>
-## 5. Qué no se hizo
+<a id="toc-5-2-1-6-5-que-no-se-hizo"></a>
+#### 5.2.1.6.5. Qué no se hizo
 
 - **Los experimentos no se ejecutaron** y el seguimiento de eventos (17 eventos planificados) no se construyó.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
@@ -12534,8 +12558,8 @@ Además de lo ya mencionado:
 - **Wireframes en Figma:** los de móvil son diagramas generados por un script.
 - **Datos que solo conoce el equipo y no se registraron en este documento:** fecha y datos de la reunión de planificación, tablero de Trello, video de ejecución de la aplicación web y analíticos de colaboración de GitHub.
 
-<a id="toc-6-trazabilidad-con-las-historias-de-usuario"></a>
-## 6. Trazabilidad con las historias de usuario
+<a id="toc-5-2-1-6-6-trazabilidad-con-las-historias-de-usuario"></a>
+#### 5.2.1.6.6. Trazabilidad con las historias de usuario
 
 | Frente | Historias del Product Backlog | Historias propias del Sprint |
 | --- | --- | --- |
@@ -12546,8 +12570,8 @@ Además de lo ya mencionado:
 | Pruebas, estilo y CI | TS25 a TS31 | TS36 a TS40 |
 | Experimentos | — | SP-01 (spike); US62 a US65 y TS32 a TS35 reservadas para los experimentos |
 
-<a id="toc-7-donde-esta-la-evidencia"></a>
-## 7. Dónde está la evidencia
+<a id="toc-5-2-1-6-7-donde-esta-la-evidencia"></a>
+#### 5.2.1.6.7. Dónde está la evidencia
 
 | Tema | Sección del informe |
 | --- | --- |
@@ -12560,14 +12584,14 @@ Además de lo ya mencionado:
 | Diseño móvil y prototipo | 4.4 y 4.5 |
 | Aplicación Android | 5.2.5 |
 
-<a id="toc-8-anexo-todos-los-commits-del-periodo"></a>
-## 8. Anexo: todos los commits del periodo
+<a id="toc-5-2-1-6-8-anexo-todos-los-commits-del-periodo"></a>
+#### 5.2.1.6.8. Anexo: todos los commits del periodo
 
 Commits sin fusiones entre el 9 de octubre y el 10 de noviembre de 2026, tomados del historial de cada repositorio.
 Total: 74 commits.
 
-<a id="toc-backend-safestept-backend-19-commits"></a>
-### Backend (`safestept-backend`): 19 commits
+<a id="toc-5-2-1-6-8-1-backend-safestept-backend-19-commits"></a>
+##### 5.2.1.6.8.1. Backend (`safestept-backend`): 19 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -12591,8 +12615,8 @@ Total: 74 commits.
 | 08/11/2026 | `c79a1be` | feat(gamification): apply the 70 percent pass threshold and the halving reward on the server |
 | 08/11/2026 | `b6707df` | fix(seed): repair accented characters damaged by a wrong encoding in the seed data |
 
-<a id="toc-frontend-safestept-frontend-6-commits"></a>
-### Frontend (`safestept-frontend`): 6 commits
+<a id="toc-5-2-1-6-8-2-frontend-safestept-frontend-6-commits"></a>
+##### 5.2.1.6.8.2. Frontend (`safestept-frontend`): 6 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -12603,15 +12627,15 @@ Total: 74 commits.
 | 08/11/2026 | `731b98c` | test(e2e): cover the simulation reward, coupon redemption and administrator coupon flows |
 | 08/11/2026 | `fd35c88` | fix(i18n): show the coupons heading instead of the column title on the coupon admin page |
 
-<a id="toc-landing-page-safestept-landing-page-1-commits"></a>
-### Landing Page (`safestept-landing-page`): 1 commits
+<a id="toc-5-2-1-6-8-3-landing-page-safestept-landing-page-1-commits"></a>
+##### 5.2.1.6.8.3. Landing Page (`safestept-landing-page`): 1 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
 | 19/10/2026 | `5a1b778` | feat: updae indexhtml |
 
-<a id="toc-aplicacion-android-safestept-android-5-commits"></a>
-### Aplicación Android (`safeStept-android`): 5 commits
+<a id="toc-5-2-1-6-8-4-aplicacion-android-safestept-android-5-commits"></a>
+##### 5.2.1.6.8.4. Aplicación Android (`safeStept-android`): 5 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -12621,8 +12645,8 @@ Total: 74 commits.
 | 08/11/2026 | `d9fcc3c` | test: add the screenshot tour, share the system test set-up and document the app in the README |
 | 08/11/2026 | `e379c06` | test: wait for images and lists to settle before each evidence screenshot |
 
-<a id="toc-informe-documentacion-safestept-report-43-commits"></a>
-### Informe (documentación) (`safeStept-report`): 43 commits
+<a id="toc-5-2-1-6-8-5-informe-documentacion-safestept-report-43-commits"></a>
+##### 5.2.1.6.8.5. Informe (documentación) (`safeStept-report`): 43 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
