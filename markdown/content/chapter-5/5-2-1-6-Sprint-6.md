@@ -225,7 +225,7 @@ Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo centr
 - **8.2 Diseño:** hipótesis alternativa y nula para cada pregunta, un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, medidas, condiciones de control y experimentales, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
 - **8.3.1 y 8.3.2:** historias To-Be (US62 a US65 y TS32 a TS35, con escenarios de error) y backlog To-Be (elementos #89 a #96, 32 puntos). Las siete tarjetas restantes quedan diseñadas y en espera.
 
-**Estado honesto.** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. El alcance es solo la aplicación web: la aplicación móvil no emite eventos.
+**Estado al cierre de este Sprint (10 de noviembre).** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. Eso se hizo después, en el Sprint 7 (To-Be) del 26 de noviembre de 2026, que está documentado en 8.3.3: se implementaron los eventos, la asignación de variantes y los experimentos Q5, Q7 y Q1, y el análisis de 8.4 usa datos simulados. El alcance sigue siendo solo la aplicación web: la aplicación móvil no emite eventos.
 
 ##### 5.2.1.6.3.10. Informe
 
@@ -247,7 +247,7 @@ Además de lo ya mencionado:
 
 #### 5.2.1.6.5. Qué no se hizo
 
-- **Los experimentos no se ejecutaron** y el seguimiento de eventos (17 eventos planificados) no se construyó.
+- **Al cierre de este Sprint los experimentos no se habían ejecutado** y el seguimiento de eventos (17 eventos planificados) no se había construido; se construyó en el Sprint 7 (8.3.3), con 12 de los 17 eventos emitidos por la web.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
 - **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
 - **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.

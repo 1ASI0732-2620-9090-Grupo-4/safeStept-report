@@ -12524,7 +12524,7 @@ Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo centr
 - **8.2 Diseño:** hipótesis alternativa y nula para cada pregunta, un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, medidas, condiciones de control y experimentales, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
 - **8.3.1 y 8.3.2:** historias To-Be (US62 a US65 y TS32 a TS35, con escenarios de error) y backlog To-Be (elementos #89 a #96, 32 puntos). Las siete tarjetas restantes quedan diseñadas y en espera.
 
-**Estado honesto.** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. El alcance es solo la aplicación web: la aplicación móvil no emite eventos.
+**Estado al cierre de este Sprint (10 de noviembre).** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. Eso se hizo después, en el Sprint 7 (To-Be) del 26 de noviembre de 2026, que está documentado en 8.3.3: se implementaron los eventos, la asignación de variantes y los experimentos Q5, Q7 y Q1, y el análisis de 8.4 usa datos simulados. El alcance sigue siendo solo la aplicación web: la aplicación móvil no emite eventos.
 
 <a id="toc-5-2-1-6-3-10-informe"></a>
 ##### 5.2.1.6.3.10. Informe
@@ -12549,7 +12549,7 @@ Además de lo ya mencionado:
 <a id="toc-5-2-1-6-5-que-no-se-hizo"></a>
 #### 5.2.1.6.5. Qué no se hizo
 
-- **Los experimentos no se ejecutaron** y el seguimiento de eventos (17 eventos planificados) no se construyó.
+- **Al cierre de este Sprint los experimentos no se habían ejecutado** y el seguimiento de eventos (17 eventos planificados) no se había construido; se construyó en el Sprint 7 (8.3.3), con 12 de los 17 eventos emitidos por la web.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
 - **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
 - **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.
@@ -17280,13 +17280,15 @@ El plan de seguimiento define qué eventos emite la aplicación, cuándo y con q
 | `simulation_exit_prompted` | Se muestra el mensaje de salida | `stepIndex` | Q5 | Se implementa | Pendiente |
 | `simulation_exit_reason` | La persona elige un motivo | `reason`, `hasFreeText`, `stepIndex` | Q5 | Se implementa | Pendiente |
 | `simulation_completed` | Se termina una simulación | `simulationId`, `accuracy`, `passed`, `attemptNumber`, `earnedCoins`, `multiplier`, `passThreshold` | Q1, Q2, Q3, Q8, Q9, Q10 | Se implementa | Pendiente |
-| `reward_preview_viewed` | Se muestra la recompensa del próximo intento | `previewCoins` | Q2 | Se implementa | Pendiente |
-| `streak_updated` | Cambia la racha de días consecutivos | `streakDays`, `bonusApplied` | Q8 | Se implementa | Pendiente |
+| `reward_preview_viewed` | Se muestra la recompensa del próximo intento | `previewCoins` | Q2 | Definido; no se emite en esta iteración | Pendiente |
+| `streak_updated` | Cambia la racha de días consecutivos | `streakDays`, `bonusApplied` | Q8 | Definido; no se emite en esta iteración | Pendiente |
 | `coupon_viewed` | Se abre la página de cupones | `balance` | Q7 | Se implementa | Pendiente |
 | `coupon_redeemed` | Se canjea un cupón | `couponId`, `costShown`, `balanceBefore` | Q7 | Se implementa | Pendiente |
-| `product_suggestion_shown` | Se muestra la sugerencia tras una simulación aprobada | `variant`, `productId` | Q6 | Se implementa | Pendiente |
-| `product_opened` | Se abre la ficha de un producto sugerido | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
-| `product_added_to_cart` | Se agrega al carrito un producto abierto desde la sugerencia | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
+| `product_suggestion_shown` | Se muestra la sugerencia tras una simulación aprobada | `variant`, `productId` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+| `product_opened` | Se abre la ficha de un producto sugerido | `productId`, `fromSuggestion` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+| `product_added_to_cart` | Se agrega al carrito un producto abierto desde la sugerencia | `productId`, `fromSuggestion` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+
+**Estado de la implementación (26 de noviembre de 2026).** En esta iteración se implementan los experimentos Q5, Q7 y Q1 (8.3). Por eso la aplicación web emite los 12 eventos que ellos necesitan; los 5 eventos de las tarjetas que quedan en espera (Q2, Q6 y Q8) están definidos y el backend ya los acepta, pero la aplicación todavía no los emite (columna «Web» de la tabla). La propiedad `priorExperience` de `account_registered` tampoco se envía hasta que se construya la pregunta de experiencia previa de Q3.
 
 **Cobertura de las métricas.** Cada métrica de 8.2.2 se puede calcular con los datos que ya existen o con los eventos de esta tabla, y ningún evento queda sin una métrica que lo justifique:
 
@@ -17508,53 +17510,361 @@ Las historias técnicas TS32 a TS34 se construyen una sola vez y sirven a las di
 <a id="toc-8-3-3-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle"></a>
 ## 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
+Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). El trabajo se hizo el **26 de noviembre de 2026**, en un Sprint To-Be (Sprint 7) que continúa el Sprint 6 de 5.2.1.6.
+
+**Cómo se produce un cambio (ciclo de vida).** Cada historia siguió el mismo recorrido, apoyado en el proceso de integración ya existente (7.1 y 7.2):
+
+1. Una rama corta por historia, creada a partir de `develop` y con nombre `feature/...` (GitFlow), y commits con el formato de Conventional Commits (`feat`, `test`, `style`).
+2. Verificación local antes de integrar. En el backend: `mvn verify` (pruebas unitarias y BDD, regla de cobertura mínima de JaCoCo) y `mvn checkstyle:check` (0 observaciones). En el frontend: `ng test` (pruebas unitarias), `ng build` (compilación de producción) y la suite de pruebas de sistema con Selenium y Cucumber contra un backend y una base de datos desechables.
+3. Integración con `git merge --no-ff` de cada rama en `develop` y de `develop` en `main`. El backend se despliega en Render desde `main` y el frontend se publica en GitHub Pages; el pipeline de Jenkins del backend (7.1) puede ejecutarse sobre `main` y repite Checkstyle, pruebas, SonarQube y la construcción de la imagen.
+4. **Interruptores por configuración.** Cada experimento se activa con una variable de entorno del backend, de modo que las fases planificadas en 8.2.6 se controlan sin cambiar código: `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (por defecto `true`, fase 1) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (por defecto `false`, fase 2). Con un experimento apagado todos los usuarios reciben la experiencia estándar y no se registra ninguna asignación.
+
+**Estado honesto del pipeline.** El frontend todavía no tiene un pipeline automatizado en Jenkins: sus pruebas se ejecutaron en la máquina del desarrollador. Es una de las mejoras pendientes de 8.3.3.3.
+
 <a id="toc-8-3-3-1-to-be-sprint-backlogs"></a>
 ### 8.3.3.1. To-Be Sprint Backlogs
 
-Pendiente.
+**Sprint 7 (To-Be) — 26 de noviembre de 2026.** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
+
+[CAPTURA PENDIENTE C-801 · chapter-8/trello-sprint-7.png: captura del tablero de Trello del Sprint 7 con sus listas (Sprint Goal, To Do, In Progress, To Review, Done) y la URL pública del tablero]
+
+Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*.
+
+| Sprint | Historia | Título | Tarea | Título de la tarea | Descripción | Estimación (h) | Asignado a | Estado |
+| --- | --- | --- | --- | --- | --- | :-: | --- | --- |
+| 7 | TS32 | Registrar eventos de uso | T-701 | Plan de seguimiento en código | Catálogo de eventos y propiedades permitidas (`UsageEventCatalog`) y agregados `UsageEvent` y `ExitFeedback` | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS32 | Registrar eventos de uso | T-702 | Persistencia de eventos | Tablas `usage_events`, `exit_feedbacks` y `experiment_assignments` con sus repositorios JPA | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS32 | Registrar eventos de uso | T-703 | Punto de entrada de eventos | `POST /api/v1/analytics/events`: valida cada evento, ignora duplicados y no rechaza el lote por un evento inválido | 4 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS32 | Registrar eventos de uso | T-704 | Pruebas del registro | Pruebas unitarias del servicio de comandos y escenarios BDD | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US64 | Ver una guía de bienvenida | T-711 | Componente de la guía | Tarjeta de tres pasos (XP, SafeCoins y misiones) con omitir, atrás y siguiente | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US64 | Ver una guía de bienvenida | T-712 | Integración en el dashboard | Solo para el usuario nuevo de la variante con guía; no reaparece al cerrarla | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US64 | Ver una guía de bienvenida | T-713 | Textos y pruebas | Traducciones en español e inglés y pruebas del componente | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-714 | Pregunta de salida | Diálogo con cinco motivos y texto opcional, y guardia de ruta que nunca bloquea la salida | 4 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | (todas) | Análisis de los experimentos | T-723 | Datos simulados y análisis | Scripts que generan un registro de eventos simulado y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
+| | | | | **Total** | | **63** | | |
 
 <a id="toc-8-3-3-2-implemented-to-be-landing-page-evidence"></a>
 ### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
-Pendiente.
+La Landing Page **no participa** en esta iteración de experimentos. Las tres preguntas implementadas (Q5, Q7 y Q1) actúan sobre el bucle de simulaciones, SafeCoins y cupones, que ocurre dentro de la aplicación web con la sesión iniciada; la Landing Page es anterior a ese recorrido y no tiene identificador de usuario, de modo que medirla exigiría rastrear a visitantes anónimos, algo que 8.2.6 descarta («datos mínimos y seudónimos»). No se modificó su repositorio (`safestept-landing-page`) y la evidencia de su implementación sigue en 5.2.2.
 
 <a id="toc-8-3-3-3-implemented-to-be-frontend-web-application-evidence"></a>
 ### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
-Pendiente.
+El frontend (`safestept-frontend`, Angular 21) incorpora un módulo nuevo, `experimentation`, y cuatro cambios en vistas existentes. Se hicieron en cinco ramas cortas integradas en `develop` y luego en `main`.
+
+<a id="toc-commits-del-sprint-7-en-el-frontend"></a>
+#### Commits del Sprint 7 en el frontend
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| safestept-frontend | feature/experiment-event-tracking | 865e2fa | feat(experiments): send usage events in batches and load the experiment variants of the user | Rastreador de eventos con cola, lotes y un reintento; almacén de variantes; registro de la cuenta y de cada sesión; excluye a los administradores (TS34) | 26/11/2026 |
+| safestept-frontend | feature/welcome-guide-experiment | f5a1d8c | feat(experiments): show a three-step welcome guide to new users of the guide variant | Tarjeta de tres pasos en el dashboard para el usuario nuevo de la variante con guía; registra cuándo se muestra, avanza y cierra (US64) | 26/11/2026 |
+| safestept-frontend | feature/exit-survey-experiment | 2db2368 | feat(experiments): ask why the user leaves a simulation that was started and not finished | Diálogo con cinco motivos y texto opcional que no bloquea la salida; la página de simulación registra inicio, pasos y fin (US62) | 26/11/2026 |
+| safestept-frontend | feature/coupon-price-experiment | 8eddc96 | feat(experiments): list the coupons again when the page opens and report views and redemptions | La página de cupones recarga la lista para mostrar el precio de la variante y registra la vista y el canje (US63) | 26/11/2026 |
+| safestept-frontend | feature/experiment-progress-panel | e47580e | feat(experiments): add an administrator panel with the users per variant of each experiment | Panel con usuarios por variante y avance de la muestra, sin resultados, y exportación CSV al cerrar (US65) | 26/11/2026 |
+| safestept-frontend | feature/experiment-progress-panel | 5921fef | test(e2e): cover the experiments with Selenium and Cucumber and send the closing events at once | `experiments.feature` con 14 escenarios; los eventos de cierre se envían al instante y con una petición *keep-alive* al ocultar la página (TS35) | 26/11/2026 |
+
+<a id="toc-testing-suite-evidence"></a>
+#### Testing Suite Evidence
+
+La suite del frontend pasó de 6 a **33 pruebas unitarias** (Vitest) y la de sistema de 15 a **29 escenarios** (Selenium y Cucumber). Todas pasan.
+
+| Prueba | Pruebas | Qué comprueba |
+| --- | :-: | --- |
+| `event-tracker.spec.ts` | 7 | No registra nada sin sesión ni para administradores; envía un lote con la clave, la sesión, la plataforma y las asignaciones; reintenta una vez y descarta sin error; envía de inmediato los eventos de cierre; no pide nada con la cola vacía; mantiene la experiencia estándar si las variantes no cargan |
+| `experiment-store.spec.ts` | 5 | Carga la clave y las variantes una vez; no muestra la guía al control ni con el experimento cerrado; informa solo las asignaciones activas; vuelve a lo estándar si falla; olvida todo al cerrar sesión |
+| `welcome-guide.spec.ts` | 3 | Informa que se mostró; informa cada paso y cierra como completada tras el tercero; cierra como no completada al omitirla |
+| `exit-survey-dialog.spec.ts` | 4 | Ofrece los cinco motivos; no se puede enviar sin motivo; se puede omitir; devuelve el motivo y el texto recortado |
+| `coupon-redemption-page.spec.ts` | 4 | Recarga los cupones y registra la vista; muestra el precio de la variante; registra el canje con el precio mostrado y el saldo previo; no canjea lo que no alcanza |
+| `experiments-page.spec.ts` | 4 | Lista usuarios y avance por variante; no muestra resultados; ofrece la exportación solo si está cerrado; arma el CSV |
+
+Las pruebas de sistema (TS35) están en `e2e-tests/src/test/resources/features/experiments.feature`. Por cada variante recorren el flujo central de simulación, monedas y cupones:
+
+```gherkin
+@system @experiments @TS35 @US62 @US63 @US64 @US65
+Feature: Experiments of chapter 8
+
+  @welcome-guide
+  Scenario: A new player in the guide variant sees the welcome guide and finishes it
+    Given a new player who belongs to variant "B" of the "welcome-guide" experiment
+    And a registered player who is signed in
+    Then the dashboard shows the welcome guide
+    When the player goes through the three steps of the welcome guide
+    Then the welcome guide is no longer shown
+
+  @welcome-guide
+  Scenario Outline: The core flow works in each variant of the welcome guide
+    Given a new player who belongs to variant "<variant>" of the "welcome-guide" experiment
+    And a registered player who is signed in
+    When the player completes a simulation worth at least 150 SafeCoins answering every question correctly
+    Then the result panel shows an accuracy of 100 percent
+    And the player earned the full reward of that simulation
+    Examples: | A | B |
+
+  @coupon-price
+  Scenario Outline: The first coupon is offered at the price of the player's variant
+    Given a new player who belongs to variant "<variant>" of the "coupon-price" experiment
+    And a registered player who is signed in
+    When the player completes a simulation worth at least 150 SafeCoins answering every question correctly
+    And the player opens the coupon redemption page
+    Then the first coupon is offered for <price> SafeCoins
+    Examples: | A, 100 | B, 150 | C, 200 |
+```
+
+Los 14 escenarios son: guía mostrada y terminada, guía omitida, control sin guía, flujo central con cada variante de la guía (2), pregunta de salida omitida y respondida (2), precio del primer cupón en cada variante (3), canje al precio exacto de la variante (2), la variante de 200 monedas no puede canjear tras una sola simulación (1) y el panel del administrador sin resultados (1). Como la asignación es determinista, los pasos reproducen la regla del backend para escoger un usuario de la variante que se quiere probar (`ExperimentVariants.java`), en lugar de registrar usuarios hasta tener suerte.
+
+**Dos hallazgos de las pruebas de sistema.** (1) El paso que responde las preguntas buscaba la opción correcta sin esperar a que la página la marcara; con la aplicación más ocupada fallaba de forma intermitente. Se agregó una espera explícita y se confirmó con dos corridas completas sin fallas. (2) El backend de pruebas usaba el puerto 8093, que desde 7.4 es el puerto de métricas del backend; se movió a 8095 (y el de gestión a 8096) y se actualizó el README de las pruebas.
+
+<a id="toc-execution-evidence"></a>
+#### Execution Evidence
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/guia-bienvenida.png" alt="Guía de bienvenida en el dashboard" width="760"/>
+  <p><i><b>Figura 8.3.1.</b> Guía de bienvenida (paso 1 de 3) en el dashboard de un usuario nuevo de la variante con guía. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/encuesta-salida.png" alt="Pregunta de salida de una simulación" width="760"/>
+  <p><i><b>Figura 8.3.2.</b> Pregunta de salida al abandonar una simulación después de responder un paso: cinco motivos, texto opcional y botón para omitir. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/cupones-variante-A.png" alt="Cupones en la variante de 100 monedas" width="760"/>
+  <p><i><b>Figura 8.3.3.</b> Página de cupones de un usuario de la variante A: el cupón de 5 % en toda la tienda cuesta 100 SafeCoins; los demás cupones mantienen su precio. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/cupones-variante-B.png" alt="Cupones en la variante de 150 monedas" width="760"/>
+  <p><i><b>Figura 8.3.4.</b> Variante B (control): el mismo cupón cuesta 150 SafeCoins, el precio del catálogo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/cupones-variante-C.png" alt="Cupones en la variante de 200 monedas" width="760"/>
+  <p><i><b>Figura 8.3.5.</b> Variante C: el cupón cuesta 200 SafeCoins y el saldo ganado en una simulación no alcanza para canjearlo. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/panel-experimentos.png" alt="Panel de experimentos del administrador" width="760"/>
+  <p><i><b>Figura 8.3.6.</b> Panel de experimentos del administrador: usuarios por variante y avance de la muestra planificada, sin resultados. Los números son de la base de datos desechable de las pruebas de sistema. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-deployment-evidence"></a>
+#### Deployment Evidence
+
+El frontend se publica en GitHub Pages con `angular-cli-ghpages` y el backend se despliega en Render al integrar en `main`. Con la configuración por defecto, el experimento de la guía queda encendido y el del precio del cupón apagado (8.3.3). La publicación la hace el equipo al subir `main`, y la verificación posterior consiste en abrir la aplicación publicada con un usuario nuevo y comprobar la guía.
+
+[CAPTURA PENDIENTE C-802 · chapter-8/despliegue-experimentos.png: captura del despliegue en Render con los commits de los experimentos y de la aplicación publicada mostrando la guía]
+
+<a id="toc-mejoras-pendientes-del-frontend"></a>
+#### Mejoras pendientes del frontend
+
+- Un pipeline de Jenkins para el frontend (`ng test`, `ng build` y las pruebas de sistema).
+- Emitir los 5 eventos que faltan (`reward_preview_viewed`, `streak_updated`, `product_suggestion_shown`, `product_opened`, `product_added_to_cart`) cuando se construyan las tarjetas Q2, Q6 y Q8.
+- El criterio «exportar datos agregados» de US65 se cumple con el CSV de conteos por variante; la exportación de eventos completos queda para cuando haya un experimento cerrado con datos reales.
 
 <a id="toc-8-3-3-4-implemented-to-be-native-mobile-application-evidence"></a>
 ### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
-Pendiente.
+**La aplicación Android no participa en esta iteración.** La decisión del equipo (8.1.1) fue limitar los experimentos a la aplicación web: la aplicación Android 1.0.0 (5.2.5) todavía no emite eventos de analítica y tampoco incluye la guía, la pregunta de salida ni el precio de cupón por variante. No hay commits de este Sprint en `safeStept-android`.
+
+Lo que se construyó queda listo para cuando se decida incorporarla, porque el backend ya acepta `platform = mobile` y el esquema de eventos es el mismo (8.2.8). Para que Android participe haría falta: (1) un cliente de eventos equivalente al `EventTracker` (cola, lotes y un reintento), (2) la llamada a `GET /api/v1/experiments/me` al iniciar sesión, (3) la guía de bienvenida y la pregunta de salida como pantallas, y (4) que la lista de cupones del cliente use el precio que devuelve el backend, que ya es el de la variante del usuario. Mientras tanto, los resultados de 8.4 se refieren solo a la web.
 
 <a id="toc-8-3-3-5-implemented-to-be-restful-api-and-or-serverless-backend-evidence"></a>
 ### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
-Pendiente.
+El backend (`safestept-backend`, Spring Boot 4) incorpora un séptimo bounded context, **`experimentation`**, con las cuatro capas habituales (`domain`, `application`, `infrastructure`, `interfaces`), y modifica el contexto `commerce` para que el precio del primer cupón dependa de la variante. Ambos se comunican mediante una fachada ACL (`ExperimentationContextFacade`), igual que el resto de los contextos.
+
+| Bounded context | Responsabilidad | Piezas nuevas |
+| --- | --- | --- |
+| `experimentation` | Eventos de uso, variantes y avance de los experimentos | Agregados `UsageEvent`, `ExitFeedback` y `ExperimentAssignment`; catálogo del plan de seguimiento; `VariantAssigner`, `UserKeyService` y `ExperimentCatalog`; servicios de comandos y consultas; 3 tablas JPA |
+| `commerce` | Precio del primer cupón | `CouponPricing`; el comando de canje admite un precio y la lista de cupones se calcula por usuario |
+| `shared` | Rol del usuario autenticado | `CurrentUserService.isAdmin()` |
+
+<a id="toc-decisiones-de-diseno-relevantes"></a>
+#### Decisiones de diseño relevantes
+
+- **Clave seudónima.** El backend calcula la clave del usuario (SHA-256 con sal de su nombre de usuario, 16 caracteres) y **rechaza cualquier evento cuya clave no corresponda al usuario autenticado**, de modo que un cliente no puede escribir datos a nombre de otro.
+- **Datos mínimos.** Cada evento solo admite las propiedades definidas en 8.2.8; cualquier otra (por ejemplo un correo) se rechaza. El texto libre de la pregunta de salida se separa del evento y se guarda en `exit_feedbacks`, atado solo a la clave.
+- **Un evento inválido no daña el lote.** La respuesta cuenta los eventos aceptados, los duplicados (por `eventId`) y los rechazados con su motivo; el lote admite hasta 100 eventos.
+- **Asignación estable.** La variante depende solo del nombre del experimento y la clave del usuario; se guarda la primera vez que se pide y desde entonces se devuelve la guardada. Un administrador siempre recibe la experiencia estándar y no se registra.
+- **Avance sin resultados.** El endpoint de avance (solo administrador) devuelve usuarios por variante y porcentaje de la muestra planificada, nunca resultados.
+
+<a id="toc-commits-del-sprint-7-en-el-backend"></a>
+#### Commits del Sprint 7 en el backend
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| safestept-backend | feature/experiment-event-tracking | 5e3eb06 | style(monitoring): wrap the comment lines that exceeded the Checkstyle limit of 100 characters | Corrige dos líneas de comentario de 7.4 que hacían fallar la etapa de Checkstyle del pipeline | 26/11/2026 |
+| safestept-backend | feature/experiment-event-tracking | 38b1a66 | feat(experiments): record usage events and assign stable experiment variants | Contexto `experimentation`: eventos, variantes, clave seudónima, texto libre aparte y avance para el administrador (TS32, TS33, US62, US65) | 26/11/2026 |
+| safestept-backend | feature/coupon-price-experiment | b2bc957 | feat(experiments): charge the first coupon at the price of the user's experiment variant | El primer cupón se lista y se canjea a 100, 150 o 200 SafeCoins según la variante (US63) | 26/11/2026 |
+| safestept-backend | feature/experiment-analysis-scripts | b40323c | feat(experiments): add scripts that simulate usage events and analyse the experiments | Scripts de simulación y análisis con pruebas (8.4) | 26/11/2026 |
+
+<a id="toc-testing-suite-evidence-2"></a>
+#### Testing Suite Evidence
+
+La suite del backend pasó de 265 a **295 pruebas** (22 unitarias y 8 escenarios BDD nuevos), todas aprobadas. La regla de cobertura de JaCoCo se cumple (93.9 % de instrucciones en total y 93.7 % en el contexto nuevo) y Checkstyle informa 0 observaciones.
+
+| Clase de prueba | Pruebas | Comportamiento |
+| --- | :-: | --- |
+| `VariantAssignerTest` | 5 | El mismo usuario recibe siempre la misma variante; con 30,000 usuarios la proporción es cercana a un tercio y a una mitad; dos experimentos son independientes; un experimento cerrado da la experiencia estándar |
+| `UserKeyServiceTest` | 2 | La clave es estable, corta y no revela el nombre; cambia con el usuario y con la sal |
+| `ExperimentationCommandServiceImplTest` | 10 | Guarda un lote válido; ignora duplicados; rechaza un evento inválido sin afectar a los demás (nombre desconocido, clave ajena, propiedades no permitidas, campos faltantes); separa el texto libre; rechaza un motivo fuera de las cinco opciones; asigna y registra una vez; devuelve la asignación guardada; trata a un usuario excluido y a un experimento cerrado |
+| `ExperimentationQueryServiceImplTest` | 1 | El avance muestra usuarios y porcentaje de la muestra, nada más |
+| `CouponPricingTest` | 3 | El primer cupón cuesta 100, 150 o 200 según la variante; el control sigue al catálogo; los demás cupones no consultan el experimento |
+| `CommerceCouponRedemptionCommandServiceTest` | +1 | El canje cobra el precio de la variante cuando se indica |
+| `experiment-tracking.feature` (BDD) | 8 | Variante estable; lote válido; evento repetido; evento desconocido; clave de otro usuario; visitante anónimo (401); administrador ve el avance; jugador sin permiso (403) |
+
+```gherkin
+@experiments @TS32 @TS33 @US65
+Feature: Usage events and experiment variants
+
+  Scenario: A player always receives the same variant
+    Given a signed-in player
+    When the player asks for their experiment variants twice
+    Then both answers are identical
+    And the welcome guide variant is "A" or "B"
+
+  Scenario: An event with an unknown name is rejected without affecting the rest
+    Given a signed-in player
+    When the player sends the events "coupon_viewed" and "page_scrolled"
+    Then 1 events were accepted and 1 were rejected
+    And the rejected event reason is "unknown-event"
+
+  Scenario: A player cannot send events for another user
+    Given a signed-in player
+    When the player sends an event with the key of another user
+    Then 0 events were accepted and 1 were rejected
+    And the rejected event reason is "user-key-mismatch"
+
+  Scenario: A regular player cannot open the experiment progress
+    Given a signed-in player
+    When the player opens the experiment progress
+    Then the response status is 403
+```
+
+**Verificación en la base de datos de la corrida de sistema.** Tras la primera corrida completa de las pruebas de sistema, la base de datos desechable contenía eventos de siete tipos distintos, 67 asignaciones del experimento de precio (A, B y C) y 67 del de la guía (A y B). En la corrida siguiente, ya con los eventos de cierre enviados al instante, aparecieron también `simulation_exit_reason`, `welcome_guide_dismissed` y `coupon_redeemed`. El flujo completo —navegador, backend y base de datos— funciona de extremo a extremo.
+
+<a id="toc-services-documentation-evidence"></a>
+#### Services Documentation Evidence
+
+Los endpoints nuevos se documentan con OpenAPI y aparecen en Swagger UI bajo la etiqueta *Experiments*.
+
+| Endpoint | Acción | Acceso | Respuesta |
+| --- | --- | --- | --- |
+| `/api/v1/analytics/events` | `POST` con `{ "events": [ ... ] }` (hasta 100 eventos) | Usuario autenticado | `200`: `{ "accepted": n, "duplicates": n, "rejected": [ { "eventId", "reason" } ] }` |
+| `/api/v1/experiments/me` | `GET` | Usuario autenticado | `200`: `{ "userKey", "assignments": { "welcome-guide": "B", ... }, "active": { ... } }` |
+| `/api/v1/experiments/progress` | `GET` | Solo `ROLE_ADMIN` (403 en otro caso) | `200`: lista con, por experimento, `plannedPerVariant` y usuarios y porcentaje por variante |
+| `/api/v1/commerce/coupons` | `GET` (modificado) | Público; calculado para el usuario si hay sesión | El primer cupón trae el precio de la variante del usuario |
+| `/api/v1/commerce/coupons/{couponId}/redeem` | `POST` (modificado) | Usuario autenticado | Cobra el precio de la variante para el primer cupón |
+
+Motivos de rechazo de un evento: `missing-event-id`, `unknown-event`, `missing-user-key`, `user-key-mismatch`, `missing-session`, `invalid-platform`, `missing-occurred-at`, `invalid-properties` e `invalid-reason`.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/swagger-experimentos.png" alt="Swagger de los endpoints de experimentos" width="760"/>
+  <p><i><b>Figura 8.3.7.</b> Documentación Swagger de los endpoints de eventos, variantes y avance de los experimentos. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<a id="toc-hallazgo-de-calidad-checkstyle-del-monitoreo"></a>
+#### Hallazgo de calidad: Checkstyle del monitoreo
+
+Al empezar a trabajar en el Sprint 7 se ejecutó `mvn checkstyle:check` y se encontraron **dos líneas de comentario de más de 100 caracteres** introducidas en 7.4 (configuración de seguridad de las métricas) que ya estaban en `main`: la etapa de Checkstyle del pipeline de Jenkins habría fallado. Se corrigieron en un commit propio (`5e3eb06`) antes de continuar. La lección es ejecutar `checkstyle:check` junto con `verify` en cada rama; el comando `verify` por sí solo no lo incluye.
 
 <a id="toc-8-3-3-6-team-collaboration-insights"></a>
 ### 8.3.3.6. Team Collaboration Insights
 
-Pendiente.
+El Sprint 7 duró un día y todos los commits de las tres ramas de código y del informe de esta iteración los hizo **Melgarejo Quiroz, Josep Eliu**. Eso se debe a que las ramas se crearon, probaron e integraron en una sola sesión de trabajo, no a una decisión de dejar fuera al resto del equipo; sin embargo, el registro de Git de esta iteración no refleja la participación de los demás integrantes y no se debe presentar como si la reflejara.
+
+| Repositorio | Commits del Sprint 7 (sin contar integraciones) | Integraciones | Autor |
+| --- | :-: | :-: | --- |
+| `safestept-backend` | 4 | 4 | Melgarejo Quiroz, Josep Eliu |
+| `safestept-frontend` | 6 | 6 | Melgarejo Quiroz, Josep Eliu |
+| `safeStept-report` | los de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
+
+[CAPTURA PENDIENTE C-803 · chapter-8/colaboracion-github-sprint-7.png: captura de los gráficos de colaboración y de commits de GitHub (Insights → Contributors y Commits) de los repositorios del backend, el frontend y el informe durante el Sprint 7]
+
+**Interpretación pendiente del equipo.** Los demás integrantes deben incorporar aquí sus aportes de la iteración (por ejemplo, revisión de las historias, entrevistas de validación de 8.3.4 y el video de 8.6.1) y la interpretación conjunta de los gráficos de GitHub. El Student Outcome del informe debe actualizarse con esas acciones por cada integrante.
 
 <a id="toc-matriz-de-evaluacion-etica-y-de-impacto"></a>
 ## Matriz de Evaluación Ética y de Impacto
 
-Pendiente.
+La matriz sigue el Anexo F del curso y evalúa la plataforma **con los experimentos incorporados**, no solo el producto anterior. Cada fila nombra un riesgo o impacto real de SafeStep, a quién afecta y qué decisión de diseño lo atiende; las acciones marcadas con ✔ ya están en el código y las marcadas con ○ son compromisos pendientes.
+
+| Dimensión / Criterio a evaluar | Identificación de riesgos e impactos (positivos y negativos) | Evaluación del impacto (¿a quién afecta y cuál es la magnitud?) | Estrategias de mitigación y acciones de diseño |
+| --- | --- | --- | --- |
+| **1. Salud pública y seguridad** | **Negativo:** SafeStep enseña primeros auxilios; un cambio de una regla educativa (umbral de aprobación de Q9, orden de las respuestas) podría hacer que una persona aprenda un procedimiento mal y lo aplique en una emergencia real. Los experimentos con recompensas podrían premiar completar rápido en vez de aprender bien.<br>**Positivo:** más personas practican y más veces. | Afecta a los usuarios y, indirectamente, a quienes ellos auxilien. Magnitud alta pero improbable. | ✔ Los experimentos ejecutados no tocan el contenido médico ni la corrección de las respuestas: solo cambian una guía, una pregunta de salida y un precio. ✔ Q9 (umbral de aprobación) se difirió porque modifica una regla educativa y exige revisión previa (8.2.5). ✔ La métrica de salud M16 vigila que la precisión no baje. ○ Cualquier experimento futuro sobre contenido pasa por la revisión de un brigadista. |
+| **2. Inclusión y accesibilidad** | **Negativo:** la guía y la pregunta de salida añaden elementos que un lector de pantalla o un teléfono antiguo podrían no manejar bien; si la guía es la única explicación de las monedas, quien la omite queda en desventaja. Las personas con baja alfabetización digital (comunidades vecinales) pueden no entender la pregunta.<br>**Positivo:** la guía ataca el problema de 6.3 (el sistema de monedas no se entendía). | Afecta a usuarios de los tres segmentos, en especial comunidades vecinales y personas con discapacidad visual. | ✔ Ambas piezas usan componentes de Angular Material (con soporte de teclado y roles ARIA propios), no bloquean la salida y se pueden omitir; no se auditaron todavía con un lector de pantalla. ✔ La guía se puede omitir y el dashboard explica las monedas por sí mismo. ✔ Los textos están en español e inglés y en lenguaje sencillo. ○ Auditar la guía y el diálogo con un lector de pantalla y con el estándar WCAG 2.2 AA antes de abrir el experimento al público. |
+| **3. Impacto social y cultural** | **Negativo:** una economía de monedas puede empujar a «farmear» simulaciones por recompensa en lugar de aprender; mostrar precios distintos a personas de una misma comunidad puede generar desconfianza si lo comentan entre vecinos.<br>**Positivo:** aumentar la práctica de primeros auxilios mejora la respuesta de la comunidad ante emergencias. | Afecta a comunidades vecinales y grupos de estudiantes, donde los usuarios se conocen. | ○ Mostrar en la aplicación el aviso de que las pantallas pueden variar para mejorar el producto (8.2.6): **todavía no está implementado**. ✔ El experimento de precio es corto y, al cerrarse, todos pasan al precio estándar. ○ Al cerrar Q7, **reembolsar la diferencia en SafeCoins** a quienes pagaron más que el precio que se adopte, para que nadie quede perjudicado por haber estado en una variante. |
+| **4. Impacto económico** | **Negativo:** el precio del cupón decide cuánto vale el esfuerzo del usuario; un precio mal calibrado puede devolver más descuentos de los sostenibles para los comercios aliados o dejar las monedas sin valor. **Positivo:** conocer qué precio funciona evita decidirlo a ciegas. | Afecta a los usuarios (valor de sus monedas) y a la economía del producto; no afecta dinero real, porque las SafeCoins no tienen valor monetario. | ✔ Los experimentos no tocan pagos con Stripe ni precios en soles. ✔ La métrica M5 (monedas emitidas frente a gastadas) se vigila como métrica de salud. ✔ El precio se limita a un cupón de 5 % y a tres valores. ○ Acordar con los comercios aliados un tope de descuentos antes de adoptar el precio más bajo. |
+| **5. Impacto ambiental (antrópico)** | **Negativo:** guardar y enviar eventos consume energía y almacenamiento; un seguimiento excesivo es un gasto que no se justifica.<br>**Positivo:** medir antes de construir evita desarrollar funciones que nadie usa. | Afecta marginalmente a la infraestructura en la nube; magnitud baja. | ✔ Los eventos se envían en lotes de hasta 50 (en lugar de una petición por evento) y solo se emiten los 12 que los experimentos necesitan. ✔ Los eventos se eliminan 90 días después de cerrar el experimento (8.2.8). ✔ Los administradores no generan eventos. ○ Programar la eliminación automática de los eventos vencidos. |
+| **6. Enfoque global** | **Negativo:** los datos de uso viajan a servicios de nube de terceros (Render y GitHub Pages), probablemente fuera del Perú; la Ley N.° 29733 de Protección de Datos Personales del Perú exige consentimiento y finalidad clara; usuarios de otros países quedarían bajo otra normativa.<br>**Positivo:** un diseño con datos mínimos sirve para cualquier país. | Afecta a la privacidad de todos los usuarios. | ✔ **Datos mínimos y seudónimos:** el evento lleva una clave derivada con sal y nunca el nombre ni el correo; propiedades fuera del esquema se rechazan. ✔ El texto libre se guarda aparte y solo con la clave. ✔ El backend impide escribir eventos con la clave de otra persona. ○ Publicar una política de privacidad que explique el registro de uso y cómo pedir su borrado. |
+| **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. **Riesgo de proceso:** los resultados de 8.4 son **simulados**; presentarlos como reales sería una falta de integridad. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Todo resultado simulado se rotula como tal en 8.4 y los scripts son reproducibles. ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.6). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
 
 <a id="toc-8-3-4-to-be-validation-interviews"></a>
 ## 8.3.4. To-Be Validation Interviews
 
+Las entrevistas de validación To-Be comprueban con personas de los tres segmentos objetivo si las tres experiencias nuevas (la guía, la pregunta de salida y el precio del cupón) se entienden y resultan aceptables. Complementan los números de 8.4: un experimento dice *cuánto* cambia una conducta, la entrevista dice *por qué*. También cumplen la parte cualitativa de Q5, que pide 8 entrevistas breves a quienes abandonan una simulación (8.1.5).
+
 <a id="toc-8-3-4-1-diseno-de-entrevistas"></a>
 ### 8.3.4.1. Diseño de Entrevistas
 
-Pendiente.
+**Objetivos.** (1) Comprobar si la guía de bienvenida explica con claridad XP, SafeCoins y misiones, y si los tres pasos son los necesarios. (2) Comprobar que la pregunta de salida no resulta intrusiva y que sus cinco opciones cubren los motivos reales. (3) Comprobar cómo se percibe el precio del cupón y si ver un precio distinto al de otra persona genera desconfianza. (4) Profundizar los motivos de abandono (Q5).
+
+**Participantes.** De 3 a 5 personas por segmento (estudiantes universitarios, comunidades vecinales y brigadistas, 1.3), de 9 a 15 en total, preferentemente de quienes ya participaron en las entrevistas de 6.3 para ver si el problema #1 de esa evaluación (el sistema de monedas no queda explicado) se resolvió. Para Q5 se invita a quienes abandonaron una simulación y aceptaron ser contactados.
+
+**Formato.** Sesión individual de 25 minutos por videollamada, grabada con permiso, con la aplicación publicada o el entorno de pruebas. Se usa un usuario de prueba para cada variante, de modo que la persona vea las tres experiencias sin que eso afecte a los datos reales.
+
+**Flujos de usuario que se evalúan.**
+
+| Flujo | Recorrido | Historia | Tarea que se pide |
+| --- | --- | --- | --- |
+| F1 | Registro, dashboard con la guía de bienvenida y primera simulación | US64 | «Explique con sus palabras para qué sirven las SafeCoins y las misiones» |
+| F2 | Simulación iniciada y salida anticipada, con la pregunta de salida | US62 | «Salga de la simulación cuando quiera y responda lo que le parezca» |
+| F3 | Página de cupones con el precio de su variante y canje | US63 | «Elija un cupón y diga si el precio le parece justo» |
+| F4 | Solo con administradores: panel de experimentos | US65 | «Indique cuántos usuarios hay en cada variante» |
+
+**Guía de preguntas** (principales y complementarias, formuladas sin inducir la respuesta):
+
+| Segmento | Preguntas principales | Preguntas complementarias |
+| --- | --- | --- |
+| Estudiantes universitarios | ¿Qué entendió de la guía? ¿Qué cambiaría? · ¿Qué le pareció la pregunta al salir de la simulación? · ¿Cuántas monedas esperaría pagar por un cupón de 5 %? | ¿Qué otra información habría querido ver al empezar? · ¿Volvería a usar la aplicación mañana? ¿Por qué? |
+| Comunidades vecinales | ¿La guía le resultó fácil de leer en el teléfono? · ¿Entendió la pregunta de salida? ¿Alguna opción le faltó? · Si un vecino pagó otro precio por el mismo cupón, ¿cómo se sentiría? | ¿Qué parte le pareció más difícil de la simulación? · ¿Con qué frecuencia podría practicar? |
+| Brigadistas | ¿La guía describe bien lo que la aplicación ofrece? · ¿Qué motivo de abandono falta entre las cinco opciones? · ¿Las monedas le motivan a practicar con más rigor o a hacerlo rápido? | ¿Qué riesgo ve en premiar con monedas? · ¿Recomendaría el cupón a sus compañeros? |
+
+**Entrevista breve de Q5 (8 personas).** Se pregunta: «Recuerde la última vez que dejó una simulación sin terminar: ¿qué estaba pasando?», «¿Qué habría hecho falta para terminarla?» y «¿Hay algo del sistema de monedas que no quedó claro?». Requiere aceptación explícita.
+
+**Consentimiento y ética.** Al inicio se lee un guion: el propósito, que se graba, que la participación es voluntaria, que se puede omitir cualquier pregunta y que lo dicho se usa solo para mejorar SafeStep. Se registran nombres solo en el informe de las entrevistas, no en los datos de los experimentos.
+
+**Registro y evaluación.** Por cada tarea se registran el éxito, el tiempo y los errores, y una calificación de facilidad de 1 a 7. Las sesiones se evalúan con el formato de heurísticas de usabilidad, arquitectura de información y diseño inclusivo del Anexo D, con la misma escala de severidad de 6.3.3.
 
 <a id="toc-8-3-4-2-registro-de-entrevistas"></a>
 ### 8.3.4.2. Registro de Entrevistas
 
-Pendiente.
+Para cada segmento se requieren de 3 a 5 entrevistas, con nombres y apellidos, edad, distrito, una captura del video, el URL del video en Microsoft Stream o Clipchamp (un solo video editado) con su minuto de inicio y duración, y un resumen de las principales respuestas.
+
+**Estado: pendiente de realizar.** Las entrevistas necesitan personas reales y su grabación en video, y por eso no se simulan: inventar entrevistados o respuestas sería fabricar evidencia. El equipo debe completarlas tras publicar la versión con experimentos. La plantilla de registro es la siguiente:
+
+| Segmento | Entrevistado (nombres y apellidos) | Edad | Distrito | Fecha | Captura del video | URL del video y minuto de inicio (duración) | Resumen de la entrevista |
+| --- | --- | :-: | --- | --- | --- | --- | --- |
+| Estudiantes universitarios | Pendiente | — | — | — | [CAPTURA PENDIENTE C-804] | Pendiente | Pendiente |
+| Comunidades vecinales | Pendiente | — | — | — | [CAPTURA PENDIENTE C-805] | Pendiente | Pendiente |
+| Brigadistas | Pendiente | — | — | — | [CAPTURA PENDIENTE C-806] | Pendiente | Pendiente |
+
+Los resúmenes deben recoger, además de las respuestas, las características objetivas y subjetivas de cada persona (dispositivo, navegador, canal de uso y actitud ante las monedas) y deben contrastarse con los resultados de 8.4 en el análisis de las entrevistas.
 
 <div style="page-break-before: always;"></div>
 
@@ -17562,18 +17872,148 @@ Pendiente.
 <a id="toc-8-4-experiment-aftermath-analysis"></a>
 # 8.4. Experiment Aftermath & Analysis
 
-Pendiente.
+Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.5: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
 
+> **Aviso sobre los datos.** Los números de esta sección provienen de un **registro de eventos simulado**, no de usuarios reales. El profesor del curso permitió simular los datos de los experimentos, y se hizo con un script reproducible (`scripts/experiments/simulate_events.py`, semilla fija) que genera eventos con las mismas columnas de la tabla `usage_events` del backend. Los efectos «verdaderos» que se asumieron se declararon en el script antes de ejecutarlo y no se ajustaron para obtener un resultado. Lo que esta sección demuestra es que **el procedimiento de análisis funciona y que las decisiones se toman con las reglas de 8.2.5**; no dice nada sobre el comportamiento de las personas que usarán SafeStep. Cuando haya datos reales basta exportar la tabla y ejecutar el mismo script de análisis.
 
 <a id="toc-8-4-1-analysis-and-interpretation-of-results"></a>
 ## 8.4.1. Analysis and Interpretation of Results
 
-Pendiente.
+<a id="toc-datos-y-procedimiento"></a>
+### Datos y procedimiento
+
+| Aspecto | Valor |
+| --- | --- |
+| Origen | Registro de eventos simulado (semilla `20261126`), con las columnas de `usage_events` |
+| Tamaño | 3,584 eventos de 527 usuarios simulados |
+| Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), reclutados en 8 semanas simuladas |
+| Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.6) |
+| Asignación | La misma regla del backend (`VariantAssigner`): SHA-256 del experimento y la clave del usuario, con lo que los grupos salen casi iguales sin ser exactos; se dejó de enrolar en una variante al llegar a su muestra planificada |
+| Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.2 |
+| Verificación del análisis | `test_experiments.py`: reproduce a mano la prueba z y el intervalo de Wilson, y los tamaños de muestra de 8.2.5 (91 y 115) |
+
+**Efectos asumidos al simular** (los números que el análisis debe recuperar con el ruido propio del muestreo): activación de 50 % sin guía y 66 % con guía; canje del primer cupón de 58 %, 42 % y 30 % con 100, 150 y 200 monedas; retención entre el día 2 y el 7 de 45 % en todos los grupos (43 % con 200 monedas); una respuesta al mensaje de salida de 55 % con la distribución de motivos 32, 18, 22, 18 y 10 %.
+
+<a id="toc-q1-guia-de-bienvenida-h1-la-guia-sube-20-puntos-la-activacion"></a>
+### Q1 — Guía de bienvenida (H1: la guía sube 20 puntos la activación)
+
+| Variante | Usuarios | Terminan su primera simulación en 7 días (M1) | Tasa | IC 95 % (Wilson) |
+| --- | :-: | :-: | :-: | :-: |
+| A (control) | 91 | 47 | 51.6 % | 41.5 % – 61.6 % |
+| B (con guía) | 91 | 62 | 68.1 % | 58.0 % – 76.8 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/q1-activacion.png" alt="Activación por variante en Q1" width="760"/>
+  <p><i><b>Figura 8.4.1.</b> Q1 (datos simulados): primera simulación terminada en 7 días, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+</div>
+
+- **Prueba.** Diferencia de 16.5 puntos (IC 95 %: 2.4 a 30.5), z = 2.269, **p = 0.0233 < 0.05**. Se **rechaza H0**: la diferencia no parece ser azar.
+- **Frente al MDE.** El MDE era de 20 puntos y la diferencia observada es de 16.5; el intervalo (2.4 a 30.5) incluye valores muy por debajo y por encima de 20. Con esta muestra no se puede afirmar que el efecto alcance lo que justifica el cambio.
+- **Medidas secundarias.** M13: la mediana del tiempo hasta la primera simulación terminada es de 28.0 horas con guía y 30.8 sin ella (diferencia pequeña y solo descriptiva). M14: el 37.4 % de quienes vieron la guía la omitió (34 de 91), dentro de la meta de 40 % o menos.
+- **Métrica de salud.** M4 (retención entre el día 2 y el 7): 38.5 % con guía frente a 39.6 % sin ella, una diferencia de −1.1 puntos (p = 0.879); no se deterioró más del margen de 5 puntos.
+- **Decisión (regla de 8.2.5): Iterar.** El efecto es significativo, pero menor que el MDE. La guía no daña nada y su costo de mantenimiento es bajo, por lo que se **conserva activa** mientras se rediseña (véase Q13 en 8.4.2): más de un tercio de los usuarios la omite, y acortarla o convertirla en una misión es la forma más barata de acercar el efecto al MDE.
+
+<a id="toc-q7-precio-del-primer-cupon-h1-100-monedas-sube-el-canje-a-60-200-lo-reduce"></a>
+### Q7 — Precio del primer cupón (H1: 100 monedas sube el canje a 60 %; 200 lo reduce)
+
+| Variante | Precio | Elegibles | Canjearon en 30 días (M6) | Tasa | IC 95 % (Wilson) |
+| --- | :-: | :-: | :-: | :-: | :-: |
+| A | 100 monedas | 115 | 73 | 63.5 % | 54.4 % – 71.7 % |
+| B (control) | 150 monedas | 115 | 51 | 44.3 % | 35.6 % – 53.5 % |
+| C | 200 monedas | 115 | 34 | 29.6 % | 22.0 % – 38.5 % |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/q7-canje.png" alt="Canje del primer cupón por precio" width="760"/>
+  <p><i><b>Figura 8.4.2.</b> Q7 (datos simulados): primer cupón canjeado en 30 días según su precio, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+</div>
+
+Cada variante se compara con el control de 150 monedas y, por ser dos comparaciones con el mismo control, el nivel de significancia es **0.025** (Bonferroni).
+
+| Comparación | Diferencia (puntos) | IC 97.5 % de la diferencia | z | p | Resultado |
+| --- | :-: | :-: | :-: | :-: | --- |
+| 100 frente a 150 | +19.1 | 4.7 a 33.6 | 2.910 | 0.0036 | Significativa (< 0.025); menor que el MDE de 20 |
+| 200 frente a 150 | −14.8 | −28.9 a −0.7 | −2.322 | 0.0202 | Significativa (< 0.025), en el sentido esperado: más precio, menos canje |
+
+- **Interpretación.** Se **rechaza H0**: el precio cambia el canje. La tasa baja de forma ordenada al subir el precio (63.5 %, 44.3 % y 29.6 %), lo que apoya la premisa A3 de 8.1.2: el precio decide si las monedas se perciben alcanzables.
+- **Frente al MDE.** El precio de 100 monedas sube el canje 19.1 puntos, casi el MDE de 20, pero con un intervalo amplio (4.7 a 33.6).
+- **Métrica de salud M5 (economía de monedas).** Monedas emitidas entre monedas gastadas: 2.23 con 100, 2.10 con 150 y 2.41 con 200; todas dentro del rango deseado de 1.0 a 3.0. Bajar el precio no desbalancea la economía en este escenario.
+- **Métrica de salud M4 (retención).** Frente al control, +7.8 puntos con 100 monedas y −7.0 con 200 (IC 97.5 %: −20.8 a +6.9, p = 0.26). La variante de 200 monedas supera el margen de 5 puntos en la estimación, pero el intervalo incluye el cero; como esa variante no es candidata a adoptarse, no cambia la decisión.
+- **Decisión (regla de 8.2.5): Iterar.** El precio de 100 monedas mejora el canje de forma significativa pero algo por debajo del MDE. No se fija todavía como precio estándar: conviene probar un precio intermedio (Q11 en 8.4.2) antes de recalibrar los demás cupones. La variante de 200 monedas confirma el sentido de H1 y se descarta como opción de adopción.
+
+<a id="toc-q5-motivo-del-abandono-pregunta-exploratoria-sin-hipotesis"></a>
+### Q5 — Motivo del abandono (pregunta exploratoria, sin hipótesis)
+
+| Motivo (M10) | Respuestas | % | IC 95 % |
+| --- | :-: | :-: | :-: |
+| Me interrumpieron | 5 | 31.2 % | 14.2 % – 55.6 % |
+| No entendí cómo funcionan las monedas | 4 | 25.0 % | 10.2 % – 49.5 % |
+| Es muy difícil | 4 | 25.0 % | 10.2 % – 49.5 % |
+| Es muy larga | 3 | 18.8 % | 6.6 % – 43.0 % |
+| Otro motivo | 0 | 0 % | — |
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/q5-motivos.png" alt="Motivos de abandono en Q5" width="760"/>
+  <p><i><b>Figura 8.4.3.</b> Q5 (datos simulados): motivos de abandono de una simulación (16 respuestas), con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+</div>
+
+- **Respuesta al mensaje (M11).** El mensaje se mostró 27 veces y se respondió 16 (59.3 %), por encima de la meta de 50 %. Tres personas escribieron un texto libre.
+- **Paso de abandono (M12).** 6, 6, 9 y 6 abandonos en los pasos 1, 2, 3 y 4 (22.2, 22.2, 33.3 y 22.2 %): no hay un paso único donde se concentre el abandono.
+- **Suficiencia.** El criterio de 8.2.1 pide **30 respuestas** y 8 entrevistas, y hay **16**. La muestra es insuficiente, de modo que el resultado se informa como **evidencia preliminar**, sin sacar conclusiones.
+- **Qué se puede decir.** «Me interrumpieron» (31.2 %) supera el 30 % que la meta de M10 fija para actuar, pero su intervalo de confianza (14.2 a 55.6 %) es tan ancho que no se distingue de «no entendí cómo funcionan las monedas» ni de «es muy difícil» (25 %). Que las monedas generen confusión aparece en una de cada cuatro respuestas, lo que coincide con el problema #1 de la evaluación heurística de 6.3.3 y con la hipótesis detrás de Q1.
+- **Decisión.** Q5 **no se cierra**: se mantiene abierta hasta reunir 30 respuestas y completar las 8 entrevistas de 8.3.4. No tiene decisión de adopción (8.2.5); sus resultados alimentan el backlog de 8.4.2.
+
+<a id="toc-resumen-de-decisiones"></a>
+### Resumen de decisiones
+
+| Pregunta | Resultado | Decisión según 8.2.5 | Qué se hace |
+| --- | --- | --- | --- |
+| Q1 | p = 0.0233; +16.5 puntos frente a un MDE de 20; sin deterioro de M4 | **Iterar** | La guía sigue activa; se rediseña para bajar su omisión (Q13) |
+| Q7 | 100 frente a 150: p = 0.0036, +19.1 puntos; 200 frente a 150: p = 0.0202, −14.8 puntos | **Iterar** | No se fija todavía el precio estándar; se prueba un precio intermedio (Q11) |
+| Q5 | 16 respuestas de 30 necesarias | **Evidencia preliminar** | Sigue abierto hasta completar la muestra y las entrevistas |
+
+<a id="toc-limites-del-analisis"></a>
+### Límites del análisis
+
+- **Los datos son simulados** (véase el aviso inicial): los porcentajes confirman el procedimiento, no el producto.
+- **Una sola corrida.** El resultado de una simulación con una semilla es una de las muchas que podrían darse; por ejemplo, con 91 usuarios por grupo el poder estadístico es de 0.8 para un efecto de 20 puntos, de modo que para un efecto real de 16 puntos es habitual no alcanzar la significancia en parte de las repeticiones.
+- **Saldo suficiente en Q7.** Los usuarios de Q7 se simularon con un saldo suficiente para canjear en cualquier variante; en producción, quien gana menos de 200 monedas con una simulación no puede canjear en la variante C, un efecto que sí forma parte de lo que mide el experimento.
+- **No hay datos móviles.** El experimento solo cubre la aplicación web (8.3.3.4).
+- **Elegibilidad.** La población de Q7 se acotó a quienes tenían al menos 100 monedas al ver los cupones, como define 8.2.4.
 
 <a id="toc-8-4-2-re-scored-and-re-prioritized-question-backlog"></a>
 ## 8.4.2. Re-scored and Re-prioritized Question Backlog
 
-Pendiente.
+Con lo aprendido se puntúan de nuevo las preguntas con los mismos criterios de 8.1.4 (Confianza, Riesgo, Impacto e Interés, de 1 a 5; en caso de empate se prioriza el mayor Riesgo y luego el mayor Impacto) y se agregan las preguntas nuevas que dejaron los resultados.
+
+**Preguntas nuevas.**
+
+| ID | Pregunta | Nace de | Por qué |
+| --- | --- | --- | --- |
+| Q11 | ¿Un precio intermedio para el primer cupón (por ejemplo, 120 monedas) alcanza el MDE de 20 puntos de canje sin desbalancear la economía (M5)? | Q7: 100 monedas logra 19.1 puntos, casi el MDE, con un intervalo amplio | El precio estándar no se fija hasta saber si un valor intermedio funciona igual o mejor |
+| Q12 | ¿Poder guardar el avance de una simulación interrumpida y retomarla reduce el abandono por «me interrumpieron»? | Q5: «me interrumpieron» es el motivo más frecuente (31.2 %), con evidencia preliminar | Si se confirma, la solución es de producto y no de recompensas |
+| Q13 | ¿Una guía más corta, o presentada como misión, baja la omisión de la guía (hoy 37.4 %) sin perder su efecto en la activación? | Q1: efecto significativo pero menor que el MDE, y M14 en 37.4 % | Es la vía más barata para acercar la guía al MDE |
+
+**Matriz actualizada.** Se destaca en negrita lo que cambió respecto de 8.1.4.
+
+| Prioridad | ID | C | R | I | IN | Total | Cambio respecto de 8.1.4 |
+| :-: | --- | :-: | :-: | :-: | :-: | :-: | --- |
+| 1 | Q5 | **3** | **4** | 5 | 4 | **16** | Mantiene el primer lugar: la muestra es insuficiente; sube la confianza porque ya hay una primera pista, y baja el riesgo porque la causa más probable (interrupciones) no daña el aprendizaje |
+| 2 | Q7 | **3** | **3** | 5 | **4** | **15** | De 16 a 15: ya se sabe que el precio importa; falta saber cuánto |
+| 3 | Q8 | 3 | 3 | 4 | 5 | **15** | Sin cambios en su puntuación; sube del lugar 4 al 3 porque Q1 baja de 15 a 13 |
+| 4 | Q12 | 2 | 4 | 4 | 4 | **14** | **Nueva**, nacida de Q5 |
+| 5 | Q3 | 4 | 3 | 4 | 3 | **14** | Sin cambios |
+| 6 | Q9 | 2 | 4 | 4 | 3 | **13** | Sin cambios; sigue exigiendo revisión educativa |
+| 7 | Q2 | 2 | 3 | 4 | 4 | **13** | Sin cambios |
+| 8 | Q11 | 3 | 3 | 3 | 4 | **13** | **Nueva**, nacida de Q7 |
+| 9 | Q1 | **4** | **2** | **4** | **3** | **13** | De 15 a 13: la guía ya funciona; solo falta mejorarla (Q13) |
+| 10 | Q6 | 3 | 2 | 4 | 3 | **12** | Sin cambios |
+| 11 | Q13 | 4 | 2 | 3 | 3 | **12** | **Nueva**, nacida de Q1 |
+| 12 | Q4 | 2 | 2 | 3 | 4 | **11** | Sin cambios |
+| 13 | Q10 | 3 | 2 | 3 | 2 | **10** | Sin cambios |
+
+**Lectura.** El orden cambia poco, como corresponde a un backlog ancho (8.1.4): lo aprendido no invalida las demás preguntas, y las tres nuevas cuelgan de las respuestas obtenidas. Q5 sigue primero porque su muestra no se completó; el siguiente experimento que conviene ejecutar es **Q8** (bonificación por racha), ya diseñado y que solo necesita eventos que el sistema ya recibe (`streak_updated`), o **Q12** si las 8 entrevistas de 8.3.4 confirman que las interrupciones son el motivo principal.
+
+**Estado de las diez tarjetas.** Q5, Q7 y Q1 se ejecutaron (con datos simulados); Q8, Q3, Q9, Q2, Q6, Q4 y Q10 siguen diseñadas y en espera (8.3.2). Las preguntas I7, I8 y K5 de 8.1.4 siguen siendo candidatas de una segunda ronda.
 
 <div style="page-break-before: always;"></div>
 
@@ -17581,13 +18021,97 @@ Pendiente.
 <a id="toc-8-5-continuous-learning"></a>
 # 8.5. Continuous Learning
 
-Pendiente.
+Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (8.2.5). El aprendizaje continuo es el proceso que lo asegura: cada resultado se comparte, se decide qué hacer con él, se vuelve a puntuar el backlog de preguntas y se prepara el siguiente experimento. Esta sección define ese proceso y deja los artefactos de la sesión de *shareback* con lo aprendido en Q5, Q7 y Q1 (8.4).
 
+> Los resultados que aparecen en los artefactos provienen de **datos simulados** (véase el aviso de 8.4). Los artefactos se llenaron con ellos para demostrar el proceso; cuando haya datos reales se rehacen con el mismo formato.
 
 <a id="toc-8-5-1-shareback-session-artifacts-learning-workflow"></a>
 ## 8.5.1. Shareback Session Artifacts: Learning Workflow
 
-Pendiente.
+<a id="toc-learning-workflow"></a>
+### Learning Workflow
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/flujo-aprendizaje.png" alt="Flujo de aprendizaje continuo" width="900"/>
+  <p><i><b>Figura 8.5.1.</b> Flujo de aprendizaje continuo: recolectar, analizar, compartir, decidir, re-priorizar y actuar. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+| Paso | Qué ocurre | Responsable | Artefacto de salida | Dónde está |
+| :-: | --- | --- | --- | --- |
+| 1. Recolectar | La aplicación web registra los eventos del plan de seguimiento; el backend los valida y los guarda. Se hacen las entrevistas de validación | Equipo de desarrollo y quien entrevista | Tabla `usage_events`, `exit_feedbacks` y registro de entrevistas | 8.2.8, 8.3.3.5 y 8.3.4 |
+| 2. Analizar | Se exportan los datos al cerrar el experimento y se calculan las métricas, las pruebas y la decisión, sin mirar antes de reunir la muestra | Quien analiza | `resultados.json` y `resultados.md` y figuras | 8.4.1 y `scripts/experiments` |
+| 3. Shareback | Se presenta lo aprendido al equipo en una sesión corta y se discute qué sorprendió | Quien analiza presenta; todo el equipo participa | Tarjeta de aprendizaje y acta | Esta sección |
+| 4. Decidir | Se aplica la regla de decisión de 8.2.5 y se registra qué se adopta, qué se itera y qué se descarta | Líder del equipo | Registro de decisiones | Esta sección |
+| 5. Re-priorizar | Se puntúan de nuevo las preguntas con la matriz de 8.1.4 y se agregan las nuevas | Equipo | Backlog actualizado | 8.4.2 |
+| 6. Actuar | Se cambia el producto según la decisión o se prepara el siguiente experimento | Equipo de desarrollo | Historias en el Product Backlog | 8.3.1 y 8.3.2 |
+
+**Reglas que sostienen el flujo.**
+
+- **No mirar antes de tiempo.** Los resultados se miran al alcanzar la muestra completa; antes solo se comprueba que se registren datos y cuántos hay (el panel del administrador de US65 muestra conteos y ningún resultado).
+- **Una decisión por pregunta.** Cada experimento termina en una decisión de la tabla de 8.2.5, incluso «evidencia preliminar», que no se presenta como respuesta.
+- **El aprendizaje vuelve al backlog.** Toda sesión de *shareback* termina con la matriz de 8.4.2 actualizada.
+- **Se comunica a los usuarios.** Al cerrar un experimento se informa en la aplicación qué se probó y qué se decidió, y los usuarios que pagaron más por el cupón en la variante de precio reciben la diferencia en SafeCoins (matriz ética, dimensión 3).
+
+<a id="toc-sesion-de-shareback"></a>
+### Sesión de shareback
+
+**Formato.** Sesión de 30 minutos, al cerrar cada experimento, con todo el equipo. Se prepara con una hoja de una página por experimento y se levanta un acta.
+
+| Minuto | Actividad | Quién |
+| :-: | --- | --- |
+| 0–5 | Recordar la pregunta, la hipótesis (H1 y H0) y la regla de decisión fijada antes del experimento | Quien analiza |
+| 5–15 | Presentar los números: tamaño de la muestra, medida principal con su intervalo, métricas de salud y límites | Quien analiza |
+| 15–22 | Discutir qué sorprendió, qué dicen las entrevistas y qué explicaciones alternativas hay | Todo el equipo |
+| 22–27 | Registrar la decisión y su responsable | Líder del equipo |
+| 27–30 | Actualizar el backlog de preguntas y elegir el siguiente experimento | Todo el equipo |
+
+**Quién asiste.** Los cuatro integrantes del equipo; el profesor puede asistir a la sesión de cierre del curso. La primera sesión con estos resultados se presenta en la sustentación del Trabajo Final; **no se ha realizado una sesión previa con el equipo completo**, y el acta de esa sesión queda pendiente.
+
+<a id="toc-artefacto-1-tarjetas-de-aprendizaje-learning-cards"></a>
+### Artefacto 1: tarjetas de aprendizaje (*Learning Cards*)
+
+Cada experimento deja una tarjeta con lo mínimo que alguien necesita para entender lo aprendido sin haber estado presente.
+
+| | **Q1 — Guía de bienvenida** | **Q7 — Precio del primer cupón** | **Q5 — Motivo del abandono** |
+| --- | --- | --- | --- |
+| **Pregunta** | ¿Explicar XP, SafeCoins y misiones al empezar ayuda a terminar la primera simulación? | ¿Qué precio de 100, 150 o 200 SafeCoins maximiza el canje del primer cupón? | ¿Por qué se abandona una simulación empezada? |
+| **Qué se hizo** | Guía de tres pasos para la mitad de los usuarios nuevos | Tres precios asignados al azar (1/3 cada uno) | Pregunta de salida con cinco motivos y texto opcional |
+| **Qué aprendimos** | La guía sube la activación 16.5 puntos (68.1 % frente a 51.6 %), p = 0.0233 | El canje cae al subir el precio (63.5, 44.3 y 29.6 %); 100 monedas sube 19.1 puntos, p = 0.0036 | La muestra es insuficiente (16 de 30 respuestas); «me interrumpieron» lidera con un intervalo muy ancho |
+| **Qué sorprendió** | El 37.4 % omite la guía; el efecto es menor que el MDE de 20 puntos | El precio de 100 casi alcanza el MDE sin desbalancear la economía (M5 = 2.23) | Una de cada cuatro respuestas es «no entendí cómo funcionan las monedas» |
+| **Decisión (8.2.5)** | **Iterar:** conservar la guía y mejorarla | **Iterar:** no fijar aún el precio; probar uno intermedio | **Evidencia preliminar:** seguir recolectando |
+| **Responsable** | Líder del equipo | Líder del equipo | Quien entrevista |
+| **Próximo paso** | Experimento Q13 (guía más corta o como misión) | Experimento Q11 (precio de 120 monedas) | Completar 30 respuestas y las 8 entrevistas de 8.3.4; si se confirma, Q12 |
+| **Confianza en el resultado** | Media: datos simulados, una sola corrida | Media: datos simulados, una sola corrida | Baja: muestra incompleta |
+
+<a id="toc-artefacto-2-registro-de-decisiones"></a>
+### Artefacto 2: registro de decisiones
+
+| Fecha | Pregunta | Decisión | Regla aplicada | Efecto en el producto |
+| --- | --- | --- | --- | --- |
+| 26/11/2026 | Q1 | Iterar | p < 0.05, efecto menor que el MDE, sin deterioro de salud | La guía de bienvenida sigue activa; se abre Q13 |
+| 26/11/2026 | Q7 | Iterar | p < 0.025, efecto menor que el MDE; la variante de 200 solo confirma el sentido de H1 | El precio estándar sigue en 150; se abre Q11 |
+| 26/11/2026 | Q5 | Evidencia preliminar | Muestra incompleta (16 de 30) | Sin cambios; el mensaje de salida sigue activo |
+
+Las decisiones están fechadas con el día en que se corrió el análisis simulado. Cuando se tomen con datos reales, el registro lleva la fecha de la sesión de *shareback*.
+
+<a id="toc-artefacto-3-backlog-de-preguntas-actualizado"></a>
+### Artefacto 3: backlog de preguntas actualizado
+
+La matriz re-puntuada, con las tres preguntas nuevas (Q11, Q12 y Q13), está en 8.4.2.
+
+<a id="toc-artefacto-4-hoja-de-una-pagina-para-compartir-con-los-usuarios"></a>
+### Artefacto 4: hoja de una página para compartir con los usuarios
+
+Al cerrar un experimento, la aplicación debe mostrar a los usuarios un mensaje breve como el siguiente (todavía no está implementado, véase la matriz ética):
+
+> **Gracias por ayudarnos a mejorar SafeStep.** En las últimas semanas, algunas personas vieron una guía de bienvenida, y otras pagaron un precio distinto por el cupón de 5 %. Con lo que aprendimos mantenemos la guía y seguiremos probando el precio del cupón. A quienes pagaron más por el cupón les devolvemos la diferencia en SafeCoins. No guardamos tu nombre ni tu correo en estos datos.
+
+<a id="toc-que-mejora-este-proceso-en-el-siguiente-ciclo"></a>
+### Qué mejora este proceso en el siguiente ciclo
+
+- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5 con datos reales, porque todas las tasas base de este capítulo son supuestos.
+- **Completar Q5.** Es la pregunta con menos evidencia y la que más orienta al resto.
+- **Un panel de resultados para el equipo.** Hoy el panel del administrador solo cuenta usuarios, a propósito. Conviene un segundo panel, que se habilite al cerrar el experimento, que muestre los resultados con su intervalo, para que la sesión de *shareback* no dependa de ejecutar un script.
 
 <div style="page-break-before: always;"></div>
 
@@ -17595,18 +18119,52 @@ Pendiente.
 <a id="toc-8-6-to-be-software-platform-pre-launch"></a>
 # 8.6. To-Be Software Platform Pre-launch
 
-Pendiente.
-
+Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeStep con los experimentos incorporados: un video que presenta el producto a quien llegue por primera vez y una matriz que resume el sistema desde cuatro lentes (global, económico, ambiental y social).
 
 <a id="toc-8-6-1-about-the-product-intro-video"></a>
 ## 8.6.1. About-the-Product Intro Video
 
-Pendiente.
+**Propósito y público.** Un video corto de presentación de SafeStep para quien visita la Landing Page o abre la aplicación por primera vez, antes del lanzamiento a los tres segmentos objetivo (estudiantes universitarios, comunidades vecinales y brigadistas). Complementa el video *About-the-Product* de 5.3, que explica el producto completo en 19 minutos; este lo resume y muestra además lo nuevo: la guía de bienvenida, el sistema de monedas explicado y los cupones. El tono es el del producto: cercano, claro y sin tecnicismos.
+
+**Datos del video (por completar al publicarlo).**
+
+| Elemento | Información |
+| --- | --- |
+| Título | Video About-the-Product (Intro) — SafeStep |
+| Duración prevista | 3 minutos |
+| Estado | **Pendiente de grabar** |
+| URL en OneDrive del docente | Pendiente |
+| URL en YouTube (para incrustarlo en la Landing Page) | Pendiente |
+| Duración final | Pendiente |
+
+[CAPTURA PENDIENTE C-807 · chapter-8/video-intro-producto.png: captura de un cuadro representativo del video con su URL y su duración]
+
+**Guion previsto.** La grabación sigue este guion; los tiempos son referenciales y los responsables siguen el reparto del video de 5.3.
+
+| Escena | Tiempo | Responsable | Imagen | Narración |
+| :-: | :-: | --- | --- | --- |
+| 1 | 0:00 – 0:25 | Melgarejo Quiroz, Josep Eliu | Titulares y estadísticas de emergencias cotidianas; logotipo de SafeStep | «Un atragantamiento, una quemadura, una persona que se desmaya: la mayoría no sabe qué hacer en los primeros minutos. SafeStep nace para cambiar eso practicando.» |
+| 2 | 0:25 – 0:55 | Ayala Fernandez, Jorge Brayan | Landing Page: propuesta de valor y botón «Empezar» | «SafeStep es una plataforma para aprender primeros auxilios con simulaciones guiadas, pensada para estudiantes, vecinos y brigadistas.» |
+| 3 | 0:55 – 1:35 | Flores Eusebio, Angel Thyago | Registro, dashboard con la guía de bienvenida de tres pasos (Figura 8.3.1) y primera simulación | «Al entrar, una guía de tres pasos te explica cómo ganar XP, qué son las SafeCoins y cómo funcionan las misiones. Después eliges una simulación y practicas con retroalimentación inmediata.» |
+| 4 | 1:35 – 2:15 | Sanchez Espinoza, Mathias Enrique | Resultado de una simulación, saldo de SafeCoins y página de cupones (Figura 8.3.3) | «Cada simulación aprobada te da SafeCoins. Las cambias por cupones de descuento en la tienda, para armar tu botiquín gastando menos.» |
+| 5 | 2:15 – 2:45 | Todo el equipo | Testimonio de una persona entrevistada en la validación | Testimonio positivo grabado en las entrevistas de validación (6.3 u 8.3.4) |
+| 6 | 2:45 – 3:00 | Melgarejo Quiroz, Josep Eliu | Pantalla final con la dirección de la aplicación | «Practica hoy, ayuda mañana. Entra a SafeStep.» |
+
+**Requisitos de la entrega del video** (según el Anexo C del enunciado): grabar con voz clara, mostrar la interfaz real con datos de ejemplo, incluir **al menos un testimonio positivo** de una persona que participó en las entrevistas de validación, subir una versión al OneDrive del docente y otra a YouTube para incrustarla en la Landing Page, e indicar en esta sección el cuadro de video, ambas direcciones y la duración. El testimonio debe ser real y con permiso de la persona; mientras no se grabe, el video no se publica.
 
 <a id="toc-8-6-2-resumen-usando-gees-framework"></a>
 ## 8.6.2. Resumen usando Gees Framework
 
-Pendiente.
+**Matriz de resumen del sistema informático (Framework GEES).** Resume SafeStep con las cuatro lentes del curso. Cada hallazgo se puede comprobar en el informe o en el código; donde no se midió algo, la fila lo dice, en lugar de inventar una cifra.
+
+| Lente GEES | Indicador / Criterio clave | Hallazgo / Estado del sistema | Estándar internacional de referencia |
+| --- | --- | --- | --- |
+| **Global** | Interoperabilidad, soberanía de datos y cadena de suministro tecnológica | **Interoperabilidad:** API REST con 76 operaciones documentadas con OpenAPI (3 nuevas de los experimentos), consumida por la aplicación web y la aplicación Android sin acoplarse a su implementación (5.2.6). **Datos:** contraseñas con BCrypt, sesión con JWT, y en los experimentos una clave seudónima con sal en lugar del nombre o el correo (8.3.3.5); el almacén de datos está en un servicio de nube de terceros en el extranjero, por lo que la transferencia transfronteriza se rige por la Ley N.° 29733. **Cadena de suministro:** dependencias de Maven y npm analizadas con SonarQube, imagen de contenedor publicada en Docker Hub (7.2); **no hay** inventario de componentes (SBOM) ni firma de imágenes. | ISO/IEC 27001 (seguridad de la información) e ISO/IEC 27701 (privacidad). **Alineación parcial, sin certificación** |
+| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 295 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido con datos reales** (los resultados de 8.4 son simulados). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
+| **Environmental** | Huella de carbono, eficiencia energética y residuos electrónicos | **No se midió.** No se consultó ni se calculó el consumo energético ni el PUE de los servicios de nube utilizados. **Acciones de diseño que reducen consumo:** los eventos se envían en lotes de hasta 50 en vez de uno por petición, solo se registran los 12 eventos necesarios, se eliminan a los 90 días y los administradores no generan eventos (8.2.8 y 8.3.3.5). Sin residuos electrónicos propios, porque no hay servidores propios. | ISO 14001 (gestión ambiental) y GHG Protocol. **Sin huella calculada** |
+| **Social** | Accesibilidad (UX/UI), equidad y protección del usuario | **Accesibilidad:** interfaz con componentes de Angular Material (teclado y roles ARIA), español e inglés, diseño responsivo, y una evaluación heurística con 5 problemas de usabilidad y diseño inclusivo documentados (6.3.3); **no se hizo** una auditoría formal con WCAG 2.2 ni con lector de pantalla. **Equidad:** el experimento de precio podría tratar distinto a personas de una misma comunidad; se mitiga con la devolución de la diferencia en SafeCoins al cerrarlo (compromiso pendiente, matriz ética). **Protección del usuario:** datos mínimos, texto libre aparte y acceso por roles. **Contribución social:** aprender primeros auxilios mejora la respuesta de la comunidad ante emergencias. | ISO 26000 (responsabilidad social), WCAG 2.2 (accesibilidad web) y ODS 3 (salud y bienestar), 4 (educación de calidad) y 11 (comunidades sostenibles) |
+
+**Lectura de la matriz.** Los cuatro lentes muestran el mismo patrón: el producto tiene bases sólidas de calidad y de protección de datos que se pueden comprobar, y vacíos que el equipo conoce y declara en lugar de cubrirlos con cifras. Los tres compromisos más importantes para antes de abrir el producto al público son: una auditoría de accesibilidad WCAG 2.2, una política de privacidad con el aviso de los experimentos y un primer cálculo de costos de la infraestructura cuando se salga de los planes gratuitos.
 
 <div style="page-break-before: always;"></div>
 

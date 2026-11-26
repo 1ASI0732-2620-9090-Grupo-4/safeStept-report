@@ -348,13 +348,15 @@ El plan de seguimiento define qué eventos emite la aplicación, cuándo y con q
 | `simulation_exit_prompted` | Se muestra el mensaje de salida | `stepIndex` | Q5 | Se implementa | Pendiente |
 | `simulation_exit_reason` | La persona elige un motivo | `reason`, `hasFreeText`, `stepIndex` | Q5 | Se implementa | Pendiente |
 | `simulation_completed` | Se termina una simulación | `simulationId`, `accuracy`, `passed`, `attemptNumber`, `earnedCoins`, `multiplier`, `passThreshold` | Q1, Q2, Q3, Q8, Q9, Q10 | Se implementa | Pendiente |
-| `reward_preview_viewed` | Se muestra la recompensa del próximo intento | `previewCoins` | Q2 | Se implementa | Pendiente |
-| `streak_updated` | Cambia la racha de días consecutivos | `streakDays`, `bonusApplied` | Q8 | Se implementa | Pendiente |
+| `reward_preview_viewed` | Se muestra la recompensa del próximo intento | `previewCoins` | Q2 | Definido; no se emite en esta iteración | Pendiente |
+| `streak_updated` | Cambia la racha de días consecutivos | `streakDays`, `bonusApplied` | Q8 | Definido; no se emite en esta iteración | Pendiente |
 | `coupon_viewed` | Se abre la página de cupones | `balance` | Q7 | Se implementa | Pendiente |
 | `coupon_redeemed` | Se canjea un cupón | `couponId`, `costShown`, `balanceBefore` | Q7 | Se implementa | Pendiente |
-| `product_suggestion_shown` | Se muestra la sugerencia tras una simulación aprobada | `variant`, `productId` | Q6 | Se implementa | Pendiente |
-| `product_opened` | Se abre la ficha de un producto sugerido | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
-| `product_added_to_cart` | Se agrega al carrito un producto abierto desde la sugerencia | `productId`, `fromSuggestion` | Q6 | Se implementa | Pendiente |
+| `product_suggestion_shown` | Se muestra la sugerencia tras una simulación aprobada | `variant`, `productId` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+| `product_opened` | Se abre la ficha de un producto sugerido | `productId`, `fromSuggestion` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+| `product_added_to_cart` | Se agrega al carrito un producto abierto desde la sugerencia | `productId`, `fromSuggestion` | Q6 | Definido; no se emite en esta iteración | Pendiente |
+
+**Estado de la implementación (26 de noviembre de 2026).** En esta iteración se implementan los experimentos Q5, Q7 y Q1 (8.3). Por eso la aplicación web emite los 12 eventos que ellos necesitan; los 5 eventos de las tarjetas que quedan en espera (Q2, Q6 y Q8) están definidos y el backend ya los acepta, pero la aplicación todavía no los emite (columna «Web» de la tabla). La propiedad `priorExperience` de `account_registered` tampoco se envía hasta que se construya la pregunta de experiencia previa de Q3.
 
 **Cobertura de las métricas.** Cada métrica de 8.2.2 se puede calcular con los datos que ya existen o con los eventos de esta tabla, y ningún evento queda sin una métrica que lo justifique:
 
