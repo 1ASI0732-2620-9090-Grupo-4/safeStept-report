@@ -323,7 +323,7 @@
       - [6.4.2.3. Contenido de auditoría recibida](./markdown/content/chapter-6/6-4-Auditoría-de-Experiencias-de-Usuario.md#6423-contenido-de-auditoría-recibida)
       - [6.4.2.4. Resumen de modificaciones para subsanar hallazgos](./markdown/content/chapter-6/6-4-Auditoría-de-Experiencias-de-Usuario.md#6424-resumen-de-modificaciones-para-subsanar-hallazgos)
 
-- **Capítulo VII: DevOps Practices** *(no exigible para AV1; redactados 7.1, 7.2 y 7.3; pendiente 7.4)*
+- **Capítulo VII: DevOps Practices** *(no exigible para AV1; redactados 7.1, 7.2, 7.3 y 7.4)*
 
   - [7.1. Continuous Integration](./markdown/content/chapter-7/7-1-ContinuousIntegration.md)
     - [7.1.1. Tools and Practices](./markdown/content/chapter-7/7-1-ContinuousIntegration.md#711-tools-and-practices)
