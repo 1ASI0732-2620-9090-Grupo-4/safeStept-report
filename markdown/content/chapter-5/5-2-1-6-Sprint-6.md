@@ -250,7 +250,7 @@ Además de lo ya mencionado:
 - **Al cierre de este Sprint los experimentos no se habían ejecutado** y el seguimiento de eventos (17 eventos planificados) no se había construido; se construyó en el Sprint 7 (8.3.3), con 12 de los 17 eventos emitidos por la web.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
 - **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
-- **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.
+- **7.4 Monitoreo continuo** (no existía nada implementado al cierre de este Sprint; se construyó en el Sprint 7, 5.2.1.7). La sección 6.4 (auditoría de experiencias de usuario, que requiere a otro grupo) se retiró del informe por decisión del equipo.
 - **APK firmado y `ASSETS_BASE_URL` de publicación** de la aplicación Android.
 - **Checkstyle sobre `src/test`:** 54 archivos sin medir.
 - **Wireframes en Figma:** los de móvil son diagramas generados por un script.

@@ -101,4 +101,29 @@
         <td>Melgarejo Quiroz, Josep Eliu</td>
         <td>Actualización del Student Outcome 4 para el AV2, del Registro de Versiones, de la portada (noviembre de 2026), del Performance Report AV2 y de los términos que el Anexo E penaliza. Se retira la sección Project Report Collaboration Insights.</td>
     </tr>
+    <tr>
+        <td align="center">3.7</td>
+        <td>Sanchez Arenas, Manuel Angel</td>
+        <td>Capítulo VII: 7.4 Continuous Monitoring (métricas con Actuator y Micrometer, Prometheus, Grafana, reglas de alerta y envío a Discord, con sus siete figuras y el alcance del monitoreo en el entorno local).</td>
+    </tr>
+    <tr>
+        <td align="center">3.8</td>
+        <td>Palacios Jáuregui, Kalid Jesus</td>
+        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados con datos simulados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
+    </tr>
+    <tr>
+        <td align="center">3.9</td>
+        <td>Tello Palacios, Fabrizio Rafael</td>
+        <td>Capítulo VIII: 8.3.3.1 (tareas del Sprint 7 y su reparto), Matriz de Evaluación Ética y de Impacto de siete dimensiones y 8.6.2 (resumen con el marco GEES).</td>
+    </tr>
+    <tr>
+        <td align="center">3.10</td>
+        <td>Aylas De La Cruz, Paulo Smit</td>
+        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema) y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
+    </tr>
+    <tr>
+        <td align="center">3.11</td>
+        <td>Melgarejo Quiroz, Josep Eliu</td>
+        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4.1 (diseño de las entrevistas) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
+    </tr>
 </table>

@@ -50,7 +50,7 @@ El servicio se presta «tal como está», en modalidad de prueba, y **no incluye
 |---------|------------------|
 | Infraestructura | Servicios en el plan gratuito de Render (región Frankfurt, Unión Europea) |
 | Suspensión por inactividad | El backend se suspende tras unos 15 minutos sin tráfico; la primera petición posterior tarda al menos 50 segundos y puede tardar varios minutos mientras la aplicación arranca |
-| Base de datos | Plan gratuito con fecha de caducidad (7 de noviembre de 2026); pasada esa fecha los datos pueden eliminarse si no se migra a un plan de pago |
+| Base de datos | Plan gratuito con fecha de caducidad (7 de diciembre de 2026, según el panel de Render); pasada esa fecha los datos pueden eliminarse si no se migra a un plan de pago |
 | Copias de seguridad | No se garantizan copias de seguridad de los datos |
 | Mantenimiento | Puede interrumpirse el servicio para actualizar la aplicación o por mantenimiento de la plataforma de alojamiento, sin aviso previo |
 | Soporte | Por el canal indicado en 5.2.4.11, sin tiempos de respuesta garantizados |

@@ -230,6 +230,26 @@
           - [5.2.1.6.8.3. Landing Page (safestept-landing-page): 1 commits](#toc-5-2-1-6-8-3-landing-page-safestept-landing-page-1-commits)
           - [5.2.1.6.8.4. Aplicación Android (safeStept-android): 5 commits](#toc-5-2-1-6-8-4-aplicacion-android-safestept-android-5-commits)
           - [5.2.1.6.8.5. Informe (documentación) (safeStept-report): 43 commits](#toc-5-2-1-6-8-5-informe-documentacion-safestept-report-43-commits)
+      - [5.2.1.7. Sprint 7](#toc-5-2-1-7-sprint-7)
+        - [5.2.1.7.1. Resumen en cifras](#toc-5-2-1-7-1-resumen-en-cifras)
+        - [5.2.1.7.2. Línea de tiempo](#toc-5-2-1-7-2-linea-de-tiempo)
+        - [5.2.1.7.3. Reparto de responsabilidades](#toc-5-2-1-7-3-reparto-de-responsabilidades)
+        - [5.2.1.7.4. Frentes de trabajo](#toc-5-2-1-7-4-frentes-de-trabajo)
+          - [5.2.1.7.4.1. Monitoreo continuo (7.4)](#toc-5-2-1-7-4-1-monitoreo-continuo-7-4)
+          - [5.2.1.7.4.2. Experimentos en el backend](#toc-5-2-1-7-4-2-experimentos-en-el-backend)
+          - [5.2.1.7.4.3. Experimentos en el frontend](#toc-5-2-1-7-4-3-experimentos-en-el-frontend)
+          - [5.2.1.7.4.4. Datos simulados y análisis](#toc-5-2-1-7-4-4-datos-simulados-y-analisis)
+          - [5.2.1.7.4.5. Informe y decisiones del equipo](#toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo)
+        - [5.2.1.7.5. Hallazgos y lecciones](#toc-5-2-1-7-5-hallazgos-y-lecciones)
+        - [5.2.1.7.6. Qué no se hizo](#toc-5-2-1-7-6-que-no-se-hizo)
+        - [5.2.1.7.7. Trazabilidad con las historias de usuario](#toc-5-2-1-7-7-trazabilidad-con-las-historias-de-usuario)
+        - [5.2.1.7.8. Dónde está la evidencia](#toc-5-2-1-7-8-donde-esta-la-evidencia)
+        - [5.2.1.7.9. Anexo: todos los commits del periodo](#toc-5-2-1-7-9-anexo-todos-los-commits-del-periodo)
+          - [5.2.1.7.9.1. Backend (`safestept-backend`): 8 commits](#toc-5-2-1-7-9-1-backend-safestept-backend-8-commits)
+          - [5.2.1.7.9.2. Frontend (`safestept-frontend`): 6 commits](#toc-5-2-1-7-9-2-frontend-safestept-frontend-6-commits)
+          - [5.2.1.7.9.3. Landing Page (`safestept-landing-page`): 0 commits](#toc-5-2-1-7-9-3-landing-page-safestept-landing-page-0-commits)
+          - [5.2.1.7.9.4. Aplicación Android (`safeStept-android`): 0 commits](#toc-5-2-1-7-9-4-aplicacion-android-safestept-android-0-commits)
+          - [5.2.1.7.9.5. Informe (documentación) (`safeStept-report`): 9 commits](#toc-5-2-1-7-9-5-informe-documentacion-safestept-report-9-commits)
     - [5.2.2. Implemented Landing Page Evidence](#toc-5-2-2-implemented-landing-page-evidence)
       - [5.2.2.1. Descripción de la Landing Page](#toc-5-2-2-1-descripcion-de-la-landing-page)
       - [5.2.2.2. Correspondencia con las historias de usuario](#toc-5-2-2-2-correspondencia-con-las-historias-de-usuario)
@@ -303,16 +323,6 @@
     - [6.3.1. Diseño de Entrevistas](#toc-6-3-1-diseno-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#toc-6-3-2-registro-de-entrevistas)
     - [6.3.3. Evaluaciones según heurísticas](#toc-6-3-3-evaluaciones-segun-heuristicas)
-  - [6.4. Auditoría de Experiencias de Usuario](#toc-6-4-auditoria-de-experiencias-de-usuario)
-    - [6.4.1. Auditoría realizada](#toc-6-4-1-auditoria-realizada)
-      - [6.4.1.1. Información del grupo auditado](#toc-6-4-1-1-informacion-del-grupo-auditado)
-      - [6.4.1.2. Cronograma de auditoría realizada](#toc-6-4-1-2-cronograma-de-auditoria-realizada)
-      - [6.4.1.3. Contenido de auditoría realizada](#toc-6-4-1-3-contenido-de-auditoria-realizada)
-    - [6.4.2. Auditoría recibida](#toc-6-4-2-auditoria-recibida)
-      - [6.4.2.1. Información del grupo auditor](#toc-6-4-2-1-informacion-del-grupo-auditor)
-      - [6.4.2.2. Cronograma de auditoría recibida](#toc-6-4-2-2-cronograma-de-auditoria-recibida)
-      - [6.4.2.3. Contenido de auditoría recibida](#toc-6-4-2-3-contenido-de-auditoria-recibida)
-      - [6.4.2.4. Resumen de modificaciones para subsanar hallazgos](#toc-6-4-2-4-resumen-de-modificaciones-para-subsanar-hallazgos)
 
 **Capítulo VII: DevOps Practices**
 
@@ -483,6 +493,31 @@
         <td>Melgarejo Quiroz, Josep Eliu</td>
         <td>Actualización del Student Outcome 4 para el AV2, del Registro de Versiones, de la portada (noviembre de 2026), del Performance Report AV2 y de los términos que el Anexo E penaliza. Se retira la sección Project Report Collaboration Insights.</td>
     </tr>
+    <tr>
+        <td align="center">3.7</td>
+        <td>Sanchez Arenas, Manuel Angel</td>
+        <td>Capítulo VII: 7.4 Continuous Monitoring (métricas con Actuator y Micrometer, Prometheus, Grafana, reglas de alerta y envío a Discord, con sus siete figuras y el alcance del monitoreo en el entorno local).</td>
+    </tr>
+    <tr>
+        <td align="center">3.8</td>
+        <td>Palacios Jáuregui, Kalid Jesus</td>
+        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados con datos simulados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
+    </tr>
+    <tr>
+        <td align="center">3.9</td>
+        <td>Tello Palacios, Fabrizio Rafael</td>
+        <td>Capítulo VIII: 8.3.3.1 (tareas del Sprint 7 y su reparto), Matriz de Evaluación Ética y de Impacto de siete dimensiones y 8.6.2 (resumen con el marco GEES).</td>
+    </tr>
+    <tr>
+        <td align="center">3.10</td>
+        <td>Aylas De La Cruz, Paulo Smit</td>
+        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema) y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
+    </tr>
+    <tr>
+        <td align="center">3.11</td>
+        <td>Melgarejo Quiroz, Josep Eliu</td>
+        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4.1 (diseño de las entrevistas) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
+    </tr>
 </table>
 
 <div style="page-break-before: always;"></div>
@@ -496,7 +531,7 @@
 
 **Criterio:** La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales, económicos, ambientales y sociales.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII), y el Avance 2 (AV2), que suma la limpieza de estilo y de análisis estático, las pruebas de sistema, la aplicación Android, la regla de recompensa en el servidor y la planificación y el diseño de los experimentos.
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII), el Avance 2 (AV2), que suma la limpieza de estilo y de análisis estático, las pruebas de sistema, la aplicación Android, la regla de recompensa en el servidor y la planificación y el diseño de los experimentos, y el TB2, que suma el monitoreo continuo y la construcción, las pruebas y el análisis con datos simulados de los experimentos (Sprint 7).
 
 <table>
     <tr>
@@ -516,6 +551,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 escribí las pruebas unitarias de los bounded contexts y configuré JaCoCo con el umbral de 80 % y las mismas exclusiones del proyecto de referencia del curso. Verifiqué reglas que protegen a las personas usuarias (por ejemplo, que un cupón de otra persona o ya usado se rechace) y reporté la cobertura real de cada contexto, incluido el 62.1 % del módulo de perfiles, en lugar de mostrar solo el promedio general.</p>
             <i>AV2</i>
             <p>En el AV2 formateé el backend con google-java-format, separé las declaraciones y mejoré los nombres hasta pasar de 8,128 observaciones de estilo a 0, y dejé escrito en el informe lo que ese resultado no cubre: Checkstyle no revisa los 54 archivos de pruebas. Reparé además los datos semilla, que tenían tildes dañadas por una codificación incorrecta, y agregué una prueba que falla si reaparecen, para que las personas hispanohablantes lean los escenarios de primeros auxilios sin errores que cambien su sentido. Redacté la planificación de los experimentos (8.1) a partir de preguntas y no de soluciones, para no probar ideas cuyas premisas nadie contrastó.</p>
+            <i>TB2</i>
+            <p>En el TB2 construí el registro de eventos de uso de los experimentos (T-701 a T-703): un catálogo cerrado con solo los 12 eventos que las preguntas necesitan, que rechaza propiedades fuera del esquema, ignora duplicados y no pierde el lote por un evento inválido. El texto libre del motivo de abandono (T-716) no se guarda en la tabla de eventos sino aparte, solo con la clave seudónima, para que un comentario escrito a mano no quede mezclado con los datos de uso. En el monitoreo escribí las reglas de alerta y su envío a Discord; la URL del canal quedó en un archivo <code>.env</code> que Git ignora y comprobé que ningún commit la contiene.</p>
         </td>
         <td rowspan="5">
             <i>AV1</i>
@@ -524,6 +561,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 el equipo reconoció que afirmar la calidad del producto exige evidencia verificable: las suites automatizadas, la cobertura, el reporte de estilo y el análisis estático se publican con sus resultados reales, incluidos los desfavorables (observaciones de estilo, vulnerabilidades pendientes y el módulo de perfiles por debajo del umbral de cobertura), y las limitaciones se documentan como deuda técnica en lugar de omitirse. También se protegieron las credenciales, los permisos y los datos de las personas usuarias al diseñar los roles, los cupones y los entornos de prueba.</p>
             <i>AV2</i>
             <p>En el AV2 el equipo sostuvo el criterio del AV1 y del TB1 y lo llevó a los resultados desfavorables y a las correcciones propias: el estilo del backend pasó de 8,128 observaciones a 0 con sus límites declarados, SonarQube en perfil extendido mostró 97 incidencias que el Quality Gate no veía y se corrigieron, la evolución de la calidad se presentó como reconstrucción y la sección de revisiones declaró que no hay revisiones por pares en los repositorios de producto. También se corrigieron afirmaciones inexactas del propio informe (el curso de una sección, la inexistencia de la aplicación nativa y las cifras desactualizadas) tras contrastarlo con el enunciado, y los experimentos figuran como planificados y diseñados, no como ejecutados.</p>
+            <i>TB2</i>
+            <p>En el TB2 el equipo llevó el criterio a la ejecución de experimentos con personas reales usuarias: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; los resultados simulados se rotulan como tales y las entrevistas y el video no se presentan como hechos cuando no se han realizado; y las acciones éticas que faltan (aviso de consentimiento, política de privacidad, devolución de monedas) figuran como compromisos pendientes y no como cumplidas. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
         </td>
     </tr>
     <tr>
@@ -535,6 +574,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 configuré Checkstyle con las reglas de Google sin modificarlas, medí la línea base real (8,128 observaciones) y la dejé en modo reporte en lugar de desactivar reglas para que el conteo pareciera menor. En las pruebas BDD y de API verifiqué los permisos (401 sin sesión, 403 para jugadores en rutas de administrador y 422 cuando un administrador intenta quitarse su propio rol) y etiqueté cada escenario con la historia de usuario que respalda.</p>
             <i>AV2</i>
             <p>En el AV2 escribí las pruebas de sistema de la aplicación web y de la aplicación Android, y reporté también sus límites en lugar de presentarlas como una garantía total: no corren en Jenkins, no cubren el pago real con Stripe y las de Android no están redactadas en la sección 6.1.4. Cada escenario crea su propio jugador con un nombre aleatorio, de modo que las pruebas nunca dependen de los datos de personas reales. Documenté también las pruebas de la regla de recompensa con sus casos límite, para que el cambio se pueda verificar y no solo afirmar.</p>
+            <i>TB2</i>
+            <p>En el TB2 escribí las pruebas de los experimentos (T-704, T-707, T-710, T-721 y T-722): verifican que el backend rechace un evento con la clave de otra persona, que la asignación sea estable, que las proporciones se mantengan con 30,000 usuarios y que un experimento cerrado ya no asigne variantes, y 14 escenarios de sistema recorren el flujo central con cada variante. En 7.4 declaré el límite del monitoreo en lugar de maquillarlo: se vigila el entorno local en Docker y no el backend de Render, porque su plan gratuito se suspende y generaría falsas alertas.</p>
         </td>
     </tr>
     <tr>
@@ -546,6 +587,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 configuré el pipeline de Jenkins y el análisis de SonarQube de modo que el Quality Gate detenga la ejecución si el código nuevo tiene incidencias: la ejecución #6 falló a propósito por una incidencia java:S1452 y la dejé documentada en lugar de ocultarla. Las contraseñas de Jenkins y de SonarQube se generan en cada instalación y no se guardan en el repositorio.</p>
             <i>AV2</i>
             <p>En el AV2 hice que Checkstyle detenga el build ante cualquier infracción y comprobé la compuerta con una ejecución roja a propósito (la #4), que descarté sin publicarla. Cambié SonarQube al perfil extendido y dejé a la vista las 97 incidencias de mantenibilidad que el Quality Gate no mostraba porque solo evalúa el código nuevo. Las credenciales de Docker Hub y de SonarQube se definen como credenciales de Jenkins, tomadas de un archivo `.env` que no se versiona, de modo que ninguna clave queda en el repositorio.</p>
+            <i>TB2</i>
+            <p>En el TB2 diseñé la asignación de variantes y la clave seudónima (T-705 y T-706): la clave se calcula con una sal y nunca contiene el nombre ni el correo, y los administradores quedan fuera de los experimentos para que su uso del producto no contamine las medidas. Configuré las métricas del servicio con la exposición mínima: solo <code>health</code>, <code>info</code> y <code>prometheus</code>, por un puerto interno que no se publica fuera de la red de monitoreo, de modo que el monitoreo no abre una puerta nueva a la API. Acoté el experimento de precio (T-717) al primer cupón y a tres valores fijos.</p>
         </td>
     </tr>
     <tr>
@@ -557,6 +600,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 implementé la gestión de roles con las reglas que evitan abusos de poder: un administrador no puede quitarse su propio rol, el sistema siempre conserva al menos un administrador y el registro público siempre asigna el rol de usuario. Protegí el panel con la guardia de administrador en el frontend y con autorización por rol en el backend, y validé el rediseño del cupón (porcentaje entre 1 y 100 y compra mínima solo en el tipo que la usa) para que no se definan descuentos con datos inválidos.</p>
             <i>AV2</i>
             <p>En el AV2 reconstruí en SonarQube la evolución de la calidad del backend y del frontend y la presenté como lo que es, una reconstrucción ejecutada el 30 de octubre sobre commits reales y no el orden cronológico original. Al escribir la sección de revisiones (6.2.2) declaré que los repositorios de producto no tienen pull requests ni revisiones por pares, y que la única revisión técnica documentada la hizo su autor con apoyo de una herramienta de inteligencia artificial, en lugar de presentarla como una revisión independiente.</p>
+            <i>TB2</i>
+            <p>En el TB2 construí el servicio de eventos y el panel de experimentos del frontend (T-708, T-709, T-718 y T-720). El rastreador descarta en silencio los envíos que fallan, de modo que el seguimiento nunca bloquea ni retrasa a la persona, y el panel de administración muestra solo cuántas personas hay en cada variante, sin resultados, para que nadie decida con una muestra incompleta. En el monitoreo configuré Prometheus y los dashboards de Grafana, con la contraseña de Grafana fuera del repositorio.</p>
         </td>
     </tr>
     <tr>
@@ -568,6 +613,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>En el TB1 diseñé el canje de cupones con SafeCoins para que la persona nunca quede en una situación injusta: el saldo solo se descuenta si alcanza, el cupón es de un solo uso y vuelve a estar disponible si el pago con Stripe falla o se cancela. En la documentación de los capítulos V a VII dejé escritas las limitaciones reales, como la caducidad de la base de datos gratuita de Render el 7 de noviembre de 2026 y el CSRF deshabilitado por diseño, en lugar de omitirlas.</p>
             <i>AV2</i>
             <p>En el AV2 reconstruí la aplicación Android con la seguridad como requisito: los tokens se guardan cifrados con una clave del Android Keystore, se desactivó la copia de seguridad, el tráfico sin cifrar solo se permite en la variante de depuración y la aplicación no contiene claves de Stripe ni credenciales. Documenté sus límites sin maquillarlos: el pago real con Stripe se verificó solo con un servidor simulado, no hay APK firmado y las imágenes dependen de un origen que falta definir para la publicación. También corregí en el informe afirmaciones que ya no eran ciertas, como que no existía una aplicación nativa.</p>
+            <i>TB2</i>
+            <p>En el TB2 construí la guía de bienvenida y la pregunta de salida (T-711, T-712 y T-714): ambas se pueden omitir y la pregunta nunca bloquea la salida de una simulación, para que un experimento no estorbe a quien está aprendiendo. Hice el análisis con datos simulados (T-723) y, en lugar de presentar sus resultados como reales, los rotulé como simulados en cada tabla y figura de 8.4 y dejé los scripts reproducibles con una semilla fija. Al correr <code>checkstyle:check</code> encontré dos líneas de 7.4 que habrían puesto en rojo el pipeline y las corregí antes de continuar; no dejé las entrevistas ni el video como si existieran, sino como plantilla y guion.</p>
         </td>
     </tr>
     <tr>
@@ -582,6 +629,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al escribir las pruebas de gamificación y de simulaciones consideré el impacto de un error en las recompensas sobre la confianza de quienes usan SafeStep para aprender: las pruebas cubren que un mismo intento no se premie dos veces y que se rechacen puntajes fuera del rango de 0 a 100.</p>
             <i>AV2</i>
             <p>Al implementar en Android el progreso y el acceso consideré el impacto social de que la aplicación llegue a más personas: la interfaz está en español y en inglés, el texto respeta el tamaño de letra que la persona eligió en el sistema y funciona desde Android 8.0. La pestaña de monedas muestra la exactitud y el multiplicador de cada movimiento, de modo que la persona entiende por qué ganó o no monedas que luego puede canjear por un descuento real.</p>
+            <i>TB2</i>
+            <p>En el TB2 consideré el impacto del registro de datos sobre las personas y sobre la infraestructura: los eventos se envían en lotes de hasta 50 y solo se emiten los necesarios, y se eliminan a los 90 días, lo que reduce el almacenamiento y la energía que consume el seguimiento. Las alertas que configuré protegen la disponibilidad del servicio para quien lo usa para aprender, y las cinco reglas se validaron con pruebas unitarias de <code>promtool</code> antes de confiar en ellas.</p>
         </td>
         <td rowspan="5">
             <i>AV1</i>
@@ -590,6 +639,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al automatizar las pruebas y el pipeline el equipo emitió juicios informados sobre el impacto de sus decisiones: aislar los datos de prueba para no afectar a usuarios reales, garantizar que el sistema de recompensas y cupones no cause pérdidas a la persona usuaria, restringir el acceso a la API a los orígenes autorizados y declarar como pendientes los hallazgos de seguridad que se mantienen, en lugar de presentar la calidad del producto como resuelta.</p>
             <i>AV2</i>
             <p>En el AV2 el equipo evaluó el impacto de sus decisiones sobre las personas usuarias: llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo y para que los descuentos solo se ganen aprendiendo; diseñó los experimentos con datos mínimos, retención de 90 días y sin exponer a la misma persona a dos experimentos; mantuvo el pago fuera de la aplicación móvil para no manejar datos de tarjeta; amplió el acceso con una interfaz en dos idiomas y soporte desde Android 8.0, y declaró en los términos que el producto es un piloto académico que no sustituye la atención médica. El equipo reconoce que el monitoreo del servicio en producción, la ejecución de los experimentos y la matriz formal de evaluación ética y de impacto quedan para la entrega final.</p>
+            <i>TB2</i>
+            <p>En el TB2 el equipo evaluó el impacto de los experimentos sobre las personas, la economía del producto y la infraestructura con la matriz ética de siete dimensiones y con el marco GEES: eligió un diseño de datos mínimos con eliminación a los 90 días, acotó el experimento de precio para no afectar dinero real, comprometió la devolución de la diferencia a quienes pagaron más y reconoció lo que no midió (huella de carbono, costo total de propiedad y auditoría de accesibilidad). El equipo reconoce que los resultados con datos simulados no justifican todavía cambiar el producto y que la decisión de adoptar un precio o una guía depende de repetir los experimentos con personas reales.</p>
         </td>
     </tr>
     <tr>
@@ -601,6 +652,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al diseñar las pruebas BDD y de API consideré el impacto sobre datos de personas reales: los escenarios BDD usan una base H2 en memoria y los de Karate crean usuarios con nombres aleatorios en una instancia con su propia base de datos, de modo que ninguna prueba toca datos de desarrollo ni de producción.</p>
             <i>AV2</i>
             <p>Al escribir las pruebas de la regla de recompensa cubrí los límites (69 % no paga monedas y 70 % sí) porque un error en ese borde habría dado o negado descuentos reales a las personas. En las historias To-Be de los experimentos (8.3.1) incluí escenarios de error para que ningún cambio de la experiencia deje a la persona sin salida, y consideré el impacto económico de los cupones, cuyo costo es el objeto de uno de los experimentos (Q7).</p>
+            <i>TB2</i>
+            <p>En el TB2 consideré el impacto de que un cambio de la experiencia deje a alguien sin salida: las pruebas de sistema recorren simulaciones, monedas y cupones con cada variante y comprueban que el flujo central siga funcionando para todas. También consideré el impacto de una conclusión equivocada: las pruebas de asignación fijan que las variantes se repartan en la proporción prevista, porque un reparto sesgado haría que el equipo decidiera con datos que no corresponden a su población.</p>
         </td>
     </tr>
     <tr>
@@ -612,6 +665,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al corregir los hallazgos de SonarQube consideré el impacto de seguridad sobre las personas usuarias: restringí CORS a los orígenes configurados en lugar de aceptar cualquier sitio web, hice que un JSON mal formado reciba un 400 sin revelar el mensaje interno del analizador, y mantuve abierta y documentada la desactivación de CSRF porque la API no tiene estado y autentica con JWT.</p>
             <i>AV2</i>
             <p>Al construir el pipeline y la tienda de la aplicación Android consideré el impacto económico y de seguridad: la imagen se publica en Docker Hub y cualquier integrante puede levantar el sistema con un comando, sin servicios pagados, y las claves se entregan al contenedor por variables de entorno y no dentro de la imagen. En la aplicación, el pago se completa en la página de Stripe, de modo que la aplicación nunca ve los datos de la tarjeta de la persona.</p>
+            <i>TB2</i>
+            <p>En el TB2 consideré el impacto económico del experimento de precio (Q7): las SafeCoins no tienen valor monetario y el experimento no toca los pagos con Stripe ni los precios en soles, pero un precio mal calibrado puede dejar las monedas sin valor para quien las ganó con esfuerzo. Por eso el precio se limita a un cupón de 5 % y a tres valores (100, 150 y 200), y la matriz ética compromete devolver en SafeCoins la diferencia a quienes pagaron más, así nadie sale perjudicado por haber caído en una variante.</p>
         </td>
     </tr>
     <tr>
@@ -623,6 +678,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al definir las reglas de roles consideré el impacto de que un error de configuración deje a la plataforma sin administración o con privilegios indebidos: el primer administrador se crea solo si no existe ninguno y con credenciales tomadas de variables de entorno, no del repositorio, y solo un administrador puede cambiar los roles de otras personas.</p>
             <i>AV2</i>
             <p>Al llevar la regla de recompensa al servidor consideré su efecto económico y social: las monedas se canjean por descuentos reales, así que solo pagan los intentos aprobados (70 % o más), cada repetición aprobada paga la mitad para que no se acumulen descuentos repitiendo una simulación, y la experiencia se otorga aunque no se apruebe para no desalentar a quien está aprendiendo. En los términos y condiciones retiré una cifra que el producto no podía sostener («+50,000 estudiantes capacitados») y declaré que SafeStep es un piloto académico que no sustituye la atención médica, para no generar una confianza indebida en una situación de emergencia.</p>
+            <i>TB2</i>
+            <p>En el TB2 consideré el impacto de decidir demasiado pronto: el panel de experimentos que construí cuenta personas por variante y no muestra ningún resultado hasta alcanzar la muestra, una regla que fijamos antes de empezar. En el monitoreo comparé dos dashboards de Grafana y elegí el que mostraba más paneles con datos reales para la JVM, y convertí a paneles actuales cuatro indicadores que mostraban «N/A», porque un panel vacío da una falsa sensación de que el servicio está sano.</p>
         </td>
     </tr>
     <tr>
@@ -634,11 +691,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <p>Al decidir cómo se obtienen los descuentos consideré el impacto económico sobre la persona usuaria: hay solo dos tipos de cupón (porcentaje simple y porcentaje con compra mínima), el costo en SafeCoins es visible antes de canjear y el descuento se aplica a toda la compra y se ve reflejado en el total antes de pagar con Stripe. También consideré el contexto económico del proyecto al desplegar en planes gratuitos y documenté sus límites, como la suspensión del backend por inactividad.</p>
             <i>AV2</i>
             <p>Al diseñar las métricas y el plan de seguimiento de los experimentos (8.2) consideré el impacto sobre las personas: se registra solo un identificador seudónimo, el texto libre del motivo de abandono no se guarda en la tabla de eventos, los datos se eliminan a los 90 días y no se ejecutan dos experimentos sobre el mismo tema con la misma persona. Los cálculos de escala fijan antes de empezar la significancia, la potencia y el efecto mínimo detectable, para no exponer a más personas de las necesarias.</p>
+            <i>TB2</i>
+            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: el aviso de consentimiento en la aplicación, la política de privacidad y la devolución de SafeCoins. Declaré que los resultados de 8.4 son simulados y que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
         </td>
     </tr>
 </table>
 
-Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1 y en el AV2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. Esta autocrítica se mantendrá y profundizará en las siguientes entregas del curso conforme el producto y sus validaciones avancen.
+Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1, en el AV2 y en el TB2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. En el TB2 esa autocrítica se aplicó a los experimentos, donde declaró que sus resultados son simulados y que las entrevistas y el video quedan pendientes. Se mantendrá y profundizará en la sustentación final conforme el producto y sus validaciones avancen.
 
 <div style="page-break-before: always;"></div>
 
@@ -7019,7 +7078,7 @@ La configuración se realiza mediante `application-prod.properties`, que lee la 
 
 La URL pública de la documentación del backend desplegado es: <a href="https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html">https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html</a>
 
-La base de datos PostgreSQL `safestep-db` (versión 18, plan gratuito, región Frankfurt) se comunica con el backend por la red privada de Render usando su hostname interno. El plan gratuito caduca el 7 de noviembre de 2026.
+La base de datos PostgreSQL `safestep-db` (versión 18, plan gratuito, región Frankfurt) se comunica con el backend por la red privada de Render usando su hostname interno. El plan gratuito caduca a los 30 días de crearse: la base de datos se recreó a comienzos de noviembre de 2026 y, según el panel de Render (consultado el 27 de noviembre de 2026), caduca el **7 de diciembre de 2026**.
 
 <a id="toc-5-1-4-3-procedimientos-de-despliegue"></a>
 ### 5.1.4.3. Procedimientos de Despliegue
@@ -7069,7 +7128,7 @@ El equipo implementa capacidades de monitoreo y logging para mantener visibilida
 <a id="toc-5-2-1-sprint-backlogs"></a>
 ## 5.2.1. Sprint Backlogs
 
-El desarrollo de SafeStep se organizó en seis Sprints. Los Sprints 1 a 5 se documentan con la misma estructura: Sprint Planning, matriz de líderes y colaboradores (LACX), Sprint Backlog, Development Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. El Sprint 5 incorpora además el Testing Suite Evidence for Sprint Review, que documenta las suites de pruebas automatizadas. El Sprint 6 se documenta de forma narrativa, frente por frente, con una tabla de cifras, una línea de tiempo, los hallazgos y la lista completa de commits.
+El desarrollo de SafeStep se organizó en siete Sprints. Los Sprints 1 a 5 se documentan con la misma estructura: Sprint Planning, matriz de líderes y colaboradores (LACX), Sprint Backlog, Development Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. El Sprint 5 incorpora además el Testing Suite Evidence for Sprint Review, que documenta las suites de pruebas automatizadas. Los Sprints 6 y 7 se documentan de forma narrativa, frente por frente, con una tabla de cifras, una línea de tiempo, los hallazgos y la lista completa de commits.
 
 | Sprint | Fecha del Sprint Planning | Enfoque |
 |--------|---------------------------|---------|
@@ -7079,6 +7138,7 @@ El desarrollo de SafeStep se organizó en seis Sprints. Los Sprints 1 a 5 se doc
 | Sprint 4 | 2026-06-16 | Identity and Access Management (registro, inicio de sesión, JWT y rutas protegidas) y pagos con Stripe. |
 | Sprint 5 | 2026-10-01 | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
 | Sprint 6 | 2026-10-09 al 2026-11-10 | Calidad de código (estilo de Google y SonarQube sin incidencias), imagen Docker publicada desde Jenkins, pruebas de sistema de la aplicación web, aplicación Android, recompensa aplicada en el servidor y planificación y diseño de los experimentos. |
+| Sprint 7 | 2026-11-11 al 2026-11-27 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas, datos simulados y análisis. |
 
 Las secciones 5.2.2 a 5.2.7 consolidan, por producto, la evidencia que cada Sprint fue construyendo: la Landing Page (5.2.2), la aplicación web (5.2.3), el acuerdo de servicio (5.2.4), la aplicación móvil (5.2.5), el backend (5.2.6) y la documentación de su API (5.2.7).
 
@@ -12233,7 +12293,7 @@ Al construir la imagen, el backend ejecuta en Render las 238 pruebas (sin fallos
 </div>
 
 
-**Limitaciones del plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos, y bastante más en este proyecto porque Spring Boot necesita varios minutos para arrancar con 0.1 CPU. La base de datos gratuita **caduca el 7 de noviembre de 2026** y se elimina si no se pasa a un plan de pago, por lo que debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
+**Limitaciones del plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos, y bastante más en este proyecto porque Spring Boot necesita varios minutos para arrancar con 0.1 CPU. La base de datos gratuita **caduca el 7 de noviembre de 2026** y se elimina si no se pasa a un plan de pago, por lo que debía migrarse o recrearse antes de esa fecha si el producto seguía en uso. Después se recreó: la base de datos actual caduca el 7 de diciembre de 2026 (véase 5.2.1.7).
 
 **Integración continua local.** Además del despliegue en Render, el trabajo de este Sprint incluyó los siguientes pasos de infraestructura de integración continua, que corren en el equipo del desarrollador:
 
@@ -12552,7 +12612,7 @@ Además de lo ya mencionado:
 - **Al cierre de este Sprint los experimentos no se habían ejecutado** y el seguimiento de eventos (17 eventos planificados) no se había construido; se construyó en el Sprint 7 (8.3.3), con 12 de los 17 eventos emitidos por la web.
 - **Pruebas de sistema de la aplicación Android** documentadas como sección 6.1.4: las suites existen, pero no se redactaron en el informe para móvil.
 - **Stripe real:** no se probó el pago con una cuenta de Stripe; solo con un servidor simulado.
-- **6.4 Auditoría de experiencias de usuario** (requiere otro grupo) y **7.4 Monitoreo continuo** (no existe nada implementado) siguen vacíos.
+- **7.4 Monitoreo continuo** (no existía nada implementado al cierre de este Sprint; se construyó en el Sprint 7, 5.2.1.7). La sección 6.4 (auditoría de experiencias de usuario, que requiere a otro grupo) se retiró del informe por decisión del equipo.
 - **APK firmado y `ASSETS_BASE_URL` de publicación** de la aplicación Android.
 - **Checkstyle sobre `src/test`:** 54 archivos sin medir.
 - **Wireframes en Figma:** los de móvil son diagramas generados por un script.
@@ -12696,7 +12756,7 @@ Total: 74 commits.
 
 <div style="page-break-before: always;"></div>
 
-<!-- Source: markdown/content/chapter-5/5-2-2-Implemented-Landing-Page-Evidence.md -->
+<!-- Source: markdown/content/chapter-5/5-2-1-7-Sprint-7.md -->
 <br>
 <br>
 
@@ -12708,6 +12768,225 @@ Total: 74 commits.
 <br>
 
 <a id="toc-5-2-landing-page-services-applications-implementation-8"></a>
+# 5.2. Landing Page, Services & Applications Implementation.
+
+<a id="toc-5-2-1-7-sprint-7"></a>
+### 5.2.1.7. Sprint 7
+
+Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de los primeros Sprints, **todo lo que el equipo hizo entre el 11 y el 27 de noviembre de 2026**, es decir, desde el cierre del Sprint 6 hasta la fecha de esta versión del informe. No se usó un tablero de Trello: el trabajo se reconstruye a partir de los commits, de las pruebas y de las evidencias, que son las fuentes que se pueden comprobar. El detalle de las tareas de los experimentos, con sus horas y responsables, está en 8.3.3.1.
+
+<a id="toc-5-2-1-7-1-resumen-en-cifras"></a>
+#### 5.2.1.7.1. Resumen en cifras
+
+| Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (27 de nov.) |
+| --- | --- | --- |
+| Monitoreo del servicio | No existía | Métricas con Actuator y Micrometer, Prometheus, Grafana y Alertmanager con aviso a Discord; **5 reglas de alerta** con 10 pruebas unitarias de `promtool` |
+| Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; resultados con datos **simulados** |
+| Eventos del plan de seguimiento | 17 definidos, 0 emitidos | 17 definidos y **12 emitidos** por la web (los 5 restantes alimentan preguntas que no se construyeron) |
+| Pruebas del backend | 260 | **295** (todas aprobadas) |
+| Cobertura del backend | 93.9 % (JaCoCo) | 93.9 % (JaCoCo), con la regla de mínimo 80 % |
+| Observaciones de estilo (Checkstyle) | 0 | **0** (se corrigieron 2 líneas de 7.4 que habrían roto el pipeline) |
+| Pruebas unitarias del frontend | 6 | **33** |
+| Escenarios de sistema de la aplicación web | 15 | **29** |
+| Operaciones de la API documentadas | 73 | **76** (eventos, variantes del usuario y avance de los experimentos) |
+| Informe | Capítulos 6 y 7 casi completos; 7.4 y 8.3.3 a 8.6 sin escribir | 7.4 y 8.3.3 a 8.6 escritos; la sección 6.4 se retira por decisión del equipo |
+
+<a id="toc-5-2-1-7-2-linea-de-tiempo"></a>
+#### 5.2.1.7.2. Línea de tiempo
+
+| Fecha | Qué pasó |
+| --- | --- |
+| 11 de noviembre | Se numera el Sprint 6 como 5.2.1.6.x y se deja una sola versión del documento; se agrega el reporte HTML de Karate de la ejecución del 11 de noviembre; se completan el Student Outcome y el registro de versiones del AV2 y se agrega el informe de desempeño del AV2. |
+| 12 al 23 de noviembre | Sin commits en los repositorios del producto ni del informe. |
+| 24 de noviembre | Se construye el monitoreo continuo en la rama `feature/continuous-monitoring`: métricas por un puerto interno, Prometheus y Grafana con dashboards, reglas de alerta con pruebas y Alertmanager con aviso a Discord. Se prueba una caída real de la API: la alerta llega en unos 90 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. |
+| 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de datos simulados y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
+| 27 de noviembre | Por decisión del equipo se retiran la sección 6.4 (auditoría de experiencias de usuario) y la mención de un video de exposición del TB1 que nadie había pedido; se actualiza la fecha de caducidad de la base de datos de Render (ahora el 7 de diciembre de 2026); se redacta este documento, se completan el Student Outcome y el registro de versiones con el reparto de tareas del Sprint 7 y se suben los cambios a GitHub. |
+
+<a id="toc-5-2-1-7-3-reparto-de-responsabilidades"></a>
+#### 5.2.1.7.3. Reparto de responsabilidades
+
+El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3.3.1) entre los cinco integrantes, con una carga parecida, y repartir los tres frentes del monitoreo.
+
+| Integrante | Tareas de los experimentos | Horas | Frente del monitoreo |
+| --- | --- | :-: | --- |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716: registro de eventos y texto libre aparte | 12 | Reglas de alerta con sus pruebas y envío a Discord |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema | 13 | Redacción de 7.4 y verificación de las capturas |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719: asignación de variantes, precio del cupón, eventos de simulación y avance | 13 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
+| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720: rastreador de eventos, variantes y panel de experimentos en el frontend | 12 | Prometheus, Grafana y sus dashboards |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis con datos simulados | 13 | Integración, prueba de la caída real y revisión final |
+
+Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git no lo refleja: los commits de este Sprint figuran todos con la cuenta de Melgarejo Quiroz, Josep Eliu (véase 8.3.3.6), de modo que quien quiera comprobar la autoría por commit no la encontrará repartida.
+
+<a id="toc-5-2-1-7-4-frentes-de-trabajo"></a>
+#### 5.2.1.7.4. Frentes de trabajo
+
+<a id="toc-5-2-1-7-4-1-monitoreo-continuo-7-4"></a>
+##### 5.2.1.7.4.1. Monitoreo continuo (7.4)
+
+**Para qué.** Que el equipo se entere de que la API falla o se degrada sin tener que probarla a mano, y que pueda mostrar el comportamiento del servicio con datos.
+
+**Qué se hizo.**
+
+- **Métricas.** Spring Boot Actuator y Micrometer publican `health`, `info` y `prometheus` por un puerto de gestión propio (8093), distinto del público (8092). Solo se exponen esos tres puntos y el puerto de gestión no se publica fuera de la red de monitoreo. Se agregaron 5 pruebas y la suite del backend pasó a 265.
+- **Recolección y dashboards.** Prometheus 3.5.0 lee las métricas cada 15 segundos y Grafana 12.1.0 las muestra con dos dashboards: uno propio (`SafeStep API`, 10 paneles) y el 4701 de la comunidad para la JVM. Se descartó el 10280 de la guía del curso porque mostraba menos paneles con datos.
+- **Alertas.** Cinco reglas (API caída, errores 5xx, latencia p95, memoria y conexiones a la base de datos), validadas con 10 pruebas unitarias de `promtool`, y Alertmanager 0.28.1 que envía el aviso a un canal de Discord, con mensaje de «resuelta».
+- **Prueba real.** Se detuvo la API: la regla pasó a *pending* a los 30 segundos y a *firing* a los 93; el mensaje llegó a Discord a los 89 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. Se repitió el 26 de noviembre con resultado similar (94 segundos).
+- **Alcance.** Se monitorea el entorno local en Docker, donde se probó de punta a punta. **El profesor confirmó que basta con monitorear el entorno local.** El backend de Render no se monitorea porque su plan gratuito se suspende tras unos 15 minutos sin tráfico y generaría falsas alertas de caída.
+- **Secretos.** La URL del webhook de Discord y la contraseña de Grafana están en un archivo `.env` que Git ignora; se verificó que ningún commit contiene la URL.
+
+**Evidencia.** 7.4 y sus figuras 7.4.1 a 7.4.7.
+
+<a id="toc-5-2-1-7-4-2-experimentos-en-el-backend"></a>
+##### 5.2.1.7.4.2. Experimentos en el backend
+
+Se creó un contexto delimitado nuevo, `experimentation`, con la misma arquitectura (dominio, aplicación, infraestructura e interfaces) del resto del backend:
+
+- **Eventos.** `POST /api/v1/analytics/events` recibe lotes de hasta 50 eventos, valida cada uno contra un catálogo cerrado, ignora duplicados y no rechaza el lote entero por un evento inválido. Los eventos se guardan en `usage_events` y se eliminan a los 90 días.
+- **Variantes.** `GET /api/v1/experiments/me` devuelve la variante de la persona. La asignación es determinista (SHA-256 del experimento y de una clave seudónima), de modo que la misma persona recibe siempre la misma variante sin guardar nada para decidirla, y los administradores quedan fuera.
+- **Privacidad.** La clave seudónima se calcula con una sal y nunca incluye el nombre ni el correo; el backend rechaza eventos cuya clave no corresponda a la persona autenticada; el texto libre de la pregunta de salida se guarda aparte, en `exit_feedbacks`.
+- **Precio del primer cupón.** `CouponPricing` cobra 100, 150 o 200 SafeCoins según la variante, y el canje usa ese precio.
+- **Interruptores.** `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (activo por defecto) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (apagado por defecto) permiten encender cada experimento sin cambiar el código.
+- **Resultado.** 295 pruebas aprobadas (35 más), cobertura de 93.9 % y 0 observaciones de Checkstyle. Detalle en 8.3.3.5.
+
+<a id="toc-5-2-1-7-4-3-experimentos-en-el-frontend"></a>
+##### 5.2.1.7.4.3. Experimentos en el frontend
+
+Se creó el módulo `experimentation` de la aplicación web: un servicio de eventos con cola, envío en lotes y un reintento, un almacén de las variantes de la persona, la **guía de bienvenida de tres pasos** (Q1), el **diálogo de salida** con cinco motivos (Q5), la **página de cupones con el precio de la variante** (Q7) y un **panel de administración** que cuenta personas por variante sin mostrar resultados. Se pasó de 6 a 33 pruebas unitarias y de 15 a 29 escenarios de Selenium y Cucumber, todos aprobados. Detalle en 8.3.3.3.
+
+<a id="toc-5-2-1-7-4-4-datos-simulados-y-analisis"></a>
+##### 5.2.1.7.4.4. Datos simulados y análisis
+
+Como el profesor permitió simular los datos, se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados (todos **simulados**): Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
+
+<a id="toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo"></a>
+##### 5.2.1.7.4.5. Informe y decisiones del equipo
+
+- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.8 con el estado real de los eventos.
+- **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
+- **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
+- **Entrevistas del capítulo 8.** Se dejan como están: el diseño está en 8.3.4.1 y el registro de 8.3.4.2 sigue como plantilla, porque requiere personas reales; no se inventan entrevistados.
+- **Base de datos de Render.** La base gratuita se recreó a comienzos de noviembre y, según el panel de Render, caduca el **7 de diciembre de 2026**; el informe se actualizó en 5.1, 5.2.4, 7.3 y en las conclusiones.
+
+<a id="toc-5-2-1-7-5-hallazgos-y-lecciones"></a>
+#### 5.2.1.7.5. Hallazgos y lecciones
+
+1. **`mvn verify` no basta.** No ejecuta Checkstyle: dos líneas de comentario de más de 100 caracteres, escritas en el monitoreo, estaban en `main` y habrían puesto en rojo la etapa de estilo de Jenkins. Se corrigieron en `5e3eb06`. Desde entonces se ejecuta `mvn verify checkstyle:check`.
+2. **Dos herramientas querían el mismo puerto.** El backend de las pruebas de sistema usaba el 8093, ahora reservado a las métricas; pasó a 8095 y 8096.
+3. **Una carrera en las pruebas de sistema.** El escenario que responde una simulación buscaba el botón correcto antes de que se pintara; se resolvió con esperas explícitas.
+4. **Los eventos de cierre se perdían.** Al salir de una simulación el navegador cancelaba el envío en cola; los eventos de cierre se envían ahora de inmediato y con *keep-alive*.
+5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
+6. **Los datos simulados prueban el proceso, no el producto.** Sirven para demostrar que el análisis funciona y que las reglas de decisión se aplican; no demuestran que la guía o el precio mejoren nada en la realidad.
+7. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse con datos reales antes de decidir.
+
+<a id="toc-5-2-1-7-6-que-no-se-hizo"></a>
+#### 5.2.1.7.6. Qué no se hizo
+
+- **Entrevistas del capítulo 8 y video de 8.6.1:** requieren personas reales y grabación; quedan como plantilla y guion.
+- **Aviso de consentimiento de los experimentos en la aplicación y política de privacidad:** comprometidos en la matriz ética, no implementados.
+- **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
+- **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
+- **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
+- **Evidencias del equipo:** captura del despliegue de los experimentos en Render (C-802) y de los analíticos de colaboración de GitHub (C-803).
+- **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
+
+<a id="toc-5-2-1-7-7-trazabilidad-con-las-historias-de-usuario"></a>
+#### 5.2.1.7.7. Trazabilidad con las historias de usuario
+
+| Frente | Historias del Product Backlog | Historias propias del Sprint |
+| --- | --- | --- |
+| Eventos y variantes | TS32 y TS33 | T-701 a T-707 |
+| Guía de bienvenida (Q1) | US64 | T-711 a T-713 |
+| Pregunta de salida (Q5) | US62 | T-714 a T-716 |
+| Precio del primer cupón (Q7) | US63 | T-717 y T-718 |
+| Panel de avance | US65 | T-719 y T-720 |
+| Pruebas de cada variante | TS35 | T-721 y T-722 |
+| Rastreador en el frontend | TS34 | T-708 a T-710 |
+| Análisis con datos simulados | (todas) | T-723 |
+| Monitoreo continuo | — | Sin historia propia: se documenta en 7.4 |
+
+<a id="toc-5-2-1-7-8-donde-esta-la-evidencia"></a>
+#### 5.2.1.7.8. Dónde está la evidencia
+
+| Tema | Sección del informe |
+| --- | --- |
+| Monitoreo continuo | 7.4 |
+| Tareas, pruebas y evidencia de los experimentos | 8.3.3.1 a 8.3.3.5 |
+| Matriz de evaluación ética y de impacto | 8.3.3 (tras 8.3.3.6) |
+| Resultados con datos simulados | 8.4 |
+| Sesión de *shareback* y decisiones | 8.5 |
+| Resumen con el marco GEES | 8.6.2 |
+
+<a id="toc-5-2-1-7-9-anexo-todos-los-commits-del-periodo"></a>
+#### 5.2.1.7.9. Anexo: todos los commits del periodo
+
+Commits sin fusiones entre el 11 y el 26 de noviembre de 2026, tomados del historial de cada repositorio. No incluye los commits del 27 de noviembre (este documento, el Student Outcome y los demás ajustes de esa fecha).
+Total: 23 commits.
+
+<a id="toc-5-2-1-7-9-1-backend-safestept-backend-8-commits"></a>
+##### 5.2.1.7.9.1. Backend (`safestept-backend`): 8 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 24/11/2026 | `c046f59` | feat(monitoring): publish health and Prometheus metrics through Actuator on an internal port |
+| 24/11/2026 | `a12bdf7` | feat(monitoring): add the Prometheus and Grafana stack with provisioned dashboards |
+| 24/11/2026 | `a76ba05` | feat(monitoring): add Prometheus alert rules with unit tests |
+| 24/11/2026 | `79e02a3` | feat(monitoring): notify alerts to Discord through Alertmanager |
+| 26/11/2026 | `5e3eb06` | style(monitoring): wrap the comment lines that exceeded the Checkstyle limit of 100 characters |
+| 26/11/2026 | `38b1a66` | feat(experiments): record usage events and assign stable experiment variants |
+| 26/11/2026 | `b2bc957` | feat(experiments): charge the first coupon at the price of the user's experiment variant |
+| 26/11/2026 | `b40323c` | feat(experiments): add scripts that simulate usage events and analyse the experiments |
+
+<a id="toc-5-2-1-7-9-2-frontend-safestept-frontend-6-commits"></a>
+##### 5.2.1.7.9.2. Frontend (`safestept-frontend`): 6 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 26/11/2026 | `865e2fa` | feat(experiments): send usage events in batches and load the experiment variants of the user |
+| 26/11/2026 | `f5a1d8c` | feat(experiments): show a three-step welcome guide to new users of the guide variant |
+| 26/11/2026 | `2db2368` | feat(experiments): ask why the user leaves a simulation that was started and not finished |
+| 26/11/2026 | `8eddc96` | feat(experiments): list the coupons again when the page opens and report views and redemptions |
+| 26/11/2026 | `e47580e` | feat(experiments): add an administrator panel with the users per variant of each experiment |
+| 26/11/2026 | `5921fef` | test(e2e): cover the experiments with Selenium and Cucumber and send the closing events at once |
+
+<a id="toc-5-2-1-7-9-3-landing-page-safestept-landing-page-0-commits"></a>
+##### 5.2.1.7.9.3. Landing Page (`safestept-landing-page`): 0 commits
+
+Sin commits en el periodo.
+
+<a id="toc-5-2-1-7-9-4-aplicacion-android-safestept-android-0-commits"></a>
+##### 5.2.1.7.9.4. Aplicación Android (`safeStept-android`): 0 commits
+
+Sin commits en el periodo.
+
+<a id="toc-5-2-1-7-9-5-informe-documentacion-safestept-report-9-commits"></a>
+##### 5.2.1.7.9.5. Informe (documentación) (`safeStept-report`): 9 commits
+
+| Fecha | Commit | Mensaje |
+| --- | --- | --- |
+| 11/11/2026 | `068870c` | docs(sprint6): number the Sprint 6 sections as 5.2.1.6.x, fix their heading levels and add them to the indexes |
+| 11/11/2026 | `0c1a857` | docs(testing): add the Karate HTML report of the 11 Nov run and drop the 'not re-run' caveats |
+| 11/11/2026 | `2756cba` | docs(report): regenerate ReportePDF.md from the current chapters and fix two stale index entries |
+| 11/11/2026 | `35c962f` | docs(report): keep the free-form version as Sprint 6 and remove the template version |
+| 11/11/2026 | `617e9a8` | docs(report): add the AV2 entries of each member and the group conclusions to the Student Outcome |
+| 11/11/2026 | `a396940` | docs(report): add the AV2 entries to the version log and remove the report collaboration section |
+| 11/11/2026 | `e1221e9` | docs(report): add the AV2 participant performance report in Markdown and Word |
+| 26/11/2026 | `691c492` | docs(monitoring): write section 7.4 Continuous Monitoring with its seven figures |
+| 26/11/2026 | `6da08c4` | docs(experiments): write sections 8.3.3 to 8.6 with the evidence of the implemented experiments |
+
+<div style="page-break-before: always;"></div>
+
+<!-- Source: markdown/content/chapter-5/5-2-2-Implemented-Landing-Page-Evidence.md -->
+<br>
+<br>
+
+<div align="center">
+    <img src="markdown/assets/images/chapter-5/capitulo-5.png" alt="Capitulo 5" />
+</div>
+
+<br>
+<br>
+
+<a id="toc-5-2-landing-page-services-applications-implementation-9"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-2-implemented-landing-page-evidence"></a>
@@ -12817,7 +13096,7 @@ La Landing Page se publica en GitHub Pages a partir de la rama `gh-pages`, con H
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-9"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-10"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-3-implemented-frontend-web-application-evidence"></a>
@@ -12969,7 +13248,7 @@ El historial de commits de la rama `main` del repositorio, tal como está public
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-10"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-11"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-4-acuerdo-de-servicio-saas"></a>
@@ -13016,7 +13295,7 @@ El servicio se presta «tal como está», en modalidad de prueba, y **no incluye
 |---------|------------------|
 | Infraestructura | Servicios en el plan gratuito de Render (región Frankfurt, Unión Europea) |
 | Suspensión por inactividad | El backend se suspende tras unos 15 minutos sin tráfico; la primera petición posterior tarda al menos 50 segundos y puede tardar varios minutos mientras la aplicación arranca |
-| Base de datos | Plan gratuito con fecha de caducidad (7 de noviembre de 2026); pasada esa fecha los datos pueden eliminarse si no se migra a un plan de pago |
+| Base de datos | Plan gratuito con fecha de caducidad (7 de diciembre de 2026, según el panel de Render); pasada esa fecha los datos pueden eliminarse si no se migra a un plan de pago |
 | Copias de seguridad | No se garantizan copias de seguridad de los datos |
 | Mantenimiento | Puede interrumpirse el servicio para actualizar la aplicación o por mantenimiento de la plataforma de alojamiento, sin aviso previo |
 | Soporte | Por el canal indicado en 5.2.4.11, sin tiempos de respuesta garantizados |
@@ -13137,7 +13416,7 @@ El enunciado indica que este acuerdo debe integrarse públicamente en la secció
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-11"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-12"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-5-implemented-native-mobile-application-evidence"></a>
@@ -13364,7 +13643,7 @@ Capturas tomadas por la prueba `EvidenceTourTest` en el emulador, contra el back
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-12"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-13"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-6-implemented-restful-api-and-or-serverless-backend-evidence"></a>
@@ -13500,7 +13779,7 @@ El historial de commits de la rama `main`, tal como está publicado en GitHub, e
 <br>
 <br>
 
-<a id="toc-5-2-landing-page-services-applications-implementation-13"></a>
+<a id="toc-5-2-landing-page-services-applications-implementation-14"></a>
 # 5.2. Landing Page, Services & Applications Implementation.
 
 <a id="toc-5-2-7-restful-api-documentation"></a>
@@ -15645,55 +15924,6 @@ Las oportunidades de mejora se concentran en fortalecer la explicación inicial 
 
 <div style="page-break-before: always;"></div>
 
-<!-- Source: markdown/content/chapter-6/6-4-Auditoría-de-Experiencias-de-Usuario.md -->
-<a id="toc-6-4-auditoria-de-experiencias-de-usuario"></a>
-# 6.4. Auditoría de Experiencias de Usuario
-
-Pendiente.
-
-<a id="toc-6-4-1-auditoria-realizada"></a>
-## 6.4.1. Auditoría realizada
-
-<a id="toc-6-4-1-1-informacion-del-grupo-auditado"></a>
-### 6.4.1.1. Información del grupo auditado
-
-Pendiente.
-
-<a id="toc-6-4-1-2-cronograma-de-auditoria-realizada"></a>
-### 6.4.1.2. Cronograma de auditoría realizada
-
-Pendiente.
-
-<a id="toc-6-4-1-3-contenido-de-auditoria-realizada"></a>
-### 6.4.1.3. Contenido de auditoría realizada
-
-Pendiente.
-
-<a id="toc-6-4-2-auditoria-recibida"></a>
-## 6.4.2. Auditoría recibida
-
-<a id="toc-6-4-2-1-informacion-del-grupo-auditor"></a>
-### 6.4.2.1. Información del grupo auditor
-
-Pendiente.
-
-<a id="toc-6-4-2-2-cronograma-de-auditoria-recibida"></a>
-### 6.4.2.2. Cronograma de auditoría recibida
-
-Pendiente.
-
-<a id="toc-6-4-2-3-contenido-de-auditoria-recibida"></a>
-### 6.4.2.3. Contenido de auditoría recibida
-
-Pendiente.
-
-<a id="toc-6-4-2-4-resumen-de-modificaciones-para-subsanar-hallazgos"></a>
-### 6.4.2.4. Resumen de modificaciones para subsanar hallazgos
-
-Pendiente.
-
-<div style="page-break-before: always;"></div>
-
 <!-- Source: markdown/content/chapter-7/7-1-ContinuousIntegration.md -->
 <a id="toc-7-1-continuous-integration"></a>
 # 7.1. Continuous Integration
@@ -16273,7 +16503,7 @@ El flujo de producción está formado por las siguientes etapas; Jenkins y Sonar
 **Limitaciones del entorno actual**
 
 - **Jenkins no dispara el despliegue.** El pipeline de Jenkins (7.1) corre en el equipo del desarrollador y verifica el código, pero Render despliega por su propio webhook de GitHub. Por eso la publicación no espera el resultado del Quality Gate de SonarQube; la única compuerta previa a producción son las pruebas que ejecuta la construcción de la imagen.
-- **Plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos mientras Spring Boot arranca. La base de datos gratuita **caduca el 7 de noviembre de 2026** y debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
+- **Plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos mientras Spring Boot arranca. La base de datos gratuita **caduca a los 30 días de crearse**: la base actual, recreada a comienzos de noviembre de 2026, caduca el **7 de diciembre de 2026** (según el panel de Render) y debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
 - **Presupuesto del paquete del frontend.** La compilación advierte que el paquete inicial (736.61 kB) supera en 36.6 kB el presupuesto de 700 kB.
 - **Verificación manual.** Las pruebas de humo posteriores al despliegue se ejecutaron a mano; no forman parte de ninguna automatización.
 
@@ -17510,7 +17740,7 @@ Las historias técnicas TS32 a TS34 se construyen una sola vez y sirven a las di
 <a id="toc-8-3-3-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle"></a>
 ## 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
-Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). El trabajo se hizo el **26 de noviembre de 2026**, en un Sprint To-Be (Sprint 7) que continúa el Sprint 6 de 5.2.1.6.
+Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). La construcción se hizo el **26 de noviembre de 2026**, dentro del Sprint 7 (del 11 al 27 de noviembre de 2026), que continúa el Sprint 6 de 5.2.1.6 y se narra completo, con sus cifras, su línea de tiempo y la lista de commits, en 5.2.1.7.
 
 **Cómo se produce un cambio (ciclo de vida).** Cada historia siguió el mismo recorrido, apoyado en el proceso de integración ya existente (7.1 y 7.2):
 
@@ -17524,36 +17754,34 @@ Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtier
 <a id="toc-8-3-3-1-to-be-sprint-backlogs"></a>
 ### 8.3.3.1. To-Be Sprint Backlogs
 
-**Sprint 7 (To-Be) — 26 de noviembre de 2026.** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
+**Sprint 7 (To-Be) — del 11 al 27 de noviembre de 2026 (los experimentos se construyeron el 26).** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
 
-[CAPTURA PENDIENTE C-801 · chapter-8/trello-sprint-7.png: captura del tablero de Trello del Sprint 7 con sus listas (Sprint Goal, To Do, In Progress, To Review, Done) y la URL pública del tablero]
-
-Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*.
+Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*. Las tareas se repartieron entre los cinco integrantes con una carga parecida (de 12 a 13 horas cada uno). El Sprint se documenta sin tablero de Trello: su narración, igual que la del Sprint 6, está en 5.2.1.7.
 
 | Sprint | Historia | Título | Tarea | Título de la tarea | Descripción | Estimación (h) | Asignado a | Estado |
 | --- | --- | --- | --- | --- | --- | :-: | --- | --- |
-| 7 | TS32 | Registrar eventos de uso | T-701 | Plan de seguimiento en código | Catálogo de eventos y propiedades permitidas (`UsageEventCatalog`) y agregados `UsageEvent` y `ExitFeedback` | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-702 | Persistencia de eventos | Tablas `usage_events`, `exit_feedbacks` y `experiment_assignments` con sus repositorios JPA | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-703 | Punto de entrada de eventos | `POST /api/v1/analytics/events`: valida cada evento, ignora duplicados y no rechaza el lote por un evento inválido | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-704 | Pruebas del registro | Pruebas unitarias del servicio de comandos y escenarios BDD | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS32 | Registrar eventos de uso | T-701 | Plan de seguimiento en código | Catálogo de eventos y propiedades permitidas (`UsageEventCatalog`) y agregados `UsageEvent` y `ExitFeedback` | 3 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-702 | Persistencia de eventos | Tablas `usage_events`, `exit_feedbacks` y `experiment_assignments` con sus repositorios JPA | 3 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-703 | Punto de entrada de eventos | `POST /api/v1/analytics/events`: valida cada evento, ignora duplicados y no rechaza el lote por un evento inválido | 4 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-704 | Pruebas del registro | Pruebas unitarias del servicio de comandos y escenarios BDD | 3 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-711 | Componente de la guía | Tarjeta de tres pasos (XP, SafeCoins y misiones) con omitir, atrás y siguiente | 3 | Melgarejo Quiroz, Josep Eliu | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-712 | Integración en el dashboard | Solo para el usuario nuevo de la variante con guía; no reaparece al cerrarla | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US64 | Ver una guía de bienvenida | T-713 | Textos y pruebas | Traducciones en español e inglés y pruebas del componente | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US64 | Ver una guía de bienvenida | T-713 | Textos y pruebas | Traducciones en español e inglés y pruebas del componente | 1 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | US62 | Indicar por qué abandono una simulación | T-714 | Pregunta de salida | Diálogo con cinco motivos y texto opcional, y guardia de ruta que nunca bloquea la salida | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | (todas) | Análisis de los experimentos | T-723 | Datos simulados y análisis | Scripts que generan un registro de eventos simulado y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
 | | | | | **Total** | | **63** | | |
 
@@ -17787,17 +18015,27 @@ Al empezar a trabajar en el Sprint 7 se ejecutó `mvn checkstyle:check` y se enc
 <a id="toc-8-3-3-6-team-collaboration-insights"></a>
 ### 8.3.3.6. Team Collaboration Insights
 
-El Sprint 7 duró un día y todos los commits de las tres ramas de código y del informe de esta iteración los hizo **Melgarejo Quiroz, Josep Eliu**. Eso se debe a que las ramas se crearon, probaron e integraron en una sola sesión de trabajo, no a una decisión de dejar fuera al resto del equipo; sin embargo, el registro de Git de esta iteración no refleja la participación de los demás integrantes y no se debe presentar como si la reflejara.
+El Sprint 7 se narra completo en 5.2.1.7. Las 23 tareas de 8.3.3.1 (63 horas) se repartieron entre los cinco integrantes con una carga parecida, y los tres frentes del monitoreo de 7.4 también se repartieron:
 
-| Repositorio | Commits del Sprint 7 (sin contar integraciones) | Integraciones | Autor |
+| Integrante | Tareas del Sprint 7 | Horas |
+| --- | --- | :-: |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716 (registro de eventos y texto libre aparte) | 12 |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722 (pruebas del registro, de la asignación, del rastreador y de sistema) | 13 |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719 (asignación de variantes, precio del cupón, eventos de simulación y avance) | 13 |
+| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720 (rastreador, variantes y panel de experimentos en el frontend) | 12 |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723 (guía de bienvenida, pregunta de salida y análisis con datos simulados) | 13 |
+
+Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git de esta iteración no lo refleja: todos los commits de las ramas de código y del informe figuran con la cuenta de **Melgarejo Quiroz, Josep Eliu**, porque las ramas se integraron desde un solo equipo de trabajo; la autoría por persona no se puede comprobar con los commits.
+
+| Repositorio | Commits del Sprint 7 (sin contar integraciones) | Integraciones | Cuenta de Git |
 | --- | :-: | :-: | --- |
-| `safestept-backend` | 4 | 4 | Melgarejo Quiroz, Josep Eliu |
+| `safestept-backend` | 4 (experimentos) y 4 (monitoreo) | 4 | Melgarejo Quiroz, Josep Eliu |
 | `safestept-frontend` | 6 | 6 | Melgarejo Quiroz, Josep Eliu |
-| `safeStept-report` | los de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
+| `safeStept-report` | los de 7.4 y de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
 
 [CAPTURA PENDIENTE C-803 · chapter-8/colaboracion-github-sprint-7.png: captura de los gráficos de colaboración y de commits de GitHub (Insights → Contributors y Commits) de los repositorios del backend, el frontend y el informe durante el Sprint 7]
 
-**Interpretación pendiente del equipo.** Los demás integrantes deben incorporar aquí sus aportes de la iteración (por ejemplo, revisión de las historias, entrevistas de validación de 8.3.4 y el video de 8.6.1) y la interpretación conjunta de los gráficos de GitHub. El Student Outcome del informe debe actualizarse con esas acciones por cada integrante.
+**Pendiente.** Agregar la captura de los gráficos de GitHub y la interpretación conjunta del equipo. Las acciones de cada integrante en la iteración están en el Student Outcome.
 
 <a id="toc-matriz-de-evaluacion-etica-y-de-impacto"></a>
 ## Matriz de Evaluación Ética y de Impacto
@@ -18190,7 +18428,11 @@ Durante el Sprint 4 se fortalecio el producto con la implementacion de IAM y pag
 
 Durante el Sprint 5 el foco se desplazo de construir funcionalidades a demostrar y proteger su calidad. Se incorporaron al Product Backlog el panel de administracion, la gestion de roles y el canje de cupones con SafeCoins (US57 a US61) junto con siete technical stories de pruebas e integracion continua (TS25 a TS31), y se construyeron tres suites automatizadas: 223 pruebas unitarias y de integracion, 37 escenarios BDD con Cucumber y 36 escenarios de API con Karate. La cobertura de instrucciones del codigo de aplicacion paso de 44.3 % a 93.9 % y el build exige ahora un minimo de 80 %. Las pruebas unitarias y BDD se ejecutan dentro de un pipeline de Jenkins que tambien exige el estilo de Google con Checkstyle (falla ante una sola infraccion), verifica la cobertura, analiza el codigo con SonarQube y empaqueta el backend; la ultima ejecucion termino en exito en 5 minutos y 8 segundos. Las pruebas de API se ejecutan contra una instancia local del backend. Ademas, el equipo desplego por su cuenta el frontend, el backend y la base de datos en Render (Static Site, Web Service con Docker y PostgreSQL 18), con CORS restringido al frontend publicado, y verifico los tres con pruebas de humo contra las URL publicas.
 
-El trabajo de verificacion tambien produjo hallazgos que el equipo decidio documentar y, cuando eran reales, corregir: la API respondia HTTP 500 en lugar de 400 ante un JSON mal formado, CORS estaba abierto a cualquier origen y SonarQube senalaba tres bugs menores. Los tres problemas se corrigieron y se verificaron con pruebas nuevas y con el pipeline; el Quality Gate, que evalua el codigo nuevo, llego a fallar una vez por una incidencia de estilo en el codigo recien escrito y volvio a aprobar tras corregirla. Checkstyle, que al inicio reportaba 8,128 observaciones de estilo, se llevo a cero infracciones en el backend y ahora detiene el pipeline si reaparece alguna. Quedan como puntos abiertos que SonarQube mantiene una vulnerabilidad por la proteccion CSRF deshabilitada, aceptable en una API con JWT, que el modulo de perfiles tiene una cobertura de 62.1 %, y que el plan gratuito de la base de datos en Render caduca el 7 de noviembre de 2026 y el backend gratuito se suspende por inactividad y tarda varios minutos en despertar.
+El trabajo de verificacion tambien produjo hallazgos que el equipo decidio documentar y, cuando eran reales, corregir: la API respondia HTTP 500 en lugar de 400 ante un JSON mal formado, CORS estaba abierto a cualquier origen y SonarQube senalaba tres bugs menores. Los tres problemas se corrigieron y se verificaron con pruebas nuevas y con el pipeline; el Quality Gate, que evalua el codigo nuevo, llego a fallar una vez por una incidencia de estilo en el codigo recien escrito y volvio a aprobar tras corregirla. Checkstyle, que al inicio reportaba 8,128 observaciones de estilo, se llevo a cero infracciones en el backend y ahora detiene el pipeline si reaparece alguna. Quedan como puntos abiertos que SonarQube mantiene una vulnerabilidad por la proteccion CSRF deshabilitada, aceptable en una API con JWT, que el modulo de perfiles tiene una cobertura de 62.1 %, y que el plan gratuito de la base de datos en Render caduca a los 30 días de crearse (la que estaba en uso caducaba el 7 de noviembre de 2026; se recreó y la actual caduca el 7 de diciembre de 2026) y el backend gratuito se suspende por inactividad y tarda varios minutos en despertar.
+
+Durante el Sprint 6 el equipo llevó la calidad del código más allá de las cifras que el Quality Gate muestra: el estilo del backend pasó de 8,128 observaciones a 0 y el build falla ante cualquier infracción, SonarQube pasó al perfil *Sonar way extended* y se corrigieron 97 incidencias de mantenibilidad que el Quality Gate no veía, se restauró y amplió la suite de pruebas de sistema de la aplicación web (15 escenarios de Selenium y Cucumber), se reconstruyó la aplicación Android hasta su versión 1.0.0, se llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo, y la imagen del backend se publica en Docker Hub desde Jenkins, cuya ejecución #7 aprueba las 10 etapas con 260 pruebas. También se planificaron y diseñaron diez experimentos con el proceso XDPD del curso.
+
+Durante el Sprint 7 se construyeron las dos piezas que faltaban para operar el producto con evidencia. La primera es el monitoreo continuo: el backend publica métricas con Actuator y Micrometer por un puerto interno, Prometheus las recolecta, Grafana las muestra en dos dashboards y Alertmanager avisa por Discord mediante cinco reglas de alerta validadas con pruebas de `promtool`; una caída real de la API generó la alerta en unos 90 segundos. Se monitorea el entorno local en Docker, lo que el profesor confirmó como suficiente; el backend de Render no se monitorea porque su plan gratuito se suspende y generaría falsas alertas. La segunda es la experimentación: se construyeron en la aplicación web los experimentos sobre el motivo del abandono de una simulación (Q5), el precio del primer cupón (Q7) y la guía de bienvenida (Q1), con un registro de eventos de uso con claves seudónimas, asignación estable de variantes, 12 de los 17 eventos planificados, 295 pruebas en el backend (93.9 % de cobertura y 0 observaciones de Checkstyle), 33 pruebas unitarias en el frontend y 29 escenarios de sistema. El análisis se hizo con **datos simulados**, como el profesor permitió: Q1 y Q7 terminan en «iterar» y Q5 queda como evidencia preliminar. Esos resultados demuestran que el proceso de medición y decisión funciona, pero **no** que la guía o el precio mejoren la experiencia; para eso hace falta repetir los experimentos con personas reales.
 
 Las entrevistas de validacion y la evaluacion heuristica evidenciaron que SafeStep es percibido como un producto claro, util y coherente con su objetivo. Los usuarios comprendieron la propuesta de valor desde la Landing Page, identificaron las secciones principales de la aplicacion y valoraron especialmente las simulaciones medicas, la retroalimentacion posterior a cada respuesta, el seguimiento del progreso y la relacion entre aprendizaje y productos de emergencia. No se identificaron problemas criticos de severidad alta en la experiencia evaluada.
 
@@ -18221,9 +18463,11 @@ En sintesis, el contraste entre Lean UX y los resultados obtenidos muestra que S
 
 **Mediano plazo:** Se recomienda ampliar las simulaciones con niveles de dificultad, mayor cantidad de pasos y escenarios mas detallados. Esto permitiria atender tanto a usuarios principiantes como a brigadistas o personas con experiencia previa en primeros auxilios.
 
-**Corto plazo:** Se recomienda migrar o recrear la base de datos de Render antes del 7 de noviembre de 2026 si el producto sigue en uso, activar un servicio externo que despierte el backend antes de las demostraciones, subir la cobertura del modulo de perfiles, mantener en cero los code smells que reporta SonarQube con el perfil Sonar way extended (hoy 0 tras corregir 86 en el backend y 11 incidencias en el frontend), subir la cobertura de pruebas del frontend (0.7 %) y extender el analisis de estilo de Checkstyle a las pruebas (src/test), que hoy quedan fuera de su alcance. Tambien conviene marcar en SonarQube como revisada la regla de CSRF, que es una decision de diseno.
+**Corto plazo:** Se recomienda migrar o recrear la base de datos de Render antes del 7 de diciembre de 2026 si el producto sigue en uso, activar un servicio externo que despierte el backend antes de las demostraciones, subir la cobertura del modulo de perfiles, mantener en cero los code smells que reporta SonarQube con el perfil Sonar way extended (hoy 0 tras corregir 86 en el backend y 11 incidencias en el frontend), subir la cobertura de pruebas del frontend (0.7 %) y extender el analisis de estilo de Checkstyle a las pruebas (src/test), que hoy quedan fuera de su alcance. Tambien conviene marcar en SonarQube como revisada la regla de CSRF, que es una decision de diseno.
 
 **Mediano plazo:** Se recomienda ampliar las pruebas a los flujos que hoy quedan fuera (pago con Stripe), incorporar las pruebas de sistema de la aplicacion web al pipeline de integracion continua y crear las de la aplicacion movil, y encadenar el despliegue de Render al resultado del Quality Gate (7.3).
+
+**Corto plazo:** Se recomienda, antes de abrir los experimentos al público, mostrar en la aplicación el aviso de que algunas pantallas pueden variar para mejorar el producto, publicar una política de privacidad que explique el registro de uso y cómo pedir su borrado, y completar las entrevistas de validación del capítulo 8; luego, repetir Q1, Q7 y Q5 con datos reales, devolver en SafeCoins la diferencia a quienes pagaron más por el cupón y comunicar a los usuarios qué se decidió. También conviene crear el pipeline de integración continua del frontend, emitir los cinco eventos del plan de seguimiento que aún no se envían y auditar la accesibilidad con WCAG 2.2.
 
 **Mediano plazo:** Se recomienda realizar nuevas validaciones con usuarios utilizando la aplicacion desplegada durante mas tiempo. Esto permitiria medir indicadores reales como retencion, finalizacion de simulaciones, errores frecuentes, confianza percibida antes y despues del entrenamiento, y conversion en la tienda.
 
@@ -18298,6 +18542,8 @@ Cruz Roja Peruana. (s. f.). *Escuela Nacional*. Consultado el 16 de septiembre d
 
 Cucumber. (s. f.). *Gherkin reference*. Consultado el 8 de octubre de 2026. <https://cucumber.io/docs/gherkin/>
 
+Discord, Inc. (s. f.). *Webhook resource*. <https://discord.com/developers/docs/resources/webhook>
+
 Do Thi, N., Hoang Thi, G., Lee, Y., Pham Minh, K., Nguyen Thanh, H., Shin, J.-S., & Luong Xuan, T. (2024). First-aid training for primary Healthcare providers on a remote Island: a mixed-methods study. *BMC Medical Education, 24*, Artículo 790. <a href="https://doi.org/10.1186/s12909-024-05768-6">https://doi.org/10.1186/s12909-024-05768-6</a>
 
 Docker, Inc. (s. f.). *Docker documentation*. Consultado el 8 de octubre de 2026. <https://docs.docker.com>
@@ -18316,6 +18562,8 @@ Gobierno Regional de La Libertad. (2017, 5 de septiembre). *Charla de primeros a
 
 Google. (s. f.). *Google Java style guide*. Consultado el 8 de octubre de 2026. <https://google.github.io/styleguide/javaguide.html>
 
+Grafana Labs. (s. f.). *Grafana documentation*. <https://grafana.com/docs/grafana/latest/>
+
 JaCoCo. (s. f.). *JaCoCo Java code coverage library*. Consultado el 8 de octubre de 2026. <https://www.jacoco.org/jacoco/>
 
 Jenkins. (s. f.). *Pipeline*. Consultado el 8 de octubre de 2026. <https://www.jenkins.io/doc/book/pipeline/>
@@ -18326,11 +18574,17 @@ Karate Labs. (s. f.). *Karate*. Consultado el 8 de octubre de 2026. <https://git
 
 Lozano Villegas, C. (2024). *Factores asociados al nivel de conocimiento en primeros auxilios en estudiantes de la Universidad Ricardo Palma durante el 2022*. Universidad Ricardo Palma - URP. Disponible en: <a href="https://hdl.handle.net/20.500.14138/7399">https://hdl.handle.net/20.500.14138/7399</a> 
 
+Micrometer. (s. f.). *Micrometer documentation*. <https://docs.micrometer.io/micrometer/reference/>
+
 Ministerio de Salud del Perú. (2025, 20 de febrero). *Exigente formación de los brigadistas de primera respuesta en salud del Minsa garantiza atenciones de calidad ante los desastres*. gob.pe. <a href="https://www.gob.pe/institucion/minsa/noticias/1113583-exigente-formacion-de-los-brigadistas-de-primera-respuesta-en-salud-del-minsa-garantiza-atenciones-de-calidad-ante-los-desastres">https://www.gob.pe/institucion/minsa/noticias/1113583-exigente-formacion-de-los-brigadistas-de-primera-respuesta-en-salud-del-minsa-garantiza-atenciones-de-calidad-ante-los-desastres</a> 
 
 Mockito. (s. f.). *Mockito framework site*. Consultado el 8 de octubre de 2026. <https://site.mockito.org>
 
 Poder Judicial del Perú. (2019). *Preparación de brigadas de emergencia*. <a href="https://www.pj.gob.pe/wps/wcm/connect/9f79da0048ab19bf9fc0ff53388de097/PREPARACION%2BBRIGADAS%2BEMERGENCIA%2B-%2B31%2BENERO%2B2019.pdf?CACHEID=9f79da0048ab19bf9fc0ff53388de097&MOD=AJPERES">https://www.pj.gob.pe/wps/wcm/connect/9f79da0048ab19bf9fc0ff53388de097/PREPARACION%2BBRIGADAS%2BEMERGENCIA%2B-%2B31%2BENERO%2B2019.pdf?CACHEID=9f79da0048ab19bf9fc0ff53388de097&MOD=AJPERES</a> 
+
+Prometheus Authors. (s. f.). *Alertmanager*. <https://prometheus.io/docs/alerting/latest/alertmanager/>
+
+Prometheus Authors. (s. f.). *Prometheus documentation*. <https://prometheus.io/docs/introduction/overview/>
 
 Ramírez-Torres, C. A., Andrade-Gómez, E., Lozano-Ochoa, C., Caparrós-Civera, M. N., & Sapiña-Beltrán, E. (2023). Nursing students bringing first aid to the community. *Frontiers in Education*, 8, Artículo 1288508. <a href="https://doi.org/10.3389/feduc.2023.1288508">https://doi.org/10.3389/feduc.2023.1288508</a>
 
@@ -18338,11 +18592,15 @@ Render. (s. f.). *Render documentation*. Consultado el 8 de octubre de 2026. <ht
 
 Render. (s. f.). *Static sites*. Consultado el 8 de octubre de 2026. <https://render.com/docs/static-sites>
 
+Rissen, P. (2023). *Experiment-driven product development: How to use a data-informed approach to learn, iterate, and succeed faster*. Apress.
+
 Rodríguez-García, A., Ruiz-García, G., Navarro-Patón, R., & Mecías-Calvo, M. (2024). Attitudes and Skills in Basic Life Support after Two Types of Training: Traditional vs. Gamification, of Compulsory Secondary Education Students: A Simulation Study. *Pediatric Reports*, 16(3), 631–643. <a href="https://doi.org/10.3390/pediatric16030053">https://doi.org/10.3390/pediatric16030053</a>
 
 SonarSource. (s. f.). *SonarQube Community Build documentation*. Consultado el 8 de octubre de 2026. <https://docs.sonarsource.com/sonarqube-community-build/>
 
 Spring. (s. f.). *Spring Boot reference documentation*. Consultado el 8 de octubre de 2026. <https://docs.spring.io/spring-boot/index.html>
+
+Spring. (s. f.). *Spring Boot Actuator*. <https://docs.spring.io/spring-boot/reference/actuator/index.html>
 
 Stripe. (s. f.). *Test mode*. Consultado el 8 de octubre de 2026. <https://docs.stripe.com/test-mode>
 
@@ -18368,7 +18626,6 @@ Este anexo reune de forma progresiva los videos de exposicion correspondientes a
 - Video About-the-Product - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V</a>
 - Video About-the-Team - SafeStep: <a href="https://www.youtube.com/watch?v=jmA1L_1_8bk" style="word-break: break-all; overflow-wrap: anywhere;">https://www.youtube.com/watch?v=jmA1L_1_8bk</a>
 - Video About-the-Team - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF</a>
-- Video de exposición de la TB1 (Hito 2, Semana 7): **pendiente de grabar y publicar**; el enlace se agregará en este anexo indicando la entrega a la que corresponde.
 
 <div style="page-break-before: always;"></div>
 

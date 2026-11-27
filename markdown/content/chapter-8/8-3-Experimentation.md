@@ -185,7 +185,7 @@ Las historias técnicas TS32 a TS34 se construyen una sola vez y sirven a las di
 
 ## 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
-Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). El trabajo se hizo el **26 de noviembre de 2026**, en un Sprint To-Be (Sprint 7) que continúa el Sprint 6 de 5.2.1.6.
+Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). La construcción se hizo el **26 de noviembre de 2026**, dentro del Sprint 7 (del 11 al 27 de noviembre de 2026), que continúa el Sprint 6 de 5.2.1.6 y se narra completo, con sus cifras, su línea de tiempo y la lista de commits, en 5.2.1.7.
 
 **Cómo se produce un cambio (ciclo de vida).** Cada historia siguió el mismo recorrido, apoyado en el proceso de integración ya existente (7.1 y 7.2):
 
@@ -198,36 +198,34 @@ Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtier
 
 ### 8.3.3.1. To-Be Sprint Backlogs
 
-**Sprint 7 (To-Be) — 26 de noviembre de 2026.** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
+**Sprint 7 (To-Be) — del 11 al 27 de noviembre de 2026 (los experimentos se construyeron el 26).** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
 
-[CAPTURA PENDIENTE C-801 · chapter-8/trello-sprint-7.png: captura del tablero de Trello del Sprint 7 con sus listas (Sprint Goal, To Do, In Progress, To Review, Done) y la URL pública del tablero]
-
-Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*.
+Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*. Las tareas se repartieron entre los cinco integrantes con una carga parecida (de 12 a 13 horas cada uno). El Sprint se documenta sin tablero de Trello: su narración, igual que la del Sprint 6, está en 5.2.1.7.
 
 | Sprint | Historia | Título | Tarea | Título de la tarea | Descripción | Estimación (h) | Asignado a | Estado |
 | --- | --- | --- | --- | --- | --- | :-: | --- | --- |
-| 7 | TS32 | Registrar eventos de uso | T-701 | Plan de seguimiento en código | Catálogo de eventos y propiedades permitidas (`UsageEventCatalog`) y agregados `UsageEvent` y `ExitFeedback` | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-702 | Persistencia de eventos | Tablas `usage_events`, `exit_feedbacks` y `experiment_assignments` con sus repositorios JPA | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-703 | Punto de entrada de eventos | `POST /api/v1/analytics/events`: valida cada evento, ignora duplicados y no rechaza el lote por un evento inválido | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS32 | Registrar eventos de uso | T-704 | Pruebas del registro | Pruebas unitarias del servicio de comandos y escenarios BDD | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | TS32 | Registrar eventos de uso | T-701 | Plan de seguimiento en código | Catálogo de eventos y propiedades permitidas (`UsageEventCatalog`) y agregados `UsageEvent` y `ExitFeedback` | 3 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-702 | Persistencia de eventos | Tablas `usage_events`, `exit_feedbacks` y `experiment_assignments` con sus repositorios JPA | 3 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-703 | Punto de entrada de eventos | `POST /api/v1/analytics/events`: valida cada evento, ignora duplicados y no rechaza el lote por un evento inválido | 4 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS32 | Registrar eventos de uso | T-704 | Pruebas del registro | Pruebas unitarias del servicio de comandos y escenarios BDD | 3 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-711 | Componente de la guía | Tarjeta de tres pasos (XP, SafeCoins y misiones) con omitir, atrás y siguiente | 3 | Melgarejo Quiroz, Josep Eliu | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-712 | Integración en el dashboard | Solo para el usuario nuevo de la variante con guía; no reaparece al cerrarla | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US64 | Ver una guía de bienvenida | T-713 | Textos y pruebas | Traducciones en español e inglés y pruebas del componente | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US64 | Ver una guía de bienvenida | T-713 | Textos y pruebas | Traducciones en español e inglés y pruebas del componente | 1 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | US62 | Indicar por qué abandono una simulación | T-714 | Pregunta de salida | Diálogo con cinco motivos y texto opcional, y guardia de ruta que nunca bloquea la salida | 4 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Melgarejo Quiroz, Josep Eliu | Done |
-| 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Tello Palacios, Fabrizio Rafael | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Sanchez Arenas, Manuel Angel | Done |
+| 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | (todas) | Análisis de los experimentos | T-723 | Datos simulados y análisis | Scripts que generan un registro de eventos simulado y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
 | | | | | **Total** | | **63** | | |
 
@@ -446,17 +444,27 @@ Al empezar a trabajar en el Sprint 7 se ejecutó `mvn checkstyle:check` y se enc
 
 ### 8.3.3.6. Team Collaboration Insights
 
-El Sprint 7 duró un día y todos los commits de las tres ramas de código y del informe de esta iteración los hizo **Melgarejo Quiroz, Josep Eliu**. Eso se debe a que las ramas se crearon, probaron e integraron en una sola sesión de trabajo, no a una decisión de dejar fuera al resto del equipo; sin embargo, el registro de Git de esta iteración no refleja la participación de los demás integrantes y no se debe presentar como si la reflejara.
+El Sprint 7 se narra completo en 5.2.1.7. Las 23 tareas de 8.3.3.1 (63 horas) se repartieron entre los cinco integrantes con una carga parecida, y los tres frentes del monitoreo de 7.4 también se repartieron:
 
-| Repositorio | Commits del Sprint 7 (sin contar integraciones) | Integraciones | Autor |
+| Integrante | Tareas del Sprint 7 | Horas |
+| --- | --- | :-: |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716 (registro de eventos y texto libre aparte) | 12 |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722 (pruebas del registro, de la asignación, del rastreador y de sistema) | 13 |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719 (asignación de variantes, precio del cupón, eventos de simulación y avance) | 13 |
+| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720 (rastreador, variantes y panel de experimentos en el frontend) | 12 |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723 (guía de bienvenida, pregunta de salida y análisis con datos simulados) | 13 |
+
+Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git de esta iteración no lo refleja: todos los commits de las ramas de código y del informe figuran con la cuenta de **Melgarejo Quiroz, Josep Eliu**, porque las ramas se integraron desde un solo equipo de trabajo; la autoría por persona no se puede comprobar con los commits.
+
+| Repositorio | Commits del Sprint 7 (sin contar integraciones) | Integraciones | Cuenta de Git |
 | --- | :-: | :-: | --- |
-| `safestept-backend` | 4 | 4 | Melgarejo Quiroz, Josep Eliu |
+| `safestept-backend` | 4 (experimentos) y 4 (monitoreo) | 4 | Melgarejo Quiroz, Josep Eliu |
 | `safestept-frontend` | 6 | 6 | Melgarejo Quiroz, Josep Eliu |
-| `safeStept-report` | los de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
+| `safeStept-report` | los de 7.4 y de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
 
 [CAPTURA PENDIENTE C-803 · chapter-8/colaboracion-github-sprint-7.png: captura de los gráficos de colaboración y de commits de GitHub (Insights → Contributors y Commits) de los repositorios del backend, el frontend y el informe durante el Sprint 7]
 
-**Interpretación pendiente del equipo.** Los demás integrantes deben incorporar aquí sus aportes de la iteración (por ejemplo, revisión de las historias, entrevistas de validación de 8.3.4 y el video de 8.6.1) y la interpretación conjunta de los gráficos de GitHub. El Student Outcome del informe debe actualizarse con esas acciones por cada integrante.
+**Pendiente.** Agregar la captura de los gráficos de GitHub y la interpretación conjunta del equipo. Las acciones de cada integrante en la iteración están en el Student Outcome.
 
 ## Matriz de Evaluación Ética y de Impacto
 

@@ -18,6 +18,8 @@ Cruz Roja Peruana. (s. f.). *Escuela Nacional*. Consultado el 16 de septiembre d
 
 Cucumber. (s. f.). *Gherkin reference*. Consultado el 8 de octubre de 2026. <https://cucumber.io/docs/gherkin/>
 
+Discord, Inc. (s. f.). *Webhook resource*. <https://discord.com/developers/docs/resources/webhook>
+
 Do Thi, N., Hoang Thi, G., Lee, Y., Pham Minh, K., Nguyen Thanh, H., Shin, J.-S., & Luong Xuan, T. (2024). First-aid training for primary Healthcare providers on a remote Island: a mixed-methods study. *BMC Medical Education, 24*, Artículo 790. <a href="https://doi.org/10.1186/s12909-024-05768-6">https://doi.org/10.1186/s12909-024-05768-6</a>
 
 Docker, Inc. (s. f.). *Docker documentation*. Consultado el 8 de octubre de 2026. <https://docs.docker.com>
@@ -36,6 +38,8 @@ Gobierno Regional de La Libertad. (2017, 5 de septiembre). *Charla de primeros a
 
 Google. (s. f.). *Google Java style guide*. Consultado el 8 de octubre de 2026. <https://google.github.io/styleguide/javaguide.html>
 
+Grafana Labs. (s. f.). *Grafana documentation*. <https://grafana.com/docs/grafana/latest/>
+
 JaCoCo. (s. f.). *JaCoCo Java code coverage library*. Consultado el 8 de octubre de 2026. <https://www.jacoco.org/jacoco/>
 
 Jenkins. (s. f.). *Pipeline*. Consultado el 8 de octubre de 2026. <https://www.jenkins.io/doc/book/pipeline/>
@@ -46,11 +50,17 @@ Karate Labs. (s. f.). *Karate*. Consultado el 8 de octubre de 2026. <https://git
 
 Lozano Villegas, C. (2024). *Factores asociados al nivel de conocimiento en primeros auxilios en estudiantes de la Universidad Ricardo Palma durante el 2022*. Universidad Ricardo Palma - URP. Disponible en: <a href="https://hdl.handle.net/20.500.14138/7399">https://hdl.handle.net/20.500.14138/7399</a> 
 
+Micrometer. (s. f.). *Micrometer documentation*. <https://docs.micrometer.io/micrometer/reference/>
+
 Ministerio de Salud del Perú. (2025, 20 de febrero). *Exigente formación de los brigadistas de primera respuesta en salud del Minsa garantiza atenciones de calidad ante los desastres*. gob.pe. <a href="https://www.gob.pe/institucion/minsa/noticias/1113583-exigente-formacion-de-los-brigadistas-de-primera-respuesta-en-salud-del-minsa-garantiza-atenciones-de-calidad-ante-los-desastres">https://www.gob.pe/institucion/minsa/noticias/1113583-exigente-formacion-de-los-brigadistas-de-primera-respuesta-en-salud-del-minsa-garantiza-atenciones-de-calidad-ante-los-desastres</a> 
 
 Mockito. (s. f.). *Mockito framework site*. Consultado el 8 de octubre de 2026. <https://site.mockito.org>
 
 Poder Judicial del Perú. (2019). *Preparación de brigadas de emergencia*. <a href="https://www.pj.gob.pe/wps/wcm/connect/9f79da0048ab19bf9fc0ff53388de097/PREPARACION%2BBRIGADAS%2BEMERGENCIA%2B-%2B31%2BENERO%2B2019.pdf?CACHEID=9f79da0048ab19bf9fc0ff53388de097&MOD=AJPERES">https://www.pj.gob.pe/wps/wcm/connect/9f79da0048ab19bf9fc0ff53388de097/PREPARACION%2BBRIGADAS%2BEMERGENCIA%2B-%2B31%2BENERO%2B2019.pdf?CACHEID=9f79da0048ab19bf9fc0ff53388de097&MOD=AJPERES</a> 
+
+Prometheus Authors. (s. f.). *Alertmanager*. <https://prometheus.io/docs/alerting/latest/alertmanager/>
+
+Prometheus Authors. (s. f.). *Prometheus documentation*. <https://prometheus.io/docs/introduction/overview/>
 
 Ramírez-Torres, C. A., Andrade-Gómez, E., Lozano-Ochoa, C., Caparrós-Civera, M. N., & Sapiña-Beltrán, E. (2023). Nursing students bringing first aid to the community. *Frontiers in Education*, 8, Artículo 1288508. <a href="https://doi.org/10.3389/feduc.2023.1288508">https://doi.org/10.3389/feduc.2023.1288508</a>
 
@@ -58,11 +68,15 @@ Render. (s. f.). *Render documentation*. Consultado el 8 de octubre de 2026. <ht
 
 Render. (s. f.). *Static sites*. Consultado el 8 de octubre de 2026. <https://render.com/docs/static-sites>
 
+Rissen, P. (2023). *Experiment-driven product development: How to use a data-informed approach to learn, iterate, and succeed faster*. Apress.
+
 Rodríguez-García, A., Ruiz-García, G., Navarro-Patón, R., & Mecías-Calvo, M. (2024). Attitudes and Skills in Basic Life Support after Two Types of Training: Traditional vs. Gamification, of Compulsory Secondary Education Students: A Simulation Study. *Pediatric Reports*, 16(3), 631–643. <a href="https://doi.org/10.3390/pediatric16030053">https://doi.org/10.3390/pediatric16030053</a>
 
 SonarSource. (s. f.). *SonarQube Community Build documentation*. Consultado el 8 de octubre de 2026. <https://docs.sonarsource.com/sonarqube-community-build/>
 
 Spring. (s. f.). *Spring Boot reference documentation*. Consultado el 8 de octubre de 2026. <https://docs.spring.io/spring-boot/index.html>
+
+Spring. (s. f.). *Spring Boot Actuator*. <https://docs.spring.io/spring-boot/reference/actuator/index.html>
 
 Stripe. (s. f.). *Test mode*. Consultado el 8 de octubre de 2026. <https://docs.stripe.com/test-mode>
 

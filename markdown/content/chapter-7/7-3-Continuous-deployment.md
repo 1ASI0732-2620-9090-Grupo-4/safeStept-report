@@ -85,7 +85,7 @@ El flujo de producción está formado por las siguientes etapas; Jenkins y Sonar
 **Limitaciones del entorno actual**
 
 - **Jenkins no dispara el despliegue.** El pipeline de Jenkins (7.1) corre en el equipo del desarrollador y verifica el código, pero Render despliega por su propio webhook de GitHub. Por eso la publicación no espera el resultado del Quality Gate de SonarQube; la única compuerta previa a producción son las pruebas que ejecuta la construcción de la imagen.
-- **Plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos mientras Spring Boot arranca. La base de datos gratuita **caduca el 7 de noviembre de 2026** y debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
+- **Plan gratuito.** El backend se suspende tras unos 15 minutos sin tráfico y la primera petición posterior tarda al menos 50 segundos mientras Spring Boot arranca. La base de datos gratuita **caduca a los 30 días de crearse**: la base actual, recreada a comienzos de noviembre de 2026, caduca el **7 de diciembre de 2026** (según el panel de Render) y debe migrarse o recrearse antes de esa fecha si el producto sigue en uso.
 - **Presupuesto del paquete del frontend.** La compilación advierte que el paquete inicial (736.61 kB) supera en 36.6 kB el presupuesto de 700 kB.
 - **Verificación manual.** Las pruebas de humo posteriores al despliegue se ejecutaron a mano; no forman parte de ninguna automatización.
 

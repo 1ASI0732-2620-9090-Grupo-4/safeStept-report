@@ -371,7 +371,7 @@ La configuración se realiza mediante `application-prod.properties`, que lee la 
 
 La URL pública de la documentación del backend desplegado es: <a href="https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html">https://safestept-backend-experimentos.onrender.com/swagger-ui/index.html</a>
 
-La base de datos PostgreSQL `safestep-db` (versión 18, plan gratuito, región Frankfurt) se comunica con el backend por la red privada de Render usando su hostname interno. El plan gratuito caduca el 7 de noviembre de 2026.
+La base de datos PostgreSQL `safestep-db` (versión 18, plan gratuito, región Frankfurt) se comunica con el backend por la red privada de Render usando su hostname interno. El plan gratuito caduca a los 30 días de crearse: la base de datos se recreó a comienzos de noviembre de 2026 y, según el panel de Render (consultado el 27 de noviembre de 2026), caduca el **7 de diciembre de 2026**.
 
 ### 5.1.4.3. Procedimientos de Despliegue
 
