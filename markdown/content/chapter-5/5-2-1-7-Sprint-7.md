@@ -12,20 +12,21 @@
 
 ### 5.2.1.7. Sprint 7
 
-Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de los primeros Sprints, **todo lo que el equipo hizo entre el 11 y el 27 de noviembre de 2026**, es decir, desde el cierre del Sprint 6 hasta la fecha de esta versión del informe. No se usó un tablero de Trello: el trabajo se reconstruye a partir de los commits, de las pruebas y de las evidencias, que son las fuentes que se pueden comprobar. El detalle de las tareas de los experimentos, con sus horas y responsables, está en 8.3.3.1.
+Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de los primeros Sprints, **todo lo que el equipo hizo entre el 11 y el 30 de noviembre de 2026**, es decir, desde el cierre del Sprint 6 hasta la fecha de esta versión del informe. No se usó un tablero de Trello: el trabajo se reconstruye a partir de los commits, de las pruebas y de las evidencias, que son las fuentes que se pueden comprobar. El detalle de las tareas de los experimentos, con sus horas y responsables, está en 8.3.3.1.
 
 #### 5.2.1.7.1. Resumen en cifras
 
-| Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (27 de nov.) |
+| Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (30 de nov.) |
 | --- | --- | --- |
 | Monitoreo del servicio | No existía | Métricas con Actuator y Micrometer, Prometheus, Grafana y Alertmanager con aviso a Discord; **5 reglas de alerta** con 10 pruebas unitarias de `promtool` |
 | Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; resultados con datos **simulados** |
 | Eventos del plan de seguimiento | 17 definidos, 0 emitidos | 17 definidos y **12 emitidos** por la web (los 5 restantes alimentan preguntas que no se construyeron) |
-| Pruebas del backend | 260 | **295** (todas aprobadas) |
+| Aviso de uso de datos | No existía | **Aviso en la aplicación** con opción de no participar, términos 1.1 con el registro de uso e **interruptor general** de los experimentos |
+| Pruebas del backend | 260 | **296** (todas aprobadas) |
 | Cobertura del backend | 93.9 % (JaCoCo) | 93.9 % (JaCoCo), con la regla de mínimo 80 % |
 | Observaciones de estilo (Checkstyle) | 0 | **0** (se corrigieron 2 líneas de 7.4 que habrían roto el pipeline) |
-| Pruebas unitarias del frontend | 6 | **33** |
-| Escenarios de sistema de la aplicación web | 15 | **29** |
+| Pruebas unitarias del frontend | 6 | **43** |
+| Escenarios de sistema de la aplicación web | 15 | **31** |
 | Operaciones de la API documentadas | 73 | **76** (eventos, variantes del usuario y avance de los experimentos) |
 | Informe | Capítulos 6 y 7 casi completos; 7.4 y 8.3.3 a 8.6 sin escribir | 7.4 y 8.3.3 a 8.6 escritos; la sección 6.4 se retira por decisión del equipo |
 
@@ -38,6 +39,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | 24 de noviembre | Se construye el monitoreo continuo en la rama `feature/continuous-monitoring`: métricas por un puerto interno, Prometheus y Grafana con dashboards, reglas de alerta con pruebas y Alertmanager con aviso a Discord. Se prueba una caída real de la API: la alerta llega en unos 90 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. |
 | 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de datos simulados y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
 | 27 de noviembre | Por decisión del equipo se retiran la sección 6.4 (auditoría de experiencias de usuario) y la mención de un video de exposición del TB1 que nadie había pedido; se actualiza la fecha de caducidad de la base de datos de Render (ahora el 7 de diciembre de 2026); se redacta este documento, se completan el Student Outcome y el registro de versiones con el reparto de tareas del Sprint 7 y se suben los cambios a GitHub. |
+| 30 de noviembre | Al revisar lo publicado en Render se ve que el frontend ya envía eventos de uso de todas las personas con sesión, sin aviso y sin un interruptor general. Se agrega ese interruptor en el backend, un aviso en el dashboard con «Entendido» y «No quiero participar» y la versión 1.1 de los términos y condiciones, con 12 pruebas nuevas (10 unitarias y 2 de sistema). Se actualiza la matriz ética y se pasan a hechos dos compromisos. |
 
 #### 5.2.1.7.3. Reparto de responsabilidades
 
@@ -79,11 +81,14 @@ Se creó un contexto delimitado nuevo, `experimentation`, con la misma arquitect
 - **Privacidad.** La clave seudónima se calcula con una sal y nunca incluye el nombre ni el correo; el backend rechaza eventos cuya clave no corresponda a la persona autenticada; el texto libre de la pregunta de salida se guarda aparte, en `exit_feedbacks`.
 - **Precio del primer cupón.** `CouponPricing` cobra 100, 150 o 200 SafeCoins según la variante, y el canje usa ese precio.
 - **Interruptores.** `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (activo por defecto) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (apagado por defecto) permiten encender cada experimento sin cambiar el código.
-- **Resultado.** 295 pruebas aprobadas (35 más), cobertura de 93.9 % y 0 observaciones de Checkstyle. Detalle en 8.3.3.5.
+- **Interruptor general.** `SAFESTEP_EXPERIMENTS_ENABLED` (por defecto activo) detiene el registro de eventos y la asignación de variantes; se añadió el 30 de noviembre.
+- **Resultado.** 296 pruebas aprobadas (36 más), cobertura de 93.9 % y 0 observaciones de Checkstyle. Detalle en 8.3.3.5.
 
 ##### 5.2.1.7.4.3. Experimentos en el frontend
 
-Se creó el módulo `experimentation` de la aplicación web: un servicio de eventos con cola, envío en lotes y un reintento, un almacén de las variantes de la persona, la **guía de bienvenida de tres pasos** (Q1), el **diálogo de salida** con cinco motivos (Q5), la **página de cupones con el precio de la variante** (Q7) y un **panel de administración** que cuenta personas por variante sin mostrar resultados. Se pasó de 6 a 33 pruebas unitarias y de 15 a 29 escenarios de Selenium y Cucumber, todos aprobados. Detalle en 8.3.3.3.
+Se creó el módulo `experimentation` de la aplicación web: un servicio de eventos con cola, envío en lotes y un reintento, un almacén de las variantes de la persona, la **guía de bienvenida de tres pasos** (Q1), el **diálogo de salida** con cinco motivos (Q5), la **página de cupones con el precio de la variante** (Q7) y un **panel de administración** que cuenta personas por variante sin mostrar resultados. Se pasó de 6 a 43 pruebas unitarias y de 15 a 31 escenarios de Selenium y Cucumber, todos aprobados. Detalle en 8.3.3.3.
+
+**Aviso de uso de datos (30 de noviembre).** Al revisar la aplicación publicada se vio que los eventos se enviaban a todas las personas con sesión sin aviso. Se agregó una tarjeta en el dashboard que explica qué se registra, para qué y cómo pedir el borrado, con los botones «Entendido» y «No quiero participar» (al rechazar, la aplicación deja de registrar y de mostrar la guía), y se publicó la versión 1.1 de los términos y condiciones con el registro de uso, la participación voluntaria y el plazo de eliminación. La decisión se guarda en el navegador.
 
 ##### 5.2.1.7.4.4. Datos simulados y análisis
 
@@ -106,11 +111,12 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
 6. **Los datos simulados prueban el proceso, no el producto.** Sirven para demostrar que el análisis funciona y que las reglas de decisión se aplican; no demuestran que la guía o el precio mejoren nada en la realidad.
 7. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse con datos reales antes de decidir.
+8. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 #### 5.2.1.7.6. Qué no se hizo
 
 - **Entrevistas del capítulo 8 y video de 8.6.1:** requieren personas reales y grabación; quedan como plantilla y guion.
-- **Aviso de consentimiento de los experimentos en la aplicación y política de privacidad:** comprometidos en la matriz ética, no implementados.
+- **Eliminación automática de los registros de uso a los 90 días:** hoy se haría a pedido de la persona.
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
@@ -144,10 +150,10 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 
 #### 5.2.1.7.9. Anexo: todos los commits del periodo
 
-Commits sin fusiones entre el 11 y el 26 de noviembre de 2026, tomados del historial de cada repositorio. No incluye los commits del 27 de noviembre (este documento, el Student Outcome y los demás ajustes de esa fecha).
-Total: 23 commits.
+Commits sin fusiones entre el 11 y el 30 de noviembre de 2026, tomados del historial de cada repositorio. No incluye los commits del informe del 27 y el 30 de noviembre (este documento, el Student Outcome y los demás ajustes de esas fechas).
+Total: 25 commits.
 
-##### 5.2.1.7.9.1. Backend (`safestept-backend`): 8 commits
+##### 5.2.1.7.9.1. Backend (`safestept-backend`): 9 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -159,8 +165,9 @@ Total: 23 commits.
 | 26/11/2026 | `38b1a66` | feat(experiments): record usage events and assign stable experiment variants |
 | 26/11/2026 | `b2bc957` | feat(experiments): charge the first coupon at the price of the user's experiment variant |
 | 26/11/2026 | `b40323c` | feat(experiments): add scripts that simulate usage events and analyse the experiments |
+| 30/11/2026 | `6b6e04f` | feat(experiments): add a general switch that stops the usage records and every experiment |
 
-##### 5.2.1.7.9.2. Frontend (`safestept-frontend`): 6 commits
+##### 5.2.1.7.9.2. Frontend (`safestept-frontend`): 7 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -170,6 +177,7 @@ Total: 23 commits.
 | 26/11/2026 | `8eddc96` | feat(experiments): list the coupons again when the page opens and report views and redemptions |
 | 26/11/2026 | `e47580e` | feat(experiments): add an administrator panel with the users per variant of each experiment |
 | 26/11/2026 | `5921fef` | test(e2e): cover the experiments with Selenium and Cucumber and send the closing events at once |
+| 30/11/2026 | `a67b89d` | feat(experiments): tell players what the usage records are for and let them opt out |
 
 ##### 5.2.1.7.9.3. Landing Page (`safestept-landing-page`): 0 commits
 

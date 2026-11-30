@@ -562,7 +562,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 el equipo sostuvo el criterio del AV1 y del TB1 y lo llevó a los resultados desfavorables y a las correcciones propias: el estilo del backend pasó de 8,128 observaciones a 0 con sus límites declarados, SonarQube en perfil extendido mostró 97 incidencias que el Quality Gate no veía y se corrigieron, la evolución de la calidad se presentó como reconstrucción y la sección de revisiones declaró que no hay revisiones por pares en los repositorios de producto. También se corrigieron afirmaciones inexactas del propio informe (el curso de una sección, la inexistencia de la aplicación nativa y las cifras desactualizadas) tras contrastarlo con el enunciado, y los experimentos figuran como planificados y diseñados, no como ejecutados.</p>
             <i>TB2</i>
-            <p>En el TB2 el equipo llevó el criterio a la ejecución de experimentos con personas reales usuarias: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; los resultados simulados se rotulan como tales y las entrevistas y el video no se presentan como hechos cuando no se han realizado; y las acciones éticas que faltan (aviso de consentimiento, política de privacidad, devolución de monedas) figuran como compromisos pendientes y no como cumplidas. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
+            <p>En el TB2 el equipo llevó el criterio a la ejecución de experimentos con personas reales usuarias: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; los resultados simulados se rotulan como tales y las entrevistas y el video no se presentan como hechos cuando no se han realizado; y las acciones éticas que faltan (devolución de monedas y eliminación automática de los registros) figuran como compromisos pendientes y no como cumplidas; las que ya estaban en el código (aviso de participación voluntaria y política de privacidad) se verificaron en la aplicación. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
         </td>
     </tr>
     <tr>
@@ -692,7 +692,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>Al diseñar las métricas y el plan de seguimiento de los experimentos (8.2) consideré el impacto sobre las personas: se registra solo un identificador seudónimo, el texto libre del motivo de abandono no se guarda en la tabla de eventos, los datos se eliminan a los 90 días y no se ejecutan dos experimentos sobre el mismo tema con la misma persona. Los cálculos de escala fijan antes de empezar la significancia, la potencia y el efecto mínimo detectable, para no exponer a más personas de las necesarias.</p>
             <i>TB2</i>
-            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: el aviso de consentimiento en la aplicación, la política de privacidad y la devolución de SafeCoins. Declaré que los resultados de 8.4 son simulados y que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
+            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: la devolución de SafeCoins y la eliminación automática de los registros. Al revisar la aplicación publicada vimos que se registraban eventos sin aviso, y lo corregimos con un aviso de participación voluntaria, términos actualizados y un interruptor general. Declaré que los resultados de 8.4 son simulados y que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
         </td>
     </tr>
 </table>
@@ -7138,7 +7138,7 @@ El desarrollo de SafeStep se organizó en siete Sprints. Los Sprints 1 a 5 se do
 | Sprint 4 | 2026-06-16 | Identity and Access Management (registro, inicio de sesión, JWT y rutas protegidas) y pagos con Stripe. |
 | Sprint 5 | 2026-10-01 | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
 | Sprint 6 | 2026-10-09 al 2026-11-10 | Calidad de código (estilo de Google y SonarQube sin incidencias), imagen Docker publicada desde Jenkins, pruebas de sistema de la aplicación web, aplicación Android, recompensa aplicada en el servidor y planificación y diseño de los experimentos. |
-| Sprint 7 | 2026-11-11 al 2026-11-27 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas, datos simulados y análisis. |
+| Sprint 7 | 2026-11-11 al 2026-11-30 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas, datos simulados y análisis. |
 
 Las secciones 5.2.2 a 5.2.7 consolidan, por producto, la evidencia que cada Sprint fue construyendo: la Landing Page (5.2.2), la aplicación web (5.2.3), el acuerdo de servicio (5.2.4), la aplicación móvil (5.2.5), el backend (5.2.6) y la documentación de su API (5.2.7).
 
@@ -12773,21 +12773,22 @@ Total: 74 commits.
 <a id="toc-5-2-1-7-sprint-7"></a>
 ### 5.2.1.7. Sprint 7
 
-Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de los primeros Sprints, **todo lo que el equipo hizo entre el 11 y el 27 de noviembre de 2026**, es decir, desde el cierre del Sprint 6 hasta la fecha de esta versión del informe. No se usó un tablero de Trello: el trabajo se reconstruye a partir de los commits, de las pruebas y de las evidencias, que son las fuentes que se pueden comprobar. El detalle de las tareas de los experimentos, con sus horas y responsables, está en 8.3.3.1.
+Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de los primeros Sprints, **todo lo que el equipo hizo entre el 11 y el 30 de noviembre de 2026**, es decir, desde el cierre del Sprint 6 hasta la fecha de esta versión del informe. No se usó un tablero de Trello: el trabajo se reconstruye a partir de los commits, de las pruebas y de las evidencias, que son las fuentes que se pueden comprobar. El detalle de las tareas de los experimentos, con sus horas y responsables, está en 8.3.3.1.
 
 <a id="toc-5-2-1-7-1-resumen-en-cifras"></a>
 #### 5.2.1.7.1. Resumen en cifras
 
-| Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (27 de nov.) |
+| Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (30 de nov.) |
 | --- | --- | --- |
 | Monitoreo del servicio | No existía | Métricas con Actuator y Micrometer, Prometheus, Grafana y Alertmanager con aviso a Discord; **5 reglas de alerta** con 10 pruebas unitarias de `promtool` |
 | Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; resultados con datos **simulados** |
 | Eventos del plan de seguimiento | 17 definidos, 0 emitidos | 17 definidos y **12 emitidos** por la web (los 5 restantes alimentan preguntas que no se construyeron) |
-| Pruebas del backend | 260 | **295** (todas aprobadas) |
+| Aviso de uso de datos | No existía | **Aviso en la aplicación** con opción de no participar, términos 1.1 con el registro de uso e **interruptor general** de los experimentos |
+| Pruebas del backend | 260 | **296** (todas aprobadas) |
 | Cobertura del backend | 93.9 % (JaCoCo) | 93.9 % (JaCoCo), con la regla de mínimo 80 % |
 | Observaciones de estilo (Checkstyle) | 0 | **0** (se corrigieron 2 líneas de 7.4 que habrían roto el pipeline) |
-| Pruebas unitarias del frontend | 6 | **33** |
-| Escenarios de sistema de la aplicación web | 15 | **29** |
+| Pruebas unitarias del frontend | 6 | **43** |
+| Escenarios de sistema de la aplicación web | 15 | **31** |
 | Operaciones de la API documentadas | 73 | **76** (eventos, variantes del usuario y avance de los experimentos) |
 | Informe | Capítulos 6 y 7 casi completos; 7.4 y 8.3.3 a 8.6 sin escribir | 7.4 y 8.3.3 a 8.6 escritos; la sección 6.4 se retira por decisión del equipo |
 
@@ -12801,6 +12802,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | 24 de noviembre | Se construye el monitoreo continuo en la rama `feature/continuous-monitoring`: métricas por un puerto interno, Prometheus y Grafana con dashboards, reglas de alerta con pruebas y Alertmanager con aviso a Discord. Se prueba una caída real de la API: la alerta llega en unos 90 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. |
 | 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de datos simulados y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
 | 27 de noviembre | Por decisión del equipo se retiran la sección 6.4 (auditoría de experiencias de usuario) y la mención de un video de exposición del TB1 que nadie había pedido; se actualiza la fecha de caducidad de la base de datos de Render (ahora el 7 de diciembre de 2026); se redacta este documento, se completan el Student Outcome y el registro de versiones con el reparto de tareas del Sprint 7 y se suben los cambios a GitHub. |
+| 30 de noviembre | Al revisar lo publicado en Render se ve que el frontend ya envía eventos de uso de todas las personas con sesión, sin aviso y sin un interruptor general. Se agrega ese interruptor en el backend, un aviso en el dashboard con «Entendido» y «No quiero participar» y la versión 1.1 de los términos y condiciones, con 12 pruebas nuevas (10 unitarias y 2 de sistema). Se actualiza la matriz ética y se pasan a hechos dos compromisos. |
 
 <a id="toc-5-2-1-7-3-reparto-de-responsabilidades"></a>
 #### 5.2.1.7.3. Reparto de responsabilidades
@@ -12846,12 +12848,15 @@ Se creó un contexto delimitado nuevo, `experimentation`, con la misma arquitect
 - **Privacidad.** La clave seudónima se calcula con una sal y nunca incluye el nombre ni el correo; el backend rechaza eventos cuya clave no corresponda a la persona autenticada; el texto libre de la pregunta de salida se guarda aparte, en `exit_feedbacks`.
 - **Precio del primer cupón.** `CouponPricing` cobra 100, 150 o 200 SafeCoins según la variante, y el canje usa ese precio.
 - **Interruptores.** `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (activo por defecto) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (apagado por defecto) permiten encender cada experimento sin cambiar el código.
-- **Resultado.** 295 pruebas aprobadas (35 más), cobertura de 93.9 % y 0 observaciones de Checkstyle. Detalle en 8.3.3.5.
+- **Interruptor general.** `SAFESTEP_EXPERIMENTS_ENABLED` (por defecto activo) detiene el registro de eventos y la asignación de variantes; se añadió el 30 de noviembre.
+- **Resultado.** 296 pruebas aprobadas (36 más), cobertura de 93.9 % y 0 observaciones de Checkstyle. Detalle en 8.3.3.5.
 
 <a id="toc-5-2-1-7-4-3-experimentos-en-el-frontend"></a>
 ##### 5.2.1.7.4.3. Experimentos en el frontend
 
-Se creó el módulo `experimentation` de la aplicación web: un servicio de eventos con cola, envío en lotes y un reintento, un almacén de las variantes de la persona, la **guía de bienvenida de tres pasos** (Q1), el **diálogo de salida** con cinco motivos (Q5), la **página de cupones con el precio de la variante** (Q7) y un **panel de administración** que cuenta personas por variante sin mostrar resultados. Se pasó de 6 a 33 pruebas unitarias y de 15 a 29 escenarios de Selenium y Cucumber, todos aprobados. Detalle en 8.3.3.3.
+Se creó el módulo `experimentation` de la aplicación web: un servicio de eventos con cola, envío en lotes y un reintento, un almacén de las variantes de la persona, la **guía de bienvenida de tres pasos** (Q1), el **diálogo de salida** con cinco motivos (Q5), la **página de cupones con el precio de la variante** (Q7) y un **panel de administración** que cuenta personas por variante sin mostrar resultados. Se pasó de 6 a 43 pruebas unitarias y de 15 a 31 escenarios de Selenium y Cucumber, todos aprobados. Detalle en 8.3.3.3.
+
+**Aviso de uso de datos (30 de noviembre).** Al revisar la aplicación publicada se vio que los eventos se enviaban a todas las personas con sesión sin aviso. Se agregó una tarjeta en el dashboard que explica qué se registra, para qué y cómo pedir el borrado, con los botones «Entendido» y «No quiero participar» (al rechazar, la aplicación deja de registrar y de mostrar la guía), y se publicó la versión 1.1 de los términos y condiciones con el registro de uso, la participación voluntaria y el plazo de eliminación. La decisión se guarda en el navegador.
 
 <a id="toc-5-2-1-7-4-4-datos-simulados-y-analisis"></a>
 ##### 5.2.1.7.4.4. Datos simulados y análisis
@@ -12877,12 +12882,13 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
 6. **Los datos simulados prueban el proceso, no el producto.** Sirven para demostrar que el análisis funciona y que las reglas de decisión se aplican; no demuestran que la guía o el precio mejoren nada en la realidad.
 7. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse con datos reales antes de decidir.
+8. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 <a id="toc-5-2-1-7-6-que-no-se-hizo"></a>
 #### 5.2.1.7.6. Qué no se hizo
 
 - **Entrevistas del capítulo 8 y video de 8.6.1:** requieren personas reales y grabación; quedan como plantilla y guion.
-- **Aviso de consentimiento de los experimentos en la aplicación y política de privacidad:** comprometidos en la matriz ética, no implementados.
+- **Eliminación automática de los registros de uso a los 90 días:** hoy se haría a pedido de la persona.
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
@@ -12919,11 +12925,11 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 <a id="toc-5-2-1-7-9-anexo-todos-los-commits-del-periodo"></a>
 #### 5.2.1.7.9. Anexo: todos los commits del periodo
 
-Commits sin fusiones entre el 11 y el 26 de noviembre de 2026, tomados del historial de cada repositorio. No incluye los commits del 27 de noviembre (este documento, el Student Outcome y los demás ajustes de esa fecha).
-Total: 23 commits.
+Commits sin fusiones entre el 11 y el 30 de noviembre de 2026, tomados del historial de cada repositorio. No incluye los commits del informe del 27 y el 30 de noviembre (este documento, el Student Outcome y los demás ajustes de esas fechas).
+Total: 25 commits.
 
-<a id="toc-5-2-1-7-9-1-backend-safestept-backend-8-commits"></a>
-##### 5.2.1.7.9.1. Backend (`safestept-backend`): 8 commits
+<a id="toc-5-2-1-7-9-1-backend-safestept-backend-9-commits"></a>
+##### 5.2.1.7.9.1. Backend (`safestept-backend`): 9 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -12935,9 +12941,10 @@ Total: 23 commits.
 | 26/11/2026 | `38b1a66` | feat(experiments): record usage events and assign stable experiment variants |
 | 26/11/2026 | `b2bc957` | feat(experiments): charge the first coupon at the price of the user's experiment variant |
 | 26/11/2026 | `b40323c` | feat(experiments): add scripts that simulate usage events and analyse the experiments |
+| 30/11/2026 | `6b6e04f` | feat(experiments): add a general switch that stops the usage records and every experiment |
 
-<a id="toc-5-2-1-7-9-2-frontend-safestept-frontend-6-commits"></a>
-##### 5.2.1.7.9.2. Frontend (`safestept-frontend`): 6 commits
+<a id="toc-5-2-1-7-9-2-frontend-safestept-frontend-7-commits"></a>
+##### 5.2.1.7.9.2. Frontend (`safestept-frontend`): 7 commits
 
 | Fecha | Commit | Mensaje |
 | --- | --- | --- |
@@ -12947,6 +12954,7 @@ Total: 23 commits.
 | 26/11/2026 | `8eddc96` | feat(experiments): list the coupons again when the page opens and report views and redemptions |
 | 26/11/2026 | `e47580e` | feat(experiments): add an administrator panel with the users per variant of each experiment |
 | 26/11/2026 | `5921fef` | test(e2e): cover the experiments with Selenium and Cucumber and send the closing events at once |
+| 30/11/2026 | `a67b89d` | feat(experiments): tell players what the usage records are for and let them opt out |
 
 <a id="toc-5-2-1-7-9-3-landing-page-safestept-landing-page-0-commits"></a>
 ##### 5.2.1.7.9.3. Landing Page (`safestept-landing-page`): 0 commits
@@ -13401,7 +13409,7 @@ El Proveedor no vende los datos personales ni los usa para fines distintos de lo
 <a id="toc-5-2-4-12-integracion-en-el-sitio-web"></a>
 ### 5.2.4.12. Integración en el sitio web
 
-El enunciado indica que este acuerdo debe integrarse públicamente en la sección «Términos y Condiciones» del sitio web. El texto completo del acuerdo (versión 1.0) está publicado como página propia en dos lugares: en la Landing Page, en la página terms.html, y en la aplicación web, en la ruta pública /terms, que se puede abrir sin iniciar sesión. En la Landing Page, el pie de página de la página de inicio y el de la página «Acerca de» incluyen los enlaces «Términos y Condiciones» y «Política de Privacidad», que llevan a esa página y a su sección 9 (privacidad y protección de datos personales). En la aplicación web, el formulario de «Crear cuenta» muestra el aviso «Al crear tu cuenta aceptas los Términos y Condiciones» con un enlace a /terms. La aplicación es bilingüe, pero el cuerpo del acuerdo está solo en español. Los enlaces «Política de Cookies» y «Aviso Legal» de la página «Acerca de» siguen sin destino porque el proyecto no cuenta con esos textos. Con esto se cumple el criterio de accesibilidad del acuerdo: cualquier persona puede leerlo antes de registrarse.
+El enunciado indica que este acuerdo debe integrarse públicamente en la sección «Términos y Condiciones» del sitio web. El texto completo del acuerdo (versión 1.0 en la Landing Page y versión 1.1 en la aplicación web, que agrega el registro de uso y los experimentos) está publicado como página propia en dos lugares: en la Landing Page, en la página terms.html, y en la aplicación web, en la ruta pública /terms, que se puede abrir sin iniciar sesión. En la Landing Page, el pie de página de la página de inicio y el de la página «Acerca de» incluyen los enlaces «Términos y Condiciones» y «Política de Privacidad», que llevan a esa página y a su sección 9 (privacidad y protección de datos personales). En la aplicación web, el formulario de «Crear cuenta» muestra el aviso «Al crear tu cuenta aceptas los Términos y Condiciones» con un enlace a /terms. La aplicación es bilingüe, pero el cuerpo del acuerdo está solo en español. Los enlaces «Política de Cookies» y «Aviso Legal» de la página «Acerca de» siguen sin destino porque el proyecto no cuenta con esos textos. Con esto se cumple el criterio de accesibilidad del acuerdo: cualquier persona puede leerlo antes de registrarse.
 
 <div style="page-break-before: always;"></div>
 
@@ -17455,7 +17463,7 @@ Además del método de cada pregunta hay que decidir con qué herramienta se rec
 
 - **No hacer daño.** El riesgo colateral sobre la experiencia de los usuarios debe ser proporcional al aprendizaje esperado. Los experimentos no tocan pagos reales: las SafeCoins no tienen valor monetario y no se modifica el pago con Stripe. Las métricas de salud de 8.2.3 son la alerta temprana; si una de ellas empeora de forma marcada por razones técnicas (por ejemplo, errores del sistema), el experimento se detiene sin revisar la medida principal.
 - **Datos mínimos y seudónimos.** Se registra un identificador seudónimo, nunca nombres, correos ni texto libre que identifique a alguien. Las respuestas libres de Q5 son opcionales y se revisan antes de citarse.
-- **Consentimiento.** Se informa en la aplicación que las pantallas pueden variar para mejorar el producto y que hay registro anónimo de uso; las entrevistas de Q5 requieren aceptación explícita.
+- **Consentimiento.** Se informa en la aplicación que las pantallas pueden variar para mejorar el producto y que hay registro anónimo de uso; las entrevistas de Q5 requieren aceptación explícita. El aviso en la aplicación se implementó el 30 de noviembre de 2026 (8.3.3.3), con la opción de no participar.
 - **Experimentos en paralelo.** Dos experimentos que actúan sobre el mismo recorrido pueden contaminarse. Q1 (primera simulación) y Q7 (primer cupón) comparten a los usuarios nuevos y Q1 modifica cuántas monedas se ganan al principio, lo que afecta quién es elegible para Q7. Por eso se ejecutan en fases: **fase 1** (semanas 1 a 8): línea base, Q5 y Q1; **fase 2**: Q7, con usuarios que se registraron después de cerrar Q1. Q5 no asigna variantes (solo pregunta al abandonar) y puede correr junto a cualquiera de los dos.
 - **Asignación independiente.** Cuando dos experimentos sí coinciden, cada uno usa su propio nombre en el cálculo de la variante, de modo que las asignaciones no estén correlacionadas.
 
@@ -17740,7 +17748,7 @@ Las historias técnicas TS32 a TS34 se construyen una sola vez y sirven a las di
 <a id="toc-8-3-3-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle"></a>
 ## 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
-Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). La construcción se hizo el **26 de noviembre de 2026**, dentro del Sprint 7 (del 11 al 27 de noviembre de 2026), que continúa el Sprint 6 de 5.2.1.6 y se narra completo, con sus cifras, su línea de tiempo y la lista de commits, en 5.2.1.7.
+Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtieron en código, pruebas y evidencia. Se construyeron las tres preguntas de mayor prioridad: Q5 (motivo del abandono), Q7 (costo del primer cupón) y Q1 (guía de bienvenida). La construcción se hizo el **26 de noviembre de 2026**, dentro del Sprint 7 (del 11 al 30 de noviembre de 2026), que continúa el Sprint 6 de 5.2.1.6 y se narra completo, con sus cifras, su línea de tiempo y la lista de commits, en 5.2.1.7.
 
 **Cómo se produce un cambio (ciclo de vida).** Cada historia siguió el mismo recorrido, apoyado en el proceso de integración ya existente (7.1 y 7.2):
 
@@ -17754,7 +17762,7 @@ Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtier
 <a id="toc-8-3-3-1-to-be-sprint-backlogs"></a>
 ### 8.3.3.1. To-Be Sprint Backlogs
 
-**Sprint 7 (To-Be) — del 11 al 27 de noviembre de 2026 (los experimentos se construyeron el 26).** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
+**Sprint 7 (To-Be) — del 11 al 30 de noviembre de 2026 (los experimentos se construyeron el 26 y el aviso de uso de datos, el 30).** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
 
 Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*. Las tareas se repartieron entre los cinco integrantes con una carga parecida (de 12 a 13 horas cada uno). El Sprint se documenta sin tablero de Trello: su narración, igual que la del Sprint 6, está en 5.2.1.7.
 
@@ -17806,11 +17814,12 @@ El frontend (`safestept-frontend`, Angular 21) incorpora un módulo nuevo, `expe
 | safestept-frontend | feature/coupon-price-experiment | 8eddc96 | feat(experiments): list the coupons again when the page opens and report views and redemptions | La página de cupones recarga la lista para mostrar el precio de la variante y registra la vista y el canje (US63) | 26/11/2026 |
 | safestept-frontend | feature/experiment-progress-panel | e47580e | feat(experiments): add an administrator panel with the users per variant of each experiment | Panel con usuarios por variante y avance de la muestra, sin resultados, y exportación CSV al cerrar (US65) | 26/11/2026 |
 | safestept-frontend | feature/experiment-progress-panel | 5921fef | test(e2e): cover the experiments with Selenium and Cucumber and send the closing events at once | `experiments.feature` con 14 escenarios; los eventos de cierre se envían al instante y con una petición *keep-alive* al ocultar la página (TS35) | 26/11/2026 |
+| safestept-frontend | feature/experiments-notice | a67b89d | feat(experiments): tell players what the usage records are for and let them opt out | Aviso en el dashboard con «Entendido» y «No quiero participar», términos 1.1 con el registro de uso y 12 pruebas nuevas (10 unitarias y 2 de sistema) | 30/11/2026 |
 
 <a id="toc-testing-suite-evidence"></a>
 #### Testing Suite Evidence
 
-La suite del frontend pasó de 6 a **33 pruebas unitarias** (Vitest) y la de sistema de 15 a **29 escenarios** (Selenium y Cucumber). Todas pasan.
+La suite del frontend pasó de 6 a **43 pruebas unitarias** (Vitest) y la de sistema de 15 a **31 escenarios** (Selenium y Cucumber). Todas pasan.
 
 | Prueba | Pruebas | Qué comprueba |
 | --- | :-: | --- |
@@ -17894,9 +17903,21 @@ Los 14 escenarios son: guía mostrada y terminada, guía omitida, control sin gu
 <a id="toc-deployment-evidence"></a>
 #### Deployment Evidence
 
-El frontend se publica en GitHub Pages con `angular-cli-ghpages` y el backend se despliega en Render al integrar en `main`. Con la configuración por defecto, el experimento de la guía queda encendido y el del precio del cupón apagado (8.3.3). La publicación la hace el equipo al subir `main`, y la verificación posterior consiste en abrir la aplicación publicada con un usuario nuevo y comprobar la guía.
+El frontend se publica en GitHub Pages con `angular-cli-ghpages` y el backend se despliega en Render al integrar en `main`. Con la configuración por defecto, el experimento de la guía queda encendido y el del precio del cupón apagado (8.3.3), y un interruptor general (`SAFESTEP_EXPERIMENTS_ENABLED`) permite apagar todo el seguimiento. La publicación la hace el equipo al subir `main`, y la verificación posterior consiste en abrir la aplicación publicada con un usuario nuevo y comprobar la guía.
 
 [CAPTURA PENDIENTE C-802 · chapter-8/despliegue-experimentos.png: captura del despliegue en Render con los commits de los experimentos y de la aplicación publicada mostrando la guía]
+
+<a id="toc-aviso-de-uso-de-datos-y-participacion-voluntaria"></a>
+#### Aviso de uso de datos y participación voluntaria
+
+El 30 de noviembre de 2026, al revisar lo publicado en Render, se vio que el frontend ya enviaba eventos de uso de todas las personas con sesión y que no existía ni un aviso ni una política que lo explicara. Se agregó:
+
+- **Aviso en el dashboard (`ExperimentNotice`).** La primera vez que un jugador entra a la aplicación, justo después de registrarse o iniciar sesión, ve una tarjeta que dice qué se registra (pantallas vistas, avance de las simulaciones y el motivo de abandono, con una clave seudónima y sin nombre ni correo), para qué se usa (mejorar el producto, incluso mostrar una pantalla distinta a algunas personas), cuándo se eliminan los registros (90 días después de cerrar el experimento) y cómo pedir que se borren antes, con un enlace a la sección de privacidad de los términos. Tiene dos botones: «Entendido» y «No quiero participar». No bloquea nada: es una tarjeta en la página, no una ventana.
+- **Qué hace «No quiero participar».** `ConsentStore` guarda la decisión por cuenta en el navegador. Desde ese momento `EventTracker` deja de registrar eventos, se descartan los que estaban en cola y `ExperimentStore` deja de mostrar la guía de bienvenida. Las cuentas de administración nunca ven el aviso porque no se registran.
+- **Términos y condiciones, versión 1.1.** La sección 9 (Privacidad) agrega tres filas: *registro de uso y experimentos*, *participación voluntaria* y *plazo de eliminación*. El enlace del aviso lleva directo a esa sección (`#privacidad`), y la casilla de registro de la pantalla de acceso ahora menciona el registro de uso.
+- **Pruebas.** 10 pruebas unitarias nuevas (el almacén de la decisión, el componente y el rastreador, que no registra nada tras rechazar) y 2 escenarios de sistema (aceptar el aviso; rechazarlo y dejar de ver la guía). La suite quedó en 43 pruebas unitarias y 31 escenarios de sistema, todos aprobados.
+
+**Límites.** La decisión vive en el navegador: si la persona entra desde otro navegador, el aviso vuelve a aparecer y, mientras no responda, el registro continúa. La asignación de variante (clave seudónima y variante) se guarda en el servidor aunque la persona rechace después. La eliminación automática a los 90 días **no está programada todavía**; hoy se haría a pedido.
 
 <a id="toc-mejoras-pendientes-del-frontend"></a>
 #### Mejoras pendientes del frontend
@@ -17932,6 +17953,8 @@ El backend (`safestept-backend`, Spring Boot 4) incorpora un séptimo bounded co
 - **Asignación estable.** La variante depende solo del nombre del experimento y la clave del usuario; se guarda la primera vez que se pide y desde entonces se devuelve la guardada. Un administrador siempre recibe la experiencia estándar y no se registra.
 - **Avance sin resultados.** El endpoint de avance (solo administrador) devuelve usuarios por variante y porcentaje de la muestra planificada, nunca resultados.
 
+- **Interruptor general.** `SAFESTEP_EXPERIMENTS_ENABLED` (por defecto `true`) detiene a la vez el registro de eventos y la asignación de variantes, y deja inactivos todos los experimentos; sirve para apagar el seguimiento en producción si hace falta. Se añadió el 30 de noviembre, porque hasta entonces el registro no dependía de ningún experimento activo.
+
 <a id="toc-commits-del-sprint-7-en-el-backend"></a>
 #### Commits del Sprint 7 en el backend
 
@@ -17941,11 +17964,12 @@ El backend (`safestept-backend`, Spring Boot 4) incorpora un séptimo bounded co
 | safestept-backend | feature/experiment-event-tracking | 38b1a66 | feat(experiments): record usage events and assign stable experiment variants | Contexto `experimentation`: eventos, variantes, clave seudónima, texto libre aparte y avance para el administrador (TS32, TS33, US62, US65) | 26/11/2026 |
 | safestept-backend | feature/coupon-price-experiment | b2bc957 | feat(experiments): charge the first coupon at the price of the user's experiment variant | El primer cupón se lista y se canjea a 100, 150 o 200 SafeCoins según la variante (US63) | 26/11/2026 |
 | safestept-backend | feature/experiment-analysis-scripts | b40323c | feat(experiments): add scripts that simulate usage events and analyse the experiments | Scripts de simulación y análisis con pruebas (8.4) | 26/11/2026 |
+| safestept-backend | feature/experiments-general-switch | 6b6e04f | feat(experiments): add a general switch that stops the usage records and every experiment | `SAFESTEP_EXPERIMENTS_ENABLED` detiene el registro de eventos y la asignación de variantes; 1 prueba nueva | 30/11/2026 |
 
 <a id="toc-testing-suite-evidence-2"></a>
 #### Testing Suite Evidence
 
-La suite del backend pasó de 265 a **295 pruebas** (22 unitarias y 8 escenarios BDD nuevos), todas aprobadas. La regla de cobertura de JaCoCo se cumple (93.9 % de instrucciones en total y 93.7 % en el contexto nuevo) y Checkstyle informa 0 observaciones.
+La suite del backend pasó de 265 a **296 pruebas** (23 unitarias y 8 escenarios BDD nuevos), todas aprobadas. La regla de cobertura de JaCoCo se cumple (93.9 % de instrucciones en total y 93.7 % en el contexto nuevo) y Checkstyle informa 0 observaciones.
 
 | Clase de prueba | Pruebas | Comportamiento |
 | --- | :-: | --- |
@@ -18046,10 +18070,10 @@ La matriz sigue el Anexo F del curso y evalúa la plataforma **con los experimen
 | --- | --- | --- | --- |
 | **1. Salud pública y seguridad** | **Negativo:** SafeStep enseña primeros auxilios; un cambio de una regla educativa (umbral de aprobación de Q9, orden de las respuestas) podría hacer que una persona aprenda un procedimiento mal y lo aplique en una emergencia real. Los experimentos con recompensas podrían premiar completar rápido en vez de aprender bien.<br>**Positivo:** más personas practican y más veces. | Afecta a los usuarios y, indirectamente, a quienes ellos auxilien. Magnitud alta pero improbable. | ✔ Los experimentos ejecutados no tocan el contenido médico ni la corrección de las respuestas: solo cambian una guía, una pregunta de salida y un precio. ✔ Q9 (umbral de aprobación) se difirió porque modifica una regla educativa y exige revisión previa (8.2.5). ✔ La métrica de salud M16 vigila que la precisión no baje. ○ Cualquier experimento futuro sobre contenido pasa por la revisión de un brigadista. |
 | **2. Inclusión y accesibilidad** | **Negativo:** la guía y la pregunta de salida añaden elementos que un lector de pantalla o un teléfono antiguo podrían no manejar bien; si la guía es la única explicación de las monedas, quien la omite queda en desventaja. Las personas con baja alfabetización digital (comunidades vecinales) pueden no entender la pregunta.<br>**Positivo:** la guía ataca el problema de 6.3 (el sistema de monedas no se entendía). | Afecta a usuarios de los tres segmentos, en especial comunidades vecinales y personas con discapacidad visual. | ✔ Ambas piezas usan componentes de Angular Material (con soporte de teclado y roles ARIA propios), no bloquean la salida y se pueden omitir; no se auditaron todavía con un lector de pantalla. ✔ La guía se puede omitir y el dashboard explica las monedas por sí mismo. ✔ Los textos están en español e inglés y en lenguaje sencillo. ○ Auditar la guía y el diálogo con un lector de pantalla y con el estándar WCAG 2.2 AA antes de abrir el experimento al público. |
-| **3. Impacto social y cultural** | **Negativo:** una economía de monedas puede empujar a «farmear» simulaciones por recompensa en lugar de aprender; mostrar precios distintos a personas de una misma comunidad puede generar desconfianza si lo comentan entre vecinos.<br>**Positivo:** aumentar la práctica de primeros auxilios mejora la respuesta de la comunidad ante emergencias. | Afecta a comunidades vecinales y grupos de estudiantes, donde los usuarios se conocen. | ○ Mostrar en la aplicación el aviso de que las pantallas pueden variar para mejorar el producto (8.2.6): **todavía no está implementado**. ✔ El experimento de precio es corto y, al cerrarse, todos pasan al precio estándar. ○ Al cerrar Q7, **reembolsar la diferencia en SafeCoins** a quienes pagaron más que el precio que se adopte, para que nadie quede perjudicado por haber estado en una variante. |
+| **3. Impacto social y cultural** | **Negativo:** una economía de monedas puede empujar a «farmear» simulaciones por recompensa en lugar de aprender; mostrar precios distintos a personas de una misma comunidad puede generar desconfianza si lo comentan entre vecinos.<br>**Positivo:** aumentar la práctica de primeros auxilios mejora la respuesta de la comunidad ante emergencias. | Afecta a comunidades vecinales y grupos de estudiantes, donde los usuarios se conocen. | ✔ Aviso en la aplicación, la primera vez que se entra, de que las pantallas pueden variar para mejorar el producto y de qué se registra (8.2.6), con la opción «No quiero participar» (implementado el 30 de noviembre). ✔ El experimento de precio es corto y, al cerrarse, todos pasan al precio estándar. ○ Al cerrar Q7, **reembolsar la diferencia en SafeCoins** a quienes pagaron más que el precio que se adopte, para que nadie quede perjudicado por haber estado en una variante. |
 | **4. Impacto económico** | **Negativo:** el precio del cupón decide cuánto vale el esfuerzo del usuario; un precio mal calibrado puede devolver más descuentos de los sostenibles para los comercios aliados o dejar las monedas sin valor. **Positivo:** conocer qué precio funciona evita decidirlo a ciegas. | Afecta a los usuarios (valor de sus monedas) y a la economía del producto; no afecta dinero real, porque las SafeCoins no tienen valor monetario. | ✔ Los experimentos no tocan pagos con Stripe ni precios en soles. ✔ La métrica M5 (monedas emitidas frente a gastadas) se vigila como métrica de salud. ✔ El precio se limita a un cupón de 5 % y a tres valores. ○ Acordar con los comercios aliados un tope de descuentos antes de adoptar el precio más bajo. |
 | **5. Impacto ambiental (antrópico)** | **Negativo:** guardar y enviar eventos consume energía y almacenamiento; un seguimiento excesivo es un gasto que no se justifica.<br>**Positivo:** medir antes de construir evita desarrollar funciones que nadie usa. | Afecta marginalmente a la infraestructura en la nube; magnitud baja. | ✔ Los eventos se envían en lotes de hasta 50 (en lugar de una petición por evento) y solo se emiten los 12 que los experimentos necesitan. ✔ Los eventos se eliminan 90 días después de cerrar el experimento (8.2.8). ✔ Los administradores no generan eventos. ○ Programar la eliminación automática de los eventos vencidos. |
-| **6. Enfoque global** | **Negativo:** los datos de uso viajan a servicios de nube de terceros (Render y GitHub Pages), probablemente fuera del Perú; la Ley N.° 29733 de Protección de Datos Personales del Perú exige consentimiento y finalidad clara; usuarios de otros países quedarían bajo otra normativa.<br>**Positivo:** un diseño con datos mínimos sirve para cualquier país. | Afecta a la privacidad de todos los usuarios. | ✔ **Datos mínimos y seudónimos:** el evento lleva una clave derivada con sal y nunca el nombre ni el correo; propiedades fuera del esquema se rechazan. ✔ El texto libre se guarda aparte y solo con la clave. ✔ El backend impide escribir eventos con la clave de otra persona. ○ Publicar una política de privacidad que explique el registro de uso y cómo pedir su borrado. |
+| **6. Enfoque global** | **Negativo:** los datos de uso viajan a servicios de nube de terceros (Render y GitHub Pages), probablemente fuera del Perú; la Ley N.° 29733 de Protección de Datos Personales del Perú exige consentimiento y finalidad clara; usuarios de otros países quedarían bajo otra normativa.<br>**Positivo:** un diseño con datos mínimos sirve para cualquier país. | Afecta a la privacidad de todos los usuarios. | ✔ **Datos mínimos y seudónimos:** el evento lleva una clave derivada con sal y nunca el nombre ni el correo; propiedades fuera del esquema se rechazan. ✔ El texto libre se guarda aparte y solo con la clave. ✔ El backend impide escribir eventos con la clave de otra persona. ✔ Los Términos y Condiciones (versión 1.1) explican el registro de uso, la participación voluntaria y cómo pedir el borrado (sección 9); el aviso enlaza a esa sección. ○ Programar la eliminación automática de los registros a los 90 días. |
 | **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. **Riesgo de proceso:** los resultados de 8.4 son **simulados**; presentarlos como reales sería una falta de integridad. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Todo resultado simulado se rotula como tal en 8.4 y los scripts son reproducibles. ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.6). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
 
 <a id="toc-8-3-4-to-be-validation-interviews"></a>
@@ -18398,11 +18422,11 @@ Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeS
 | Lente GEES | Indicador / Criterio clave | Hallazgo / Estado del sistema | Estándar internacional de referencia |
 | --- | --- | --- | --- |
 | **Global** | Interoperabilidad, soberanía de datos y cadena de suministro tecnológica | **Interoperabilidad:** API REST con 76 operaciones documentadas con OpenAPI (3 nuevas de los experimentos), consumida por la aplicación web y la aplicación Android sin acoplarse a su implementación (5.2.6). **Datos:** contraseñas con BCrypt, sesión con JWT, y en los experimentos una clave seudónima con sal en lugar del nombre o el correo (8.3.3.5); el almacén de datos está en un servicio de nube de terceros en el extranjero, por lo que la transferencia transfronteriza se rige por la Ley N.° 29733. **Cadena de suministro:** dependencias de Maven y npm analizadas con SonarQube, imagen de contenedor publicada en Docker Hub (7.2); **no hay** inventario de componentes (SBOM) ni firma de imágenes. | ISO/IEC 27001 (seguridad de la información) e ISO/IEC 27701 (privacidad). **Alineación parcial, sin certificación** |
-| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 295 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido con datos reales** (los resultados de 8.4 son simulados). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
+| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 296 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido con datos reales** (los resultados de 8.4 son simulados). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
 | **Environmental** | Huella de carbono, eficiencia energética y residuos electrónicos | **No se midió.** No se consultó ni se calculó el consumo energético ni el PUE de los servicios de nube utilizados. **Acciones de diseño que reducen consumo:** los eventos se envían en lotes de hasta 50 en vez de uno por petición, solo se registran los 12 eventos necesarios, se eliminan a los 90 días y los administradores no generan eventos (8.2.8 y 8.3.3.5). Sin residuos electrónicos propios, porque no hay servidores propios. | ISO 14001 (gestión ambiental) y GHG Protocol. **Sin huella calculada** |
 | **Social** | Accesibilidad (UX/UI), equidad y protección del usuario | **Accesibilidad:** interfaz con componentes de Angular Material (teclado y roles ARIA), español e inglés, diseño responsivo, y una evaluación heurística con 5 problemas de usabilidad y diseño inclusivo documentados (6.3.3); **no se hizo** una auditoría formal con WCAG 2.2 ni con lector de pantalla. **Equidad:** el experimento de precio podría tratar distinto a personas de una misma comunidad; se mitiga con la devolución de la diferencia en SafeCoins al cerrarlo (compromiso pendiente, matriz ética). **Protección del usuario:** datos mínimos, texto libre aparte y acceso por roles. **Contribución social:** aprender primeros auxilios mejora la respuesta de la comunidad ante emergencias. | ISO 26000 (responsabilidad social), WCAG 2.2 (accesibilidad web) y ODS 3 (salud y bienestar), 4 (educación de calidad) y 11 (comunidades sostenibles) |
 
-**Lectura de la matriz.** Los cuatro lentes muestran el mismo patrón: el producto tiene bases sólidas de calidad y de protección de datos que se pueden comprobar, y vacíos que el equipo conoce y declara en lugar de cubrirlos con cifras. Los tres compromisos más importantes para antes de abrir el producto al público son: una auditoría de accesibilidad WCAG 2.2, una política de privacidad con el aviso de los experimentos y un primer cálculo de costos de la infraestructura cuando se salga de los planes gratuitos.
+**Lectura de la matriz.** Los cuatro lentes muestran el mismo patrón: el producto tiene bases sólidas de calidad y de protección de datos que se pueden comprobar, y vacíos que el equipo conoce y declara en lugar de cubrirlos con cifras. Los tres compromisos más importantes para antes de abrir el producto al público son: una auditoría de accesibilidad WCAG 2.2, la eliminación automática de los registros de uso a los 90 días y un primer cálculo de costos (la política de privacidad con el aviso de los experimentos se publicó el 30 de noviembre, en los términos 1.1) de la infraestructura cuando se salga de los planes gratuitos.
 
 <div style="page-break-before: always;"></div>
 
@@ -18432,7 +18456,7 @@ El trabajo de verificacion tambien produjo hallazgos que el equipo decidio docum
 
 Durante el Sprint 6 el equipo llevó la calidad del código más allá de las cifras que el Quality Gate muestra: el estilo del backend pasó de 8,128 observaciones a 0 y el build falla ante cualquier infracción, SonarQube pasó al perfil *Sonar way extended* y se corrigieron 97 incidencias de mantenibilidad que el Quality Gate no veía, se restauró y amplió la suite de pruebas de sistema de la aplicación web (15 escenarios de Selenium y Cucumber), se reconstruyó la aplicación Android hasta su versión 1.0.0, se llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo, y la imagen del backend se publica en Docker Hub desde Jenkins, cuya ejecución #7 aprueba las 10 etapas con 260 pruebas. También se planificaron y diseñaron diez experimentos con el proceso XDPD del curso.
 
-Durante el Sprint 7 se construyeron las dos piezas que faltaban para operar el producto con evidencia. La primera es el monitoreo continuo: el backend publica métricas con Actuator y Micrometer por un puerto interno, Prometheus las recolecta, Grafana las muestra en dos dashboards y Alertmanager avisa por Discord mediante cinco reglas de alerta validadas con pruebas de `promtool`; una caída real de la API generó la alerta en unos 90 segundos. Se monitorea el entorno local en Docker, lo que el profesor confirmó como suficiente; el backend de Render no se monitorea porque su plan gratuito se suspende y generaría falsas alertas. La segunda es la experimentación: se construyeron en la aplicación web los experimentos sobre el motivo del abandono de una simulación (Q5), el precio del primer cupón (Q7) y la guía de bienvenida (Q1), con un registro de eventos de uso con claves seudónimas, asignación estable de variantes, 12 de los 17 eventos planificados, 295 pruebas en el backend (93.9 % de cobertura y 0 observaciones de Checkstyle), 33 pruebas unitarias en el frontend y 29 escenarios de sistema. El análisis se hizo con **datos simulados**, como el profesor permitió: Q1 y Q7 terminan en «iterar» y Q5 queda como evidencia preliminar. Esos resultados demuestran que el proceso de medición y decisión funciona, pero **no** que la guía o el precio mejoren la experiencia; para eso hace falta repetir los experimentos con personas reales.
+Durante el Sprint 7 se construyeron las dos piezas que faltaban para operar el producto con evidencia. La primera es el monitoreo continuo: el backend publica métricas con Actuator y Micrometer por un puerto interno, Prometheus las recolecta, Grafana las muestra en dos dashboards y Alertmanager avisa por Discord mediante cinco reglas de alerta validadas con pruebas de `promtool`; una caída real de la API generó la alerta en unos 90 segundos. Se monitorea el entorno local en Docker, lo que el profesor confirmó como suficiente; el backend de Render no se monitorea porque su plan gratuito se suspende y generaría falsas alertas. La segunda es la experimentación: se construyeron en la aplicación web los experimentos sobre el motivo del abandono de una simulación (Q5), el precio del primer cupón (Q7) y la guía de bienvenida (Q1), con un registro de eventos de uso con claves seudónimas, asignación estable de variantes, 12 de los 17 eventos planificados, 296 pruebas en el backend (93.9 % de cobertura y 0 observaciones de Checkstyle), 43 pruebas unitarias en el frontend y 31 escenarios de sistema, un aviso en la aplicación sobre el registro de uso con opción de no participar y un interruptor general que apaga todo el seguimiento. El análisis se hizo con **datos simulados**, como el profesor permitió: Q1 y Q7 terminan en «iterar» y Q5 queda como evidencia preliminar. Esos resultados demuestran que el proceso de medición y decisión funciona, pero **no** que la guía o el precio mejoren la experiencia; para eso hace falta repetir los experimentos con personas reales.
 
 Las entrevistas de validacion y la evaluacion heuristica evidenciaron que SafeStep es percibido como un producto claro, util y coherente con su objetivo. Los usuarios comprendieron la propuesta de valor desde la Landing Page, identificaron las secciones principales de la aplicacion y valoraron especialmente las simulaciones medicas, la retroalimentacion posterior a cada respuesta, el seguimiento del progreso y la relacion entre aprendizaje y productos de emergencia. No se identificaron problemas criticos de severidad alta en la experiencia evaluada.
 
@@ -18467,7 +18491,7 @@ En sintesis, el contraste entre Lean UX y los resultados obtenidos muestra que S
 
 **Mediano plazo:** Se recomienda ampliar las pruebas a los flujos que hoy quedan fuera (pago con Stripe), incorporar las pruebas de sistema de la aplicacion web al pipeline de integracion continua y crear las de la aplicacion movil, y encadenar el despliegue de Render al resultado del Quality Gate (7.3).
 
-**Corto plazo:** Se recomienda, antes de abrir los experimentos al público, mostrar en la aplicación el aviso de que algunas pantallas pueden variar para mejorar el producto, publicar una política de privacidad que explique el registro de uso y cómo pedir su borrado, y completar las entrevistas de validación del capítulo 8; luego, repetir Q1, Q7 y Q5 con datos reales, devolver en SafeCoins la diferencia a quienes pagaron más por el cupón y comunicar a los usuarios qué se decidió. También conviene crear el pipeline de integración continua del frontend, emitir los cinco eventos del plan de seguimiento que aún no se envían y auditar la accesibilidad con WCAG 2.2.
+**Corto plazo:** Se recomienda completar las entrevistas de validación del capítulo 8, programar la eliminación automática de los registros de uso a los 90 días (hoy se haría a pedido) y repetir Q1, Q7 y Q5 con datos reales, devolver en SafeCoins la diferencia a quienes pagaron más por el cupón y comunicar a los usuarios qué se decidió. También conviene crear el pipeline de integración continua del frontend, emitir los cinco eventos del plan de seguimiento que aún no se envían y auditar la accesibilidad con WCAG 2.2.
 
 **Mediano plazo:** Se recomienda realizar nuevas validaciones con usuarios utilizando la aplicacion desplegada durante mas tiempo. Esto permitiria medir indicadores reales como retencion, finalizacion de simulaciones, errores frecuentes, confianza percibida antes y despues del entrenamiento, y conversion en la tienda.
 
