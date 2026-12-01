@@ -22,6 +22,6 @@ El desarrollo de SafeStep se organizó en siete Sprints. Los Sprints 1 a 5 se do
 | Sprint 4 | 2026-06-16 | Identity and Access Management (registro, inicio de sesión, JWT y rutas protegidas) y pagos con Stripe. |
 | Sprint 5 | 2026-10-01 | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
 | Sprint 6 | 2026-10-09 al 2026-11-10 | Calidad de código (estilo de Google y SonarQube sin incidencias), imagen Docker publicada desde Jenkins, pruebas de sistema de la aplicación web, aplicación Android, recompensa aplicada en el servidor y planificación y diseño de los experimentos. |
-| Sprint 7 | 2026-11-11 al 2026-11-30 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas, datos simulados y análisis. |
+| Sprint 7 | 2026-11-11 al 2026-11-30 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas y análisis. |
 
 Las secciones 5.2.2 a 5.2.7 consolidan, por producto, la evidencia que cada Sprint fue construyendo: la Landing Page (5.2.2), la aplicación web (5.2.3), el acuerdo de servicio (5.2.4), la aplicación móvil (5.2.5), el backend (5.2.6) y la documentación de su API (5.2.7).

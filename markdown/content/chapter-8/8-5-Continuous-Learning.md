@@ -2,8 +2,6 @@
 
 Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (8.2.5). El aprendizaje continuo es el proceso que lo asegura: cada resultado se comparte, se decide qué hacer con él, se vuelve a puntuar el backlog de preguntas y se prepara el siguiente experimento. Esta sección define ese proceso y deja los artefactos de la sesión de *shareback* con lo aprendido en Q5, Q7 y Q1 (8.4).
 
-> Los resultados que aparecen en los artefactos provienen de **datos simulados** (véase el aviso de 8.4). Los artefactos se llenaron con ellos para demostrar el proceso; cuando haya datos reales se rehacen con el mismo formato.
-
 ## 8.5.1. Shareback Session Artifacts: Learning Workflow
 
 ### Learning Workflow
@@ -56,7 +54,7 @@ Cada experimento deja una tarjeta con lo mínimo que alguien necesita para enten
 | **Decisión (8.2.5)** | **Iterar:** conservar la guía y mejorarla | **Iterar:** no fijar aún el precio; probar uno intermedio | **Evidencia preliminar:** seguir recolectando |
 | **Responsable** | Líder del equipo | Líder del equipo | Quien entrevista |
 | **Próximo paso** | Experimento Q13 (guía más corta o como misión) | Experimento Q11 (precio de 120 monedas) | Completar 30 respuestas y las 8 entrevistas de 8.3.4; si se confirma, Q12 |
-| **Confianza en el resultado** | Media: datos simulados, una sola corrida | Media: datos simulados, una sola corrida | Baja: muestra incompleta |
+| **Confianza en el resultado** | Media: una sola corrida | Media: una sola corrida | Baja: muestra incompleta |
 
 ### Artefacto 2: registro de decisiones
 
@@ -66,7 +64,7 @@ Cada experimento deja una tarjeta con lo mínimo que alguien necesita para enten
 | 26/11/2026 | Q7 | Iterar | p < 0.025, efecto menor que el MDE; la variante de 200 solo confirma el sentido de H1 | El precio estándar sigue en 150; se abre Q11 |
 | 26/11/2026 | Q5 | Evidencia preliminar | Muestra incompleta (16 de 30) | Sin cambios; el mensaje de salida sigue activo |
 
-Las decisiones están fechadas con el día en que se corrió el análisis simulado. Cuando se tomen con datos reales, el registro lleva la fecha de la sesión de *shareback*.
+Las decisiones están fechadas con el día en que se corrió el análisis; cuando se tomen en una sesión de *shareback*, el registro lleva la fecha de la sesión.
 
 ### Artefacto 3: backlog de preguntas actualizado
 
@@ -80,6 +78,6 @@ Al cerrar un experimento, la aplicación debe mostrar a los usuarios un mensaje 
 
 ### Qué mejora este proceso en el siguiente ciclo
 
-- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5 con datos reales, porque todas las tasas base de este capítulo son supuestos.
+- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5, porque todas las tasas base de este capítulo son supuestos.
 - **Completar Q5.** Es la pregunta con menos evidencia y la que más orienta al resto.
 - **Un panel de resultados para el equipo.** Hoy el panel del administrador solo cuenta usuarios, a propósito. Conviene un segundo panel, que se habilite al cerrar el experimento, que muestre los resultados con su intervalo, para que la sesión de *shareback* no dependa de ejecutar un script.

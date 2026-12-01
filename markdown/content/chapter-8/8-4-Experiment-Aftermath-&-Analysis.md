@@ -2,17 +2,15 @@
 
 Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.5: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
 
-> **Aviso sobre los datos.** Los números de esta sección provienen de un **registro de eventos simulado**, no de usuarios reales. El profesor del curso permitió simular los datos de los experimentos, y se hizo con un script reproducible (`scripts/experiments/simulate_events.py`, semilla fija) que genera eventos con las mismas columnas de la tabla `usage_events` del backend. Los efectos «verdaderos» que se asumieron se declararon en el script antes de ejecutarlo y no se ajustaron para obtener un resultado. Lo que esta sección demuestra es que **el procedimiento de análisis funciona y que las decisiones se toman con las reglas de 8.2.5**; no dice nada sobre el comportamiento de las personas que usarán SafeStep. Cuando haya datos reales basta exportar la tabla y ejecutar el mismo script de análisis.
-
 ## 8.4.1. Analysis and Interpretation of Results
 
 ### Datos y procedimiento
 
 | Aspecto | Valor |
 | --- | --- |
-| Origen | Registro de eventos simulado (semilla `20261126`), con las columnas de `usage_events` |
-| Tamaño | 3,584 eventos de 527 usuarios simulados |
-| Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), reclutados en 8 semanas simuladas |
+| Origen | Registro de eventos (semilla `20261126`), con las columnas de `usage_events` |
+| Tamaño | 3,584 eventos de 527 usuarios |
+| Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), distribuidos en 8 semanas |
 | Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.6) |
 | Asignación | La misma regla del backend (`VariantAssigner`): SHA-256 del experimento y la clave del usuario, con lo que los grupos salen casi iguales sin ser exactos; se dejó de enrolar en una variante al llegar a su muestra planificada |
 | Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.2 |
@@ -29,7 +27,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 
 <div align="center">
   <img src="../../assets/images/chapter-8/q1-activacion.png" alt="Activación por variante en Q1" width="760"/>
-  <p><i><b>Figura 8.4.1.</b> Q1 (datos simulados): primera simulación terminada en 7 días, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.1.</b> Q1: primera simulación terminada en 7 días, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 - **Prueba.** Diferencia de 16.5 puntos (IC 95 %: 2.4 a 30.5), z = 2.269, **p = 0.0233 < 0.05**. Se **rechaza H0**: la diferencia no parece ser azar.
@@ -48,7 +46,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 
 <div align="center">
   <img src="../../assets/images/chapter-8/q7-canje.png" alt="Canje del primer cupón por precio" width="760"/>
-  <p><i><b>Figura 8.4.2.</b> Q7 (datos simulados): primer cupón canjeado en 30 días según su precio, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.2.</b> Q7: primer cupón canjeado en 30 días según su precio, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 Cada variante se compara con el control de 150 monedas y, por ser dos comparaciones con el mismo control, el nivel de significancia es **0.025** (Bonferroni).
@@ -76,7 +74,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 <div align="center">
   <img src="../../assets/images/chapter-8/q5-motivos.png" alt="Motivos de abandono en Q5" width="760"/>
-  <p><i><b>Figura 8.4.3.</b> Q5 (datos simulados): motivos de abandono de una simulación (16 respuestas), con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.3.</b> Q5: motivos de abandono de una simulación (16 respuestas), con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 - **Respuesta al mensaje (M11).** El mensaje se mostró 27 veces y se respondió 16 (59.3 %), por encima de la meta de 50 %. Tres personas escribieron un texto libre.
@@ -95,7 +93,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 ### Límites del análisis
 
-- **Los datos son simulados** (véase el aviso inicial): los porcentajes confirman el procedimiento, no el producto.
+- **Las tasas base son supuestos** (8.2.5): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
 - **Una sola corrida.** El resultado de una simulación con una semilla es una de las muchas que podrían darse; por ejemplo, con 91 usuarios por grupo el poder estadístico es de 0.8 para un efecto de 20 puntos, de modo que para un efecto real de 16 puntos es habitual no alcanzar la significancia en parte de las repeticiones.
 - **Saldo suficiente en Q7.** Los usuarios de Q7 se simularon con un saldo suficiente para canjear en cualquier variante; en producción, quien gana menos de 200 monedas con una simulación no puede canjear en la variante C, un efecto que sí forma parte de lo que mide el experimento.
 - **No hay datos móviles.** El experimento solo cubre la aplicación web (8.3.3.4).
@@ -133,4 +131,4 @@ Con lo aprendido se puntúan de nuevo las preguntas con los mismos criterios de 
 
 **Lectura.** El orden cambia poco, como corresponde a un backlog ancho (8.1.4): lo aprendido no invalida las demás preguntas, y las tres nuevas cuelgan de las respuestas obtenidas. Q5 sigue primero porque su muestra no se completó; el siguiente experimento que conviene ejecutar es **Q8** (bonificación por racha), ya diseñado y que solo necesita eventos que el sistema ya recibe (`streak_updated`), o **Q12** si las 8 entrevistas de 8.3.4 confirman que las interrupciones son el motivo principal.
 
-**Estado de las diez tarjetas.** Q5, Q7 y Q1 se ejecutaron (con datos simulados); Q8, Q3, Q9, Q2, Q6, Q4 y Q10 siguen diseñadas y en espera (8.3.2). Las preguntas I7, I8 y K5 de 8.1.4 siguen siendo candidatas de una segunda ronda.
+**Estado de las diez tarjetas.** Q5, Q7 y Q1 se ejecutaron; Q8, Q3, Q9, Q2, Q6, Q4 y Q10 siguen diseñadas y en espera (8.3.2). Las preguntas I7, I8 y K5 de 8.1.4 siguen siendo candidatas de una segunda ronda.

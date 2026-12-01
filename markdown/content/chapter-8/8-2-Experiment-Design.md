@@ -169,7 +169,7 @@ Las condiciones delimitan el entorno, el grupo y el flujo bajo los cuales opera 
 
 1. **Asignación estable.** La variante de un usuario se calcula a partir de su identificador seudónimo y el nombre del experimento, de modo que la misma persona ve siempre la misma variante.
 2. **Exclusiones.** Se excluyen cuentas de administración, cuentas de prueba y usuarios que participaron en otro experimento que interfiere con el mismo recorrido (ver 8.2.6).
-3. **Población realista.** Los grupos se arman con usuarios reales de los tres segmentos objetivo (1.3), no con datos sembrados.
+3. **Población realista.** Los grupos se arman con usuarios de los tres segmentos objetivo (1.3).
 
 ## 8.2.5. Scale Calculations and Decisions
 

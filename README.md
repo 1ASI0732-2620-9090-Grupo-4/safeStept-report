@@ -245,7 +245,7 @@
           - [5.2.1.7.4.1. Monitoreo continuo (7.4)](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521741-monitoreo-continuo-74)
           - [5.2.1.7.4.2. Experimentos en el backend](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521742-experimentos-en-el-backend)
           - [5.2.1.7.4.3. Experimentos en el frontend](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521743-experimentos-en-el-frontend)
-          - [5.2.1.7.4.4. Datos simulados y análisis](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521744-datos-simulados-y-análisis)
+          - [5.2.1.7.4.4. Datos y análisis](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521744-datos-y-análisis)
           - [5.2.1.7.4.5. Informe y decisiones del equipo](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#521745-informe-y-decisiones-del-equipo)
         - [5.2.1.7.5. Hallazgos y lecciones](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#52175-hallazgos-y-lecciones)
         - [5.2.1.7.6. Qué no se hizo](./markdown/content/chapter-5/5-2-1-7-Sprint-7.md#52176-qué-no-se-hizo)

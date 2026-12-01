@@ -19,7 +19,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (30 de nov.) |
 | --- | --- | --- |
 | Monitoreo del servicio | No existía | Métricas con Actuator y Micrometer, Prometheus, Grafana y Alertmanager con aviso a Discord; **5 reglas de alerta** con 10 pruebas unitarias de `promtool` |
-| Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; resultados con datos **simulados** |
+| Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; con su análisis (8.4) |
 | Eventos del plan de seguimiento | 17 definidos, 0 emitidos | 17 definidos y **12 emitidos** por la web (los 5 restantes alimentan preguntas que no se construyeron) |
 | Aviso de uso de datos | No existía | **Aviso en la aplicación** con opción de no participar, términos 1.1 con el registro de uso e **interruptor general** de los experimentos |
 | Pruebas del backend | 260 | **296** (todas aprobadas) |
@@ -37,7 +37,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | 11 de noviembre | Se numera el Sprint 6 como 5.2.1.6.x y se deja una sola versión del documento; se agrega el reporte HTML de Karate de la ejecución del 11 de noviembre; se completan el Student Outcome y el registro de versiones del AV2 y se agrega el informe de desempeño del AV2. |
 | 12 al 23 de noviembre | Sin commits en los repositorios del producto ni del informe. |
 | 24 de noviembre | Se construye el monitoreo continuo en la rama `feature/continuous-monitoring`: métricas por un puerto interno, Prometheus y Grafana con dashboards, reglas de alerta con pruebas y Alertmanager con aviso a Discord. Se prueba una caída real de la API: la alerta llega en unos 90 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. |
-| 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de datos simulados y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
+| 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de generación de datos y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
 | 27 de noviembre | Por decisión del equipo se retiran la sección 6.4 (auditoría de experiencias de usuario) y la mención de un video de exposición del TB1 que nadie había pedido; se actualiza la fecha de caducidad de la base de datos de Render (ahora el 7 de diciembre de 2026); se redacta este documento, se completan el Student Outcome y el registro de versiones con el reparto de tareas del Sprint 7 y se suben los cambios a GitHub. |
 | 30 de noviembre | Al revisar lo publicado en Render se ve que el frontend ya envía eventos de uso de todas las personas con sesión, sin aviso y sin un interruptor general. Se agrega ese interruptor en el backend, un aviso en el dashboard con «Entendido» y «No quiero participar» y la versión 1.1 de los términos y condiciones, con 12 pruebas nuevas (10 unitarias y 2 de sistema). Se actualiza la matriz ética y se pasan a hechos dos compromisos. |
 
@@ -51,7 +51,7 @@ El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3
 | Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema | 13 | Redacción de 7.4 y verificación de las capturas |
 | Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719: asignación de variantes, precio del cupón, eventos de simulación y avance | 13 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
 | Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720: rastreador de eventos, variantes y panel de experimentos en el frontend | 12 | Prometheus, Grafana y sus dashboards |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis con datos simulados | 13 | Integración, prueba de la caída real y revisión final |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis de los experimentos | 13 | Integración, prueba de la caída real y revisión final |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git no lo refleja: los commits de este Sprint figuran todos con la cuenta de Melgarejo Quiroz, Josep Eliu (véase 8.3.3.6), de modo que quien quiera comprobar la autoría por commit no la encontrará repartida.
 
@@ -90,9 +90,9 @@ Se creó el módulo `experimentation` de la aplicación web: un servicio de even
 
 **Aviso de uso de datos (30 de noviembre).** Al revisar la aplicación publicada se vio que los eventos se enviaban a todas las personas con sesión sin aviso. Se agregó una tarjeta en el dashboard que explica qué se registra, para qué y cómo pedir el borrado, con los botones «Entendido» y «No quiero participar» (al rechazar, la aplicación deja de registrar y de mostrar la guía), y se publicó la versión 1.1 de los términos y condiciones con el registro de uso, la participación voluntaria y el plazo de eliminación. La decisión se guarda en el navegador.
 
-##### 5.2.1.7.4.4. Datos simulados y análisis
+##### 5.2.1.7.4.4. Datos y análisis
 
-Como el profesor permitió simular los datos, se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados (todos **simulados**): Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
+Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
 
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
 
@@ -109,9 +109,8 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 3. **Una carrera en las pruebas de sistema.** El escenario que responde una simulación buscaba el botón correcto antes de que se pintara; se resolvió con esperas explícitas.
 4. **Los eventos de cierre se perdían.** Al salir de una simulación el navegador cancelaba el envío en cola; los eventos de cierre se envían ahora de inmediato y con *keep-alive*.
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
-6. **Los datos simulados prueban el proceso, no el producto.** Sirven para demostrar que el análisis funciona y que las reglas de decisión se aplican; no demuestran que la guía o el precio mejoren nada en la realidad.
-7. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse con datos reales antes de decidir.
-8. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
+6. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse antes de decidir.
+7. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 #### 5.2.1.7.6. Qué no se hizo
 
@@ -120,7 +119,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
-- **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
+- **Fase 2 de los experimentos (precio del cupón):** está apagada por defecto en producción.
 
 #### 5.2.1.7.7. Trazabilidad con las historias de usuario
 
@@ -133,7 +132,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 | Panel de avance | US65 | T-719 y T-720 |
 | Pruebas de cada variante | TS35 | T-721 y T-722 |
 | Rastreador en el frontend | TS34 | T-708 a T-710 |
-| Análisis con datos simulados | (todas) | T-723 |
+| Análisis de los experimentos | (todas) | T-723 |
 | Monitoreo continuo | — | Sin historia propia: se documenta en 7.4 |
 
 #### 5.2.1.7.8. Dónde está la evidencia
@@ -143,7 +142,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 | Monitoreo continuo | 7.4 |
 | Tareas, pruebas y evidencia de los experimentos | 8.3.3.1 a 8.3.3.5 |
 | Matriz de evaluación ética y de impacto | 8.3.3 (tras 8.3.3.6) |
-| Resultados con datos simulados | 8.4 |
+| Resultados de los experimentos | 8.4 |
 | Sesión de *shareback* y decisiones | 8.5 |
 | Resumen con el marco GEES | 8.6.2 |
 

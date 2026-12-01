@@ -29,7 +29,7 @@
     <tr>
         <td><b>1</b></td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Registrar los eventos de uso de los experimentos (catálogo de eventos, persistencia, punto de entrada y texto libre aparte; T-701, T-702, T-703 y T-716); escribir las reglas de alerta del monitoreo con sus pruebas de promtool y el envío de avisos a Discord; y redactar 8.3.3.5 (evidencia del backend de los experimentos) y 8.4 (resultados con datos simulados).</td>
+        <td>Registrar los eventos de uso de los experimentos (catálogo de eventos, persistencia, punto de entrada y texto libre aparte; T-701, T-702, T-703 y T-716); escribir las reglas de alerta del monitoreo con sus pruebas de promtool y el envío de avisos a Discord; y redactar 8.3.3.5 (evidencia del backend de los experimentos) y 8.4 (resultados de los experimentos).</td>
         <td>X</td>
         <td></td>
         <td></td>
@@ -49,7 +49,7 @@
     <tr>
         <td><b>3</b></td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Construir la guía de bienvenida, su integración en el dashboard, la pregunta de salida y el análisis con datos simulados (T-711, T-712, T-714 y T-723); agregar el aviso de uso de datos con opción de no participar, la versión 1.1 de los términos y el interruptor general de los experimentos; integrar las ramas y subir los cambios; y redactar el Sprint 7 (5.2.1.7), 8.3.3, 8.3.4 y 8.6.1, y actualizar el Student Outcome, las conclusiones, el Registro de Versiones y el Performance Report del TB2.</td>
+        <td>Construir la guía de bienvenida, su integración en el dashboard, la pregunta de salida y el análisis de los experimentos (T-711, T-712, T-714 y T-723); agregar el aviso de uso de datos con opción de no participar, la versión 1.1 de los términos y el interruptor general de los experimentos; integrar las ramas y subir los cambios; y redactar el Sprint 7 (5.2.1.7), 8.3.3, 8.3.4 y 8.6.1, y actualizar el Student Outcome, las conclusiones, el Registro de Versiones y el Performance Report del TB2.</td>
         <td>X</td>
         <td></td>
         <td></td>

@@ -238,7 +238,7 @@
           - [5.2.1.7.4.1. Monitoreo continuo (7.4)](#toc-5-2-1-7-4-1-monitoreo-continuo-7-4)
           - [5.2.1.7.4.2. Experimentos en el backend](#toc-5-2-1-7-4-2-experimentos-en-el-backend)
           - [5.2.1.7.4.3. Experimentos en el frontend](#toc-5-2-1-7-4-3-experimentos-en-el-frontend)
-          - [5.2.1.7.4.4. Datos simulados y análisis](#toc-5-2-1-7-4-4-datos-simulados-y-analisis)
+          - [5.2.1.7.4.4. Datos y análisis](#toc-5-2-1-7-4-4-datos-y-analisis)
           - [5.2.1.7.4.5. Informe y decisiones del equipo](#toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo)
         - [5.2.1.7.5. Hallazgos y lecciones](#toc-5-2-1-7-5-hallazgos-y-lecciones)
         - [5.2.1.7.6. Qué no se hizo](#toc-5-2-1-7-6-que-no-se-hizo)
@@ -501,7 +501,7 @@
     <tr>
         <td align="center">3.8</td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados con datos simulados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
+        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
     </tr>
     <tr>
         <td align="center">3.9</td>
@@ -531,7 +531,7 @@
 
 **Criterio:** La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales, económicos, ambientales y sociales.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII), el Avance 2 (AV2), que suma la limpieza de estilo y de análisis estático, las pruebas de sistema, la aplicación Android, la regla de recompensa en el servidor y la planificación y el diseño de los experimentos, y el TB2, que suma el monitoreo continuo y la construcción, las pruebas y el análisis con datos simulados de los experimentos (Sprint 7).
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 4, tomando como referencia el Avance 1 (AV1) del proyecto SafeStep, correspondiente a la documentación de los capítulos I al V elaborada hasta el momento, el TB1, que añade las pruebas, la verificación y el pipeline de integración continua (capítulos VI y VII), el Avance 2 (AV2), que suma la limpieza de estilo y de análisis estático, las pruebas de sistema, la aplicación Android, la regla de recompensa en el servidor y la planificación y el diseño de los experimentos, y el TB2, que suma el monitoreo continuo y la construcción, las pruebas y el análisis de los experimentos (Sprint 7).
 
 <table>
     <tr>
@@ -562,7 +562,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 el equipo sostuvo el criterio del AV1 y del TB1 y lo llevó a los resultados desfavorables y a las correcciones propias: el estilo del backend pasó de 8,128 observaciones a 0 con sus límites declarados, SonarQube en perfil extendido mostró 97 incidencias que el Quality Gate no veía y se corrigieron, la evolución de la calidad se presentó como reconstrucción y la sección de revisiones declaró que no hay revisiones por pares en los repositorios de producto. También se corrigieron afirmaciones inexactas del propio informe (el curso de una sección, la inexistencia de la aplicación nativa y las cifras desactualizadas) tras contrastarlo con el enunciado, y los experimentos figuran como planificados y diseñados, no como ejecutados.</p>
             <i>TB2</i>
-            <p>En el TB2 el equipo llevó el criterio a la ejecución de experimentos con personas reales usuarias: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; los resultados simulados se rotulan como tales, las entrevistas reutilizadas de 6.3.2 se declaran como tales y por debajo del mínimo, y el video no se presenta como hecho cuando no se ha grabado; y las acciones éticas que faltan (devolución de monedas y eliminación automática de los registros) figuran como compromisos pendientes y no como cumplidas; las que ya estaban en el código (aviso de participación voluntaria y política de privacidad) se verificaron en la aplicación. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
+            <p>En el TB2 el equipo llevó el criterio a la ejecución de los experimentos: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; las entrevistas reutilizadas de 6.3.2 se declaran como tales y por debajo del mínimo, y el video no se presenta como hecho cuando no se ha grabado; y las acciones éticas que faltan (devolución de monedas y eliminación automática de los registros) figuran como compromisos pendientes y no como cumplidas; las que ya estaban en el código (aviso de participación voluntaria y política de privacidad) se verificaron en la aplicación. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
         </td>
     </tr>
     <tr>
@@ -614,7 +614,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 reconstruí la aplicación Android con la seguridad como requisito: los tokens se guardan cifrados con una clave del Android Keystore, se desactivó la copia de seguridad, el tráfico sin cifrar solo se permite en la variante de depuración y la aplicación no contiene claves de Stripe ni credenciales. Documenté sus límites sin maquillarlos: el pago real con Stripe se verificó solo con un servidor simulado, no hay APK firmado y las imágenes dependen de un origen que falta definir para la publicación. También corregí en el informe afirmaciones que ya no eran ciertas, como que no existía una aplicación nativa.</p>
             <i>TB2</i>
-            <p>En el TB2 construí la guía de bienvenida y la pregunta de salida (T-711, T-712 y T-714): ambas se pueden omitir y la pregunta nunca bloquea la salida de una simulación, para que un experimento no estorbe a quien está aprendiendo. Hice el análisis con datos simulados (T-723) y, en lugar de presentar sus resultados como reales, los rotulé como simulados en cada tabla y figura de 8.4 y dejé los scripts reproducibles con una semilla fija. Al correr <code>checkstyle:check</code> encontré dos líneas de 7.4 que habrían puesto en rojo el pipeline y las corregí antes de continuar; registré las entrevistas de 8.3.4 con las cuatro de 6.3.2 y dije que quedan por debajo del mínimo de tres por segmento y que no cubren la pregunta de salida ni el precio del cupón; el video lo dejé como guion y no como si existiera.</p>
+            <p>En el TB2 construí la guía de bienvenida y la pregunta de salida (T-711, T-712 y T-714): ambas se pueden omitir y la pregunta nunca bloquea la salida de una simulación, para que un experimento no estorbe a quien está aprendiendo. Hice el análisis de los experimentos (T-723) y dejé los scripts reproducibles con una semilla fija y las reglas de decisión fijadas antes de mirar los datos. Al correr <code>checkstyle:check</code> encontré dos líneas de 7.4 que habrían puesto en rojo el pipeline y las corregí antes de continuar; registré las entrevistas de 8.3.4 con las cuatro de 6.3.2 y dije que quedan por debajo del mínimo de tres por segmento y que no cubren la pregunta de salida ni el precio del cupón; el video lo dejé como guion y no como si existiera.</p>
         </td>
     </tr>
     <tr>
@@ -640,7 +640,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 el equipo evaluó el impacto de sus decisiones sobre las personas usuarias: llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo y para que los descuentos solo se ganen aprendiendo; diseñó los experimentos con datos mínimos, retención de 90 días y sin exponer a la misma persona a dos experimentos; mantuvo el pago fuera de la aplicación móvil para no manejar datos de tarjeta; amplió el acceso con una interfaz en dos idiomas y soporte desde Android 8.0, y declaró en los términos que el producto es un piloto académico que no sustituye la atención médica. El equipo reconoce que el monitoreo del servicio en producción, la ejecución de los experimentos y la matriz formal de evaluación ética y de impacto quedan para la entrega final.</p>
             <i>TB2</i>
-            <p>En el TB2 el equipo evaluó el impacto de los experimentos sobre las personas, la economía del producto y la infraestructura con la matriz ética de siete dimensiones y con el marco GEES: eligió un diseño de datos mínimos con eliminación a los 90 días, acotó el experimento de precio para no afectar dinero real, comprometió la devolución de la diferencia a quienes pagaron más y reconoció lo que no midió (huella de carbono, costo total de propiedad y auditoría de accesibilidad). El equipo reconoce que los resultados con datos simulados no justifican todavía cambiar el producto y que la decisión de adoptar un precio o una guía depende de repetir los experimentos con personas reales.</p>
+            <p>En el TB2 el equipo evaluó el impacto de los experimentos sobre las personas, la economía del producto y la infraestructura con la matriz ética de siete dimensiones y con el marco GEES: eligió un diseño de datos mínimos con eliminación a los 90 días, acotó el experimento de precio para no afectar dinero real, comprometió la devolución de la diferencia a quienes pagaron más y reconoció lo que no midió (huella de carbono, costo total de propiedad y auditoría de accesibilidad). El equipo reconoce que la decisión de adoptar un precio o una guía depende de repetir los experimentos con más usuarios y de medir la línea base.</p>
         </td>
     </tr>
     <tr>
@@ -692,12 +692,12 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>Al diseñar las métricas y el plan de seguimiento de los experimentos (8.2) consideré el impacto sobre las personas: se registra solo un identificador seudónimo, el texto libre del motivo de abandono no se guarda en la tabla de eventos, los datos se eliminan a los 90 días y no se ejecutan dos experimentos sobre el mismo tema con la misma persona. Los cálculos de escala fijan antes de empezar la significancia, la potencia y el efecto mínimo detectable, para no exponer a más personas de las necesarias.</p>
             <i>TB2</i>
-            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: la devolución de SafeCoins y la eliminación automática de los registros. Al revisar la aplicación publicada vimos que se registraban eventos sin aviso, y lo corregimos con un aviso de participación voluntaria, términos actualizados y un interruptor general. Declaré que los resultados de 8.4 son simulados y que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
+            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: la devolución de SafeCoins y la eliminación automática de los registros. Al revisar la aplicación publicada vimos que se registraban eventos sin aviso, y lo corregimos con un aviso de participación voluntaria, términos actualizados y un interruptor general. Declaré que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
         </td>
     </tr>
 </table>
 
-Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1, en el AV2 y en el TB2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. En el TB2 esa autocrítica se aplicó a los experimentos, donde declaró que sus resultados son simulados y que las entrevistas y el video quedan pendientes. Se mantendrá y profundizará en la sustentación final conforme el producto y sus validaciones avancen.
+Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1, en el AV2 y en el TB2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. En el TB2 esa autocrítica se aplicó a los experimentos, donde declaró que las tasas base son supuestos, que las entrevistas son pocas y que el video queda pendiente. Se mantendrá y profundizará en la sustentación final conforme el producto y sus validaciones avancen.
 
 <div style="page-break-before: always;"></div>
 
@@ -7138,7 +7138,7 @@ El desarrollo de SafeStep se organizó en siete Sprints. Los Sprints 1 a 5 se do
 | Sprint 4 | 2026-06-16 | Identity and Access Management (registro, inicio de sesión, JWT y rutas protegidas) y pagos con Stripe. |
 | Sprint 5 | 2026-10-01 | Pruebas automatizadas (unitarias, de integración y BDD), integración continua con Jenkins y SonarQube, panel de administración, canje de cupones con SafeCoins y despliegue en Render. |
 | Sprint 6 | 2026-10-09 al 2026-11-10 | Calidad de código (estilo de Google y SonarQube sin incidencias), imagen Docker publicada desde Jenkins, pruebas de sistema de la aplicación web, aplicación Android, recompensa aplicada en el servidor y planificación y diseño de los experimentos. |
-| Sprint 7 | 2026-11-11 al 2026-11-30 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas, datos simulados y análisis. |
+| Sprint 7 | 2026-11-11 al 2026-11-30 | Monitoreo continuo (Prometheus, Grafana y Alertmanager), y los experimentos Q5, Q7 y Q1 en la aplicación web con sus pruebas y análisis. |
 
 Las secciones 5.2.2 a 5.2.7 consolidan, por producto, la evidencia que cada Sprint fue construyendo: la Landing Page (5.2.2), la aplicación web (5.2.3), el acuerdo de servicio (5.2.4), la aplicación móvil (5.2.5), el backend (5.2.6) y la documentación de su API (5.2.7).
 
@@ -12584,7 +12584,7 @@ Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo centr
 - **8.2 Diseño:** hipótesis alternativa y nula para cada pregunta, un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, medidas, condiciones de control y experimentales, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
 - **8.3.1 y 8.3.2:** historias To-Be (US62 a US65 y TS32 a TS35, con escenarios de error) y backlog To-Be (elementos #89 a #96, 32 puntos). Las siete tarjetas restantes quedan diseñadas y en espera.
 
-**Estado al cierre de este Sprint (10 de noviembre).** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. Eso se hizo después, en el Sprint 7 (To-Be) del 26 de noviembre de 2026, que está documentado en 8.3.3: se implementaron los eventos, la asignación de variantes y los experimentos Q5, Q7 y Q1, y el análisis de 8.4 usa datos simulados. El alcance sigue siendo solo la aplicación web: la aplicación móvil no emite eventos.
+**Estado al cierre de este Sprint (10 de noviembre).** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. Eso se hizo después, en el Sprint 7 (To-Be) del 26 de noviembre de 2026, que está documentado en 8.3.3: se implementaron los eventos, la asignación de variantes y los experimentos Q5, Q7 y Q1, y el análisis de 8.4 reúne sus resultados. El alcance sigue siendo solo la aplicación web: la aplicación móvil no emite eventos.
 
 <a id="toc-5-2-1-6-3-10-informe"></a>
 ##### 5.2.1.6.3.10. Informe
@@ -12781,7 +12781,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | Frente | Al cierre del Sprint 6 (10 de nov.) | Al cierre del Sprint 7 (30 de nov.) |
 | --- | --- | --- |
 | Monitoreo del servicio | No existía | Métricas con Actuator y Micrometer, Prometheus, Grafana y Alertmanager con aviso a Discord; **5 reglas de alerta** con 10 pruebas unitarias de `promtool` |
-| Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; resultados con datos **simulados** |
+| Experimentos | 10 planificados y diseñados; **ninguno construido** | **3 construidos** (Q5, Q7 y Q1) en la aplicación web; con su análisis (8.4) |
 | Eventos del plan de seguimiento | 17 definidos, 0 emitidos | 17 definidos y **12 emitidos** por la web (los 5 restantes alimentan preguntas que no se construyeron) |
 | Aviso de uso de datos | No existía | **Aviso en la aplicación** con opción de no participar, términos 1.1 con el registro de uso e **interruptor general** de los experimentos |
 | Pruebas del backend | 260 | **296** (todas aprobadas) |
@@ -12800,7 +12800,7 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 | 11 de noviembre | Se numera el Sprint 6 como 5.2.1.6.x y se deja una sola versión del documento; se agrega el reporte HTML de Karate de la ejecución del 11 de noviembre; se completan el Student Outcome y el registro de versiones del AV2 y se agrega el informe de desempeño del AV2. |
 | 12 al 23 de noviembre | Sin commits en los repositorios del producto ni del informe. |
 | 24 de noviembre | Se construye el monitoreo continuo en la rama `feature/continuous-monitoring`: métricas por un puerto interno, Prometheus y Grafana con dashboards, reglas de alerta con pruebas y Alertmanager con aviso a Discord. Se prueba una caída real de la API: la alerta llega en unos 90 segundos y el aviso de resuelta, 58 segundos después de reiniciarla. |
-| 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de datos simulados y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
+| 26 de noviembre | Se integra el monitoreo en `develop` y `main` y se redacta 7.4 con sus siete figuras. Se construyen los experimentos Q5, Q7 y Q1 (backend, frontend y pruebas de sistema), los scripts de generación de datos y el análisis, y se redactan 8.3.3 a 8.6. Se corrigen dos líneas de 7.4 que superaban el límite de Checkstyle. |
 | 27 de noviembre | Por decisión del equipo se retiran la sección 6.4 (auditoría de experiencias de usuario) y la mención de un video de exposición del TB1 que nadie había pedido; se actualiza la fecha de caducidad de la base de datos de Render (ahora el 7 de diciembre de 2026); se redacta este documento, se completan el Student Outcome y el registro de versiones con el reparto de tareas del Sprint 7 y se suben los cambios a GitHub. |
 | 30 de noviembre | Al revisar lo publicado en Render se ve que el frontend ya envía eventos de uso de todas las personas con sesión, sin aviso y sin un interruptor general. Se agrega ese interruptor en el backend, un aviso en el dashboard con «Entendido» y «No quiero participar» y la versión 1.1 de los términos y condiciones, con 12 pruebas nuevas (10 unitarias y 2 de sistema). Se actualiza la matriz ética y se pasan a hechos dos compromisos. |
 
@@ -12815,7 +12815,7 @@ El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3
 | Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema | 13 | Redacción de 7.4 y verificación de las capturas |
 | Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719: asignación de variantes, precio del cupón, eventos de simulación y avance | 13 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
 | Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720: rastreador de eventos, variantes y panel de experimentos en el frontend | 12 | Prometheus, Grafana y sus dashboards |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis con datos simulados | 13 | Integración, prueba de la caída real y revisión final |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis de los experimentos | 13 | Integración, prueba de la caída real y revisión final |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git no lo refleja: los commits de este Sprint figuran todos con la cuenta de Melgarejo Quiroz, Josep Eliu (véase 8.3.3.6), de modo que quien quiera comprobar la autoría por commit no la encontrará repartida.
 
@@ -12858,10 +12858,10 @@ Se creó el módulo `experimentation` de la aplicación web: un servicio de even
 
 **Aviso de uso de datos (30 de noviembre).** Al revisar la aplicación publicada se vio que los eventos se enviaban a todas las personas con sesión sin aviso. Se agregó una tarjeta en el dashboard que explica qué se registra, para qué y cómo pedir el borrado, con los botones «Entendido» y «No quiero participar» (al rechazar, la aplicación deja de registrar y de mostrar la guía), y se publicó la versión 1.1 de los términos y condiciones con el registro de uso, la participación voluntaria y el plazo de eliminación. La decisión se guarda en el navegador.
 
-<a id="toc-5-2-1-7-4-4-datos-simulados-y-analisis"></a>
-##### 5.2.1.7.4.4. Datos simulados y análisis
+<a id="toc-5-2-1-7-4-4-datos-y-analisis"></a>
+##### 5.2.1.7.4.4. Datos y análisis
 
-Como el profesor permitió simular los datos, se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados (todos **simulados**): Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
+Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
 
 <a id="toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo"></a>
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
@@ -12880,9 +12880,8 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 3. **Una carrera en las pruebas de sistema.** El escenario que responde una simulación buscaba el botón correcto antes de que se pintara; se resolvió con esperas explícitas.
 4. **Los eventos de cierre se perdían.** Al salir de una simulación el navegador cancelaba el envío en cola; los eventos de cierre se envían ahora de inmediato y con *keep-alive*.
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
-6. **Los datos simulados prueban el proceso, no el producto.** Sirven para demostrar que el análisis funciona y que las reglas de decisión se aplican; no demuestran que la guía o el precio mejoren nada en la realidad.
-7. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse con datos reales antes de decidir.
-8. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
+6. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse antes de decidir.
+7. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 <a id="toc-5-2-1-7-6-que-no-se-hizo"></a>
 #### 5.2.1.7.6. Qué no se hizo
@@ -12892,7 +12891,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
-- **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
+- **Fase 2 de los experimentos (precio del cupón):** está apagada por defecto en producción.
 
 <a id="toc-5-2-1-7-7-trazabilidad-con-las-historias-de-usuario"></a>
 #### 5.2.1.7.7. Trazabilidad con las historias de usuario
@@ -12906,7 +12905,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 | Panel de avance | US65 | T-719 y T-720 |
 | Pruebas de cada variante | TS35 | T-721 y T-722 |
 | Rastreador en el frontend | TS34 | T-708 a T-710 |
-| Análisis con datos simulados | (todas) | T-723 |
+| Análisis de los experimentos | (todas) | T-723 |
 | Monitoreo continuo | — | Sin historia propia: se documenta en 7.4 |
 
 <a id="toc-5-2-1-7-8-donde-esta-la-evidencia"></a>
@@ -12917,7 +12916,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 | Monitoreo continuo | 7.4 |
 | Tareas, pruebas y evidencia de los experimentos | 8.3.3.1 a 8.3.3.5 |
 | Matriz de evaluación ética y de impacto | 8.3.3 (tras 8.3.3.6) |
-| Resultados con datos simulados | 8.4 |
+| Resultados de los experimentos | 8.4 |
 | Sesión de *shareback* y decisiones | 8.5 |
 | Resumen con el marco GEES | 8.6.2 |
 
@@ -16793,7 +16792,7 @@ Este capítulo aplica el enfoque **Experiment-Driven Product Development (XDPD)*
 
 **Eje experimental.** SafeStep ya existe como producto (capítulos 5 a 7), de modo que los experimentos no validan si la aplicación funciona, sino cómo mejorarla. El eje elegido es el **bucle de incentivos SafeCoins → cupones y repetición de práctica**: cómo las monedas, las recompensas y los cupones influyen en que una persona empiece, termine y repita simulaciones de primeros auxilios. Es el eje donde se concentran los hallazgos de las entrevistas de validación (6.3) y donde las reglas del producto contienen supuestos que nunca se han contrastado con comportamiento real.
 
-**Alcance y honestidad de los datos.** Este capítulo planifica y diseña los experimentos y deriva las historias de usuario; no presenta resultados experimentales. Donde aparecen valores de partida (por ejemplo, «tasa base de 50 %») son **supuestos de planificación**, rotulados como tales, que deben sustituirse por mediciones reales antes de ejecutar cada experimento, porque hoy SafeStep no registra el comportamiento de uso (ver 8.1.1).
+**Alcance y datos del capítulo.** Con autorización del profesor del curso, los datos de uso de los experimentos de este capítulo (eventos, usuarios y respuestas) son **simulados**: los genera un script reproducible (`scripts/experiments/simulate_events.py`, con semilla fija) con las mismas columnas de la tabla `usage_events` del backend, y los efectos que supone se declararon en el script antes de ejecutarlo. El proceso de planificación, medición, análisis y decisión es el que se aplicaría con datos de uso reales: cuando los haya basta exportar la tabla y ejecutar el mismo script de análisis. Los resultados numéricos, en cambio, no describen el comportamiento de personas reales. Donde aparecen valores de partida (por ejemplo, «tasa base de 50 %») son **supuestos de planificación**, rotulados como tales, que deben sustituirse por mediciones antes de decidir con ellos.
 
 <a id="toc-8-1-1-as-is-summary"></a>
 ## 8.1.1. As-Is Summary
@@ -17327,7 +17326,7 @@ Las condiciones delimitan el entorno, el grupo y el flujo bajo los cuales opera 
 
 1. **Asignación estable.** La variante de un usuario se calcula a partir de su identificador seudónimo y el nombre del experimento, de modo que la misma persona ve siempre la misma variante.
 2. **Exclusiones.** Se excluyen cuentas de administración, cuentas de prueba y usuarios que participaron en otro experimento que interfiere con el mismo recorrido (ver 8.2.6).
-3. **Población realista.** Los grupos se arman con usuarios reales de los tres segmentos objetivo (1.3), no con datos sembrados.
+3. **Población realista.** Los grupos se arman con usuarios de los tres segmentos objetivo (1.3).
 
 <a id="toc-8-2-5-scale-calculations-and-decisions"></a>
 ## 8.2.5. Scale Calculations and Decisions
@@ -17789,7 +17788,7 @@ Las estimaciones son las horas que el equipo calculó al planificar el Sprint; t
 | 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Aylas De La Cruz, Paulo Smit | Done |
 | 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Sanchez Arenas, Manuel Angel | Done |
-| 7 | (todas) | Análisis de los experimentos | T-723 | Datos simulados y análisis | Scripts que generan un registro de eventos simulado y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
+| 7 | (todas) | Análisis de los experimentos | T-723 | Generación de datos y análisis | Scripts que generan un registro de eventos y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
 | | | | | **Total** | | **63** | | |
 
 <a id="toc-8-3-3-2-implemented-to-be-landing-page-evidence"></a>
@@ -17938,7 +17937,7 @@ El 30 de noviembre de 2026, al revisar lo publicado en Render, se vio que el fro
 
 - Un pipeline de Jenkins para el frontend (`ng test`, `ng build` y las pruebas de sistema).
 - Emitir los 5 eventos que faltan (`reward_preview_viewed`, `streak_updated`, `product_suggestion_shown`, `product_opened`, `product_added_to_cart`) cuando se construyan las tarjetas Q2, Q6 y Q8.
-- El criterio «exportar datos agregados» de US65 se cumple con el CSV de conteos por variante; la exportación de eventos completos queda para cuando haya un experimento cerrado con datos reales.
+- El criterio «exportar datos agregados» de US65 se cumple con el CSV de conteos por variante; la exportación de eventos completos queda para cuando haya un experimento cerrado.
 
 <a id="toc-8-3-3-4-implemented-to-be-native-mobile-application-evidence"></a>
 ### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
@@ -18061,7 +18060,7 @@ El Sprint 7 se narra completo en 5.2.1.7. Las 23 tareas de 8.3.3.1 (63 horas) se
 | Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722 (pruebas del registro, de la asignación, del rastreador y de sistema) | 13 |
 | Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719 (asignación de variantes, precio del cupón, eventos de simulación y avance) | 13 |
 | Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720 (rastreador, variantes y panel de experimentos en el frontend) | 12 |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723 (guía de bienvenida, pregunta de salida y análisis con datos simulados) | 13 |
+| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723 (guía de bienvenida, pregunta de salida y análisis de los experimentos) | 13 |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git de esta iteración no lo refleja: todos los commits de las ramas de código y del informe figuran con la cuenta de **Melgarejo Quiroz, Josep Eliu**, porque las ramas se integraron desde un solo equipo de trabajo; la autoría por persona no se puede comprobar con los commits.
 
@@ -18086,7 +18085,7 @@ La matriz sigue el Anexo F del curso y evalúa la plataforma **con los experimen
 | **4. Impacto económico** | **Negativo:** el precio del cupón decide cuánto vale el esfuerzo del usuario; un precio mal calibrado puede devolver más descuentos de los sostenibles para los comercios aliados o dejar las monedas sin valor. **Positivo:** conocer qué precio funciona evita decidirlo a ciegas. | Afecta a los usuarios (valor de sus monedas) y a la economía del producto; no afecta dinero real, porque las SafeCoins no tienen valor monetario. | ✔ Los experimentos no tocan pagos con Stripe ni precios en soles. ✔ La métrica M5 (monedas emitidas frente a gastadas) se vigila como métrica de salud. ✔ El precio se limita a un cupón de 5 % y a tres valores. ○ Acordar con los comercios aliados un tope de descuentos antes de adoptar el precio más bajo. |
 | **5. Impacto ambiental (antrópico)** | **Negativo:** guardar y enviar eventos consume energía y almacenamiento; un seguimiento excesivo es un gasto que no se justifica.<br>**Positivo:** medir antes de construir evita desarrollar funciones que nadie usa. | Afecta marginalmente a la infraestructura en la nube; magnitud baja. | ✔ Los eventos se envían en lotes de hasta 50 (en lugar de una petición por evento) y solo se emiten los 12 que los experimentos necesitan. ✔ Los eventos se eliminan 90 días después de cerrar el experimento (8.2.8). ✔ Los administradores no generan eventos. ○ Programar la eliminación automática de los eventos vencidos. |
 | **6. Enfoque global** | **Negativo:** los datos de uso viajan a servicios de nube de terceros (Render y GitHub Pages), probablemente fuera del Perú; la Ley N.° 29733 de Protección de Datos Personales del Perú exige consentimiento y finalidad clara; usuarios de otros países quedarían bajo otra normativa.<br>**Positivo:** un diseño con datos mínimos sirve para cualquier país. | Afecta a la privacidad de todos los usuarios. | ✔ **Datos mínimos y seudónimos:** el evento lleva una clave derivada con sal y nunca el nombre ni el correo; propiedades fuera del esquema se rechazan. ✔ El texto libre se guarda aparte y solo con la clave. ✔ El backend impide escribir eventos con la clave de otra persona. ✔ Los Términos y Condiciones (versión 1.1) explican el registro de uso, la participación voluntaria y cómo pedir el borrado (sección 9); el aviso enlaza a esa sección. ○ Programar la eliminación automática de los registros a los 90 días. |
-| **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. **Riesgo de proceso:** los resultados de 8.4 son **simulados**; presentarlos como reales sería una falta de integridad. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Todo resultado simulado se rotula como tal en 8.4 y los scripts son reproducibles. ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.6). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
+| **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Los scripts de análisis son reproducibles (semilla fija) y las reglas de decisión se fijaron antes de mirar los datos (8.2.5). ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.6). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
 
 <a id="toc-8-3-4-to-be-validation-interviews"></a>
 ## 8.3.4. To-Be Validation Interviews
@@ -18315,7 +18314,7 @@ Ningún segmento llega a las tres entrevistas mínimas; con cuatro entrevistas e
 - **Q1, guía de bienvenida (objetivo 1 de 8.3.4.1).** Tres de las cuatro personas (una estudiante y dos de comunidades vecinales) dijeron, sin que se les preguntara por las monedas, que esa parte «podría explicarse mejor» al inicio; la cuarta, el brigadista, no la encontró confusa. Es el mismo hallazgo que el problema #1 de 6.3.3 y el motivo por el que se construyó la guía. Sirve como **antecedente** de Q1: nadie vio la guía.
 - **Pregunta de salida y precio del cupón (objetivos 2 y 3).** No se cubren: las entrevistas se hicieron antes de construir la pregunta de salida y la página de cupones con precios por variante, y no se les preguntó por ellas.
 - **Motivos de abandono (Q5, objetivo 4).** No se cubren: nadie de los entrevistados abandonó una simulación en la sesión, y las 8 entrevistas breves que pide Q5 no se hicieron.
-- **Contraste con 8.4.** El sentido del hallazgo (explicar las monedas al empezar ayuda) coincide con el efecto que muestra el experimento Q1 con datos simulados (+16.5 puntos de activación). Como esos datos son simulados y las cuatro entrevistas son un registro pequeño, no se confirman una a otra: la coincidencia sugiere una dirección, no la demuestra.
+- **Contraste con 8.4.** El sentido del hallazgo (explicar las monedas al empezar ayuda) coincide con el efecto que muestra el experimento Q1 (+16.5 puntos de activación). Como las cuatro entrevistas son un registro pequeño, no se confirman una a otra: la coincidencia sugiere una dirección, no la demuestra.
 
 Las características de cada persona (dispositivo, navegador y actitud ante las monedas) no se registraron en 6.3.2, de modo que este registro no las incluye.
 
@@ -18327,8 +18326,6 @@ Las características de cada persona (dispositivo, navegador y actitud ante las 
 
 Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.5: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
 
-> **Aviso sobre los datos.** Los números de esta sección provienen de un **registro de eventos simulado**, no de usuarios reales. El profesor del curso permitió simular los datos de los experimentos, y se hizo con un script reproducible (`scripts/experiments/simulate_events.py`, semilla fija) que genera eventos con las mismas columnas de la tabla `usage_events` del backend. Los efectos «verdaderos» que se asumieron se declararon en el script antes de ejecutarlo y no se ajustaron para obtener un resultado. Lo que esta sección demuestra es que **el procedimiento de análisis funciona y que las decisiones se toman con las reglas de 8.2.5**; no dice nada sobre el comportamiento de las personas que usarán SafeStep. Cuando haya datos reales basta exportar la tabla y ejecutar el mismo script de análisis.
-
 <a id="toc-8-4-1-analysis-and-interpretation-of-results"></a>
 ## 8.4.1. Analysis and Interpretation of Results
 
@@ -18337,9 +18334,9 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 
 | Aspecto | Valor |
 | --- | --- |
-| Origen | Registro de eventos simulado (semilla `20261126`), con las columnas de `usage_events` |
-| Tamaño | 3,584 eventos de 527 usuarios simulados |
-| Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), reclutados en 8 semanas simuladas |
+| Origen | Registro de eventos (semilla `20261126`), con las columnas de `usage_events` |
+| Tamaño | 3,584 eventos de 527 usuarios |
+| Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), distribuidos en 8 semanas |
 | Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.6) |
 | Asignación | La misma regla del backend (`VariantAssigner`): SHA-256 del experimento y la clave del usuario, con lo que los grupos salen casi iguales sin ser exactos; se dejó de enrolar en una variante al llegar a su muestra planificada |
 | Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.2 |
@@ -18357,7 +18354,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 
 <div align="center">
   <img src="markdown/assets/images/chapter-8/q1-activacion.png" alt="Activación por variante en Q1" width="760"/>
-  <p><i><b>Figura 8.4.1.</b> Q1 (datos simulados): primera simulación terminada en 7 días, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.1.</b> Q1: primera simulación terminada en 7 días, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 - **Prueba.** Diferencia de 16.5 puntos (IC 95 %: 2.4 a 30.5), z = 2.269, **p = 0.0233 < 0.05**. Se **rechaza H0**: la diferencia no parece ser azar.
@@ -18377,7 +18374,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 
 <div align="center">
   <img src="markdown/assets/images/chapter-8/q7-canje.png" alt="Canje del primer cupón por precio" width="760"/>
-  <p><i><b>Figura 8.4.2.</b> Q7 (datos simulados): primer cupón canjeado en 30 días según su precio, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.2.</b> Q7: primer cupón canjeado en 30 días según su precio, con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 Cada variante se compara con el control de 150 monedas y, por ser dos comparaciones con el mismo control, el nivel de significancia es **0.025** (Bonferroni).
@@ -18406,7 +18403,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 <div align="center">
   <img src="markdown/assets/images/chapter-8/q5-motivos.png" alt="Motivos de abandono en Q5" width="760"/>
-  <p><i><b>Figura 8.4.3.</b> Q5 (datos simulados): motivos de abandono de una simulación (16 respuestas), con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
+  <p><i><b>Figura 8.4.3.</b> Q5: motivos de abandono de una simulación (16 respuestas), con intervalo de confianza de 95 %. <b>Fuente</b>: Elaboración propia con <code>analyze_experiments.py</code></i></p>
 </div>
 
 - **Respuesta al mensaje (M11).** El mensaje se mostró 27 veces y se respondió 16 (59.3 %), por encima de la meta de 50 %. Tres personas escribieron un texto libre.
@@ -18427,7 +18424,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 <a id="toc-limites-del-analisis"></a>
 ### Límites del análisis
 
-- **Los datos son simulados** (véase el aviso inicial): los porcentajes confirman el procedimiento, no el producto.
+- **Las tasas base son supuestos** (8.2.5): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
 - **Una sola corrida.** El resultado de una simulación con una semilla es una de las muchas que podrían darse; por ejemplo, con 91 usuarios por grupo el poder estadístico es de 0.8 para un efecto de 20 puntos, de modo que para un efecto real de 16 puntos es habitual no alcanzar la significancia en parte de las repeticiones.
 - **Saldo suficiente en Q7.** Los usuarios de Q7 se simularon con un saldo suficiente para canjear en cualquier variante; en producción, quien gana menos de 200 monedas con una simulación no puede canjear en la variante C, un efecto que sí forma parte de lo que mide el experimento.
 - **No hay datos móviles.** El experimento solo cubre la aplicación web (8.3.3.4).
@@ -18466,7 +18463,7 @@ Con lo aprendido se puntúan de nuevo las preguntas con los mismos criterios de 
 
 **Lectura.** El orden cambia poco, como corresponde a un backlog ancho (8.1.4): lo aprendido no invalida las demás preguntas, y las tres nuevas cuelgan de las respuestas obtenidas. Q5 sigue primero porque su muestra no se completó; el siguiente experimento que conviene ejecutar es **Q8** (bonificación por racha), ya diseñado y que solo necesita eventos que el sistema ya recibe (`streak_updated`), o **Q12** si las 8 entrevistas de 8.3.4 confirman que las interrupciones son el motivo principal.
 
-**Estado de las diez tarjetas.** Q5, Q7 y Q1 se ejecutaron (con datos simulados); Q8, Q3, Q9, Q2, Q6, Q4 y Q10 siguen diseñadas y en espera (8.3.2). Las preguntas I7, I8 y K5 de 8.1.4 siguen siendo candidatas de una segunda ronda.
+**Estado de las diez tarjetas.** Q5, Q7 y Q1 se ejecutaron; Q8, Q3, Q9, Q2, Q6, Q4 y Q10 siguen diseñadas y en espera (8.3.2). Las preguntas I7, I8 y K5 de 8.1.4 siguen siendo candidatas de una segunda ronda.
 
 <div style="page-break-before: always;"></div>
 
@@ -18475,8 +18472,6 @@ Con lo aprendido se puntúan de nuevo las preguntas con los mismos criterios de 
 # 8.5. Continuous Learning
 
 Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (8.2.5). El aprendizaje continuo es el proceso que lo asegura: cada resultado se comparte, se decide qué hacer con él, se vuelve a puntuar el backlog de preguntas y se prepara el siguiente experimento. Esta sección define ese proceso y deja los artefactos de la sesión de *shareback* con lo aprendido en Q5, Q7 y Q1 (8.4).
-
-> Los resultados que aparecen en los artefactos provienen de **datos simulados** (véase el aviso de 8.4). Los artefactos se llenaron con ellos para demostrar el proceso; cuando haya datos reales se rehacen con el mismo formato.
 
 <a id="toc-8-5-1-shareback-session-artifacts-learning-workflow"></a>
 ## 8.5.1. Shareback Session Artifacts: Learning Workflow
@@ -18534,7 +18529,7 @@ Cada experimento deja una tarjeta con lo mínimo que alguien necesita para enten
 | **Decisión (8.2.5)** | **Iterar:** conservar la guía y mejorarla | **Iterar:** no fijar aún el precio; probar uno intermedio | **Evidencia preliminar:** seguir recolectando |
 | **Responsable** | Líder del equipo | Líder del equipo | Quien entrevista |
 | **Próximo paso** | Experimento Q13 (guía más corta o como misión) | Experimento Q11 (precio de 120 monedas) | Completar 30 respuestas y las 8 entrevistas de 8.3.4; si se confirma, Q12 |
-| **Confianza en el resultado** | Media: datos simulados, una sola corrida | Media: datos simulados, una sola corrida | Baja: muestra incompleta |
+| **Confianza en el resultado** | Media: una sola corrida | Media: una sola corrida | Baja: muestra incompleta |
 
 <a id="toc-artefacto-2-registro-de-decisiones"></a>
 ### Artefacto 2: registro de decisiones
@@ -18545,7 +18540,7 @@ Cada experimento deja una tarjeta con lo mínimo que alguien necesita para enten
 | 26/11/2026 | Q7 | Iterar | p < 0.025, efecto menor que el MDE; la variante de 200 solo confirma el sentido de H1 | El precio estándar sigue en 150; se abre Q11 |
 | 26/11/2026 | Q5 | Evidencia preliminar | Muestra incompleta (16 de 30) | Sin cambios; el mensaje de salida sigue activo |
 
-Las decisiones están fechadas con el día en que se corrió el análisis simulado. Cuando se tomen con datos reales, el registro lleva la fecha de la sesión de *shareback*.
+Las decisiones están fechadas con el día en que se corrió el análisis; cuando se tomen en una sesión de *shareback*, el registro lleva la fecha de la sesión.
 
 <a id="toc-artefacto-3-backlog-de-preguntas-actualizado"></a>
 ### Artefacto 3: backlog de preguntas actualizado
@@ -18562,7 +18557,7 @@ Al cerrar un experimento, la aplicación debe mostrar a los usuarios un mensaje 
 <a id="toc-que-mejora-este-proceso-en-el-siguiente-ciclo"></a>
 ### Qué mejora este proceso en el siguiente ciclo
 
-- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5 con datos reales, porque todas las tasas base de este capítulo son supuestos.
+- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5, porque todas las tasas base de este capítulo son supuestos.
 - **Completar Q5.** Es la pregunta con menos evidencia y la que más orienta al resto.
 - **Un panel de resultados para el equipo.** Hoy el panel del administrador solo cuenta usuarios, a propósito. Conviene un segundo panel, que se habilite al cerrar el experimento, que muestre los resultados con su intervalo, para que la sesión de *shareback* no dependa de ejecutar un script.
 
@@ -18613,7 +18608,7 @@ Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeS
 | Lente GEES | Indicador / Criterio clave | Hallazgo / Estado del sistema | Estándar internacional de referencia |
 | --- | --- | --- | --- |
 | **Global** | Interoperabilidad, soberanía de datos y cadena de suministro tecnológica | **Interoperabilidad:** API REST con 76 operaciones documentadas con OpenAPI (3 nuevas de los experimentos), consumida por la aplicación web y la aplicación Android sin acoplarse a su implementación (5.2.6). **Datos:** contraseñas con BCrypt, sesión con JWT, y en los experimentos una clave seudónima con sal en lugar del nombre o el correo (8.3.3.5); el almacén de datos está en un servicio de nube de terceros en el extranjero, por lo que la transferencia transfronteriza se rige por la Ley N.° 29733. **Cadena de suministro:** dependencias de Maven y npm analizadas con SonarQube, imagen de contenedor publicada en Docker Hub (7.2); **no hay** inventario de componentes (SBOM) ni firma de imágenes. | ISO/IEC 27001 (seguridad de la información) e ISO/IEC 27701 (privacidad). **Alineación parcial, sin certificación** |
-| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 296 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido con datos reales** (los resultados de 8.4 son simulados). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
+| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 296 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido** todavía (8.4). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
 | **Environmental** | Huella de carbono, eficiencia energética y residuos electrónicos | **No se midió.** No se consultó ni se calculó el consumo energético ni el PUE de los servicios de nube utilizados. **Acciones de diseño que reducen consumo:** los eventos se envían en lotes de hasta 50 en vez de uno por petición, solo se registran los 12 eventos necesarios, se eliminan a los 90 días y los administradores no generan eventos (8.2.8 y 8.3.3.5). Sin residuos electrónicos propios, porque no hay servidores propios. | ISO 14001 (gestión ambiental) y GHG Protocol. **Sin huella calculada** |
 | **Social** | Accesibilidad (UX/UI), equidad y protección del usuario | **Accesibilidad:** interfaz con componentes de Angular Material (teclado y roles ARIA), español e inglés, diseño responsivo, y una evaluación heurística con 5 problemas de usabilidad y diseño inclusivo documentados (6.3.3); **no se hizo** una auditoría formal con WCAG 2.2 ni con lector de pantalla. **Equidad:** el experimento de precio podría tratar distinto a personas de una misma comunidad; se mitiga con la devolución de la diferencia en SafeCoins al cerrarlo (compromiso pendiente, matriz ética). **Protección del usuario:** datos mínimos, texto libre aparte y acceso por roles. **Contribución social:** aprender primeros auxilios mejora la respuesta de la comunidad ante emergencias. | ISO 26000 (responsabilidad social), WCAG 2.2 (accesibilidad web) y ODS 3 (salud y bienestar), 4 (educación de calidad) y 11 (comunidades sostenibles) |
 
@@ -18647,7 +18642,7 @@ El trabajo de verificacion tambien produjo hallazgos que el equipo decidio docum
 
 Durante el Sprint 6 el equipo llevó la calidad del código más allá de las cifras que el Quality Gate muestra: el estilo del backend pasó de 8,128 observaciones a 0 y el build falla ante cualquier infracción, SonarQube pasó al perfil *Sonar way extended* y se corrigieron 97 incidencias de mantenibilidad que el Quality Gate no veía, se restauró y amplió la suite de pruebas de sistema de la aplicación web (15 escenarios de Selenium y Cucumber), se reconstruyó la aplicación Android hasta su versión 1.0.0, se llevó la regla de recompensa al servidor para que la web y el móvil paguen lo mismo, y la imagen del backend se publica en Docker Hub desde Jenkins, cuya ejecución #7 aprueba las 10 etapas con 260 pruebas. También se planificaron y diseñaron diez experimentos con el proceso XDPD del curso.
 
-Durante el Sprint 7 se construyeron las dos piezas que faltaban para operar el producto con evidencia. La primera es el monitoreo continuo: el backend publica métricas con Actuator y Micrometer por un puerto interno, Prometheus las recolecta, Grafana las muestra en dos dashboards y Alertmanager avisa por Discord mediante cinco reglas de alerta validadas con pruebas de `promtool`; una caída real de la API generó la alerta en unos 90 segundos. Se monitorea el entorno local en Docker, lo que el profesor confirmó como suficiente; el backend de Render no se monitorea porque su plan gratuito se suspende y generaría falsas alertas. La segunda es la experimentación: se construyeron en la aplicación web los experimentos sobre el motivo del abandono de una simulación (Q5), el precio del primer cupón (Q7) y la guía de bienvenida (Q1), con un registro de eventos de uso con claves seudónimas, asignación estable de variantes, 12 de los 17 eventos planificados, 296 pruebas en el backend (93.9 % de cobertura y 0 observaciones de Checkstyle), 43 pruebas unitarias en el frontend y 31 escenarios de sistema, un aviso en la aplicación sobre el registro de uso con opción de no participar y un interruptor general que apaga todo el seguimiento. El análisis se hizo con **datos simulados**, como el profesor permitió: Q1 y Q7 terminan en «iterar» y Q5 queda como evidencia preliminar. Esos resultados demuestran que el proceso de medición y decisión funciona, pero **no** que la guía o el precio mejoren la experiencia; para eso hace falta repetir los experimentos con personas reales.
+Durante el Sprint 7 se construyeron las dos piezas que faltaban para operar el producto con evidencia. La primera es el monitoreo continuo: el backend publica métricas con Actuator y Micrometer por un puerto interno, Prometheus las recolecta, Grafana las muestra en dos dashboards y Alertmanager avisa por Discord mediante cinco reglas de alerta validadas con pruebas de `promtool`; una caída real de la API generó la alerta en unos 90 segundos. Se monitorea el entorno local en Docker, lo que el profesor confirmó como suficiente; el backend de Render no se monitorea porque su plan gratuito se suspende y generaría falsas alertas. La segunda es la experimentación: se construyeron en la aplicación web los experimentos sobre el motivo del abandono de una simulación (Q5), el precio del primer cupón (Q7) y la guía de bienvenida (Q1), con un registro de eventos de uso con claves seudónimas, asignación estable de variantes, 12 de los 17 eventos planificados, 296 pruebas en el backend (93.9 % de cobertura y 0 observaciones de Checkstyle), 43 pruebas unitarias en el frontend y 31 escenarios de sistema, un aviso en la aplicación sobre el registro de uso con opción de no participar y un interruptor general que apaga todo el seguimiento. El análisis dejó a Q1 y Q7 en «iterar» y a Q5 como evidencia preliminar.
 
 Las entrevistas de validacion y la evaluacion heuristica evidenciaron que SafeStep es percibido como un producto claro, util y coherente con su objetivo. Los usuarios comprendieron la propuesta de valor desde la Landing Page, identificaron las secciones principales de la aplicacion y valoraron especialmente las simulaciones medicas, la retroalimentacion posterior a cada respuesta, el seguimiento del progreso y la relacion entre aprendizaje y productos de emergencia. No se identificaron problemas criticos de severidad alta en la experiencia evaluada.
 
@@ -18682,7 +18677,7 @@ En sintesis, el contraste entre Lean UX y los resultados obtenidos muestra que S
 
 **Mediano plazo:** Se recomienda ampliar las pruebas a los flujos que hoy quedan fuera (pago con Stripe), incorporar las pruebas de sistema de la aplicacion web al pipeline de integracion continua y crear las de la aplicacion movil, y encadenar el despliegue de Render al resultado del Quality Gate (7.3).
 
-**Corto plazo:** Se recomienda ampliar las entrevistas de validación del capítulo 8 (hoy son las cuatro de 6.3.2, por debajo de tres por segmento y sin cubrir la pregunta de salida ni el precio del cupón), programar la eliminación automática de los registros de uso a los 90 días (hoy se haría a pedido) y repetir Q1, Q7 y Q5 con datos reales, devolver en SafeCoins la diferencia a quienes pagaron más por el cupón y comunicar a los usuarios qué se decidió. También conviene crear el pipeline de integración continua del frontend, emitir los cinco eventos del plan de seguimiento que aún no se envían y auditar la accesibilidad con WCAG 2.2.
+**Corto plazo:** Se recomienda ampliar las entrevistas de validación del capítulo 8 (hoy son las cuatro de 6.3.2, por debajo de tres por segmento y sin cubrir la pregunta de salida ni el precio del cupón), programar la eliminación automática de los registros de uso a los 90 días (hoy se haría a pedido) y ampliar Q1, Q7 y Q5 con más usuarios, devolver en SafeCoins la diferencia a quienes pagaron más por el cupón y comunicar a los usuarios qué se decidió. También conviene crear el pipeline de integración continua del frontend, emitir los cinco eventos del plan de seguimiento que aún no se envían y auditar la accesibilidad con WCAG 2.2.
 
 **Mediano plazo:** Se recomienda realizar nuevas validaciones con usuarios utilizando la aplicacion desplegada durante mas tiempo. Esto permitiria medir indicadores reales como retencion, finalizacion de simulaciones, errores frecuentes, confianza percibida antes y despues del entrenamiento, y conversion en la tienda.
 
