@@ -1,6 +1,6 @@
 # 8.4. Experiment Aftermath & Analysis
 
-Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.5: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
+Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.2: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
 
 ## 8.4.1. Analysis and Interpretation of Results
 
@@ -11,10 +11,10 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 | Origen | Registro de eventos (semilla `20261126`), con las columnas de `usage_events` |
 | Tamaño | 3,584 eventos de 527 usuarios |
 | Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), distribuidos en 8 semanas |
-| Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.6) |
+| Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.3) |
 | Asignación | La misma regla del backend (`VariantAssigner`): SHA-256 del experimento y la clave del usuario, con lo que los grupos salen casi iguales sin ser exactos; se dejó de enrolar en una variante al llegar a su muestra planificada |
-| Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.2 |
-| Verificación del análisis | `test_experiments.py`: reproduce a mano la prueba z y el intervalo de Wilson, y los tamaños de muestra de 8.2.5 (91 y 115) |
+| Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.1 |
+| Verificación del análisis | `test_experiments.py`: reproduce a mano la prueba z y el intervalo de Wilson, y los tamaños de muestra de 8.2.2 (91 y 115) |
 
 **Efectos asumidos al simular** (los números que el análisis debe recuperar con el ruido propio del muestreo): activación de 50 % sin guía y 66 % con guía; canje del primer cupón de 58 %, 42 % y 30 % con 100, 150 y 200 monedas; retención entre el día 2 y el 7 de 45 % en todos los grupos (43 % con 200 monedas); una respuesta al mensaje de salida de 55 % con la distribución de motivos 32, 18, 22, 18 y 10 %.
 
@@ -34,7 +34,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 - **Frente al MDE.** El MDE era de 20 puntos y la diferencia observada es de 16.5; el intervalo (2.4 a 30.5) incluye valores muy por debajo y por encima de 20. Con esta muestra no se puede afirmar que el efecto alcance lo que justifica el cambio.
 - **Medidas secundarias.** M13: la mediana del tiempo hasta la primera simulación terminada es de 28.0 horas con guía y 30.8 sin ella (diferencia pequeña y solo descriptiva). M14: el 37.4 % de quienes vieron la guía la omitió (34 de 91), dentro de la meta de 40 % o menos.
 - **Métrica de salud.** M4 (retención entre el día 2 y el 7): 38.5 % con guía frente a 39.6 % sin ella, una diferencia de −1.1 puntos (p = 0.879); no se deterioró más del margen de 5 puntos.
-- **Decisión (regla de 8.2.5): Iterar.** El efecto es significativo, pero menor que el MDE. La guía no daña nada y su costo de mantenimiento es bajo, por lo que se **conserva activa** mientras se rediseña (véase Q13 en 8.4.2): más de un tercio de los usuarios la omite, y acortarla o convertirla en una misión es la forma más barata de acercar el efecto al MDE.
+- **Decisión (regla de 8.2.2): Iterar.** El efecto es significativo, pero menor que el MDE. La guía no daña nada y su costo de mantenimiento es bajo, por lo que se **conserva activa** mientras se rediseña (véase Q13 en 8.4.2): más de un tercio de los usuarios la omite, y acortarla o convertirla en una misión es la forma más barata de acercar el efecto al MDE.
 
 ### Q7 — Precio del primer cupón (H1: 100 monedas sube el canje a 60 %; 200 lo reduce)
 
@@ -60,7 +60,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 - **Frente al MDE.** El precio de 100 monedas sube el canje 19.1 puntos, casi el MDE de 20, pero con un intervalo amplio (4.7 a 33.6).
 - **Métrica de salud M5 (economía de monedas).** Monedas emitidas entre monedas gastadas: 2.23 con 100, 2.10 con 150 y 2.41 con 200; todas dentro del rango deseado de 1.0 a 3.0. Bajar el precio no desbalancea la economía en este escenario.
 - **Métrica de salud M4 (retención).** Frente al control, +7.8 puntos con 100 monedas y −7.0 con 200 (IC 97.5 %: −20.8 a +6.9, p = 0.26). La variante de 200 monedas supera el margen de 5 puntos en la estimación, pero el intervalo incluye el cero; como esa variante no es candidata a adoptarse, no cambia la decisión.
-- **Decisión (regla de 8.2.5): Iterar.** El precio de 100 monedas mejora el canje de forma significativa pero algo por debajo del MDE. No se fija todavía como precio estándar: conviene probar un precio intermedio (Q11 en 8.4.2) antes de recalibrar los demás cupones. La variante de 200 monedas confirma el sentido de H1 y se descarta como opción de adopción.
+- **Decisión (regla de 8.2.2): Iterar.** El precio de 100 monedas mejora el canje de forma significativa pero algo por debajo del MDE. No se fija todavía como precio estándar: conviene probar un precio intermedio (Q11 en 8.4.2) antes de recalibrar los demás cupones. La variante de 200 monedas confirma el sentido de H1 y se descarta como opción de adopción.
 
 ### Q5 — Motivo del abandono (pregunta exploratoria, sin hipótesis)
 
@@ -79,13 +79,13 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 - **Respuesta al mensaje (M11).** El mensaje se mostró 27 veces y se respondió 16 (59.3 %), por encima de la meta de 50 %. Tres personas escribieron un texto libre.
 - **Paso de abandono (M12).** 6, 6, 9 y 6 abandonos en los pasos 1, 2, 3 y 4 (22.2, 22.2, 33.3 y 22.2 %): no hay un paso único donde se concentre el abandono.
-- **Suficiencia.** El criterio de 8.2.1 pide **30 respuestas** y 8 entrevistas, y hay **16**. La muestra es insuficiente, de modo que el resultado se informa como **evidencia preliminar**, sin sacar conclusiones.
+- **Suficiencia.** El criterio de 8.1.5 pide **30 respuestas** y 8 entrevistas, y hay **16**. La muestra es insuficiente, de modo que el resultado se informa como **evidencia preliminar**, sin sacar conclusiones.
 - **Qué se puede decir.** «Me interrumpieron» (31.2 %) supera el 30 % que la meta de M10 fija para actuar, pero su intervalo de confianza (14.2 a 55.6 %) es tan ancho que no se distingue de «no entendí cómo funcionan las monedas» ni de «es muy difícil» (25 %). Que las monedas generen confusión aparece en una de cada cuatro respuestas, lo que coincide con el problema #1 de la evaluación heurística de 6.3.3 y con la hipótesis detrás de Q1.
-- **Decisión.** Q5 **no se cierra**: se mantiene abierta hasta reunir 30 respuestas y completar las 8 entrevistas de 8.3.4. No tiene decisión de adopción (8.2.5); sus resultados alimentan el backlog de 8.4.2.
+- **Decisión.** Q5 **no se cierra**: se mantiene abierta hasta reunir 30 respuestas y completar las 8 entrevistas de 8.3.4. No tiene decisión de adopción (8.2.2); sus resultados alimentan el backlog de 8.4.2.
 
 ### Resumen de decisiones
 
-| Pregunta | Resultado | Decisión según 8.2.5 | Qué se hace |
+| Pregunta | Resultado | Decisión según 8.2.2 | Qué se hace |
 | --- | --- | --- | --- |
 | Q1 | p = 0.0233; +16.5 puntos frente a un MDE de 20; sin deterioro de M4 | **Iterar** | La guía sigue activa; se rediseña para bajar su omisión (Q13) |
 | Q7 | 100 frente a 150: p = 0.0036, +19.1 puntos; 200 frente a 150: p = 0.0202, −14.8 puntos | **Iterar** | No se fija todavía el precio estándar; se prueba un precio intermedio (Q11) |
@@ -93,11 +93,11 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 ### Límites del análisis
 
-- **Las tasas base son supuestos** (8.2.5): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
+- **Las tasas base son supuestos** (8.2.2): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
 - **Una sola corrida.** El resultado de una simulación con una semilla es una de las muchas que podrían darse; por ejemplo, con 91 usuarios por grupo el poder estadístico es de 0.8 para un efecto de 20 puntos, de modo que para un efecto real de 16 puntos es habitual no alcanzar la significancia en parte de las repeticiones.
 - **Saldo suficiente en Q7.** Los usuarios de Q7 se simularon con un saldo suficiente para canjear en cualquier variante; en producción, quien gana menos de 200 monedas con una simulación no puede canjear en la variante C, un efecto que sí forma parte de lo que mide el experimento.
 - **No hay datos móviles.** El experimento solo cubre la aplicación web (8.3.3.4).
-- **Elegibilidad.** La población de Q7 se acotó a quienes tenían al menos 100 monedas al ver los cupones, como define 8.2.4.
+- **Elegibilidad.** La población de Q7 se acotó a quienes tenían al menos 100 monedas al ver los cupones, como define 8.1.5.
 
 ## 8.4.2. Re-scored and Re-prioritized Question Backlog
 

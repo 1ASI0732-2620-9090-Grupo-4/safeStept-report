@@ -371,9 +371,9 @@ Total: 74 commits.
 | 08/11/2026 | `6bdb1c5` | docs(report): write 8.3.1 To-Be user stories and 8.3.2 To-Be product backlog |
 | 08/11/2026 | `bbaad8f` | docs(report): define a closed metric catalog in 8.2.2 and make every experiment card cite it |
 | 08/11/2026 | `b2bb125` | docs(report): add business and user outcomes to the raw material in 8.1.2 |
-| 08/11/2026 | `de51106` | docs(report): add the belief and the null-hypothesis template to each hypothesis in 8.2.1 |
-| 08/11/2026 | `438e6c4` | docs(report): add decision rules to the scale decisions in 8.2.5 |
-| 08/11/2026 | `c189ecc` | docs(report): compare data collection tools and justify the choice in 8.2.6 |
+| 08/11/2026 | `de51106` | docs(report): add the belief and the null-hypothesis template to each hypothesis in 8.1.5 |
+| 08/11/2026 | `438e6c4` | docs(report): add decision rules to the scale decisions in 8.2.2 |
+| 08/11/2026 | `c189ecc` | docs(report): compare data collection tools and justify the choice in 8.2.3 |
 | 08/11/2026 | `031d704` | docs(report): add error scenarios to the To-Be user stories in 8.3.1 |
 | 08/11/2026 | `6ec9a9a` | docs(report): write 4.4 mobile UX/UI design with wireframes, wireflows, mock-ups and user flows |
 | 08/11/2026 | `4ae348b` | docs(report): write 4.5 mobile prototyping with the Android prototype and the iOS scope |

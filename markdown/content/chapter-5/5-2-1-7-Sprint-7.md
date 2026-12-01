@@ -92,11 +92,11 @@ Se creó el módulo `experimentation` de la aplicación web: un servicio de even
 
 ##### 5.2.1.7.4.4. Datos y análisis
 
-Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
+Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.2. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
 
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
 
-- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.8 con el estado real de los eventos.
+- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.5 con el estado real de los eventos.
 - **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
 - **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
 - **Entrevistas del capítulo 8.** El diseño está en 8.3.4.1 y el registro de 8.3.4.2 usa las cuatro entrevistas de validación de 6.3.2 (1 de estudiantes, 2 de comunidades vecinales y 1 de brigadistas), por debajo de las tres mínimas por segmento; no se hicieron entrevistas nuevas ni se inventaron entrevistados.
@@ -109,7 +109,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 3. **Una carrera en las pruebas de sistema.** El escenario que responde una simulación buscaba el botón correcto antes de que se pintara; se resolvió con esperas explícitas.
 4. **Los eventos de cierre se perdían.** Al salir de una simulación el navegador cancelaba el envío en cola; los eventos de cierre se envían ahora de inmediato y con *keep-alive*.
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
-6. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse antes de decidir.
+6. **Las tasas base son supuestos.** Todas las tasas de 8.2.2 se tomaron como supuestos y deben medirse antes de decidir.
 7. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 #### 5.2.1.7.6. Qué no se hizo

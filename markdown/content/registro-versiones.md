@@ -74,7 +74,7 @@
     <tr>
         <td align="center">3.1</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo VIII: 8.2 Experiment Design (hipótesis con su hipótesis nula, catálogo cerrado de 24 métricas, medidas, condiciones, cálculos de escala, selección de métodos, metas y KPIs, y plan de seguimiento).</td>
+        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento) y, en 8.1.5, las tarjetas autosuficientes con las hipótesis, medidas, condiciones y escala de cada experimento.</td>
     </tr>
     <tr>
         <td align="center">3.2</td>

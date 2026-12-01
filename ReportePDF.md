@@ -350,14 +350,11 @@
     - [8.1.4. Question Backlog](#toc-8-1-4-question-backlog)
     - [8.1.5. Experiment Cards](#toc-8-1-5-experiment-cards)
   - [8.2. Experiment Design](#toc-8-2-experiment-design)
-    - [8.2.1. Hypotheses](#toc-8-2-1-hypotheses)
-    - [8.2.2. Domain Business Metrics](#toc-8-2-2-domain-business-metrics)
-    - [8.2.3. Measures](#toc-8-2-3-measures)
-    - [8.2.4. Conditions](#toc-8-2-4-conditions)
-    - [8.2.5. Scale Calculations and Decisions](#toc-8-2-5-scale-calculations-and-decisions)
-    - [8.2.6. Methods Selection](#toc-8-2-6-methods-selection)
-    - [8.2.7. Data Analytics: Goals, KPIs and Metrics Selection](#toc-8-2-7-data-analytics-goals-kpis-and-metrics-selection)
-    - [8.2.8. Web and Mobile Tracking Plan](#toc-8-2-8-web-and-mobile-tracking-plan)
+    - [8.2.1. Domain Business Metrics](#toc-8-2-1-domain-business-metrics)
+    - [8.2.2. Scale Calculations and Decisions](#toc-8-2-2-scale-calculations-and-decisions)
+    - [8.2.3. Methods Selection](#toc-8-2-3-methods-selection)
+    - [8.2.4. Data Analytics: Goals, KPIs and Metrics Selection](#toc-8-2-4-data-analytics-goals-kpis-and-metrics-selection)
+    - [8.2.5. Web and Mobile Tracking Plan](#toc-8-2-5-web-and-mobile-tracking-plan)
   - [8.3. Experimentation](#toc-8-3-experimentation)
     - [8.3.1. To-Be User Stories](#toc-8-3-1-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#toc-8-3-2-to-be-product-backlog)
@@ -466,7 +463,7 @@
     <tr>
         <td align="center">3.1</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo VIII: 8.2 Experiment Design (hipótesis con su hipótesis nula, catálogo cerrado de 24 métricas, medidas, condiciones, cálculos de escala, selección de métodos, metas y KPIs, y plan de seguimiento).</td>
+        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento) y, en 8.1.5, las tarjetas autosuficientes con las hipótesis, medidas, condiciones y escala de cada experimento.</td>
     </tr>
     <tr>
         <td align="center">3.2</td>
@@ -12741,9 +12738,9 @@ Total: 74 commits.
 | 08/11/2026 | `6bdb1c5` | docs(report): write 8.3.1 To-Be user stories and 8.3.2 To-Be product backlog |
 | 08/11/2026 | `bbaad8f` | docs(report): define a closed metric catalog in 8.2.2 and make every experiment card cite it |
 | 08/11/2026 | `b2bb125` | docs(report): add business and user outcomes to the raw material in 8.1.2 |
-| 08/11/2026 | `de51106` | docs(report): add the belief and the null-hypothesis template to each hypothesis in 8.2.1 |
-| 08/11/2026 | `438e6c4` | docs(report): add decision rules to the scale decisions in 8.2.5 |
-| 08/11/2026 | `c189ecc` | docs(report): compare data collection tools and justify the choice in 8.2.6 |
+| 08/11/2026 | `de51106` | docs(report): add the belief and the null-hypothesis template to each hypothesis in 8.1.5 |
+| 08/11/2026 | `438e6c4` | docs(report): add decision rules to the scale decisions in 8.2.2 |
+| 08/11/2026 | `c189ecc` | docs(report): compare data collection tools and justify the choice in 8.2.3 |
 | 08/11/2026 | `031d704` | docs(report): add error scenarios to the To-Be user stories in 8.3.1 |
 | 08/11/2026 | `6ec9a9a` | docs(report): write 4.4 mobile UX/UI design with wireframes, wireflows, mock-ups and user flows |
 | 08/11/2026 | `4ae348b` | docs(report): write 4.5 mobile prototyping with the Android prototype and the iOS scope |
@@ -12861,12 +12858,12 @@ Se creó el módulo `experimentation` de la aplicación web: un servicio de even
 <a id="toc-5-2-1-7-4-4-datos-y-analisis"></a>
 ##### 5.2.1.7.4.4. Datos y análisis
 
-Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.5. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
+Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un registro de eventos con una semilla fija (20261126) y calculan las métricas, las pruebas de hipótesis y la decisión de cada experimento con las reglas de 8.2.2. Resultados: Q1 y Q7 terminan en «Iterar» y Q5, con 16 de 30 respuestas, queda como evidencia preliminar. Detalle en 8.4.
 
 <a id="toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo"></a>
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
 
-- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.8 con el estado real de los eventos.
+- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.5 con el estado real de los eventos.
 - **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
 - **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
 - **Entrevistas del capítulo 8.** El diseño está en 8.3.4.1 y el registro de 8.3.4.2 usa las cuatro entrevistas de validación de 6.3.2 (1 de estudiantes, 2 de comunidades vecinales y 1 de brigadistas), por debajo de las tres mínimas por segmento; no se hicieron entrevistas nuevas ni se inventaron entrevistados.
@@ -12880,7 +12877,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 3. **Una carrera en las pruebas de sistema.** El escenario que responde una simulación buscaba el botón correcto antes de que se pintara; se resolvió con esperas explícitas.
 4. **Los eventos de cierre se perdían.** Al salir de una simulación el navegador cancelaba el envío en cola; los eventos de cierre se envían ahora de inmediato y con *keep-alive*.
 5. **Un jar en ejecución rompe el empaquetado.** `mvn verify` falló porque el backend de las pruebas de sistema seguía corriendo; hay que detenerlo antes.
-6. **Las tasas base son supuestos.** Todas las tasas de 8.2.5 se tomaron como supuestos y deben medirse antes de decidir.
+6. **Las tasas base son supuestos.** Todas las tasas de 8.2.2 se tomaron como supuestos y deben medirse antes de decidir.
 7. **El registro no dependía de ningún experimento activo.** El frontend enviaba eventos de uso siempre que había una sesión, y el backend los guardaba aunque los dos experimentos estuvieran apagados. Se vio al revisar la aplicación publicada, no en las pruebas. La corrección fue un interruptor general y un aviso con opción de no participar; la lección es revisar lo publicado, no solo lo que pasan las pruebas.
 
 <a id="toc-5-2-1-7-6-que-no-se-hizo"></a>
@@ -16788,7 +16785,7 @@ Las alertas con `severity="critical"` siguen una ruta propia, más rápida y con
 <a id="toc-8-1-experiment-planning"></a>
 # 8.1. Experiment Planning
 
-Este capítulo aplica el enfoque **Experiment-Driven Product Development (XDPD)** de Paul Rissen a SafeStep. En XDPD la pregunta, y no la solución, es el punto de partida: primero se reúne la materia prima (ideas, afirmaciones, supuestos y vacíos de conocimiento), luego se formulan preguntas que se pueden responder con un experimento, se priorizan y, por cada pregunta, se redacta una **Experiment Card**. La planificación termina ahí; el diseño detallado de cada experimento está en 8.2 y las historias de usuario que se derivan de las preguntas priorizadas en 8.3.
+Este capítulo aplica el enfoque **Experiment-Driven Product Development (XDPD)** de Paul Rissen a SafeStep. En XDPD la pregunta, y no la solución, es el punto de partida: primero se reúne la materia prima (ideas, afirmaciones, supuestos y vacíos de conocimiento), luego se formulan preguntas que se pueden responder con un experimento, se priorizan y, por cada pregunta, se redacta una **Experiment Card**. Siguiendo el plan de experimentación XDPD de la clase, la tarjeta de cada experimento es **autosuficiente**: reúne en siete campos numerados la pregunta, la motivación, lo más simple útil, la hipótesis, las medidas, las condiciones y la escala, de modo que el diseño de cada experimento se lee en un solo lugar (8.1.5). La sección 8.2 reúne lo que es común a todos (catálogo de métricas, cálculos y reglas de decisión, métodos y herramienta, indicadores y plan de seguimiento) y las historias de usuario que se derivan de las preguntas priorizadas están en 8.3. La estructura recorre tres tramos del libro de Rissen: la planificación (8.1.1 a 8.1.4), las hipótesis, las medidas y las condiciones (campos 4 a 6 de cada tarjeta) y la escala y el método (campos 3 y 7).
 
 **Eje experimental.** SafeStep ya existe como producto (capítulos 5 a 7), de modo que los experimentos no validan si la aplicación funciona, sino cómo mejorarla. El eje elegido es el **bucle de incentivos SafeCoins → cupones y repetición de práctica**: cómo las monedas, las recompensas y los cupones influyen en que una persona empiece, termine y repita simulaciones de primeros auxilios. Es el eje donde se concentran los hallazgos de las entrevistas de validación (6.3) y donde las reglas del producto contienen supuestos que nunca se han contrastado con comportamiento real.
 
@@ -16832,16 +16829,23 @@ Este capítulo aplica el enfoque **Experiment-Driven Product Development (XDPD)*
 <a id="toc-8-1-2-raw-material-assumptions-knowledge-gaps-ideas-claims"></a>
 ## 8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims
 
+El material bruto es el punto de partida: se reúne primero, se descubren las premisas que esconde y solo después se preparan las preguntas.
+
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/flujo-materia-prima.png" alt="De la materia prima a la tarjeta de experimento" width="900"/>
+  <p><i><b>Figura 8.1.1.</b> Del material bruto a la tarjeta de experimento: descubrir las premisas, preparar las preguntas, priorizarlas y redactar la tarjeta. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
 La materia prima se clasificó en las cuatro categorías de XDPD. Cada elemento lleva un código (I, C, A, K) y su origen, para que cada pregunta de 8.1.3 sea rastreable.
 
 <a id="toc-business-outcomes-y-user-outcomes"></a>
 ### Business Outcomes y User Outcomes
 
-Antes de reunir la materia prima se declara qué esperamos lograr, como negocio y como usuarios. Los resultados de negocio llevan una meta numérica y se vinculan con las métricas que 8.2.2 define; las metas que dependen de una tasa base son supuestos de planificación, rotulados como tales.
+Antes de reunir la materia prima se declara qué esperamos lograr, como negocio y como usuarios. Los resultados de negocio llevan una meta numérica y se vinculan con las métricas que 8.2.1 define; las metas que dependen de una tasa base son supuestos de planificación, rotulados como tales.
 
 **Business Outcomes.** Como startup, tras los experimentos queremos:
 
-| Código | Resultado de negocio | Métrica (8.2.2) | Meta |
+| Código | Resultado de negocio | Métrica (8.2.1) | Meta |
 | --- | --- | --- | --- |
 | BO1 | Que los usuarios nuevos empiecen a practicar desde la primera semana | M1 Activación | Al menos 70 % termina una simulación en 7 días (base supuesta: 50 %) |
 | BO2 | Que la práctica sea regular y no un uso aislado | M3 Regularidad | Pasar de 3 a 4 días con práctica en 14 días (base supuesta) |
@@ -16917,6 +16921,11 @@ Cosas que el equipo sabe que no sabe.
 
 Cada pregunta se formuló con las cinco W y una H, se clasificó como **guiada por una creencia** (*belief-led*, hay una premisa que contrastar) o **exploratoria** (no hay creencia previa) y se vinculó con su materia prima. Cubren los cuatro tipos de material y las seis preguntas del método.
 
+<div align="center">
+  <img src="markdown/assets/images/chapter-8/tipos-de-pregunta.png" alt="Preguntas guiadas por una creencia y exploratorias" width="900"/>
+  <p><i><b>Figura 8.1.2.</b> Las dos clases de pregunta: las guiadas por una creencia llevan hipótesis alterna y nula; las exploratorias no llevan hipótesis. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
 | ID | W/H | Tipo | Materia prima | Pregunta |
 | --- | --- | --- | --- | --- |
 | Q1 | How | Belief-led | I1, A1, 6.3 (1) | ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días? |
@@ -16938,14 +16947,14 @@ Cada pregunta se formuló con las cinco W y una H, se clasificó como **guiada p
 <a id="toc-matriz-de-priorizacion"></a>
 ### Matriz de priorización
 
-Cada pregunta se puntuó de 1 a 5 en los cuatro criterios de XDPD, donde un número mayor significa mayor importancia de responderla:
+Cada pregunta se puntuó en una escala discreta de 1 a 5 en los cuatro criterios de XDPD:
 
-- **Confianza (C):** cuánta certeza tiene el equipo de ya conocer la respuesta.
-- **Riesgo (R):** el daño si la premisa es falsa o si no se responde pronto.
-- **Impacto (I):** el beneficio para el producto y los usuarios si se conoce la respuesta.
-- **Interés (IN):** el apetito del equipo por responderla.
+- **Confianza (C):** certeza del equipo en conocer la respuesta actual (menor puntaje = mayor necesidad de investigación).
+- **Riesgo (R):** costo o peligro para el producto si la premisa subyacente es falsa.
+- **Impacto (I):** magnitud del beneficio para el producto o los usuarios si la pregunta se resuelve.
+- **Interés (IN):** motivación del equipo por responder la pregunta.
 
-`Stotal = C + R + I + IN`. En un empate se prioriza el mayor Riesgo y, si persiste, el mayor Impacto.
+`Stotal = C + R + I + IN`. **Regla de desempate (XDPD):** en un empate se prioriza el mayor Riesgo y, si persiste, el mayor Impacto.
 
 | Prioridad | ID | Pregunta corta | C | R | I | IN | Total | Criterio de orden |
 | :-: | --- | --- | :-: | :-: | :-: | :-: | :-: | --- |
@@ -16970,177 +16979,339 @@ Se mantiene un **backlog ancho** (*broad backlog*): las 10 preguntas sondean ár
 <a id="toc-8-1-5-experiment-cards"></a>
 ## 8.1.5. Experiment Cards
 
-Se redacta una tarjeta por pregunta, con el formato de XDPD. El **anverso** contiene la pregunta, el motivo (*why*), lo más simple útil que se hará (*what*) y la hipótesis. El **reverso** contiene las medidas, las condiciones y la escala con su método. Las hipótesis alternativas y nulas se desarrollan en 8.2.1, las medidas en 8.2.3, las condiciones en 8.2.4 y los cálculos de escala en 8.2.5; aquí se resumen para que cada tarjeta se pueda leer sola. **Toda medida de una tarjeta es una métrica definida en 8.2.2** y se cita por su código (M1 a M24); no se usan métricas que no estén definidas allí. Las cifras de partida marcadas con «(supuesto)» deben medirse antes de ejecutar el experimento (8.2.5).
+La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de ejecutar un experimento. Cada una es **autosuficiente**: se puede leer sola, sin consultar otra sección. Tiene dos caras y siete campos numerados, y las diez se presentan en orden de prioridad (8.1.4).
+
+| Cara | N.° | Campo | Qué contiene | Criterio que cumple |
+| --- | :-: | --- | --- | --- |
+| Anverso | 1 | QUESTION | La pregunta, redactada con las cinco W y una H | Es una pregunta y no una solución |
+| Anverso | 2 | WHY | La motivación del negocio y del equipo | Justifica el esfuerzo del experimento |
+| Anverso | 3 | WHAT | Lo más simple útil: el objeto de indagación y, por separado, el método, con la alternativa descartada | El método más económico que alcanza el MDE sin contaminar los datos |
+| Anverso | 4 | HYPOTHESIS | H1 y H0 con su decisión, solo en las preguntas guiadas por una creencia; «sin hipótesis» en las exploratorias | Testeable, falseable y medible; la hipótesis se prueba, no se valida |
+| Reverso | 5 | MEASURES | La métrica primaria representativa, las complementarias y las métricas de salud (*Do No Harm*) con su umbral | Representativa, proporcional y frugal; toda medida es una métrica de 8.2.1 |
+| Reverso | 6 | CONDITIONS | El control (A) y el tratamiento (B), o los criterios de inclusión y exclusión; cómo se asigna | El control actúa suponiendo que H0 es cierta |
+| Reverso | 7 | SCALE & RIGOR | α, poder, MDE, tamaño de muestra, ventana y duración, regla de no-peeking, efecto novedad y método | Calculado antes de empezar con las fórmulas de 8.2.2 |
+
+**Reglas comunes a todas las tarjetas.**
+
+- **Una hipótesis se prueba, no se valida.** El experimento no busca demostrar H1, sino reunir evidencia suficiente para rechazar H0: si el valor p es menor que el nivel de significancia y la diferencia alcanza el MDE, se rechaza H0.
+- **Toda medida es una métrica definida en 8.2.1** y se cita por su código (M1 a M24); no se usan métricas que no estén definidas allí.
+- **Métricas de salud en todas las tarjetas.** Incluso las exploratorias llevan una métrica *Do No Harm*, para comprobar que registrar los datos no daña la experiencia.
+- **Asignación estable.** La variante de un usuario se calcula a partir de su identificador seudónimo y el nombre del experimento, de modo que la misma persona ve siempre la misma variante.
+- **Exclusiones comunes.** Se excluyen las cuentas de administración, las cuentas de prueba y los usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3).
+- **Valores «(supuesto)».** Las tasas base y las desviaciones estándar no son mediciones: deben medirse con un experimento de línea base antes de ejecutar (8.2.2).
 
 <a id="toc-experiment-card-1-prioridad-1-q5-motivo-del-abandono-de-una-simulacion"></a>
 ### Experiment Card 1 (Prioridad 1) — Q5: Motivo del abandono de una simulación
 
-**Anverso**
+**Tipo:** Exploratoria · **W/H:** Why · **Materia prima:** K3, A5, I6
 
-- **Pregunta:** ¿Por qué abandonan los usuarios una simulación después de iniciarla y antes de completar sus cuatro pasos?
-- **Why:** Cada simulación abandonada es práctica perdida y recompensa que nunca se cobra. Si el abandono se debe a la dificultad, a la duración o a no entender el sistema de monedas, las soluciones son distintas; sin saber la causa, cualquier cambio al bucle de incentivos es una apuesta.
-- **What (lo más simple útil):** Un mensaje no bloqueante de una pregunta que aparece cuando el usuario sale de una simulación a medias, con cinco opciones fijas y un campo de texto libre opcional, más entrevistas breves a quienes acepten.
-- **Hipótesis:** Pregunta exploratoria. Se busca descubrir las causas sin imponer una explicación previa.
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Por qué abandonan los usuarios una simulación después de iniciarla y antes de completar sus cuatro pasos?
+2. **WHY.** Cada simulación abandonada es práctica perdida y recompensa que nunca se cobra. Si el abandono se debe a la dificultad, a la duración o a no entender el sistema de monedas, las soluciones son distintas; sin saber la causa, cualquier cambio al bucle de incentivos es una apuesta.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* las causas del abandono de una simulación. *Método:* un mensaje no bloqueante de una pregunta que aparece cuando la persona sale de una simulación a medias, con cinco opciones fijas y un campo de texto libre opcional, más entrevistas breves a quienes acepten (método mixto). *Por qué es lo más simple útil:* pregunta en el momento exacto del abandono, cuando el motivo está fresco, y las entrevistas profundizan. *Alternativa descartada:* encuesta posterior por correo, con menor respuesta y recuerdo impreciso.
+4. **HYPOTHESIS.** **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre los motivos del abandono. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta. *Qué se espera descubrir:* las causas del abandono (duración, dificultad, falta de comprensión del sistema, interrupción u otras). *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
-- **Medidas.** Principal: M10 (motivos de abandono). Secundarias: M11 (respuesta al mensaje de salida) y M12 (paso de abandono). Salud: M9 (abandono de simulaciones).
-- **Condiciones.** Gatillo: persona que sale de una simulación después de responder al menos un paso y sin terminarla. Herramienta: una pregunta con cinco opciones (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y texto libre.
-- **Escala y método.** Al menos 30 respuestas y 8 entrevistas breves; duración hasta alcanzar esas cifras o 6 semanas. Método mixto: mensaje contextual dentro de la aplicación y entrevistas.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M10 (motivos de abandono, porcentaje por motivo).
+   - *Métricas complementarias:* M11 (respuesta al mensaje de salida) y M12 (paso de abandono).
+   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): el mensaje no debe empeorarlo más de 5 puntos frente a la línea base; M11 ≥ 50 % (supuesto): si cae por debajo, el mensaje resulta intrusivo y se rediseña.
+6. **CONDITIONS.** *Criterio de inclusión (gatillo):* persona que sale de una simulación después de responder al menos un paso y sin terminarla. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; entran todos los que cumplen el gatillo. *Herramienta:* una pregunta con cinco opciones (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y texto libre opcional.
+7. **SCALE & RIGOR.**
+   - **Muestra y granularidad:** 30 respuestas y 8 entrevistas breves, o hasta que las respuestas nuevas dejen de aportar categorías (saturación).
+   - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
+   - **Ventana temporal:** hasta reunir esas cifras o 6 semanas. Entra a la población el 16 % de los usuarios nuevos (inician, abandonan y responden): 6.2 semanas con 30 usuarios nuevos por semana y 1.9 con 100.
+   - **Control de sesgos:** análisis temático inductivo de las respuestas libres y de las entrevistas, para identificar patrones por encima de anécdotas; el texto libre se revisa antes de citarse.
+   - **Método:** mixto (mensaje en la aplicación y entrevistas).
 
 <a id="toc-experiment-card-2-prioridad-2-q7-costo-del-primer-cupon"></a>
 ### Experiment Card 2 (Prioridad 2) — Q7: Costo del primer cupón
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** What · **Materia prima:** A3, C1
 
-- **Pregunta:** ¿Qué costo del cupón de 5 % en toda la tienda (100, 150 o 200 SafeCoins) maximiza la proporción de usuarios elegibles que canjean su primer cupón en 30 días?
-- **Why:** Las monedas solo motivan si tienen un destino alcanzable. El costo actual de 150 monedas se fijó sin datos: si es muy alto, nadie canjea y las monedas pierden sentido; si es muy bajo, los cupones se regalan.
-- **What:** Asignar al azar a cada usuario nuevo uno de tres precios para el cupón de 5 % y medir cuántos canjean su primer cupón.
-- **Hipótesis (H1):** El precio de 100 monedas aumentará en 20 puntos porcentuales (40 % → 60 %, supuesto) la proporción de canje frente al precio actual de 150, y el de 200 la reducirá. **Hipótesis nula (H0):** el precio del cupón no produce diferencias significativas en la proporción de canje (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Qué costo del cupón de 5 % en toda la tienda (100, 150 o 200 SafeCoins) maximiza la proporción de usuarios elegibles que canjean su primer cupón en 30 días?
+2. **WHY.** Las monedas solo motivan si tienen un destino alcanzable. El costo actual de 150 monedas se fijó sin datos: si es muy alto, nadie canjea y las monedas pierden sentido; si es muy bajo, los cupones se regalan.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto del precio del cupón sobre el canje. *Método:* asignar al azar a cada usuario nuevo uno de tres precios para el cupón de 5 % (prueba A/B/C) y medir cuántos canjean su primer cupón. *Por qué es lo más simple útil:* el precio es un parámetro del backend; una prueba controlada aísla su efecto. *Alternativa descartada:* preguntar a los usuarios cuánto pagarían, porque las respuestas declaradas no predicen la conducta.
+4. **HYPOTHESIS.** *Premisa (belief):* A3, el precio del cupón decide si las monedas se perciben alcanzables y motivan a seguir practicando. **H1:** el precio de 100 SafeCoins aumentará la proporción de usuarios elegibles que canjean su primer cupón en 30 días de 40 % a 60 % (supuesto) frente al precio actual de 150, y el de 200 la reducirá. **H0:** el precio del cupón no produce diferencias significativas en la proporción de canje en 30 días (p ≥ α). *Plantilla XDPD:* creemos que un precio menor para el primer cupón aumenta el canje; la evidencia se reflejará en la proporción de usuarios elegibles que canjean en 30 días (M6), bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas. *Verificación:* testeable (la asignación aleatoria de precio es una configuración del backend), falseable (si la proporción de canje no difiere, se mantiene H0) y medible (canje registrado en 30 días). *Decisión si se rechaza H0:* fijar como precio estándar del primer cupón el de la variante ganadora y recalibrar los demás cupones.
 
-- **Medidas.** Principal: M6 (canje del primer cupón). Secundarias: M18 (monedas ganadas por usuario) y M19 (saldo sin gastar). Salud: M5 (economía de monedas) y M4 (retención).
-- **Condiciones.** Control (B): 150 monedas. Variante A: 100 monedas. Variante C: 200 monedas. Población: usuarios nuevos que ganaron al menos 100 monedas.
-- **Escala y método.** 115 usuarios elegibles por variante (345 en total), α = 0.025 por comparación (corrección de Bonferroni para dos comparaciones), potencia 0.80, MDE de 20 puntos. Duración: 30 días después de que cada usuario se vuelve elegible. Método: prueba A/B/C.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M6 (canje del primer cupón).
+   - *Métricas complementarias:* M18 (monedas ganadas por usuario) y M19 (saldo sin gastar).
+   - *Métricas de salud (Do No Harm):* M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0; M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** *Control (B):* 150 monedas, el precio actual. *Tratamiento 1 (A):* 100 monedas. *Tratamiento 2 (C):* 200 monedas. *Criterio de inclusión:* usuarios nuevos que ganaron al menos 100 monedas. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, un tercio por variante, fija desde el registro.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.025 por comparación (corrección de Bonferroni para dos comparaciones con el mismo control).
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +20 puntos (relativo +50 %) sobre una tasa base de 40 % (supuesto).
+   - **Tamaño muestral (n):** 115 usuarios elegibles por variante (345 en total).
+   - **Ventana y duración:** 30 días desde que cada usuario se vuelve elegible. Entra a la población el 50 % de los usuarios nuevos: 27.3 semanas con 30 usuarios nuevos por semana y 11.2 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** no aplica; el canje es una decisión de compra de una sola vez.
+   - **Método:** prueba A/B/C con asignación aleatoria.
 
 <a id="toc-experiment-card-3-prioridad-3-q1-guia-de-bienvenida-y-primera-simulacion"></a>
 ### Experiment Card 3 (Prioridad 3) — Q1: Guía de bienvenida y primera simulación
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** How · **Materia prima:** I1, A1, 6.3 (1)
 
-- **Pregunta:** ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días?
-- **Why:** La validación (6.3) mostró que el sistema de monedas no se entiende bien al principio. Si esa falta de comprensión frena la primera simulación, es el punto de mayor pérdida de todo el embudo.
-- **What:** Mostrar a la mitad de los usuarios nuevos una tarjeta breve en el dashboard, con tres pasos y un botón para omitirla; la otra mitad ve el dashboard actual.
-- **Hipótesis (H1):** Los usuarios que ven la guía terminarán su primera simulación en una proporción 20 puntos porcentuales mayor (50 % → 70 %, supuesto) que quienes no la ven. **Hipótesis nula (H0):** la guía no produce diferencias significativas en la proporción de primera simulación terminada (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días?
+2. **WHY.** La validación (6.3) mostró que el sistema de monedas no se entiende bien al principio. Si esa falta de comprensión frena la primera simulación, es el punto de mayor pérdida de todo el embudo.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la guía de bienvenida sobre la activación. *Método:* mostrar a la mitad de los usuarios nuevos una tarjeta breve en el dashboard, con tres pasos y un botón para omitirla; la otra mitad ve el dashboard actual (prueba A/B). *Por qué es lo más simple útil:* una tarjeta con interruptor de variante; no cambia la lógica de negocio. *Alternativa descartada:* entrevistas de usabilidad, que no estiman proporciones.
+4. **HYPOTHESIS.** *Premisa (belief):* I1 y A1, quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones. **H1:** los usuarios nuevos que ven la guía de tres pasos terminarán su primera simulación en los primeros 7 días en una proporción 20 puntos mayor (50 % → 70 %, supuesto) que quienes no la ven. **H0:** la guía no produce diferencias significativas en la proporción de primera simulación terminada en 7 días (p ≥ α). *Plantilla XDPD:* creemos que explicar XP, SafeCoins y misiones al inicio ayuda a terminar la primera simulación; la evidencia se reflejará en la proporción de usuarios nuevos que la terminan en 7 días (M1), bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía. *Verificación:* testeable (una tarjeta en el dashboard con interruptor de variante), falseable (igual proporción en ambos grupos refuta H1) y medible (primera simulación terminada en 7 días). *Decisión si se rechaza H0:* mostrar la guía de bienvenida a todos los usuarios nuevos.
 
-- **Medidas.** Principal: M1 (activación). Secundarias: M13 (tiempo hasta la primera simulación) y M14 (omisión de la guía). Salud: M4 (retención).
-- **Condiciones.** Control (A): dashboard actual. Experimental (B): dashboard con la guía de tres pasos. Población: usuarios nuevos registrados desde el inicio del experimento.
-- **Escala y método.** 91 usuarios por variante (182 en total), α = 0.05, potencia 0.80, MDE de 20 puntos. Duración: 7 días por usuario. Método: prueba A/B.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M1 (activación).
+   - *Métricas complementarias:* M13 (tiempo hasta la primera simulación) y M14 (omisión de la guía).
+   - *Métricas de salud (Do No Harm):* M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** *Control (A):* dashboard actual. *Tratamiento (B):* dashboard con la guía de tres pasos. *Criterio de inclusión:* usuarios nuevos registrados desde el inicio del experimento. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.05.
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +20 puntos (relativo +40 %) sobre una tasa base de 50 % (supuesto).
+   - **Tamaño muestral (n):** 91 usuarios por variante (182 en total).
+   - **Ventana y duración:** 7 días por usuario. Entra a la población el 100 % de los usuarios nuevos: 7.1 semanas con 30 por semana y 2.8 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** no aplica; la guía se muestra una sola vez por persona y se mide sobre sus primeros 7 días.
+   - **Método:** prueba A/B.
 
 <a id="toc-experiment-card-4-prioridad-4-q8-bonificacion-por-racha"></a>
 ### Experiment Card 4 (Prioridad 4) — Q8: Bonificación por racha
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** What · **Materia prima:** I5, C1
 
-- **Pregunta:** ¿Qué impacto tiene una bonificación de +20 % de monedas al practicar tres días consecutivos sobre el número de días con práctica en 14 días?
-- **Why:** SafeStep ya tiene insignias de racha, pero no premia la continuidad con monedas. Los antecedentes (1.2) indican que el aprendizaje de primeros auxilios requiere refuerzo repetido; premiar la regularidad podría sostenerlo.
-- **What:** Activar a la mitad de los usuarios un contador de racha con la bonificación y comparar los días activos.
-- **Hipótesis (H1):** El grupo con bonificación practicará 1 día más en 14 días (3 → 4 días, supuesto). **Hipótesis nula (H0):** la bonificación no produce diferencias significativas en los días con práctica (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Qué impacto tiene una bonificación de +20 % de monedas al practicar tres días consecutivos sobre el número de días con práctica en 14 días?
+2. **WHY.** SafeStep ya tiene insignias de racha, pero no premia la continuidad con monedas. Los antecedentes (1.2) indican que el aprendizaje de primeros auxilios requiere refuerzo repetido; premiar la regularidad podría sostenerlo.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la bonificación por racha sobre la regularidad. *Método:* activar a la mitad de los usuarios un contador de racha con la bonificación y comparar los días activos (prueba A/B de reglas de gamificación). *Por qué es lo más simple útil:* la bonificación es una regla de cálculo de monedas. *Alternativa descartada:* simular el efecto con datos sembrados, que no refleja el comportamiento real.
+4. **HYPOTHESIS.** *Premisa (belief):* I5, premiar la continuidad aumenta los días de práctica. **H1:** los usuarios con bonificación de +20 % por tres días consecutivos practicarán un día más en 14 días (3 → 4, supuesto). **H0:** la bonificación no produce diferencias significativas en los días con práctica en 14 días (p ≥ α). *Plantilla XDPD:* creemos que premiar la continuidad aumenta la regularidad; la evidencia se reflejará en los días con al menos una simulación completada en 14 días (M3), bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación. *Verificación:* testeable (una regla de bonificación y un contador), falseable (igual cantidad de días activos refuta H1) y medible (días con simulación completada). *Decisión si se rechaza H0:* activar la bonificación por racha para todos los usuarios.
 
-- **Medidas.** Principal: M3 (regularidad). Secundarias: M15 (racha de tres días) y M18 (monedas ganadas por usuario). Salud: M16 (precisión promedio), para detectar práctica más frecuente pero peor.
-- **Condiciones.** Control (A): sin bonificación. Experimental (B): contador de racha y bonificación de +20 %. Población: usuarios con al menos una simulación completada.
-- **Escala y método.** 63 usuarios por variante (126 en total), α = 0.05, potencia 0.80, MDE de 1 día con desviación estándar de 2 días (supuesto). Duración: 14 días. Método: prueba A/B de reglas de gamificación.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M3 (regularidad), calculada sobre los primeros 14 días de cada usuario.
+   - *Métricas complementarias:* M15 (racha de tres días) y M18 (monedas ganadas por usuario).
+   - *Métricas de salud (Do No Harm):* M16 (precisión promedio) no debe bajar más de 3 puntos frente al control, para detectar práctica más frecuente pero peor.
+6. **CONDITIONS.** *Control (A):* sin bonificación. *Tratamiento (B):* contador de racha y bonificación de +20 %. *Criterio de inclusión:* usuarios con al menos una simulación completada. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.05.
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +1 día (relativo +33 %) sobre una base de 3.0 días (supuesto), con desviación estándar de 2.0 días (supuesto).
+   - **Tamaño muestral (n):** 63 usuarios por variante (126 en total).
+   - **Ventana y duración:** la decisión se toma con los primeros 14 días de cada usuario, y se lo sigue durante 60 días para controlar el efecto novedad. Entra a la población el 70 % de los usuarios nuevos: 14.6 semanas con 30 por semana y 10.4 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** la racha es una mecánica que se repite y su atractivo puede decaer; por eso la ventana mínima es de 60 días y M3 se vuelve a calcular entre los días 46 y 60 de cada usuario. Si el efecto de ese último periodo es menos de la mitad del de los primeros 14 días, se informa como efecto novedad y no se adopta la bonificación.
+   - **Método:** prueba A/B de reglas de gamificación.
 
 <a id="toc-experiment-card-5-prioridad-5-q3-experiencia-previa-y-abandono-del-nivel-basico"></a>
 ### Experiment Card 5 (Prioridad 5) — Q3: Experiencia previa y abandono del nivel Básico
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** Who · **Materia prima:** I2, A4, 6.3 (2)
 
-- **Pregunta:** ¿Quiénes abandonan antes una simulación de nivel Básico: las personas con experiencia previa en primeros auxilios o las que no la tienen?
-- **Why:** Si quienes ya saben primeros auxilios abandonan lo básico, un modo avanzado (hallazgo 2 de 6.3) retiene a un segmento valioso (brigadistas); si no, no hace falta construirlo.
-- **What:** Preguntar en el registro «¿tienes experiencia previa en primeros auxilios?» y comparar el abandono entre ambos grupos en simulaciones de nivel Básico.
-- **Hipótesis (H1):** Las personas con experiencia previa abandonarán las simulaciones de nivel Básico el doble que las que no la tienen (40 % frente a 20 %, supuesto). **Hipótesis nula (H0):** la experiencia previa no se asocia a diferencias significativas en el abandono (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Quiénes abandonan antes una simulación de nivel Básico: las personas con experiencia previa en primeros auxilios o las que no la tienen?
+2. **WHY.** Si quienes ya saben primeros auxilios abandonan lo básico, un modo avanzado (hallazgo 2 de 6.3) retiene a un segmento valioso (brigadistas); si no, no hace falta construirlo.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* la diferencia de abandono entre dos grupos de usuarios. *Método:* preguntar en el registro «¿tienes experiencia previa en primeros auxilios?» y comparar el abandono entre ambos grupos en simulaciones de nivel Básico (estudio comparativo de cohortes, observacional). *Por qué es lo más simple útil:* no se puede asignar la experiencia previa; basta clasificar y comparar. *Alternativa descartada:* un experimento que asigne la experiencia, que es imposible.
+4. **HYPOTHESIS.** *Premisa (belief):* A4, las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico. **H1:** las personas con experiencia previa declarada abandonarán las simulaciones de nivel Básico el doble que las que no la tienen (40 % frente a 20 %, supuesto). **H0:** la experiencia previa no se asocia a diferencias significativas en el abandono de las simulaciones de nivel Básico (p ≥ α). *Plantilla XDPD:* creemos que quienes ya saben primeros auxilios abandonan lo básico; la evidencia se reflejará en la proporción de simulaciones de nivel Básico iniciadas y no terminadas (M9), bajo las circunstancias de usuarios que declaran o no experiencia previa. *Verificación:* testeable (una pregunta en el registro y datos de abandono), falseable (igual abandono entre grupos refuta H1) y medible (simulaciones iniciadas y no terminadas). *Decisión si se rechaza H0:* construir el modo avanzado para quienes tienen experiencia.
 
-- **Medidas.** Principal: M9 (abandono de simulaciones, solo nivel Básico). Secundaria: M16 (precisión promedio de quienes terminan). Salud: no aplica, es un estudio observacional.
-- **Condiciones.** Grupo 1: con experiencia previa declarada. Grupo 2: sin experiencia declarada. Población: usuarios que inician al menos una simulación de nivel Básico.
-- **Escala y método.** 79 usuarios por grupo (158 en total), α = 0.05, potencia 0.80, MDE de 20 puntos. Duración: hasta completar la muestra. Método: estudio comparativo de cohortes (observacional; no se asigna el grupo).
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M9 (abandono de simulaciones), solo en el nivel Básico.
+   - *Métricas complementarias:* M16 (precisión promedio de quienes terminan).
+   - *Métricas de salud (Do No Harm):* M4 (retención): la pregunta nueva del registro no debe hacer que menos personas vuelvan; no se acepta un empeoramiento de más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** *Grupo 1:* con experiencia previa declarada. *Grupo 2:* sin experiencia declarada. *Criterio de inclusión:* usuarios que inician al menos una simulación de nivel Básico. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* autodeclarada en el registro; es observacional y no se asigna el grupo.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.05.
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +20 puntos (relativo +100 %) sobre una tasa base de 20 % (supuesto).
+   - **Tamaño muestral (n):** 79 usuarios por grupo (158 en total).
+   - **Ventana y duración:** 7 días por usuario. Entra a la población el 24 % de los usuarios nuevos (grupo con experiencia que inicia el nivel Básico): 12.0 semanas con 30 por semana y 4.3 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** no aplica; es un estudio observacional sin intervención.
+   - **Método:** estudio comparativo de cohortes (observacional).
 
 <a id="toc-experiment-card-6-prioridad-6-q9-umbral-de-aprobacion"></a>
 ### Experiment Card 6 (Prioridad 6) — Q9: Umbral de aprobación
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** How · **Materia prima:** A2
 
-- **Pregunta:** ¿Cómo cambia la mejora de precisión entre el primer y el segundo intento de una misma simulación si el umbral de aprobación es de 60 %, 70 % o 80 %?
-- **Why:** El umbral de 70 % decide quién cobra monedas. Si es muy bajo, se aprueba sin aprender; si es muy alto, se desanima. Es una decisión educativa y económica a la vez.
-- **What:** Asignar al azar uno de tres umbrales a cada usuario nuevo y comparar cuánto mejora entre el primer y el segundo intento.
-- **Hipótesis (H1):** Con 80 % la mejora de precisión entre intentos será 5 puntos mayor que con 70 % (supuesto). **Hipótesis nula (H0):** el umbral no produce diferencias significativas en la mejora de precisión (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Cómo cambia la mejora de precisión entre el primer y el segundo intento de una misma simulación si el umbral de aprobación es de 60 %, 70 % o 80 %?
+2. **WHY.** El umbral de 70 % decide quién cobra monedas. Si es muy bajo, se aprueba sin aprender; si es muy alto, se desanima. Es una decisión educativa y económica a la vez.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto del umbral de aprobación sobre el aprendizaje entre intentos. *Método:* asignar al azar uno de tres umbrales a cada usuario nuevo y comparar cuánto mejora entre el primer y el segundo intento (prueba A/B/C). *Por qué es lo más simple útil:* el umbral es un parámetro de la regla de recompensa. *Alternativa descartada:* cambiar el umbral para todos y comparar antes y después, que confunde el efecto con el paso del tiempo.
+4. **HYPOTHESIS.** *Premisa (belief):* A2, el umbral de aprobación decide cuánto se aprende del primer error. **H1:** con un umbral de 80 % la mejora de precisión entre el primer y el segundo intento de una misma simulación será 5 puntos mayor que con el umbral actual de 70 % (supuesto). **H0:** el umbral de aprobación no produce diferencias significativas en la mejora de precisión entre intentos (p ≥ α). *Plantilla XDPD:* creemos que un umbral más exigente impulsa a aprender más del primer error; la evidencia se reflejará en la diferencia de precisión entre el segundo y el primer intento (M8), bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %. *Verificación:* testeable (el umbral es un parámetro de la regla de recompensa), falseable (igual mejora entre intentos refuta H1) y medible (precisión del segundo menos la del primer intento). *Decisión si se rechaza H0:* cambiar el umbral de aprobación por el de la variante ganadora, con revisión educativa previa.
 
-- **Medidas.** Principal: M8 (aprendizaje observable). Secundarias: M17 (tasa de reintento) y M18 (monedas ganadas por usuario). Salud: M20 (abandono tras un intento no aprobado) y M5 (economía de monedas).
-- **Condiciones.** Control (B): 70 %. Variantes A: 60 % y C: 80 %. Población: usuarios nuevos que completan dos intentos de una misma simulación.
-- **Escala y método.** 172 usuarios por variante (516 en total), α = 0.025 por comparación, potencia 0.80, MDE de 5 puntos con desviación estándar de 15 puntos (supuesto). Duración: hasta completar la muestra. Método: prueba A/B/C. Este experimento afecta una regla educativa, por lo que exige vigilar las métricas de salud (8.2.6).
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M8 (aprendizaje observable).
+   - *Métricas complementarias:* M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
+   - *Métricas de salud (Do No Harm):* M20 (abandono tras un intento no aprobado) no debe empeorar más de 5 puntos frente al control; M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0.
+6. **CONDITIONS.** *Control (B):* umbral de 70 %. *Tratamiento 1 (A):* 60 %. *Tratamiento 2 (C):* 80 %. *Criterio de inclusión:* usuarios nuevos que completan dos intentos de una misma simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, un tercio por variante, fija desde el registro. Por modificar una regla educativa, exige además una revisión previa del equipo.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.025 por comparación (corrección de Bonferroni).
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +5 puntos de mejora sobre una base de +8 puntos (supuesto), con desviación estándar de 15 puntos (supuesto).
+   - **Tamaño muestral (n):** 172 usuarios por variante (516 en total).
+   - **Ventana y duración:** 14 días por usuario. Entra a la población el 40 % de los usuarios nuevos: 45.0 semanas con 30 por semana y 14.9 con 100, por lo que supera el umbral de 12 semanas de 8.2.2 y queda diseñada pero no se ejecutará salvo que el tráfico crezca o se acepte un MDE mayor.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** no aplica; es una regla de la plataforma y no un elemento visual nuevo.
+   - **Método:** prueba A/B/C.
 
 <a id="toc-experiment-card-7-prioridad-7-q2-recompensa-visible-antes-de-empezar"></a>
 ### Experiment Card 7 (Prioridad 7) — Q2: Recompensa visible antes de empezar
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** What · **Materia prima:** I4, A1
 
-- **Pregunta:** ¿Qué efecto tiene mostrar antes de empezar una simulación cuántas monedas pagará ese intento (y que repetir paga la mitad) sobre el número de simulaciones distintas que una persona completa en 14 días?
-- **Why:** Hoy el multiplicador `1 / 2^k` solo se descubre al terminar. Si las personas lo conocen antes, podrían explorar más simulaciones en lugar de repetir la misma, lo que amplía lo que practican.
-- **What:** Mostrar a la mitad de los usuarios, en la tarjeta de cada simulación, la recompensa que pagaría el siguiente intento.
-- **Hipótesis (H1):** Quienes ven la recompensa completarán 0.75 simulaciones distintas más en 14 días (2.0 → 2.75, supuesto). **Hipótesis nula (H0):** mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Qué efecto tiene mostrar antes de empezar una simulación cuántas monedas pagará ese intento (y que repetir paga la mitad) sobre el número de simulaciones distintas que una persona completa en 14 días?
+2. **WHY.** Hoy el multiplicador `1 / 2^k` solo se descubre al terminar. Si las personas lo conocen antes, podrían explorar más simulaciones en lugar de repetir la misma, lo que amplía lo que practican.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de ver la recompensa sobre la amplitud de la práctica. *Método:* mostrar a la mitad de los usuarios, en la tarjeta de cada simulación, la recompensa que pagaría el siguiente intento (prueba A/B). *Por qué es lo más simple útil:* un texto adicional en la tarjeta. *Alternativa descartada:* un prototipo en papel, que no mide conducta repetida.
+4. **HYPOTHESIS.** *Premisa (belief):* I4, conocer la regla de recompensa orienta a probar simulaciones distintas en lugar de repetir una sola. **H1:** mostrar antes de empezar cuánto pagará el intento aumentará en 0.75 las simulaciones distintas completadas en 14 días (2.0 → 2.75, supuesto). **H0:** mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ α). *Plantilla XDPD:* creemos que conocer la regla de recompensa orienta a probar simulaciones distintas; la evidencia se reflejará en el número de simulaciones distintas completadas en 14 días (M2), bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa del próximo intento. *Verificación:* testeable (un texto adicional en la tarjeta de simulación), falseable (igual cantidad de simulaciones distintas refuta H1) y medible (simulaciones distintas completadas). *Decisión si se rechaza H0:* mostrar la recompensa del próximo intento en todas las tarjetas de simulación.
 
-- **Medidas.** Principal: M2 (amplitud de práctica). Secundarias: M17 (tasa de reintento) y M18 (monedas ganadas por usuario). Salud: M9 (abandono de simulaciones).
-- **Condiciones.** Control (A): tarjeta actual. Experimental (B): tarjeta con la recompensa del próximo intento. Población: usuarios con al menos una simulación completada.
-- **Escala y método.** 63 usuarios por variante (126 en total), α = 0.05, potencia 0.80, MDE de 0.75 simulaciones con desviación estándar de 1.5 (supuesto). Duración: 14 días. Método: prueba A/B.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M2 (amplitud de práctica).
+   - *Métricas complementarias:* M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
+   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones) no debe empeorar más de 5 puntos frente al control.
+6. **CONDITIONS.** *Control (A):* tarjeta actual. *Tratamiento (B):* tarjeta con la recompensa del próximo intento. *Criterio de inclusión:* usuarios con al menos una simulación completada. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.05.
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +0.75 simulaciones (relativo +37 %) sobre una base de 2.0 (supuesto), con desviación estándar de 1.5 (supuesto).
+   - **Tamaño muestral (n):** 63 usuarios por variante (126 en total).
+   - **Ventana y duración:** 14 días por usuario. Entra a la población el 70 % de los usuarios nuevos: 8.0 semanas con 30 por semana y 3.8 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** el texto se repite en cada tarjeta; se calcula M2 por semana y, si el efecto de la segunda semana es menos de la mitad del de la primera, se informa como posible efecto novedad y no se adopta sin repetir el experimento.
+   - **Método:** prueba A/B.
 
 <a id="toc-experiment-card-8-prioridad-8-q6-producto-sugerido-con-frase-contextual"></a>
 ### Experiment Card 8 (Prioridad 8) — Q6: Producto sugerido con frase contextual
 
-**Anverso**
+**Tipo:** Guiada por una creencia (belief-led) · **W/H:** How · **Materia prima:** I3, C2, 6.3 (5)
 
-- **Pregunta:** ¿Cómo influye mostrar, tras una simulación aprobada, un producto sugerido con una frase contextual en lugar de la lista genérica sobre la proporción de personas que abren la ficha de un producto?
-- **Why:** La evaluación 6.3 pidió conectar mejor lo practicado con la tienda. Si la frase contextual aumenta el interés, la tienda deja de ser un anexo y pasa a ser parte del aprendizaje.
-- **What:** Cambiar, para la mitad de los usuarios, el encabezado de la sugerencia por una frase del tipo «Producto recomendado para practicar lo aprendido en RCP».
-- **Hipótesis (H1):** La frase contextual aumentará en 10 puntos porcentuales (10 % → 20 %, supuesto) la proporción de personas que abren la ficha de un producto tras una simulación aprobada. **Hipótesis nula (H0):** la frase no produce diferencias significativas en la apertura de fichas (p ≥ 0.05).
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Cómo influye mostrar, tras una simulación aprobada, un producto sugerido con una frase contextual en lugar de la lista genérica sobre la proporción de personas que abren la ficha de un producto?
+2. **WHY.** La evaluación 6.3 pidió conectar mejor lo practicado con la tienda. Si la frase contextual aumenta el interés, la tienda deja de ser un anexo y pasa a ser parte del aprendizaje.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la frase contextual sobre el interés por la tienda. *Método:* cambiar, para la mitad de los usuarios, el encabezado de la sugerencia por una frase del tipo «Producto recomendado para practicar lo aprendido en RCP» (prueba A/B de contenido). *Por qué es lo más simple útil:* cambia únicamente un texto. *Alternativa descartada:* entrevistas, que no miden clics reales.
+4. **HYPOTHESIS.** *Premisa (belief):* I3, un producto relacionado con lo practicado despierta más interés que una lista genérica. **H1:** la frase contextual aumentará en 10 puntos porcentuales (10 % → 20 %, supuesto) la proporción de simulaciones aprobadas tras las cuales se abre la ficha de un producto. **H0:** la frase contextual no produce diferencias significativas en la apertura de fichas (p ≥ α). *Plantilla XDPD:* creemos que relacionar el producto con lo practicado despierta interés; la evidencia se reflejará en la proporción de aperturas de ficha tras una simulación aprobada (M7), bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual. *Verificación:* testeable (un cambio de texto en la sugerencia), falseable (igual apertura de fichas refuta H1) y medible (apertura de ficha tras una simulación aprobada). *Decisión si se rechaza H0:* usar la frase contextual en todas las sugerencias de producto.
 
-- **Medidas.** Principal: M7 (interés por la tienda). Secundaria: M21 (conversión a carrito desde la sugerencia). Salud: M4 (retención).
-- **Condiciones.** Control (A): sugerencia genérica actual. Experimental (B): sugerencia con frase contextual. Población: usuarios que aprueban una simulación.
-- **Escala y método.** 197 usuarios por variante (394 en total), α = 0.05, potencia 0.80, MDE de 10 puntos. Duración: hasta completar la muestra. Método: prueba A/B de contenido.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M7 (interés por la tienda).
+   - *Métricas complementarias:* M21 (conversión a carrito desde la sugerencia).
+   - *Métricas de salud (Do No Harm):* M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** *Control (A):* sugerencia genérica actual. *Tratamiento (B):* sugerencia con frase contextual. *Criterio de inclusión:* usuarios que aprueban una simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+7. **SCALE & RIGOR.**
+   - **Significancia (α):** 0.05.
+   - **Poder estadístico (1 − β):** 0.80.
+   - **Efecto mínimo detectable (MDE):** +10 puntos (relativo +100 %) sobre una tasa base de 10 % (supuesto).
+   - **Tamaño muestral (n):** 197 usuarios por variante (394 en total).
+   - **Ventana y duración:** hasta completar la muestra; el evento se mide en cada simulación aprobada. Entra a la población el 60 % de los usuarios nuevos: 21.9 semanas con 30 por semana y 6.6 con 100.
+   - **Regla de no-peeking:** No se revisan los resultados antes de reunir la muestra completa (8.2.2): antes solo se verifica que los datos se registren y cuántos hay.
+   - **Efecto novedad:** se compara M7 de la primera mitad de la muestra con el de la segunda; si el efecto de la segunda mitad es menos de la mitad del de la primera, se informa como posible efecto novedad.
+   - **Método:** prueba A/B de contenido.
 
 <a id="toc-experiment-card-9-prioridad-9-q4-primera-simulacion-y-punto-de-entrada"></a>
 ### Experiment Card 9 (Prioridad 9) — Q4: Primera simulación y punto de entrada
 
-**Anverso**
+**Tipo:** Exploratoria · **W/H:** Where · **Materia prima:** K2
 
-- **Pregunta:** ¿En qué tipo de emergencia y desde qué punto de entrada inician su primera simulación los usuarios nuevos?
-- **Why:** Saber qué atrae primero permite ordenar el catálogo, decidir qué mostrar en el dashboard y elegir con qué contenido empezar una campaña.
-- **What:** Registrar el tipo de emergencia y el punto de entrada de la primera simulación de cada usuario nuevo.
-- **Hipótesis:** Pregunta exploratoria. Se busca la distribución real de preferencias sin intervenir.
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿En qué tipo de emergencia y desde qué punto de entrada (catálogo, filtro, tarjeta «continuar» del dashboard) inician su primera simulación los usuarios nuevos?
+2. **WHY.** Saber qué atrae primero permite ordenar el catálogo, decidir qué mostrar en el dashboard y elegir con qué contenido empezar una campaña.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* la distribución real de la primera simulación por tipo de emergencia y punto de entrada. *Método:* registrar el tipo de emergencia y el punto de entrada de la primera simulación de cada usuario nuevo (análisis exploratorio de eventos). *Por qué es lo más simple útil:* el evento de inicio de simulación ya basta. *Alternativa descartada:* una encuesta de preferencias, con sesgo de deseabilidad.
+4. **HYPOTHESIS.** **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre las preferencias reales de los usuarios nuevos. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta. *Qué se espera descubrir:* la distribución de la primera simulación por tipo de emergencia, por punto de entrada y por dificultad. *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
-- **Medidas.** Principal: M22 (distribución de la primera simulación por tipo de emergencia, punto de entrada y dificultad). Sin medidas secundarias.
-- **Condiciones.** Población: usuarios nuevos que inician al menos una simulación. No hay grupo de control.
-- **Escala y método.** Al menos 97 primeras simulaciones (margen de error de ±10 puntos al 95 %). Duración: hasta alcanzar la cifra. Método: análisis exploratorio cuantitativo de eventos.
+**Reverso (Reverse Side)**
+
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M22 (distribución de la primera simulación por tipo de emergencia, punto de entrada y dificultad, en porcentaje).
+   - *Métricas complementarias:* Ninguna.
+   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): registrar el evento no debe aumentarlo más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** *Criterio de inclusión:* usuarios nuevos que inician al menos una simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; es una observación sin intervención.
+7. **SCALE & RIGOR.**
+   - **Muestra y granularidad:** al menos 97 primeras simulaciones (margen de error de ±10 puntos al 95 % de confianza).
+   - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
+   - **Ventana temporal:** hasta alcanzar la cifra. Entra a la población el 80 % de los usuarios nuevos: 4.0 semanas con 30 por semana y 1.2 con 100.
+   - **Regla de calidad:** los patrones se agrupan por tipo de emergencia y punto de entrada, sin emitir juicios causales precipitados.
+   - **Método:** análisis exploratorio cuantitativo de eventos.
 
 <a id="toc-experiment-card-10-prioridad-10-q10-frecuencia-de-regreso"></a>
 ### Experiment Card 10 (Prioridad 10) — Q10: Frecuencia de regreso
 
-**Anverso**
+**Tipo:** Exploratoria · **W/H:** When · **Materia prima:** K4, C4
 
-- **Pregunta:** ¿Cada cuánto tiempo vuelven los usuarios a practicar y qué relación existe entre el intervalo entre sesiones y la precisión de la sesión siguiente?
-- **Why:** La retención de habilidades de primeros auxilios decae con el tiempo (1.2). Conocer los intervalos reales indica cuándo conviene recordar a una persona que practique.
-- **What:** Registrar las sesiones de cada usuario durante 45 días y cruzar el intervalo entre sesiones con la precisión de la sesión siguiente.
-- **Hipótesis:** Pregunta exploratoria. Se busca mapear la relación entre la separación de las sesiones y el desempeño.
+**Anverso (Front Side)**
 
-**Reverso**
+1. **QUESTION.** ¿Cada cuánto tiempo vuelven los usuarios a practicar y qué relación existe entre el intervalo entre sesiones y la precisión de la sesión siguiente?
+2. **WHY.** La retención de habilidades de primeros auxilios decae con el tiempo (1.2). Conocer los intervalos reales indica cuándo conviene recordar a una persona que practique.
+3. **WHAT (lo más simple útil).** *Objeto de indagación:* el intervalo entre sesiones y su relación con la precisión. *Método:* registrar las sesiones de cada usuario durante 45 días y cruzar el intervalo entre sesiones con la precisión de la sesión siguiente (análisis exploratorio de cohorte). *Por qué es lo más simple útil:* los eventos de sesión y de simulación ya permiten el cruce. *Alternativa descartada:* un diario del usuario, por su carga excesiva.
+4. **HYPOTHESIS.** **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre la relación entre la separación de las sesiones y el desempeño. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta. *Qué se espera descubrir:* el intervalo típico entre sesiones y su relación con la precisión de la sesión siguiente. *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
-- **Medidas.** Principal: M23 (intervalo entre sesiones). Secundaria: M24 (correlación entre el intervalo y la precisión de la sesión siguiente).
-- **Condiciones.** Población: usuarios con al menos tres sesiones. No hay grupo de control.
-- **Escala y método.** Al menos 100 usuarios con tres o más sesiones. Duración: 45 días. Método: análisis exploratorio de cohorte con registro de sesiones.
+**Reverso (Reverse Side)**
 
-<a id="toc-resumen-del-plan"></a>
-## Resumen del plan
+5. **MEASURES.**
+   - *Métrica primaria representativa:* M23 (intervalo entre sesiones).
+   - *Métricas complementarias:* M24 (correlación entre el intervalo y la precisión de la sesión siguiente).
+   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): registrar las sesiones no debe aumentarlo más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** *Criterio de inclusión:* usuarios con al menos tres sesiones. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; es una observación sin intervención.
+7. **SCALE & RIGOR.**
+   - **Muestra y granularidad:** al menos 100 usuarios con tres o más sesiones.
+   - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
+   - **Ventana temporal:** 45 días por usuario. Entra a la población el 20 % de los usuarios nuevos: 23.1 semanas con 30 por semana y 11.4 con 100.
+   - **Regla de calidad:** la correlación de Spearman se informa con su intervalo de confianza, sin inferir causalidad.
+   - **Método:** análisis exploratorio de cohorte con registro de sesiones.
 
-| Prioridad | Tarjeta | Tipo | Método | Historia de usuario (8.3.1) |
-| :-: | --- | --- | --- | --- |
-| 1 | Q5 — Abandono de una simulación | Exploratoria | Mensaje contextual + entrevistas | Se propone implementarla |
-| 2 | Q7 — Costo del primer cupón | Belief-led | A/B/C | Se propone implementarla |
-| 3 | Q1 — Guía de bienvenida | Belief-led | A/B | Se propone implementarla |
-| 4 a 10 | Q8, Q3, Q9, Q2, Q6, Q4, Q10 | Mixtas | Diversos | Quedan diseñadas y en el backlog |
+<a id="toc-resumen-de-parametros-de-diseno-y-rigor-experimental"></a>
+### Resumen de parámetros de diseño y rigor experimental
+
+**Parámetros de las diez tarjetas.**
+
+| Prioridad | Tarjeta | Tipo | Método | α | Poder | MDE | N total | Ventana | Duración con 30 / 100 por semana | Estado |
+| :-: | --- | --- | --- | :-: | :-: | --- | --- | --- | --- | --- |
+| 1 | Q5 — Abandono de una simulación | Exploratoria | Mensaje contextual y entrevistas | — | — | — | 30 respuestas y 8 entrevistas | Hasta 30 respuestas o 6 semanas | 6.2 / 1.9 semanas | Implementada (8.3.3) |
+| 2 | Q7 — Costo del primer cupón | Belief-led | A/B/C | 0.025 | 0.80 | +20 puntos | 345 | 30 días | 27.3 / 11.2 semanas | Implementada (8.3.3) |
+| 3 | Q1 — Guía de bienvenida | Belief-led | A/B | 0.05 | 0.80 | +20 puntos | 182 | 7 días | 7.1 / 2.8 semanas | Implementada (8.3.3) |
+| 4 | Q8 — Bonificación por racha | Belief-led | A/B de gamificación | 0.05 | 0.80 | +1 día | 126 | 14 días y seguimiento hasta 60 | 14.6 / 10.4 semanas | Diseñada y en espera |
+| 5 | Q3 — Experiencia previa | Belief-led | Cohortes (observacional) | 0.05 | 0.80 | +20 puntos | 158 | 7 días | 12.0 / 4.3 semanas | Diseñada y en espera |
+| 6 | Q9 — Umbral de aprobación | Belief-led | A/B/C | 0.025 | 0.80 | +5 puntos | 516 | 14 días | 45.0 / 14.9 semanas | Diseñada y en espera |
+| 7 | Q2 — Recompensa visible | Belief-led | A/B | 0.05 | 0.80 | +0.75 simulaciones | 126 | 14 días | 8.0 / 3.8 semanas | Diseñada y en espera |
+| 8 | Q6 — Producto sugerido | Belief-led | A/B de contenido | 0.05 | 0.80 | +10 puntos | 394 | Hasta completar la muestra | 21.9 / 6.6 semanas | Diseñada y en espera |
+| 9 | Q4 — Primera simulación | Exploratoria | Análisis de eventos | — | — | ±10 puntos (95 %) | 97 | Hasta alcanzar la cifra | 4.0 / 1.2 semanas | Diseñada y en espera |
+| 10 | Q10 — Frecuencia de regreso | Exploratoria | Análisis de cohorte | — | — | — | 100 usuarios | 45 días | 23.1 / 11.4 semanas | Diseñada y en espera |
+
+**Criterios metodológicos aplicados en el plan.**
+
+| Criterio metodológico | Estándar aplicado |
+| --- | --- |
+| Probar vs. validar | Evaluaciones neutrales con H1 y H0 explícitas en las siete preguntas guiadas por una creencia |
+| Preguntas exploratorias | Ausencia obligatoria de H1 y H0 en Q5, Q4 y Q10, para evitar creencias latentes y el bucle método-pregunta |
+| Métricas de salud | Guardrails *Do No Harm* con umbral en las diez tarjetas |
+| Certeza estadística | α = 0.05 (0.025 por comparación con corrección de Bonferroni cuando hay tres variantes) y poder (1 − β) = 0.80 |
+| Tamaño de muestra | Calculado en función de α, 1 − β y el MDE específico de cada pregunta (8.2.2) |
+| Regla de no-peeking | Prohibido detener un experimento ni mirar sus resultados antes de reunir la muestra completa |
+| Efecto novedad | Ventana de 60 días en la prueba de racha (Q8) y comparación entre la primera y la segunda parte de la ventana en Q2 y Q6 |
+| Simplest useful thing | El objeto de indagación se separa de la técnica de desarrollo en el campo 3 de cada tarjeta |
+| Datos mínimos | Identificador seudónimo, sin nombres ni correos (8.2.5) |
 
 Siguiendo el consejo del libro de no experimentar con soluciones sin haber contrastado sus premisas, las tres tarjetas de mayor prioridad son las que se convierten en historias de usuario en 8.3.1. Las siete restantes quedan **diseñadas pero no ejecutadas** y esperan en el backlog de preguntas.
 
@@ -17150,122 +17321,40 @@ Siguiendo el consejo del libro de no experimentar con soluciones sin haber contr
 <a id="toc-8-2-experiment-design"></a>
 # 8.2. Experiment Design
 
-La fase de diseño convierte cada pregunta de 8.1 en un experimento confiable. Siguiendo a Rissen, el diseño descansa en tres pilares: las **hipótesis** (qué creemos que pasará), las **medidas** (cómo detectaremos la evidencia) y las **condiciones** (en qué entorno lo probaremos). A ellos se suman la **escala** (cuánta evidencia hace falta) y el **método** (con qué herramienta se recogerá). Todo se decide antes de escribir una sola línea de código.
+La fase de diseño convierte cada pregunta de 8.1 en un experimento confiable. Siguiendo a Rissen, el diseño descansa en tres pilares: las **hipótesis** (qué creemos que pasará), las **medidas** (cómo detectaremos la evidencia) y las **condiciones** (en qué entorno lo probaremos), y se completa con la **escala** (cuánta evidencia hace falta) y el **método** (con qué técnica se recogerá). Todo se decide antes de escribir una sola línea de código.
 
-Se diseñan las diez preguntas de 8.1.5. Los valores de partida que aparecen como «(supuesto)» no son mediciones: SafeStep no registra hoy el comportamiento de uso (8.1.1), así que cada tasa base es una estimación de planificación que debe reemplazarse por la medición de un experimento de línea base antes de ejecutar el experimento correspondiente.
+Siguiendo el plan de experimentación de la clase, esos elementos **no se reparten en secciones separadas**: el diseño completo de cada experimento está reunido en los campos 3 a 7 de su **tarjeta autosuficiente** (8.1.5), de modo que se lee en un solo lugar. Por eso las secciones del enunciado *Hypotheses*, *Measures* y *Conditions* se integran en las tarjetas y esta sección se renumera. Aquí queda lo que es común a todos los experimentos:
 
-<a id="toc-8-2-1-hypotheses"></a>
-## 8.2.1. Hypotheses
+| Sección | Qué reúne |
+| --- | --- |
+| 8.2.1. Domain Business Metrics | El catálogo cerrado de métricas M1 a M24 a las que se refieren las medidas de las tarjetas |
+| 8.2.2. Scale Calculations and Decisions | Las fórmulas del tamaño de muestra, cómo se estima la duración, las reglas de decisión y las decisiones de escala |
+| 8.2.3. Methods Selection | La herramienta de recolección y los principios que rigen todos los experimentos |
+| 8.2.4. Data Analytics: Goals, KPIs and Metrics Selection | Los objetivos analíticos y sus indicadores |
+| 8.2.5. Web and Mobile Tracking Plan | Los eventos que emite la aplicación |
 
-Una hipótesis es una declaración explícita de una creencia, expresada como una diferencia observable entre el comportamiento actual y el esperado tras una intervención. Para ser utilizable debe ser **testeable** (comprobable con los recursos y el tiempo del equipo), **falseable** (es concebible hallar evidencia que la refute) y **medible** (existe un método tangible para comparar la evidencia con el enunciado). Cada hipótesis se redacta en pareja: la **alternativa (H1)**, que es la apuesta del equipo, y la **nula (H0)**, que asume que el cambio no tiene efecto o que cualquier diferencia es azar. La regla de oro es que el experimento **no busca probar H1, sino reunir evidencia suficiente para rechazar H0**; si el valor p es menor que el nivel de significancia (0.05), se rechaza H0 y se adopta H1.
+Los valores de partida que aparecen como «(supuesto)» no son mediciones: SafeStep no registra hoy el comportamiento de uso (8.1.1), así que cada tasa base es una estimación de planificación que debe reemplazarse por la medición de un experimento de línea base antes de ejecutar el experimento correspondiente.
 
-Las hipótesis se escribieron con la plantilla de XDPD: «Creemos que la respuesta es [creencia], cuya evidencia se reflejará en [medidas], bajo las circunstancias de [condiciones]».
+<a id="toc-8-2-1-domain-business-metrics"></a>
+## 8.2.1. Domain Business Metrics
 
-<a id="toc-hipotesis-de-las-preguntas-guiadas-por-una-creencia"></a>
-### Hipótesis de las preguntas guiadas por una creencia
-
-Cada hipótesis muestra la **premisa** (*belief*) que la origina, tomada de la materia prima de 8.1.2, la hipótesis alterna (H1), la nula (H0) y ambas escritas con la plantilla de XDPD. **Criterio común de decisión:** se considera que el experimento respalda H1 cuando el valor p es menor que el nivel de significancia fijado en 8.2.5 y la diferencia observada alcanza al menos el efecto mínimo detectable; en cualquier otro caso se mantiene H0.
-
-**Q7 — Costo del primer cupón**
-
-- **Belief (premisa):** A3: el precio del cupón decide si las monedas se perciben alcanzables y motivan a seguir practicando.
-- **H1:** El precio de 100 SafeCoins aumentará la proporción de usuarios elegibles que canjean su primer cupón en 30 días de 40 % a 60 % frente al precio actual de 150, y el de 200 la reducirá.
-- **H0:** El precio del cupón no produce diferencias significativas en la proporción de canje en 30 días (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que un precio menor para el primer cupón aumenta el canje; la evidencia se reflejará en la proporción de usuarios elegibles que canjean en 30 días, bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
-- **Plantilla de H0:** Creemos que la respuesta es que el precio del primer cupón no cambia el canje; la evidencia se reflejará en una proporción de canje en 30 días sin diferencias significativas entre variantes (M6), bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
-
-**Q1 — Guía de bienvenida**
-
-- **Belief (premisa):** I1 y A1: quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones.
-- **H1:** Los usuarios nuevos que ven la guía de tres pasos terminarán su primera simulación en los primeros 7 días en una proporción 20 puntos mayor (50 % → 70 %) que quienes no la ven.
-- **H0:** La guía no produce diferencias significativas en la proporción de primera simulación terminada en 7 días (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que explicar XP, SafeCoins y misiones al inicio ayuda a terminar la primera simulación; la evidencia se reflejará en la proporción de usuarios nuevos que la terminan en 7 días, bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
-- **Plantilla de H0:** Creemos que la respuesta es que la guía no cambia la primera simulación; la evidencia se reflejará en una activación sin diferencias significativas (M1), bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
-
-**Q8 — Bonificación por racha**
-
-- **Belief (premisa):** I5: premiar la continuidad aumenta los días de práctica.
-- **H1:** Los usuarios con bonificación de +20 % por tres días consecutivos practicarán un día más en 14 días (3 → 4).
-- **H0:** La bonificación no produce diferencias significativas en los días con práctica en 14 días (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que premiar la continuidad aumenta la regularidad; la evidencia se reflejará en los días con al menos una simulación completada en 14 días, bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
-- **Plantilla de H0:** Creemos que la respuesta es que la bonificación no cambia la regularidad; la evidencia se reflejará en días con práctica sin diferencias significativas (M3), bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
-
-**Q3 — Experiencia previa y abandono del nivel Básico**
-
-- **Belief (premisa):** A4: las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico.
-- **H1:** Las personas con experiencia previa declarada abandonarán las simulaciones de nivel Básico en el doble de los casos que las que no tienen experiencia (40 % frente a 20 %).
-- **H0:** La experiencia previa no se asocia a diferencias significativas en el abandono de las simulaciones de nivel Básico (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que quienes ya saben primeros auxilios abandonan lo básico; la evidencia se reflejará en la proporción de simulaciones de nivel Básico iniciadas y no terminadas, bajo las circunstancias de usuarios que declaran o no experiencia previa.
-- **Plantilla de H0:** Creemos que la respuesta es que la experiencia previa no se asocia al abandono del nivel Básico; la evidencia se reflejará en un abandono sin diferencias significativas entre grupos (M9), bajo las circunstancias de usuarios que declaran o no experiencia previa.
-
-**Q9 — Umbral de aprobación**
-
-- **Belief (premisa):** A2: el umbral de aprobación decide cuánto se aprende del primer error.
-- **H1:** Con un umbral de 80 % la mejora de precisión entre el primer y el segundo intento de una misma simulación será 5 puntos mayor que con el umbral actual de 70 %.
-- **H0:** El umbral de aprobación no produce diferencias significativas en la mejora de precisión entre intentos (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que un umbral más exigente impulsa a aprender más del primer error; la evidencia se reflejará en la diferencia de precisión entre el segundo y el primer intento, bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
-- **Plantilla de H0:** Creemos que la respuesta es que el umbral no cambia el aprendizaje entre intentos; la evidencia se reflejará en una mejora de precisión sin diferencias significativas (M8), bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
-
-**Q2 — Recompensa visible antes de empezar**
-
-- **Belief (premisa):** I4: conocer la regla de recompensa orienta a probar simulaciones distintas en lugar de repetir una sola.
-- **H1:** Mostrar antes de empezar cuánto pagará el intento aumentará en 0.75 las simulaciones distintas completadas en 14 días (2.0 → 2.75).
-- **H0:** Mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que conocer la regla de recompensa orienta a probar simulaciones distintas; la evidencia se reflejará en el número de simulaciones distintas completadas en 14 días, bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa del próximo intento.
-- **Plantilla de H0:** Creemos que la respuesta es que ver la recompensa no cambia la amplitud de práctica; la evidencia se reflejará en simulaciones distintas sin diferencias significativas (M2), bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa.
-
-**Q6 — Producto sugerido con frase contextual**
-
-- **Belief (premisa):** I3: un producto relacionado con lo practicado despierta más interés que una lista genérica.
-- **H1:** La frase contextual aumentará en 10 puntos (10 % → 20 %) la proporción de simulaciones aprobadas tras las cuales se abre la ficha de un producto.
-- **H0:** La frase contextual no produce diferencias significativas en la apertura de fichas (p ≥ 0.05).
-- **Plantilla de H1:** Creemos que relacionar el producto con lo practicado despierta interés; la evidencia se reflejará en la proporción de aperturas de ficha tras una simulación aprobada, bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
-- **Plantilla de H0:** Creemos que la respuesta es que la frase contextual no cambia la apertura de fichas; la evidencia se reflejará en una apertura sin diferencias significativas (M7), bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
-
-<a id="toc-preguntas-exploratorias"></a>
-### Preguntas exploratorias
-
-Las preguntas Q5, Q4 y Q10 no parten de una creencia, por lo que no llevan hipótesis alterna ni nula. En su lugar se declara qué se espera descubrir y cuándo se considerará suficiente la evidencia.
-
-| Pregunta | Qué se espera descubrir | Criterio de suficiencia |
-| --- | --- | --- |
-| Q5 | Las causas del abandono de una simulación (duración, dificultad, falta de comprensión del sistema, interrupción u otras) | 30 respuestas y 8 entrevistas, o hasta que las nuevas respuestas dejen de aportar categorías nuevas |
-| Q4 | La distribución real de la primera simulación por tipo de emergencia y por punto de entrada | 97 primeras simulaciones (margen de ±10 puntos al 95 %) |
-| Q10 | El intervalo típico entre sesiones y su relación con la precisión de la sesión siguiente | 100 usuarios con tres o más sesiones |
-
-<a id="toc-verificacion-de-las-hipotesis"></a>
-### Verificación de las hipótesis
-
-| Hipótesis | Testeable | Falseable | Medible |
-| --- | --- | --- | --- |
-| Q7 | Sí: la asignación aleatoria de precio es una configuración del backend | Sí: si la proporción de canje no difiere, H0 se mantiene | Sí: canje registrado en 30 días |
-| Q1 | Sí: una tarjeta en el dashboard con interruptor de variante | Sí: igual proporción en ambos grupos refuta H1 | Sí: primera simulación terminada en 7 días |
-| Q8 | Sí: una regla de bonificación y un contador | Sí: igual cantidad de días activos refuta H1 | Sí: días con simulación completada |
-| Q3 | Sí: una pregunta en el registro y datos de abandono | Sí: igual abandono entre grupos refuta H1 | Sí: simulaciones iniciadas y no terminadas |
-| Q9 | Sí: el umbral es un parámetro de la regla de recompensa | Sí: igual mejora entre intentos refuta H1 | Sí: precisión del segundo menos la del primer intento |
-| Q2 | Sí: un texto adicional en la tarjeta de simulación | Sí: igual cantidad de simulaciones distintas refuta H1 | Sí: simulaciones distintas completadas |
-| Q6 | Sí: un cambio de texto en la sugerencia | Sí: igual apertura de fichas refuta H1 | Sí: apertura de ficha tras una simulación aprobada |
-
-<a id="toc-8-2-2-domain-business-metrics"></a>
-## 8.2.2. Domain Business Metrics
-
-Esta sección alinea la medición de los experimentos con los objetivos del negocio. Aquí se definen **todas** las métricas del dominio de SafeStep que se usarán para evaluar los experimentos, cada una con su **fórmula de cálculo**, su **técnica de recolección** y su **meta deseada**. Es el catálogo cerrado de métricas: las *Experiment Cards* (8.1.5), las medidas (8.2.3) y los indicadores (8.2.7) solo pueden referirse a métricas definidas en esta tabla, por su código. No se permiten métricas ad-hoc ni no definidas previamente; así se evita decidir con *vanity metrics* (visitas totales, clics totales) que no distinguen si la persona aprendió o solo navegó.
+Esta sección alinea la medición de los experimentos con los objetivos del negocio. Aquí se definen **todas** las métricas del dominio de SafeStep que se usarán para evaluar los experimentos, cada una con su **fórmula de cálculo**, su **técnica de recolección** y su **meta deseada**. Es el catálogo cerrado de métricas: las *Experiment Cards* (8.1.5) y los indicadores (8.2.4) solo pueden referirse a métricas definidas en esta tabla, por su código. No se permiten métricas ad-hoc ni no definidas previamente; así se evita decidir con *vanity metrics* (visitas totales, clics totales) que no distinguen si la persona aprendió o solo navegó.
 
 **Métrica guía (norte):** **simulaciones aprobadas por usuario activo por semana**. Resume el propósito del producto, que las personas practiquen y mejoren, y es la que se espera que mueva el conjunto de los experimentos.
 
-La **técnica de recolección** indica de dónde sale el dato: *datos existentes* son los que SafeStep ya guarda (intentos terminados, transacciones de monedas, cupones canjeados); *eventos* son los que habilita el plan de seguimiento de 8.2.8, que hoy no existen. Las **metas** que dependen de una tasa base son supuestos de planificación (8.2.5) y se confirman con la línea base; las de preguntas exploratorias son criterios de suficiencia, no de mejora.
+La **técnica de recolección** indica de dónde sale el dato: *datos existentes* son los que SafeStep ya guarda (intentos terminados, transacciones de monedas, cupones canjeados); *eventos* son los que habilita el plan de seguimiento de 8.2.5, que hoy no existen. Las **metas** que dependen de una tasa base son supuestos de planificación (8.2.2) y se confirman con la línea base; las de preguntas exploratorias son criterios de suficiencia, no de mejora.
 
 | Código | Métrica | Fórmula | Técnica de recolección | Meta deseada | Preguntas |
 | --- | --- | --- | --- | --- | --- |
 | M1 | Activación | Usuarios nuevos que terminan su primera simulación en 7 días ÷ usuarios nuevos | Eventos `account_registered` y `simulation_completed` | ≥ 70 % en la variante con guía (base supuesta 50 %) | Q1 |
 | M2 | Amplitud de práctica | Simulaciones distintas completadas por usuario en 14 días | Datos existentes (intentos terminados) | ≥ 2.75 en la variante con recompensa visible (base supuesta 2.0) | Q2 |
 | M3 | Regularidad | Días con al menos una simulación completada en 14 días | Datos existentes (fecha de finalización de los intentos) | ≥ 4 días con bonificación (base supuesta 3) | Q8 |
-| M4 | Retención | Usuarios de la cohorte que vuelven entre el día 2 y el 7 ÷ usuarios de la cohorte | Evento `session_started` | No bajar más de 5 puntos frente al control (métrica de salud) | Q1, Q6, Q7 |
+| M4 | Retención | Usuarios de la cohorte que vuelven entre el día 2 y el 7 ÷ usuarios de la cohorte | Evento `session_started` | No bajar más de 5 puntos frente al control (métrica de salud) | Q1, Q3, Q6, Q7 |
 | M5 | Economía de monedas | SafeCoins emitidas ÷ SafeCoins gastadas en cupones, por semana | Datos existentes (transacciones de monedas y cupones canjeados) | Entre 1.0 y 3.0 (supuesto, se calibra con la línea base) | Q7, Q9 |
 | M6 | Canje del primer cupón | Usuarios elegibles que canjean su primer cupón en 30 días ÷ usuarios elegibles | Datos existentes (cupones canjeados) y evento `coupon_redeemed` | ≥ 60 % con el precio de 100 monedas (base supuesta 40 %) | Q7 |
 | M7 | Interés por la tienda | Simulaciones aprobadas tras las cuales se abre la ficha de un producto sugerido ÷ simulaciones aprobadas | Eventos `product_suggestion_shown` y `product_opened` | ≥ 20 % con la frase contextual (base supuesta 10 %) | Q6 |
 | M8 | Aprendizaje observable | Precisión del segundo intento menos precisión del primero, en la misma simulación (puntos) | Datos existentes (intentos terminados) | Diferencia de al menos +5 puntos frente al control | Q9 |
-| M9 | Abandono de simulaciones | Simulaciones iniciadas y no terminadas ÷ simulaciones iniciadas | Eventos `simulation_started` y `simulation_completed` | No empeorar más de 5 puntos frente al control; en Q3, describir la diferencia entre grupos (base supuesta 20 % y 40 %) | Q3, Q2, Q5 |
+| M9 | Abandono de simulaciones | Simulaciones iniciadas y no terminadas ÷ simulaciones iniciadas | Eventos `simulation_started` y `simulation_completed` | No empeorar más de 5 puntos frente al control; en Q3, describir la diferencia entre grupos (base supuesta 20 % y 40 %) | Q3, Q2, Q4, Q5, Q10 |
 | M10 | Motivos de abandono | Respuestas por motivo ÷ respuestas totales (%) | Evento `simulation_exit_reason` | 30 respuestas; actuar sobre cualquier motivo que supere 30 % | Q5 |
 | M11 | Respuesta al mensaje de salida | Respuestas al mensaje ÷ veces que se mostró el mensaje | Eventos `simulation_exit_prompted` y `simulation_exit_reason` | ≥ 50 % (supuesto) | Q5 |
 | M12 | Paso de abandono | Distribución de los abandonos por paso (1 a 4) | Evento `simulation_exit_prompted` (propiedad `stepIndex`) | Descriptiva: identificar el paso con más abandonos | Q5 |
@@ -17284,52 +17373,8 @@ La **técnica de recolección** indica de dónde sale el dato: *datos existentes
 
 **Equilibrio entre métricas.** M5 es una métrica de equilibrio de la economía del producto: si las monedas se emiten mucho más rápido de lo que se gastan, pierden valor; si casi no se emiten, no motivan. Los experimentos Q7, Q8 y Q9 modifican las entradas y salidas de esa economía, por lo que M5 se vigila como métrica de salud en ellos.
 
-<a id="toc-8-2-3-measures"></a>
-## 8.2.3. Measures
-
-Las medidas de cada experimento se eligieron con los criterios de XDPD: **representativas** (reflejan el comportamiento y no solo el volumen), **calculadas o proporcionales** cuando una proporción revela mejor la intención que un conteo bruto, y **frugales** (se mide solo lo necesario durante el tiempo necesario). Además de la medida principal se definen **métricas de salud** (*health metrics*) que avisan si el experimento mejora una cosa pero daña otra; son el mecanismo del principio de «no hacer daño». Todas son métricas de 8.2.2 y se citan por su código.
-
-| Pregunta | Medida principal | Medidas secundarias | Métricas de salud |
-| --- | --- | --- | --- |
-| Q5 | M10 Motivos de abandono | M11 Respuesta al mensaje de salida; M12 Paso de abandono | M9 Abandono de simulaciones (que el mensaje no lo aumente) |
-| Q7 | M6 Canje del primer cupón | M18 Monedas ganadas por usuario; M19 Saldo sin gastar | M5 Economía de monedas; M4 Retención |
-| Q1 | M1 Activación | M13 Tiempo hasta la primera simulación; M14 Omisión de la guía | M4 Retención |
-| Q8 | M3 Regularidad | M15 Racha de tres días; M18 Monedas ganadas por usuario | M16 Precisión promedio (para detectar práctica más frecuente pero peor) |
-| Q3 | M9 Abandono de simulaciones (solo nivel Básico) | M16 Precisión promedio | No aplica: es un estudio observacional sin intervención |
-| Q9 | M8 Aprendizaje observable | M17 Tasa de reintento; M18 Monedas ganadas por usuario | M20 Abandono tras un intento no aprobado; M5 Economía de monedas |
-| Q2 | M2 Amplitud de práctica | M17 Tasa de reintento; M18 Monedas ganadas por usuario | M9 Abandono de simulaciones |
-| Q6 | M7 Interés por la tienda | M21 Conversión a carrito desde la sugerencia | M4 Retención |
-| Q4 | M22 Distribución de la primera simulación | — | No aplica: sin intervención |
-| Q10 | M23 Intervalo entre sesiones | M24 Correlación intervalo–precisión | No aplica: sin intervención |
-
-**Medidas descartadas.** No se medirán visitas totales a páginas, clics totales ni tiempo total en la aplicación: son volúmenes que no distinguen si la persona aprendió o solo navegó, y no están definidos en 8.2.2. Tampoco se capturará ningún dato personal; las medidas usan un identificador seudónimo (8.2.8).
-
-<a id="toc-8-2-4-conditions"></a>
-## 8.2.4. Conditions
-
-Las condiciones delimitan el entorno, el grupo y el flujo bajo los cuales opera cada experimento. En una prueba A/B hay una **condición de control** (la experiencia sin cambios, que actúa asumiendo que H0 es cierta) y una o más **condiciones experimentales** (expuestas al cambio, diseñadas para reunir evidencia que permita rechazar H0). En las preguntas exploratorias las condiciones describen el contexto de la observación.
-
-| Pregunta | Control | Condición(es) experimental(es) | Población | Asignación |
-| --- | --- | --- | --- | --- |
-| Q5 | No aplica | Mensaje de salida con cinco opciones al abandonar a medias | Quienes salen de una simulación tras responder al menos un paso | Todos los que cumplen el gatillo |
-| Q7 | B: 150 monedas (precio actual) | A: 100 monedas; C: 200 monedas | Usuarios nuevos que ganaron al menos 100 monedas | Al azar, 1/3 por variante, fija desde el registro |
-| Q1 | A: dashboard actual | B: dashboard con la guía de tres pasos | Usuarios nuevos | Al azar, 1/2 por variante |
-| Q8 | A: sin bonificación | B: contador de racha y bonificación de +20 % | Usuarios con al menos una simulación completada | Al azar, 1/2 por variante |
-| Q3 | Grupo 2: sin experiencia declarada | Grupo 1: con experiencia declarada | Usuarios que inician una simulación de nivel Básico | Autodeclarada en el registro (observacional) |
-| Q9 | B: umbral de 70 % | A: umbral de 60 %; C: umbral de 80 % | Usuarios nuevos | Al azar, 1/3 por variante, fija desde el registro |
-| Q2 | A: tarjeta actual | B: tarjeta con la recompensa del próximo intento | Usuarios con al menos una simulación completada | Al azar, 1/2 por variante |
-| Q6 | A: sugerencia genérica | B: sugerencia con frase contextual | Usuarios que aprueban una simulación | Al azar, 1/2 por variante |
-| Q4 | No aplica | Observación sin intervención | Usuarios nuevos que inician una simulación | Todos |
-| Q10 | No aplica | Observación sin intervención | Usuarios con tres o más sesiones | Todos |
-
-**Reglas comunes de las condiciones.**
-
-1. **Asignación estable.** La variante de un usuario se calcula a partir de su identificador seudónimo y el nombre del experimento, de modo que la misma persona ve siempre la misma variante.
-2. **Exclusiones.** Se excluyen cuentas de administración, cuentas de prueba y usuarios que participaron en otro experimento que interfiere con el mismo recorrido (ver 8.2.6).
-3. **Población realista.** Los grupos se arman con usuarios de los tres segmentos objetivo (1.3).
-
-<a id="toc-8-2-5-scale-calculations-and-decisions"></a>
-## 8.2.5. Scale Calculations and Decisions
+<a id="toc-8-2-2-scale-calculations-and-decisions"></a>
+## 8.2.2. Scale Calculations and Decisions
 
 La escala es la cantidad de evidencia que hay que reunir para que una respuesta sea útil y confiable. Depende de tres parámetros que protegen al producto de los dos errores posibles:
 
@@ -17355,36 +17400,14 @@ Con α = 0.05 y potencia 0.80, `Z(0.975) = 1.96` y `Z(0.80) = 0.8416`. En los ex
 <a id="toc-resultado-del-calculo"></a>
 ### Resultado del cálculo
 
-| Pregunta | Medida | Valor base (supuesto) | MDE | σ (supuesto) | α | n por variante | Total |
-| --- | --- | --- | --- | --- | --- | :-: | :-: |
-| Q1 | Proporción | 50 % | +20 puntos (relativo +40 %) | — | 0.05 | 91 | 182 |
-| Q2 | Media | 2.0 simulaciones | +0.75 (relativo +37 %) | 1.5 | 0.05 | 63 | 126 |
-| Q3 | Proporción | 20 % | +20 puntos (relativo +100 %) | — | 0.05 | 79 | 158 |
-| Q6 | Proporción | 10 % | +10 puntos (relativo +100 %) | — | 0.05 | 197 | 394 |
-| Q7 | Proporción | 40 % | +20 puntos (relativo +50 %) | — | 0.025 | 115 | 345 |
-| Q8 | Media | 3.0 días | +1 día (relativo +33 %) | 2.0 | 0.05 | 63 | 126 |
-| Q9 | Media | +8 puntos de mejora | +5 puntos | 15 | 0.025 | 172 | 516 |
-| Q4 | Proporción (precisión) | — | ±10 puntos | — | 95 % | — | 97 |
-| Q5 | Saturación de categorías | — | — | — | — | — | 30 respuestas + 8 entrevistas |
-| Q10 | Cohorte | — | — | — | — | — | 100 usuarios |
+El valor base, el MDE, la desviación estándar, el nivel de significancia y el tamaño de muestra de cada experimento están en el campo 7 de su tarjeta (8.1.5); aquí solo se explica cómo se calcularon.
 
 <a id="toc-duracion-estimada"></a>
 ### Duración estimada
 
 La duración depende del tráfico que SafeStep reciba, que hoy no se conoce. Se estima en dos escenarios supuestos: **30 usuarios nuevos por semana** (conservador, sin campaña) y **100 por semana** (con una campaña dirigida a universidades, comunidades vecinales y grupos de brigadistas). La duración es el tiempo para reunir la muestra más la ventana de observación; el porcentaje es la fracción de usuarios nuevos que entra a la población del experimento (supuesto).
 
-| Pregunta | Entra a la población | Ventana | Con 30 por semana | Con 100 por semana |
-| --- | :-: | :-: | :-: | :-: |
-| Q1 | 100 % | 7 días | 7.1 semanas | 2.8 semanas |
-| Q2 | 70 % | 14 días | 8.0 semanas | 3.8 semanas |
-| Q3 | 24 % (grupo con experiencia que inicia nivel Básico) | 7 días | 12.0 semanas | 4.3 semanas |
-| Q4 | 80 % | — | 4.0 semanas | 1.2 semanas |
-| Q5 | 16 % (inician, abandonan y responden) | — | 6.2 semanas | 1.9 semanas |
-| Q6 | 60 % | — | 21.9 semanas | 6.6 semanas |
-| Q7 | 50 % | 30 días | 27.3 semanas | 11.2 semanas |
-| Q8 | 70 % | 14 días | 8.0 semanas | 3.8 semanas |
-| Q9 | 40 % | 14 días | 45.0 semanas | 14.9 semanas |
-| Q10 | 20 % | 45 días | 23.1 semanas | 11.4 semanas |
+La duración de cada experimento se calcula como `n total ÷ (usuarios nuevos por semana × fracción que entra a la población) + ventana de observación`. Las cifras de cada pregunta están en el campo 7 de su tarjeta y se comparan en la tabla de parámetros que cierra 8.1.5.
 
 <a id="toc-reglas-de-decision"></a>
 ### Reglas de decisión
@@ -17396,49 +17419,28 @@ Un experimento solo vale si cambia lo que el equipo hace después. Por eso se fi
 | El valor p es menor que α y la diferencia alcanza el efecto mínimo detectable, sin deterioro en las métricas de salud | **Adoptar** la variante para todos los usuarios |
 | El valor p es menor que α, pero la diferencia es menor que el efecto mínimo | **Iterar**: el efecto existe pero es menor que el que justifica el cambio; se adopta solo si su costo de mantenimiento es muy bajo, o se rediseña la variante |
 | El valor p es mayor o igual que α con la muestra completa | **Descartar** la variante, mantener H0 y revisar la premisa que la originó |
-| Alguna métrica de salud empeora más que el margen fijado en 8.2.2 | **No adoptar**, aunque la medida principal mejore, y registrar el daño observado |
+| Alguna métrica de salud empeora más que el margen fijado en 8.2.1 | **No adoptar**, aunque la medida principal mejore, y registrar el daño observado |
 | La muestra no se completó | **Informar como evidencia preliminar**, sin declarar significancia, y decidir si se amplía el plazo |
 
-**Qué se hará con cada pregunta si se rechaza H0:**
-
-| Pregunta | Decisión si se confirma H1 |
-| --- | --- |
-| Q7 | Fijar como precio estándar del primer cupón el de la variante ganadora y recalibrar los demás cupones |
-| Q1 | Mostrar la guía de bienvenida a todos los usuarios nuevos |
-| Q8 | Activar la bonificación por racha para todos los usuarios |
-| Q3 | Construir el modo avanzado para quienes tienen experiencia (hallazgo 2 de 6.3) |
-| Q9 | Cambiar el umbral de aprobación por el de la variante ganadora, con revisión educativa previa |
-| Q2 | Mostrar la recompensa del próximo intento en todas las tarjetas de simulación |
-| Q6 | Usar la frase contextual en todas las sugerencias de producto |
-| Q5, Q4, Q10 | No tienen decisión de adopción: sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas |
+**Qué se hará con cada pregunta si se rechaza H0:** la decisión de cada experimento está en el campo 4 de su tarjeta (8.1.5). Las preguntas exploratorias (Q5, Q4 y Q10) no tienen decisión de adopción: sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
 <a id="toc-decisiones-de-escala"></a>
 ### Decisiones de escala
 
-1. **Medir antes de comparar.** Como las tasas base son supuestos, la primera acción es un **experimento de línea base** de dos semanas, sin intervención, que registre los eventos de 8.2.8. Los cálculos se rehacen con las tasas medidas. Si una tasa base real difiere mucho del supuesto, cambia el tamaño de muestra y la decisión de ejecutar.
-2. **Umbral de ejecutabilidad.** Se considera ejecutable en un periodo académico un experimento que reúna su muestra en **12 semanas o menos**. Con 30 usuarios nuevos por semana lo son Q1, Q2, Q4, Q5, Q8 y, en el límite, Q3; con 100 por semana lo son todos salvo Q9 (14.9 semanas). Q9 queda diseñado pero no se ejecutará salvo que el tráfico supere ese nivel o se acepte un MDE mayor, y por modificar una regla educativa exige además una revisión previa del equipo.
+1. **Medir antes de comparar.** Como las tasas base son supuestos, la primera acción es un **experimento de línea base** de dos semanas, sin intervención, que registre los eventos de 8.2.5. Los cálculos se rehacen con las tasas medidas. Si una tasa base real difiere mucho del supuesto, cambia el tamaño de muestra y la decisión de ejecutar.
+2. **Umbral de ejecutabilidad.** Se considera ejecutable en un periodo académico un experimento que reúna su muestra en **12 semanas o menos**. Con 30 usuarios nuevos por semana lo son Q1, Q2, Q4, Q5 y, en el límite, Q3; con 100 por semana lo son todos salvo Q9 (14.9 semanas). Q8 solo lo es con 100 por semana (10.4 semanas), porque exige una ventana de 60 días contra el efecto novedad. Q9 queda diseñado pero no se ejecutará salvo que el tráfico supere ese nivel o se acepte un MDE mayor, y por modificar una regla educativa exige además una revisión previa del equipo.
 3. **Corrección por comparaciones múltiples.** Q7 y Q9 usan Bonferroni (α = 0.025) porque comparan dos variantes con el mismo control.
 4. **Qué se hará si no se alcanza la muestra.** No se declarará significancia con menos usuarios que el tamaño calculado. Un resultado con muestra incompleta se informa como evidencia preliminar, con su intervalo de confianza, y no como respuesta a la pregunta.
 5. **Regla de «no mirar».** No se revisan los resultados antes de alcanzar la muestra: solo se verifica, a los pocos días de empezar, que los datos se estén registrando, y después la cantidad de datos, no los resultados. Detener un experimento al ver una ventaja prematura invalida su confiabilidad estadística.
 6. **Experimentos de línea base y exploratorios.** Q4, Q5 y Q10 no calculan poder estadístico porque no hay hipótesis que falsear; su escala se define por precisión (Q4), saturación de categorías (Q5) y tamaño de cohorte (Q10).
+7. **Efecto novedad.** Las mecánicas que se repiten (la racha, el texto de la recompensa, la sugerencia de la tienda) pueden perder atractivo con el tiempo, y medirlas solo al principio exagera su efecto. Q8, que es la más expuesta, se observa durante 60 días y vuelve a calcular su medida entre los días 46 y 60; Q2 y Q6 comparan la primera parte de su ventana con la segunda. En todos los casos, si el efecto posterior es menos de la mitad del inicial, se informa como efecto novedad y no se adopta la variante sin repetir el experimento.
 
-<a id="toc-8-2-6-methods-selection"></a>
-## 8.2.6. Methods Selection
+<a id="toc-8-2-3-methods-selection"></a>
+## 8.2.3. Methods Selection
 
 El método es el vehículo técnico con el que se recogerán los datos. No todo experimento de software es una prueba A/B, y no toda prueba A/B exige modificar el código en producción. Para cada pregunta se aplicó el filtro de **lo más simple útil** (*simplest useful thing*): el método más económico y rápido que siga siendo capaz de alcanzar el MDE diseñado sin contaminar los datos.
 
-| Pregunta | Objeto de indagación | Método elegido | Por qué es lo más simple útil | Alternativa descartada |
-| --- | --- | --- | --- | --- |
-| Q5 | Causas del abandono | Mensaje contextual en la aplicación más entrevistas breves (método mixto) | Pregunta en el momento exacto del abandono, cuando el motivo está fresco; las entrevistas profundizan | Encuesta posterior por correo: menor respuesta y recuerdo impreciso |
-| Q7 | Efecto del precio del cupón | Prueba A/B/C con asignación aleatoria | El precio es un parámetro del backend; una prueba controlada aísla su efecto | Preguntar a los usuarios cuánto pagarían: las respuestas declaradas no predicen la conducta |
-| Q1 | Efecto de la guía de bienvenida | Prueba A/B | Una tarjeta con interruptor de variante; no cambia la lógica de negocio | Entrevistas de usabilidad: no estiman proporciones |
-| Q8 | Efecto de la bonificación por racha | Prueba A/B de reglas de gamificación | La bonificación es una regla de cálculo de monedas | Simulación con datos sembrados: no refleja el comportamiento real |
-| Q3 | Diferencia entre dos grupos de usuarios | Estudio comparativo de cohortes (observacional) | No se puede asignar la experiencia previa; basta clasificar y comparar | Experimento asignando la experiencia: imposible |
-| Q9 | Efecto del umbral de aprobación | Prueba A/B/C | El umbral es un parámetro de la regla de recompensa | Cambiar el umbral para todos y comparar antes y después: confunde el efecto con el tiempo |
-| Q2 | Efecto de ver la recompensa | Prueba A/B | Un texto adicional en la tarjeta | Prototipo en papel: no mide conducta repetida |
-| Q6 | Efecto de la frase contextual | Prueba A/B de contenido | Cambia únicamente un texto | Entrevistas: no miden clics reales |
-| Q4 | Preferencias iniciales | Análisis exploratorio de eventos | El evento de inicio ya basta | Encuesta de preferencias: sesgo de deseabilidad |
-| Q10 | Frecuencia y desempeño | Análisis exploratorio de cohorte con registro de sesiones | Los eventos de sesión y de simulación ya permiten el cruce | Diario del usuario: carga excesiva |
+El objeto de indagación, el método elegido, por qué es lo más simple útil y la alternativa descartada de cada pregunta están en el campo 3 de su tarjeta (8.1.5).
 
 <a id="toc-herramienta-de-recoleccion-y-analisis"></a>
 ### Herramienta de recolección y análisis
@@ -17454,19 +17456,19 @@ Además del método de cada pregunta hay que decidir con qué herramienta se rec
 | Esfuerzo de integración | Medio: hay que construir el punto de entrada y el servicio del frontend (TS32 y TS34) | Bajo | Bajo | Medio | Medio |
 | Análisis estadístico | Hay que calcularlo (pruebas de proporciones y de medias) | Informes de exploración, sin prueba de hipótesis | Informes de embudos y retención | Incluye análisis de experimentos | Informes básicos |
 
-**Decisión.** Se adopta el **registro propio** como fuente primaria de datos. Las razones son tres. Primero, las métricas más importantes (M5, M6, M8, M16, M18) combinan datos de uso con intentos, monedas y cupones que ya están en la base de datos de SafeStep, y cruzarlos es inmediato si los eventos viven allí. Segundo, el backend asigna las variantes y debe guardarlas junto al evento, sin depender de un servicio externo. Tercero, los datos de uso de personas que practican primeros auxilios se mantienen bajo control del equipo, de acuerdo con la Ley N.° 29733 de Protección de Datos Personales del Perú, con retención limitada a 90 días tras el experimento. El costo es construir el registro (historias TS32 a TS34) y calcular a mano las pruebas estadísticas, algo asumible porque solo se usan dos fórmulas (8.2.5). Si el volumen o la necesidad de análisis crecen, PostHog es la alternativa que se reevaluaría, porque se puede autoalojar y trae análisis de experimentos.
+**Decisión.** Se adopta el **registro propio** como fuente primaria de datos. Las razones son tres. Primero, las métricas más importantes (M5, M6, M8, M16, M18) combinan datos de uso con intentos, monedas y cupones que ya están en la base de datos de SafeStep, y cruzarlos es inmediato si los eventos viven allí. Segundo, el backend asigna las variantes y debe guardarlas junto al evento, sin depender de un servicio externo. Tercero, los datos de uso de personas que practican primeros auxilios se mantienen bajo control del equipo, de acuerdo con la Ley N.° 29733 de Protección de Datos Personales del Perú, con retención limitada a 90 días tras el experimento. El costo es construir el registro (historias TS32 a TS34) y calcular a mano las pruebas estadísticas, algo asumible porque solo se usan dos fórmulas (8.2.2). Si el volumen o la necesidad de análisis crecen, PostHog es la alternativa que se reevaluaría, porque se puede autoalojar y trae análisis de experimentos.
 
 <a id="toc-principios-que-rigen-todos-los-experimentos"></a>
 ### Principios que rigen todos los experimentos
 
-- **No hacer daño.** El riesgo colateral sobre la experiencia de los usuarios debe ser proporcional al aprendizaje esperado. Los experimentos no tocan pagos reales: las SafeCoins no tienen valor monetario y no se modifica el pago con Stripe. Las métricas de salud de 8.2.3 son la alerta temprana; si una de ellas empeora de forma marcada por razones técnicas (por ejemplo, errores del sistema), el experimento se detiene sin revisar la medida principal.
+- **No hacer daño.** El riesgo colateral sobre la experiencia de los usuarios debe ser proporcional al aprendizaje esperado. Los experimentos no tocan pagos reales: las SafeCoins no tienen valor monetario y no se modifica el pago con Stripe. Las métricas de salud de 8.1.5 son la alerta temprana; si una de ellas empeora de forma marcada por razones técnicas (por ejemplo, errores del sistema), el experimento se detiene sin revisar la medida principal.
 - **Datos mínimos y seudónimos.** Se registra un identificador seudónimo, nunca nombres, correos ni texto libre que identifique a alguien. Las respuestas libres de Q5 son opcionales y se revisan antes de citarse.
 - **Consentimiento.** Se informa en la aplicación que las pantallas pueden variar para mejorar el producto y que hay registro anónimo de uso; las entrevistas de Q5 requieren aceptación explícita. El aviso en la aplicación se implementó el 30 de noviembre de 2026 (8.3.3.3), con la opción de no participar.
 - **Experimentos en paralelo.** Dos experimentos que actúan sobre el mismo recorrido pueden contaminarse. Q1 (primera simulación) y Q7 (primer cupón) comparten a los usuarios nuevos y Q1 modifica cuántas monedas se ganan al principio, lo que afecta quién es elegible para Q7. Por eso se ejecutan en fases: **fase 1** (semanas 1 a 8): línea base, Q5 y Q1; **fase 2**: Q7, con usuarios que se registraron después de cerrar Q1. Q5 no asigna variantes (solo pregunta al abandonar) y puede correr junto a cualquiera de los dos.
 - **Asignación independiente.** Cuando dos experimentos sí coinciden, cada uno usa su propio nombre en el cálculo de la variante, de modo que las asignaciones no estén correlacionadas.
 
-<a id="toc-8-2-7-data-analytics-goals-kpis-and-metrics-selection"></a>
-## 8.2.7. Data Analytics: Goals, KPIs and Metrics Selection
+<a id="toc-8-2-4-data-analytics-goals-kpis-and-metrics-selection"></a>
+## 8.2.4. Data Analytics: Goals, KPIs and Metrics Selection
 
 Para no medir «todo» se parte de los objetivos analíticos, se derivan las preguntas que los responden y se eligen los indicadores mínimos: un enfoque Goal–Question–Metric. Medir sin propósito genera deuda técnica, ralentiza la aplicación y aumenta el riesgo de privacidad; por eso cada indicador de la tabla se retirará al terminar el experimento que lo necesita.
 
@@ -17483,10 +17485,10 @@ Para no medir «todo» se parte de los objetivos analíticos, se derivan las pre
 
 **Indicadores que no se usarán.** Visitas totales, clics totales y tiempo total en la aplicación (medidas de volumen sin interpretación), y la satisfacción declarada como sustituto del comportamiento: los antecedentes de 1.2 muestran que el interés y la autopercepción no equivalen a estar preparado.
 
-**Qué datos ya existen y cuáles faltan.** Los intentos terminados, las transacciones de monedas y los cupones canjeados ya se guardan y alimentan M2, M3, M5, M8, M16, M17 y M18 (y parte de M6). Faltan los eventos de inicio de simulación, abandono, navegación, sesión, tienda, carrito y asignación de variante, que habilitan el resto de las métricas de 8.2.2 y que se definen en 8.2.8. Hasta que existan, los experimentos que dependen de ellos no pueden ejecutarse.
+**Qué datos ya existen y cuáles faltan.** Los intentos terminados, las transacciones de monedas y los cupones canjeados ya se guardan y alimentan M2, M3, M5, M8, M16, M17 y M18 (y parte de M6). Faltan los eventos de inicio de simulación, abandono, navegación, sesión, tienda, carrito y asignación de variante, que habilitan el resto de las métricas de 8.2.1 y que se definen en 8.2.5. Hasta que existan, los experimentos que dependen de ellos no pueden ejecutarse.
 
-<a id="toc-8-2-8-web-and-mobile-tracking-plan"></a>
-## 8.2.8. Web and Mobile Tracking Plan
+<a id="toc-8-2-5-web-and-mobile-tracking-plan"></a>
+## 8.2.5. Web and Mobile Tracking Plan
 
 El plan de seguimiento define qué eventos emite la aplicación, cuándo y con qué propiedades. Se limita a lo que necesitan los diez experimentos.
 
@@ -17526,7 +17528,7 @@ El plan de seguimiento define qué eventos emite la aplicación, cuándo y con q
 
 **Estado de la implementación (26 de noviembre de 2026).** En esta iteración se implementan los experimentos Q5, Q7 y Q1 (8.3). Por eso la aplicación web emite los 12 eventos que ellos necesitan; los 5 eventos de las tarjetas que quedan en espera (Q2, Q6 y Q8) están definidos y el backend ya los acepta, pero la aplicación todavía no los emite (columna «Web» de la tabla). La propiedad `priorExperience` de `account_registered` tampoco se envía hasta que se construya la pregunta de experiencia previa de Q3.
 
-**Cobertura de las métricas.** Cada métrica de 8.2.2 se puede calcular con los datos que ya existen o con los eventos de esta tabla, y ningún evento queda sin una métrica que lo justifique:
+**Cobertura de las métricas.** Cada métrica de 8.2.1 se puede calcular con los datos que ya existen o con los eventos de esta tabla, y ningún evento queda sin una métrica que lo justifique:
 
 | Evento | Métricas que alimenta |
 | --- | --- |
@@ -17572,9 +17574,9 @@ Las historias siguen el formato de 3.2: **Como [rol], quiero [necesidad], para [
 | US63 | Ver el precio del cupón de mi variante de experimento | Q7 | H1: un precio de 100 monedas sube el canje en 20 puntos | EP06 |
 | US64 | Ver una guía de bienvenida | Q1 | H1: la guía sube en 20 puntos la primera simulación terminada | EP02 |
 | US65 | Consultar el avance de recolección de un experimento | Todas | Verificar que se alcanzó la muestra sin mirar resultados | EP07 |
-| TS32 | Registrar eventos de uso | Todas | Habilita las medidas de 8.2.8 | EP09 |
-| TS33 | Asignar variantes de experimento de forma estable | Q7, Q1 | Garantiza la asignación aleatoria y estable de 8.2.4 | EP09 |
-| TS34 | Enviar eventos desde el frontend | Todas | Captura en la aplicación web los eventos de 8.2.8 | EP09 |
+| TS32 | Registrar eventos de uso | Todas | Habilita las medidas de 8.2.5 | EP09 |
+| TS33 | Asignar variantes de experimento de forma estable | Q7, Q1 | Garantiza la asignación aleatoria y estable de 8.1.5 | EP09 |
+| TS34 | Enviar eventos desde el frontend | Todas | Captura en la aplicación web los eventos de 8.2.5 | EP09 |
 | TS35 | Probar automáticamente cada variante | Q7, Q1, Q5 | Evita que una variante rompa el flujo central | EP09 |
 
 <table border="1" cellpadding="6" cellspacing="0" width="100%">
@@ -17611,7 +17613,7 @@ Las historias siguen el formato de 3.2: **Como [rol], quiero [necesidad], para [
     <tr><td>TS32</td><td>developer</td><td>#89</td><td>EP09</td></tr>
     <tr><th>Title</th><td colspan="3">Registrar eventos de uso</td></tr>
     <tr><th colspan="4">Description</th></tr>
-    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un punto de entrada del backend que reciba y guarde los eventos de uso definidos en 8.2.8, <b>para</b> poder calcular las medidas de los experimentos sin depender de los datos del producto.</td></tr>
+    <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un punto de entrada del backend que reciba y guarde los eventos de uso definidos en 8.2.5, <b>para</b> poder calcular las medidas de los experimentos sin depender de los datos del producto.</td></tr>
     <tr><th colspan="4">Acceptance Criteria</th></tr>
     <tr><td colspan="4">- <b>Dado que</b> el cliente envía un lote de eventos válidos, <b>Cuando</b> el backend lo recibe, <b>Entonces</b> los guarda en una tabla propia y responde con éxito<br><br>- <b>Dado que</b> un evento tiene un nombre desconocido o propiedades inválidas, <b>Cuando</b> se recibe, <b>Entonces</b> se rechaza con un error de validación sin afectar a los demás eventos del lote<br><br>- <b>Dado que</b> se recibe dos veces el mismo <code>eventId</code>, <b>Cuando</b> se procesa el segundo, <b>Entonces</b> no se duplica el registro<br><br>- <b>Dado que</b> el evento no trae identificador de usuario, <b>Cuando</b> se recibe, <b>Entonces</b> se rechaza<br><br>- <b>Dado que</b> el evento incluye datos personales en sus propiedades, <b>Cuando</b> se valida, <b>Entonces</b> solo se aceptan las propiedades definidas en el esquema</td></tr>
     <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
@@ -17627,7 +17629,7 @@ Las historias siguen el formato de 3.2: **Como [rol], quiero [necesidad], para [
     <tr><th colspan="4">Description</th></tr>
     <tr><td colspan="4"><b>Como</b> developer, <b>quiero</b> un servicio del frontend que reúna los eventos de uso y los envíe en lotes al backend, <b>para</b> capturar las medidas de los experimentos sin ralentizar ni interrumpir la aplicación.</td></tr>
     <tr><th colspan="4">Acceptance Criteria</th></tr>
-    <tr><td colspan="4">- <b>Dado que</b> ocurre un evento definido en 8.2.8, <b>Cuando</b> el servicio lo recibe, <b>Entonces</b> lo completa con las propiedades comunes (<code>eventId</code>, hora, usuario seudónimo, sesión, plataforma y asignaciones) y lo encola<br><br>- <b>Dado que</b> hay eventos en la cola, <b>Cuando</b> se cumple el intervalo de envío o se cierra la página, <b>Entonces</b> se envían en un solo lote<br><br>- <b>Dado que</b> el envío falla, <b>Cuando</b> el servicio lo detecta, <b>Entonces</b> reintenta una vez y descarta el lote si vuelve a fallar, sin mostrar ningún error al usuario<br><br>- <b>Dado que</b> el usuario no ha iniciado sesión, <b>Cuando</b> ocurre un evento, <b>Entonces</b> no se registra</td></tr>
+    <tr><td colspan="4">- <b>Dado que</b> ocurre un evento definido en 8.2.5, <b>Cuando</b> el servicio lo recibe, <b>Entonces</b> lo completa con las propiedades comunes (<code>eventId</code>, hora, usuario seudónimo, sesión, plataforma y asignaciones) y lo encola<br><br>- <b>Dado que</b> hay eventos en la cola, <b>Cuando</b> se cumple el intervalo de envío o se cierra la página, <b>Entonces</b> se envían en un solo lote<br><br>- <b>Dado que</b> el envío falla, <b>Cuando</b> el servicio lo detecta, <b>Entonces</b> reintenta una vez y descarta el lote si vuelve a fallar, sin mostrar ningún error al usuario<br><br>- <b>Dado que</b> el usuario no ha iniciado sesión, <b>Cuando</b> ocurre un evento, <b>Entonces</b> no se registra</td></tr>
     <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
     <tr><td>TS35</td><td>developer</td><td>#95</td><td>EP09</td></tr>
     <tr><th>Title</th><td colspan="3">Probar automáticamente cada variante</td></tr>
@@ -17722,7 +17724,7 @@ El Product Backlog To-Be continúa el de 3.3. Los 88 elementos de 3.3 correspond
     </tbody>
 </table>
 
-**Por qué US63 va después de US64.** El experimento de la guía (Q1) cambia cuántas monedas ganan los usuarios al comienzo, y eso modifica quiénes son elegibles para el experimento del cupón (Q7). Por eso, siguiendo la regla de experimentos en paralelo de 8.2.6, la guía se implementa y se ejecuta primero, y el precio del cupón después, con usuarios que se registran una vez cerrado el de la guía.
+**Por qué US63 va después de US64.** El experimento de la guía (Q1) cambia cuántas monedas ganan los usuarios al comienzo, y eso modifica quiénes son elegibles para el experimento del cupón (Q7). Por eso, siguiendo la regla de experimentos en paralelo de 8.2.3, la guía se implementa y se ejecuta primero, y el precio del cupón después, con usuarios que se registran una vez cerrado el de la guía.
 
 **Total de la iteración To-Be:** 32 story points (3 historias de usuario de experimento con 11 puntos, 1 historia de administración con 5 puntos y 4 historias técnicas con 16 puntos).
 
@@ -17753,7 +17755,7 @@ Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtier
 1. Una rama corta por historia, creada a partir de `develop` y con nombre `feature/...` (GitFlow), y commits con el formato de Conventional Commits (`feat`, `test`, `style`).
 2. Verificación local antes de integrar. En el backend: `mvn verify` (pruebas unitarias y BDD, regla de cobertura mínima de JaCoCo) y `mvn checkstyle:check` (0 observaciones). En el frontend: `ng test` (pruebas unitarias), `ng build` (compilación de producción) y la suite de pruebas de sistema con Selenium y Cucumber contra un backend y una base de datos desechables.
 3. Integración con `git merge --no-ff` de cada rama en `develop` y de `develop` en `main`. El backend se despliega en Render desde `main` y el frontend se publica en GitHub Pages; el pipeline de Jenkins del backend (7.1) puede ejecutarse sobre `main` y repite Checkstyle, pruebas, SonarQube y la construcción de la imagen.
-4. **Interruptores por configuración.** Cada experimento se activa con una variable de entorno del backend, de modo que las fases planificadas en 8.2.6 se controlan sin cambiar código: `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (por defecto `true`, fase 1) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (por defecto `false`, fase 2). Con un experimento apagado todos los usuarios reciben la experiencia estándar y no se registra ninguna asignación.
+4. **Interruptores por configuración.** Cada experimento se activa con una variable de entorno del backend, de modo que las fases planificadas en 8.2.3 se controlan sin cambiar código: `SAFESTEP_EXPERIMENT_WELCOME_GUIDE` (por defecto `true`, fase 1) y `SAFESTEP_EXPERIMENT_COUPON_PRICE` (por defecto `false`, fase 2). Con un experimento apagado todos los usuarios reciben la experiencia estándar y no se registra ninguna asignación.
 
 **Estado honesto del pipeline.** El frontend todavía no tiene un pipeline automatizado en Jenkins: sus pruebas se ejecutaron en la máquina del desarrollador. Es una de las mejoras pendientes de 8.3.3.3.
 
@@ -17794,7 +17796,7 @@ Las estimaciones son las horas que el equipo calculó al planificar el Sprint; t
 <a id="toc-8-3-3-2-implemented-to-be-landing-page-evidence"></a>
 ### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
-La Landing Page **no participa** en esta iteración de experimentos. Las tres preguntas implementadas (Q5, Q7 y Q1) actúan sobre el bucle de simulaciones, SafeCoins y cupones, que ocurre dentro de la aplicación web con la sesión iniciada; la Landing Page es anterior a ese recorrido y no tiene identificador de usuario, de modo que medirla exigiría rastrear a visitantes anónimos, algo que 8.2.6 descarta («datos mínimos y seudónimos»). No se modificó su repositorio (`safestept-landing-page`) y la evidencia de su implementación sigue en 5.2.2.
+La Landing Page **no participa** en esta iteración de experimentos. Las tres preguntas implementadas (Q5, Q7 y Q1) actúan sobre el bucle de simulaciones, SafeCoins y cupones, que ocurre dentro de la aplicación web con la sesión iniciada; la Landing Page es anterior a ese recorrido y no tiene identificador de usuario, de modo que medirla exigiría rastrear a visitantes anónimos, algo que 8.2.3 descarta («datos mínimos y seudónimos»). No se modificó su repositorio (`safestept-landing-page`) y la evidencia de su implementación sigue en 5.2.2.
 
 <a id="toc-8-3-3-3-implemented-to-be-frontend-web-application-evidence"></a>
 ### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
@@ -17944,7 +17946,7 @@ El 30 de noviembre de 2026, al revisar lo publicado en Render, se vio que el fro
 
 **La aplicación Android no participa en esta iteración.** La decisión del equipo (8.1.1) fue limitar los experimentos a la aplicación web: la aplicación Android 1.0.0 (5.2.5) todavía no emite eventos de analítica y tampoco incluye la guía, la pregunta de salida ni el precio de cupón por variante. No hay commits de este Sprint en `safeStept-android`.
 
-Lo que se construyó queda listo para cuando se decida incorporarla, porque el backend ya acepta `platform = mobile` y el esquema de eventos es el mismo (8.2.8). Para que Android participe haría falta: (1) un cliente de eventos equivalente al `EventTracker` (cola, lotes y un reintento), (2) la llamada a `GET /api/v1/experiments/me` al iniciar sesión, (3) la guía de bienvenida y la pregunta de salida como pantallas, y (4) que la lista de cupones del cliente use el precio que devuelve el backend, que ya es el de la variante del usuario. Mientras tanto, los resultados de 8.4 se refieren solo a la web.
+Lo que se construyó queda listo para cuando se decida incorporarla, porque el backend ya acepta `platform = mobile` y el esquema de eventos es el mismo (8.2.5). Para que Android participe haría falta: (1) un cliente de eventos equivalente al `EventTracker` (cola, lotes y un reintento), (2) la llamada a `GET /api/v1/experiments/me` al iniciar sesión, (3) la guía de bienvenida y la pregunta de salida como pantallas, y (4) que la lista de cupones del cliente use el precio que devuelve el backend, que ya es el de la variante del usuario. Mientras tanto, los resultados de 8.4 se refieren solo a la web.
 
 <a id="toc-8-3-3-5-implemented-to-be-restful-api-and-or-serverless-backend-evidence"></a>
 ### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
@@ -17961,7 +17963,7 @@ El backend (`safestept-backend`, Spring Boot 4) incorpora un séptimo bounded co
 #### Decisiones de diseño relevantes
 
 - **Clave seudónima.** El backend calcula la clave del usuario (SHA-256 con sal de su nombre de usuario, 16 caracteres) y **rechaza cualquier evento cuya clave no corresponda al usuario autenticado**, de modo que un cliente no puede escribir datos a nombre de otro.
-- **Datos mínimos.** Cada evento solo admite las propiedades definidas en 8.2.8; cualquier otra (por ejemplo un correo) se rechaza. El texto libre de la pregunta de salida se separa del evento y se guarda en `exit_feedbacks`, atado solo a la clave.
+- **Datos mínimos.** Cada evento solo admite las propiedades definidas en 8.2.5; cualquier otra (por ejemplo un correo) se rechaza. El texto libre de la pregunta de salida se separa del evento y se guarda en `exit_feedbacks`, atado solo a la clave.
 - **Un evento inválido no daña el lote.** La respuesta cuenta los eventos aceptados, los duplicados (por `eventId`) y los rechazados con su motivo; el lote admite hasta 100 eventos.
 - **Asignación estable.** La variante depende solo del nombre del experimento y la clave del usuario; se guarda la primera vez que se pide y desde entonces se devuelve la guardada. Un administrador siempre recibe la experiencia estándar y no se registra.
 - **Avance sin resultados.** El endpoint de avance (solo administrador) devuelve usuarios por variante y porcentaje de la muestra planificada, nunca resultados.
@@ -18079,13 +18081,13 @@ La matriz sigue el Anexo F del curso y evalúa la plataforma **con los experimen
 
 | Dimensión / Criterio a evaluar | Identificación de riesgos e impactos (positivos y negativos) | Evaluación del impacto (¿a quién afecta y cuál es la magnitud?) | Estrategias de mitigación y acciones de diseño |
 | --- | --- | --- | --- |
-| **1. Salud pública y seguridad** | **Negativo:** SafeStep enseña primeros auxilios; un cambio de una regla educativa (umbral de aprobación de Q9, orden de las respuestas) podría hacer que una persona aprenda un procedimiento mal y lo aplique en una emergencia real. Los experimentos con recompensas podrían premiar completar rápido en vez de aprender bien.<br>**Positivo:** más personas practican y más veces. | Afecta a los usuarios y, indirectamente, a quienes ellos auxilien. Magnitud alta pero improbable. | ✔ Los experimentos ejecutados no tocan el contenido médico ni la corrección de las respuestas: solo cambian una guía, una pregunta de salida y un precio. ✔ Q9 (umbral de aprobación) se difirió porque modifica una regla educativa y exige revisión previa (8.2.5). ✔ La métrica de salud M16 vigila que la precisión no baje. ○ Cualquier experimento futuro sobre contenido pasa por la revisión de un brigadista. |
+| **1. Salud pública y seguridad** | **Negativo:** SafeStep enseña primeros auxilios; un cambio de una regla educativa (umbral de aprobación de Q9, orden de las respuestas) podría hacer que una persona aprenda un procedimiento mal y lo aplique en una emergencia real. Los experimentos con recompensas podrían premiar completar rápido en vez de aprender bien.<br>**Positivo:** más personas practican y más veces. | Afecta a los usuarios y, indirectamente, a quienes ellos auxilien. Magnitud alta pero improbable. | ✔ Los experimentos ejecutados no tocan el contenido médico ni la corrección de las respuestas: solo cambian una guía, una pregunta de salida y un precio. ✔ Q9 (umbral de aprobación) se difirió porque modifica una regla educativa y exige revisión previa (8.2.2). ✔ La métrica de salud M16 vigila que la precisión no baje. ○ Cualquier experimento futuro sobre contenido pasa por la revisión de un brigadista. |
 | **2. Inclusión y accesibilidad** | **Negativo:** la guía y la pregunta de salida añaden elementos que un lector de pantalla o un teléfono antiguo podrían no manejar bien; si la guía es la única explicación de las monedas, quien la omite queda en desventaja. Las personas con baja alfabetización digital (comunidades vecinales) pueden no entender la pregunta.<br>**Positivo:** la guía ataca el problema de 6.3 (el sistema de monedas no se entendía). | Afecta a usuarios de los tres segmentos, en especial comunidades vecinales y personas con discapacidad visual. | ✔ Ambas piezas usan componentes de Angular Material (con soporte de teclado y roles ARIA propios), no bloquean la salida y se pueden omitir; no se auditaron todavía con un lector de pantalla. ✔ La guía se puede omitir y el dashboard explica las monedas por sí mismo. ✔ Los textos están en español e inglés y en lenguaje sencillo. ○ Auditar la guía y el diálogo con un lector de pantalla y con el estándar WCAG 2.2 AA antes de abrir el experimento al público. |
-| **3. Impacto social y cultural** | **Negativo:** una economía de monedas puede empujar a «farmear» simulaciones por recompensa en lugar de aprender; mostrar precios distintos a personas de una misma comunidad puede generar desconfianza si lo comentan entre vecinos.<br>**Positivo:** aumentar la práctica de primeros auxilios mejora la respuesta de la comunidad ante emergencias. | Afecta a comunidades vecinales y grupos de estudiantes, donde los usuarios se conocen. | ✔ Aviso en la aplicación, la primera vez que se entra, de que las pantallas pueden variar para mejorar el producto y de qué se registra (8.2.6), con la opción «No quiero participar» (implementado el 30 de noviembre). ✔ El experimento de precio es corto y, al cerrarse, todos pasan al precio estándar. ○ Al cerrar Q7, **reembolsar la diferencia en SafeCoins** a quienes pagaron más que el precio que se adopte, para que nadie quede perjudicado por haber estado en una variante. |
+| **3. Impacto social y cultural** | **Negativo:** una economía de monedas puede empujar a «farmear» simulaciones por recompensa en lugar de aprender; mostrar precios distintos a personas de una misma comunidad puede generar desconfianza si lo comentan entre vecinos.<br>**Positivo:** aumentar la práctica de primeros auxilios mejora la respuesta de la comunidad ante emergencias. | Afecta a comunidades vecinales y grupos de estudiantes, donde los usuarios se conocen. | ✔ Aviso en la aplicación, la primera vez que se entra, de que las pantallas pueden variar para mejorar el producto y de qué se registra (8.2.3), con la opción «No quiero participar» (implementado el 30 de noviembre). ✔ El experimento de precio es corto y, al cerrarse, todos pasan al precio estándar. ○ Al cerrar Q7, **reembolsar la diferencia en SafeCoins** a quienes pagaron más que el precio que se adopte, para que nadie quede perjudicado por haber estado en una variante. |
 | **4. Impacto económico** | **Negativo:** el precio del cupón decide cuánto vale el esfuerzo del usuario; un precio mal calibrado puede devolver más descuentos de los sostenibles para los comercios aliados o dejar las monedas sin valor. **Positivo:** conocer qué precio funciona evita decidirlo a ciegas. | Afecta a los usuarios (valor de sus monedas) y a la economía del producto; no afecta dinero real, porque las SafeCoins no tienen valor monetario. | ✔ Los experimentos no tocan pagos con Stripe ni precios en soles. ✔ La métrica M5 (monedas emitidas frente a gastadas) se vigila como métrica de salud. ✔ El precio se limita a un cupón de 5 % y a tres valores. ○ Acordar con los comercios aliados un tope de descuentos antes de adoptar el precio más bajo. |
-| **5. Impacto ambiental (antrópico)** | **Negativo:** guardar y enviar eventos consume energía y almacenamiento; un seguimiento excesivo es un gasto que no se justifica.<br>**Positivo:** medir antes de construir evita desarrollar funciones que nadie usa. | Afecta marginalmente a la infraestructura en la nube; magnitud baja. | ✔ Los eventos se envían en lotes de hasta 50 (en lugar de una petición por evento) y solo se emiten los 12 que los experimentos necesitan. ✔ Los eventos se eliminan 90 días después de cerrar el experimento (8.2.8). ✔ Los administradores no generan eventos. ○ Programar la eliminación automática de los eventos vencidos. |
+| **5. Impacto ambiental (antrópico)** | **Negativo:** guardar y enviar eventos consume energía y almacenamiento; un seguimiento excesivo es un gasto que no se justifica.<br>**Positivo:** medir antes de construir evita desarrollar funciones que nadie usa. | Afecta marginalmente a la infraestructura en la nube; magnitud baja. | ✔ Los eventos se envían en lotes de hasta 50 (en lugar de una petición por evento) y solo se emiten los 12 que los experimentos necesitan. ✔ Los eventos se eliminan 90 días después de cerrar el experimento (8.2.5). ✔ Los administradores no generan eventos. ○ Programar la eliminación automática de los eventos vencidos. |
 | **6. Enfoque global** | **Negativo:** los datos de uso viajan a servicios de nube de terceros (Render y GitHub Pages), probablemente fuera del Perú; la Ley N.° 29733 de Protección de Datos Personales del Perú exige consentimiento y finalidad clara; usuarios de otros países quedarían bajo otra normativa.<br>**Positivo:** un diseño con datos mínimos sirve para cualquier país. | Afecta a la privacidad de todos los usuarios. | ✔ **Datos mínimos y seudónimos:** el evento lleva una clave derivada con sal y nunca el nombre ni el correo; propiedades fuera del esquema se rechazan. ✔ El texto libre se guarda aparte y solo con la clave. ✔ El backend impide escribir eventos con la clave de otra persona. ✔ Los Términos y Condiciones (versión 1.1) explican el registro de uso, la participación voluntaria y cómo pedir el borrado (sección 9); el aviso enlaza a esa sección. ○ Programar la eliminación automática de los registros a los 90 días. |
-| **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Los scripts de análisis son reproducibles (semilla fija) y las reglas de decisión se fijaron antes de mirar los datos (8.2.5). ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.6). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
+| **7. Revelación de peligros y responsabilidad** | **Riesgo identificado:** durante el trabajo se detectó que dos líneas de 7.4 habían dejado el pipeline en rojo y que el puerto de pruebas de sistema chocaba con el de métricas; también, que un experimento de precios puede percibirse como trato desigual. | Afecta a la confiabilidad del producto y a la honestidad hacia el profesor y los usuarios. | ✔ Los hallazgos se corrigieron y se documentaron (8.3.3.3 y 8.3.3.5). ✔ Los scripts de análisis son reproducibles (semilla fija) y las reglas de decisión se fijaron antes de mirar los datos (8.2.2). ✔ Si un experimento empeora una métrica de salud por razones técnicas, se detiene sin mirar la medida principal (8.2.3). ○ Informar a los usuarios, al cerrar cada experimento, qué se probó y qué se decidió (Shareback, 8.5). |
 
 <a id="toc-8-3-4-to-be-validation-interviews"></a>
 ## 8.3.4. To-Be Validation Interviews
@@ -18324,7 +18326,7 @@ Las características de cada persona (dispositivo, navegador y actitud ante las 
 <a id="toc-8-4-experiment-aftermath-analysis"></a>
 # 8.4. Experiment Aftermath & Analysis
 
-Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.5: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
+Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada resultado y qué preguntas nuevas aparecen. Se aplican las reglas fijadas **antes** de mirar los datos en 8.2.2: nivel de significancia de 0.05 (0.025 con Bonferroni cuando hay tres variantes), efecto mínimo detectable (MDE), métricas de salud y regla de decisión.
 
 <a id="toc-8-4-1-analysis-and-interpretation-of-results"></a>
 ## 8.4.1. Analysis and Interpretation of Results
@@ -18337,10 +18339,10 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 | Origen | Registro de eventos (semilla `20261126`), con las columnas de `usage_events` |
 | Tamaño | 3,584 eventos de 527 usuarios |
 | Fase 1 (Q1 y Q5) | 182 usuarios nuevos: 91 sin guía (A) y 91 con guía (B), distribuidos en 8 semanas |
-| Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.6) |
+| Fase 2 (Q7) | 345 usuarios nuevos que ganaron al menos 100 SafeCoins: 115 por precio (100, 150 y 200), registrados después de cerrar la fase 1 (8.2.3) |
 | Asignación | La misma regla del backend (`VariantAssigner`): SHA-256 del experimento y la clave del usuario, con lo que los grupos salen casi iguales sin ser exactos; se dejó de enrolar en una variante al llegar a su muestra planificada |
-| Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.2 |
-| Verificación del análisis | `test_experiments.py`: reproduce a mano la prueba z y el intervalo de Wilson, y los tamaños de muestra de 8.2.5 (91 y 115) |
+| Análisis | `scripts/experiments/analyze_experiments.py`: prueba z de dos proporciones (bilateral), intervalos de confianza de Wilson y de la diferencia, métricas de 8.2.1 |
+| Verificación del análisis | `test_experiments.py`: reproduce a mano la prueba z y el intervalo de Wilson, y los tamaños de muestra de 8.2.2 (91 y 115) |
 
 **Efectos asumidos al simular** (los números que el análisis debe recuperar con el ruido propio del muestreo): activación de 50 % sin guía y 66 % con guía; canje del primer cupón de 58 %, 42 % y 30 % con 100, 150 y 200 monedas; retención entre el día 2 y el 7 de 45 % en todos los grupos (43 % con 200 monedas); una respuesta al mensaje de salida de 55 % con la distribución de motivos 32, 18, 22, 18 y 10 %.
 
@@ -18361,7 +18363,7 @@ Esta fase interpreta lo que dejaron los experimentos: qué se decide con cada re
 - **Frente al MDE.** El MDE era de 20 puntos y la diferencia observada es de 16.5; el intervalo (2.4 a 30.5) incluye valores muy por debajo y por encima de 20. Con esta muestra no se puede afirmar que el efecto alcance lo que justifica el cambio.
 - **Medidas secundarias.** M13: la mediana del tiempo hasta la primera simulación terminada es de 28.0 horas con guía y 30.8 sin ella (diferencia pequeña y solo descriptiva). M14: el 37.4 % de quienes vieron la guía la omitió (34 de 91), dentro de la meta de 40 % o menos.
 - **Métrica de salud.** M4 (retención entre el día 2 y el 7): 38.5 % con guía frente a 39.6 % sin ella, una diferencia de −1.1 puntos (p = 0.879); no se deterioró más del margen de 5 puntos.
-- **Decisión (regla de 8.2.5): Iterar.** El efecto es significativo, pero menor que el MDE. La guía no daña nada y su costo de mantenimiento es bajo, por lo que se **conserva activa** mientras se rediseña (véase Q13 en 8.4.2): más de un tercio de los usuarios la omite, y acortarla o convertirla en una misión es la forma más barata de acercar el efecto al MDE.
+- **Decisión (regla de 8.2.2): Iterar.** El efecto es significativo, pero menor que el MDE. La guía no daña nada y su costo de mantenimiento es bajo, por lo que se **conserva activa** mientras se rediseña (véase Q13 en 8.4.2): más de un tercio de los usuarios la omite, y acortarla o convertirla en una misión es la forma más barata de acercar el efecto al MDE.
 
 <a id="toc-q7-precio-del-primer-cupon-h1-100-monedas-sube-el-canje-a-60-200-lo-reduce"></a>
 ### Q7 — Precio del primer cupón (H1: 100 monedas sube el canje a 60 %; 200 lo reduce)
@@ -18388,7 +18390,7 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 - **Frente al MDE.** El precio de 100 monedas sube el canje 19.1 puntos, casi el MDE de 20, pero con un intervalo amplio (4.7 a 33.6).
 - **Métrica de salud M5 (economía de monedas).** Monedas emitidas entre monedas gastadas: 2.23 con 100, 2.10 con 150 y 2.41 con 200; todas dentro del rango deseado de 1.0 a 3.0. Bajar el precio no desbalancea la economía en este escenario.
 - **Métrica de salud M4 (retención).** Frente al control, +7.8 puntos con 100 monedas y −7.0 con 200 (IC 97.5 %: −20.8 a +6.9, p = 0.26). La variante de 200 monedas supera el margen de 5 puntos en la estimación, pero el intervalo incluye el cero; como esa variante no es candidata a adoptarse, no cambia la decisión.
-- **Decisión (regla de 8.2.5): Iterar.** El precio de 100 monedas mejora el canje de forma significativa pero algo por debajo del MDE. No se fija todavía como precio estándar: conviene probar un precio intermedio (Q11 en 8.4.2) antes de recalibrar los demás cupones. La variante de 200 monedas confirma el sentido de H1 y se descarta como opción de adopción.
+- **Decisión (regla de 8.2.2): Iterar.** El precio de 100 monedas mejora el canje de forma significativa pero algo por debajo del MDE. No se fija todavía como precio estándar: conviene probar un precio intermedio (Q11 en 8.4.2) antes de recalibrar los demás cupones. La variante de 200 monedas confirma el sentido de H1 y se descarta como opción de adopción.
 
 <a id="toc-q5-motivo-del-abandono-pregunta-exploratoria-sin-hipotesis"></a>
 ### Q5 — Motivo del abandono (pregunta exploratoria, sin hipótesis)
@@ -18408,14 +18410,14 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 
 - **Respuesta al mensaje (M11).** El mensaje se mostró 27 veces y se respondió 16 (59.3 %), por encima de la meta de 50 %. Tres personas escribieron un texto libre.
 - **Paso de abandono (M12).** 6, 6, 9 y 6 abandonos en los pasos 1, 2, 3 y 4 (22.2, 22.2, 33.3 y 22.2 %): no hay un paso único donde se concentre el abandono.
-- **Suficiencia.** El criterio de 8.2.1 pide **30 respuestas** y 8 entrevistas, y hay **16**. La muestra es insuficiente, de modo que el resultado se informa como **evidencia preliminar**, sin sacar conclusiones.
+- **Suficiencia.** El criterio de 8.1.5 pide **30 respuestas** y 8 entrevistas, y hay **16**. La muestra es insuficiente, de modo que el resultado se informa como **evidencia preliminar**, sin sacar conclusiones.
 - **Qué se puede decir.** «Me interrumpieron» (31.2 %) supera el 30 % que la meta de M10 fija para actuar, pero su intervalo de confianza (14.2 a 55.6 %) es tan ancho que no se distingue de «no entendí cómo funcionan las monedas» ni de «es muy difícil» (25 %). Que las monedas generen confusión aparece en una de cada cuatro respuestas, lo que coincide con el problema #1 de la evaluación heurística de 6.3.3 y con la hipótesis detrás de Q1.
-- **Decisión.** Q5 **no se cierra**: se mantiene abierta hasta reunir 30 respuestas y completar las 8 entrevistas de 8.3.4. No tiene decisión de adopción (8.2.5); sus resultados alimentan el backlog de 8.4.2.
+- **Decisión.** Q5 **no se cierra**: se mantiene abierta hasta reunir 30 respuestas y completar las 8 entrevistas de 8.3.4. No tiene decisión de adopción (8.2.2); sus resultados alimentan el backlog de 8.4.2.
 
 <a id="toc-resumen-de-decisiones"></a>
 ### Resumen de decisiones
 
-| Pregunta | Resultado | Decisión según 8.2.5 | Qué se hace |
+| Pregunta | Resultado | Decisión según 8.2.2 | Qué se hace |
 | --- | --- | --- | --- |
 | Q1 | p = 0.0233; +16.5 puntos frente a un MDE de 20; sin deterioro de M4 | **Iterar** | La guía sigue activa; se rediseña para bajar su omisión (Q13) |
 | Q7 | 100 frente a 150: p = 0.0036, +19.1 puntos; 200 frente a 150: p = 0.0202, −14.8 puntos | **Iterar** | No se fija todavía el precio estándar; se prueba un precio intermedio (Q11) |
@@ -18424,11 +18426,11 @@ Cada variante se compara con el control de 150 monedas y, por ser dos comparacio
 <a id="toc-limites-del-analisis"></a>
 ### Límites del análisis
 
-- **Las tasas base son supuestos** (8.2.5): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
+- **Las tasas base son supuestos** (8.2.2): los porcentajes deben contrastarse con una línea base medida antes de adoptar una decisión.
 - **Una sola corrida.** El resultado de una simulación con una semilla es una de las muchas que podrían darse; por ejemplo, con 91 usuarios por grupo el poder estadístico es de 0.8 para un efecto de 20 puntos, de modo que para un efecto real de 16 puntos es habitual no alcanzar la significancia en parte de las repeticiones.
 - **Saldo suficiente en Q7.** Los usuarios de Q7 se simularon con un saldo suficiente para canjear en cualquier variante; en producción, quien gana menos de 200 monedas con una simulación no puede canjear en la variante C, un efecto que sí forma parte de lo que mide el experimento.
 - **No hay datos móviles.** El experimento solo cubre la aplicación web (8.3.3.4).
-- **Elegibilidad.** La población de Q7 se acotó a quienes tenían al menos 100 monedas al ver los cupones, como define 8.2.4.
+- **Elegibilidad.** La población de Q7 se acotó a quienes tenían al menos 100 monedas al ver los cupones, como define 8.1.5.
 
 <a id="toc-8-4-2-re-scored-and-re-prioritized-question-backlog"></a>
 ## 8.4.2. Re-scored and Re-prioritized Question Backlog
@@ -18471,7 +18473,7 @@ Con lo aprendido se puntúan de nuevo las preguntas con los mismos criterios de 
 <a id="toc-8-5-continuous-learning"></a>
 # 8.5. Continuous Learning
 
-Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (8.2.5). El aprendizaje continuo es el proceso que lo asegura: cada resultado se comparte, se decide qué hacer con él, se vuelve a puntuar el backlog de preguntas y se prepara el siguiente experimento. Esta sección define ese proceso y deja los artefactos de la sesión de *shareback* con lo aprendido en Q5, Q7 y Q1 (8.4).
+Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (8.2.2). El aprendizaje continuo es el proceso que lo asegura: cada resultado se comparte, se decide qué hacer con él, se vuelve a puntuar el backlog de preguntas y se prepara el siguiente experimento. Esta sección define ese proceso y deja los artefactos de la sesión de *shareback* con lo aprendido en Q5, Q7 y Q1 (8.4).
 
 <a id="toc-8-5-1-shareback-session-artifacts-learning-workflow"></a>
 ## 8.5.1. Shareback Session Artifacts: Learning Workflow
@@ -18486,17 +18488,17 @@ Un experimento solo vale si lo aprendido cambia lo que el equipo hace después (
 
 | Paso | Qué ocurre | Responsable | Artefacto de salida | Dónde está |
 | :-: | --- | --- | --- | --- |
-| 1. Recolectar | La aplicación web registra los eventos del plan de seguimiento; el backend los valida y los guarda. Se hacen las entrevistas de validación | Equipo de desarrollo y quien entrevista | Tabla `usage_events`, `exit_feedbacks` y registro de entrevistas | 8.2.8, 8.3.3.5 y 8.3.4 |
+| 1. Recolectar | La aplicación web registra los eventos del plan de seguimiento; el backend los valida y los guarda. Se hacen las entrevistas de validación | Equipo de desarrollo y quien entrevista | Tabla `usage_events`, `exit_feedbacks` y registro de entrevistas | 8.2.5, 8.3.3.5 y 8.3.4 |
 | 2. Analizar | Se exportan los datos al cerrar el experimento y se calculan las métricas, las pruebas y la decisión, sin mirar antes de reunir la muestra | Quien analiza | `resultados.json` y `resultados.md` y figuras | 8.4.1 y `scripts/experiments` |
 | 3. Shareback | Se presenta lo aprendido al equipo en una sesión corta y se discute qué sorprendió | Quien analiza presenta; todo el equipo participa | Tarjeta de aprendizaje y acta | Esta sección |
-| 4. Decidir | Se aplica la regla de decisión de 8.2.5 y se registra qué se adopta, qué se itera y qué se descarta | Líder del equipo | Registro de decisiones | Esta sección |
+| 4. Decidir | Se aplica la regla de decisión de 8.2.2 y se registra qué se adopta, qué se itera y qué se descarta | Líder del equipo | Registro de decisiones | Esta sección |
 | 5. Re-priorizar | Se puntúan de nuevo las preguntas con la matriz de 8.1.4 y se agregan las nuevas | Equipo | Backlog actualizado | 8.4.2 |
 | 6. Actuar | Se cambia el producto según la decisión o se prepara el siguiente experimento | Equipo de desarrollo | Historias en el Product Backlog | 8.3.1 y 8.3.2 |
 
 **Reglas que sostienen el flujo.**
 
 - **No mirar antes de tiempo.** Los resultados se miran al alcanzar la muestra completa; antes solo se comprueba que se registren datos y cuántos hay (el panel del administrador de US65 muestra conteos y ningún resultado).
-- **Una decisión por pregunta.** Cada experimento termina en una decisión de la tabla de 8.2.5, incluso «evidencia preliminar», que no se presenta como respuesta.
+- **Una decisión por pregunta.** Cada experimento termina en una decisión de la tabla de 8.2.2, incluso «evidencia preliminar», que no se presenta como respuesta.
 - **El aprendizaje vuelve al backlog.** Toda sesión de *shareback* termina con la matriz de 8.4.2 actualizada.
 - **Se comunica a los usuarios.** Al cerrar un experimento se informa en la aplicación qué se probó y qué se decidió, y los usuarios que pagaron más por el cupón en la variante de precio reciben la diferencia en SafeCoins (matriz ética, dimensión 3).
 
@@ -18526,7 +18528,7 @@ Cada experimento deja una tarjeta con lo mínimo que alguien necesita para enten
 | **Qué se hizo** | Guía de tres pasos para la mitad de los usuarios nuevos | Tres precios asignados al azar (1/3 cada uno) | Pregunta de salida con cinco motivos y texto opcional |
 | **Qué aprendimos** | La guía sube la activación 16.5 puntos (68.1 % frente a 51.6 %), p = 0.0233 | El canje cae al subir el precio (63.5, 44.3 y 29.6 %); 100 monedas sube 19.1 puntos, p = 0.0036 | La muestra es insuficiente (16 de 30 respuestas); «me interrumpieron» lidera con un intervalo muy ancho |
 | **Qué sorprendió** | El 37.4 % omite la guía; el efecto es menor que el MDE de 20 puntos | El precio de 100 casi alcanza el MDE sin desbalancear la economía (M5 = 2.23) | Una de cada cuatro respuestas es «no entendí cómo funcionan las monedas» |
-| **Decisión (8.2.5)** | **Iterar:** conservar la guía y mejorarla | **Iterar:** no fijar aún el precio; probar uno intermedio | **Evidencia preliminar:** seguir recolectando |
+| **Decisión (8.2.2)** | **Iterar:** conservar la guía y mejorarla | **Iterar:** no fijar aún el precio; probar uno intermedio | **Evidencia preliminar:** seguir recolectando |
 | **Responsable** | Líder del equipo | Líder del equipo | Quien entrevista |
 | **Próximo paso** | Experimento Q13 (guía más corta o como misión) | Experimento Q11 (precio de 120 monedas) | Completar 30 respuestas y las 8 entrevistas de 8.3.4; si se confirma, Q12 |
 | **Confianza en el resultado** | Media: una sola corrida | Media: una sola corrida | Baja: muestra incompleta |
@@ -18557,7 +18559,7 @@ Al cerrar un experimento, la aplicación debe mostrar a los usuarios un mensaje 
 <a id="toc-que-mejora-este-proceso-en-el-siguiente-ciclo"></a>
 ### Qué mejora este proceso en el siguiente ciclo
 
-- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.5, porque todas las tasas base de este capítulo son supuestos.
+- **Medir antes de comparar.** La primera acción del siguiente ciclo es ejecutar la línea base de 8.2.2, porque todas las tasas base de este capítulo son supuestos.
 - **Completar Q5.** Es la pregunta con menos evidencia y la que más orienta al resto.
 - **Un panel de resultados para el equipo.** Hoy el panel del administrador solo cuenta usuarios, a propósito. Conviene un segundo panel, que se habilite al cerrar el experimento, que muestre los resultados con su intervalo, para que la sesión de *shareback* no dependa de ejecutar un script.
 
@@ -18609,7 +18611,7 @@ Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeS
 | --- | --- | --- | --- |
 | **Global** | Interoperabilidad, soberanía de datos y cadena de suministro tecnológica | **Interoperabilidad:** API REST con 76 operaciones documentadas con OpenAPI (3 nuevas de los experimentos), consumida por la aplicación web y la aplicación Android sin acoplarse a su implementación (5.2.6). **Datos:** contraseñas con BCrypt, sesión con JWT, y en los experimentos una clave seudónima con sal en lugar del nombre o el correo (8.3.3.5); el almacén de datos está en un servicio de nube de terceros en el extranjero, por lo que la transferencia transfronteriza se rige por la Ley N.° 29733. **Cadena de suministro:** dependencias de Maven y npm analizadas con SonarQube, imagen de contenedor publicada en Docker Hub (7.2); **no hay** inventario de componentes (SBOM) ni firma de imágenes. | ISO/IEC 27001 (seguridad de la información) e ISO/IEC 27701 (privacidad). **Alineación parcial, sin certificación** |
 | **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno | **Costo:** el producto se ejecuta en planes gratuitos (Render, GitHub Pages y Docker Hub) y con herramientas de código abierto o con versión gratuita (Jenkins, SonarQube, Prometheus y Grafana), por lo que el costo es principalmente de horas de trabajo; el plan gratuito de Render suspende la API tras unos 15 minutos sin tráfico (7.4). **Eficiencia operativa:** el pipeline automatiza Checkstyle (0 observaciones), 296 pruebas con 93.9 % de cobertura y análisis de calidad (7.1 y 8.3.3.5). **Retorno:** los experimentos buscan que cada cambio de monedas y cupones se decida con evidencia; su retorno **no se ha medido** todavía (8.4). | ISO/IEC 25010 (calidad del software) y marcos de gestión financiera de TI. **Sin cálculo de TCO ni ROI** |
-| **Environmental** | Huella de carbono, eficiencia energética y residuos electrónicos | **No se midió.** No se consultó ni se calculó el consumo energético ni el PUE de los servicios de nube utilizados. **Acciones de diseño que reducen consumo:** los eventos se envían en lotes de hasta 50 en vez de uno por petición, solo se registran los 12 eventos necesarios, se eliminan a los 90 días y los administradores no generan eventos (8.2.8 y 8.3.3.5). Sin residuos electrónicos propios, porque no hay servidores propios. | ISO 14001 (gestión ambiental) y GHG Protocol. **Sin huella calculada** |
+| **Environmental** | Huella de carbono, eficiencia energética y residuos electrónicos | **No se midió.** No se consultó ni se calculó el consumo energético ni el PUE de los servicios de nube utilizados. **Acciones de diseño que reducen consumo:** los eventos se envían en lotes de hasta 50 en vez de uno por petición, solo se registran los 12 eventos necesarios, se eliminan a los 90 días y los administradores no generan eventos (8.2.5 y 8.3.3.5). Sin residuos electrónicos propios, porque no hay servidores propios. | ISO 14001 (gestión ambiental) y GHG Protocol. **Sin huella calculada** |
 | **Social** | Accesibilidad (UX/UI), equidad y protección del usuario | **Accesibilidad:** interfaz con componentes de Angular Material (teclado y roles ARIA), español e inglés, diseño responsivo, y una evaluación heurística con 5 problemas de usabilidad y diseño inclusivo documentados (6.3.3); **no se hizo** una auditoría formal con WCAG 2.2 ni con lector de pantalla. **Equidad:** el experimento de precio podría tratar distinto a personas de una misma comunidad; se mitiga con la devolución de la diferencia en SafeCoins al cerrarlo (compromiso pendiente, matriz ética). **Protección del usuario:** datos mínimos, texto libre aparte y acceso por roles. **Contribución social:** aprender primeros auxilios mejora la respuesta de la comunidad ante emergencias. | ISO 26000 (responsabilidad social), WCAG 2.2 (accesibilidad web) y ODS 3 (salud y bienestar), 4 (educación de calidad) y 11 (comunidades sostenibles) |
 
 **Lectura de la matriz.** Los cuatro lentes muestran el mismo patrón: el producto tiene bases sólidas de calidad y de protección de datos que se pueden comprobar, y vacíos que el equipo conoce y declara en lugar de cubrirlos con cifras. Los tres compromisos más importantes para antes de abrir el producto al público son: una auditoría de accesibilidad WCAG 2.2, la eliminación automática de los registros de uso a los 90 días y un primer cálculo de costos (la política de privacidad con el aviso de los experimentos se publicó el 30 de noviembre, en los términos 1.1) de la infraestructura cuando se salga de los planes gratuitos.
