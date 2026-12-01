@@ -12892,7 +12892,6 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
-- **Evidencia del equipo:** los analíticos de colaboración de GitHub (C-803).
 - **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
 
 <a id="toc-5-2-1-7-7-trazabilidad-con-las-historias-de-usuario"></a>
@@ -18072,9 +18071,7 @@ Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de 
 | `safestept-frontend` | 6 | 6 | Melgarejo Quiroz, Josep Eliu |
 | `safeStept-report` | los de 7.4 y de 8.3 a 8.6 | — | Melgarejo Quiroz, Josep Eliu |
 
-[CAPTURA PENDIENTE C-803 · chapter-8/colaboracion-github-sprint-7.png: captura de los gráficos de colaboración y de commits de GitHub (Insights → Contributors y Commits) de los repositorios del backend, el frontend y el informe durante el Sprint 7]
-
-**Pendiente.** Agregar la captura de los gráficos de GitHub y la interpretación conjunta del equipo. Las acciones de cada integrante en la iteración están en el Student Outcome.
+Las acciones de cada integrante en la iteración están en el Student Outcome.
 
 <a id="toc-matriz-de-evaluacion-etica-y-de-impacto"></a>
 ## Matriz de Evaluación Ética y de Impacto
@@ -18135,12 +18132,173 @@ Para cada segmento se piden de 3 a 5 entrevistas, con nombres y apellidos, edad,
 
 **Fuente del registro.** Para esta entrega se usan las **cuatro entrevistas de validación de 6.3.2**, hechas con personas de los tres segmentos. Son las mismas entrevistas, con su video y su transcripción completa en 6.3.2; aquí se registran con el formato que pide 8.3.4. No se hicieron entrevistas nuevas para los experimentos.
 
-| N.° (en 6.3.2) | Segmento | Entrevistado | Edad | Distrito | Entrevistador | Captura del video | Video (duración) | Resumen de la entrevista |
-| :-: | --- | --- | :-: | --- | --- | --- | --- | --- |
-| 2 | Estudiantes universitarios | Vivian Paredes | 22 | Chorrillos | Josep Melgarejo | <img src="markdown/assets/images/chapter-5/VivianInterview.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCL5jTx-skXTo0-TpL3it1kAe_J86duOpp7QmsUrMbwsUg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BcA9Ee) (12:34) | Impresión positiva y navegación sencilla. Dijo que al inicio la parte de monedas y recompensas «podría explicarse un poco más», aunque «después de usarla se entiende mejor». Cree que la gamificación vuelve el aprendizaje más dinámico. Calificó la utilidad con 5, la facilidad con 4 y la confianza con 4, y la usaría y la recomendaría. |
-| 1 | Comunidades vecinales | Luciana Celeste Sanchez Silva | 21 | San Miguel | Josep Melgarejo | <img src="markdown/assets/images/chapter-5/LucianaInterview.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAyHQ9zYCXpTK-6YH-8ZX6DAaCHFlV8RjsE_FTgyGTXgyg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XugCte) (14:07) | Entendió la propuesta con claridad y recorrió la aplicación sin dificultad. Lo más útil le pareció las simulaciones y su retroalimentación. Señaló que la parte de recompensas y monedas «podría necesitar una pequeña explicación» al inicio, para saber cómo se ganan y para qué sirven. Dijo que las misiones y las monedas dan sentido de avance, que la tienda es útil y que la usaría y la recomendaría; sugirió más respaldo de instituciones. |
-| 3 | Comunidades vecinales | Rodrigo Andres Gonzales Portugal | 20 | Lima | Angel Thyago Flores Eusebio | <img src="markdown/assets/images/chapter-5/validation-entrevista-rodrigo2.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b781_upc_edu_pe/IQB9y3zKDB4MQ6OIm5edG54IAYUEwJSO7r1IzjdVk2xAfb4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wcf3ss) (6:24) | Impresión positiva; necesitó unos minutos para familiarizarse. Señaló que los puntos, las monedas y las recompensas podrían explicarse mejor y que sería útil indicar desde el comienzo cómo se consiguen y para qué sirven; también, que algunas opciones de las simulaciones podrían usar palabras más sencillas. Cree que las misiones motivarían a jóvenes y familias y que la tienda ayuda a saber qué botiquines tener en casa. |
-| 4 | Brigadistas | Juan Miguel Barrios Casanova | 20 | Lima - San Miguel | Mathias Enrique Sánchez Espinoza | <img src="markdown/assets/images/chapter-5/JuanInterview.jpg" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c524_upc_edu_pe/IQBUW35fykXxQa3Zw5aIlyysAZ9SJmB69--ppxUl8eElCLQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VIEHA9) (09:38) | Se presentó como persona que se especializa en primeros auxilios y trabaja con la Municipalidad de Lima. No encontró nada confuso. Valoró las simulaciones como bien centradas en lo que se necesita aprender, y opinó que las misiones y los objetos que se pueden conseguir despiertan la competitividad y mantienen a la gente usando la aplicación. Dijo que la usaría y la recomendaría. |
+<table align="center">
+    <tr>
+        <td colspan="2" align="center">
+            <b>Entrevista de Validación N° 2</b> (6.3.2)
+        </td>
+    </tr>
+    <tr>
+        <td width="30%" align="center">
+            <img src="markdown/assets/images/chapter-5/Vivian.png" width="180">
+        </td>
+        <td width="70%">
+            <b>Entrevistado</b>: Vivian Paredes <br/>
+            <b>Entrevistador</b>: Josep Melgarejo <br/>
+            <b>Duración</b>: 12:34 <br/>
+            <b>Género</b>: Femenino <br/>
+            <b>Edad</b>: 22 años <br/>
+            <b>Segmento</b>: Estudiante universitario<br/>
+            <b>Lugar de Residencia</b>: Chorrillos<br/>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            Link de la entrevista: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCL5jTx-skXTo0-TpL3it1kAe_J86duOpp7QmsUrMbwsUg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BcA9Ee" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCL5jTx-skXTo0-TpL3it1kAe_J86duOpp7QmsUrMbwsUg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BcA9Ee</a>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <img src="markdown/assets/images/chapter-5/VivianInterview.png" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <b>Resumen de las respuestas:</b>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+Impresión positiva y navegación sencilla. Dijo que al inicio la parte de monedas y recompensas «podría explicarse un poco más», aunque «después de usarla se entiende mejor». Cree que la gamificación vuelve el aprendizaje más dinámico. Calificó la utilidad con 5, la facilidad con 4 y la confianza con 4, y la usaría y la recomendaría.
+        </td>
+    </tr>
+</table>
+
+<table align="center">
+    <tr>
+        <td colspan="2" align="center">
+            <b>Entrevista de Validación N° 1</b> (6.3.2)
+        </td>
+    </tr>
+    <tr>
+        <td width="30%" align="center">
+            <img src="markdown/assets/images/chapter-5/Luciana.png" width="180">
+        </td>
+        <td width="70%">
+            <b>Entrevistado</b>: Luciana Celeste Sanchez Silva <br/>
+            <b>Entrevistador</b>: Josep Melgarejo <br/>
+            <b>Duración</b>: 14:07 <br/>
+            <b>Género</b>: Femenino <br/>
+            <b>Edad</b>: 21 años <br/>
+            <b>Segmento</b>: Comunidad vecinal<br/>
+            <b>Lugar de Residencia</b>: San Miguel<br/>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            Link de la entrevista: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAyHQ9zYCXpTK-6YH-8ZX6DAaCHFlV8RjsE_FTgyGTXgyg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XugCte" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAyHQ9zYCXpTK-6YH-8ZX6DAaCHFlV8RjsE_FTgyGTXgyg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XugCte</a>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <img src="markdown/assets/images/chapter-5/LucianaInterview.png" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <b>Resumen de las respuestas:</b>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+Entendió la propuesta con claridad y recorrió la aplicación sin dificultad. Lo más útil le pareció las simulaciones y su retroalimentación. Señaló que la parte de recompensas y monedas «podría necesitar una pequeña explicación» al inicio, para saber cómo se ganan y para qué sirven. Dijo que las misiones y las monedas dan sentido de avance, que la tienda es útil y que la usaría y la recomendaría; sugirió más respaldo de instituciones.
+        </td>
+    </tr>
+</table>
+
+<table align="center">
+    <tr>
+        <td colspan="2" align="center">
+            <b>Entrevista de Validación N° 3</b> (6.3.2)
+        </td>
+    </tr>
+    <tr>
+        <td width="30%" align="center">
+            <img src="markdown/assets/images/chapter-5/validation-entrevista-rodrigo.png" width="180">
+        </td>
+        <td width="70%">
+            <b>Entrevistado</b>: Rodrigo Andres Gonzales Portugal <br/>
+            <b>Entrevistador</b>: Angel Thyago Flores Eusebio <br/>
+            <b>Duración</b>: 6:24 <br/>
+            <b>Género</b>: Masculino <br/>
+            <b>Edad</b>: 20 <br/>
+            <b>Segmento</b>: Comunidad vecinal<br/>
+            <b>Lugar de Residencia</b>: Lima<br/>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            Link de la entrevista: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b781_upc_edu_pe/IQB9y3zKDB4MQ6OIm5edG54IAYUEwJSO7r1IzjdVk2xAfb4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wcf3ss" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b781_upc_edu_pe/IQB9y3zKDB4MQ6OIm5edG54IAYUEwJSO7r1IzjdVk2xAfb4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wcf3ss</a>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <img src="markdown/assets/images/chapter-5/validation-entrevista-rodrigo2.png" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <b>Resumen de las respuestas:</b>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+Impresión positiva; necesitó unos minutos para familiarizarse. Señaló que los puntos, las monedas y las recompensas podrían explicarse mejor y que sería útil indicar desde el comienzo cómo se consiguen y para qué sirven; también, que algunas opciones de las simulaciones podrían usar palabras más sencillas. Cree que las misiones motivarían a jóvenes y familias y que la tienda ayuda a saber qué botiquines tener en casa.
+        </td>
+    </tr>
+</table>
+
+<table align="center">
+    <tr>
+        <td colspan="2" align="center">
+            <b>Entrevista de Validación N° 4</b> (6.3.2)
+        </td>
+    </tr>
+    <tr>
+        <td width="30%" align="center">
+            <img src="markdown/assets/images/chapter-5/Juan.jpg" width="180">
+        </td>
+        <td width="70%">
+            <b>Entrevistado</b>: Juan Miguel Barrios Casanova <br/>
+            <b>Entrevistador</b>: Mathias Enrique Sánchez Espinoza <br/>
+            <b>Duración</b>: 09:38 <br/>
+            <b>Género</b>: Masculino <br/>
+            <b>Edad</b>: 20 <br/>
+            <b>Segmento</b>: Brigadista<br/>
+            <b>Lugar de Residencia</b>: Lima - San Miguel<br/>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            Link de la entrevista: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c524_upc_edu_pe/IQBUW35fykXxQa3Zw5aIlyysAZ9SJmB69--ppxUl8eElCLQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VIEHA9" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c524_upc_edu_pe/IQBUW35fykXxQa3Zw5aIlyysAZ9SJmB69--ppxUl8eElCLQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VIEHA9</a>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <img src="markdown/assets/images/chapter-5/JuanInterview.jpg" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <b>Resumen de las respuestas:</b>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2">
+Se presentó como persona que se especializa en primeros auxilios y trabaja con la Municipalidad de Lima. No encontró nada confuso. Valoró las simulaciones como bien centradas en lo que se necesita aprender, y opinó que las misiones y los objetos que se pueden conseguir despiertan la competitividad y mantienen a la gente usando la aplicación. Dijo que la usaría y la recomendaría.
+        </td>
+    </tr>
+</table>
 
 **Cobertura por segmento.**
 
@@ -18695,7 +18853,7 @@ Este anexo incluye los reportes de desempeno elaborados para las entregas del pr
 - Final Report AV1 (informe completo en PDF): <a href="upc-pre-202620-1asi0732-9090-Chronos-report-av1.pdf" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-report-av1.pdf</a>
 - Performance Report TB1: <a href="markdown/assets/reports/performance-report-tb1.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-tb1.md</a>
 - Performance Report AV2: <a href="markdown/assets/reports/performance-report-av2.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-av2.md</a> (versión Word: <a href="markdown/assets/reports/upc-pre-202620-1asi0732-9090-Chronos-performance-av2.docx" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-performance-av2.docx</a>)
-- Performance Report TB2: se elaborará en la entrega correspondiente.
+- Performance Report TB2: <a href="markdown/assets/reports/performance-report-tb2.md" style="word-break: break-all; overflow-wrap: anywhere;">../assets/reports/performance-report-tb2.md</a> (versión Word: <a href="markdown/assets/reports/upc-pre-202620-1asi0732-9090-Chronos-performance-tb2.docx" style="word-break: break-all; overflow-wrap: anywhere;">upc-pre-202620-1asi0732-9090-Chronos-performance-tb2.docx</a>)
 
 <div style="page-break-before: always;"></div>
 

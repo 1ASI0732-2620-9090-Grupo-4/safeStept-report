@@ -120,7 +120,6 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
-- **Evidencia del equipo:** los analíticos de colaboración de GitHub (C-803).
 - **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
 
 #### 5.2.1.7.7. Trazabilidad con las historias de usuario
