@@ -335,13 +335,28 @@ Los 14 escenarios son: guía mostrada y terminada, guía omitida, control sin gu
 
 El frontend se publica en GitHub Pages con `angular-cli-ghpages` y el backend se despliega en Render al integrar en `main`. Con la configuración por defecto, el experimento de la guía queda encendido y el del precio del cupón apagado (8.3.3), y un interruptor general (`SAFESTEP_EXPERIMENTS_ENABLED`) permite apagar todo el seguimiento. La publicación la hace el equipo al subir `main`, y la verificación posterior consiste en abrir la aplicación publicada con un usuario nuevo y comprobar la guía.
 
-[CAPTURA PENDIENTE C-802 · chapter-8/despliegue-experimentos.png: captura del despliegue en Render con los commits de los experimentos y de la aplicación publicada mostrando la guía]
+<div align="center">
+  <img src="../../assets/images/chapter-8/publicado-aviso-y-guia-paso-1.png" alt="Aviso de uso de datos y guía de bienvenida, paso 1" width="900"/>
+  <p><i><b>Figura 8.3.7.</b> Aplicación publicada en Render: el dashboard de un usuario nuevo muestra el aviso de uso de datos (con «No quiero participar» y «Entendido») y, debajo, el paso 1 de 3 de la guía de bienvenida. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/images/chapter-8/publicado-guia-paso-2.png" alt="Guía de bienvenida, paso 2" width="900"/>
+  <p><i><b>Figura 8.3.8.</b> Aplicación publicada: paso 2 de 3 de la guía («Gana y gasta SafeCoins»). <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/images/chapter-8/publicado-guia-paso-3.png" alt="Guía de bienvenida, paso 3" width="900"/>
+  <p><i><b>Figura 8.3.9.</b> Aplicación publicada: paso 3 de 3 de la guía («Completa misiones»), cuyo botón final cierra la guía. <b>Fuente</b>: Elaboración propia</i></p>
+</div>
+
+Las capturas las tomó el equipo en la aplicación publicada, con un usuario nuevo, después del despliegue del 30 de noviembre de 2026.
 
 #### Aviso de uso de datos y participación voluntaria
 
 El 30 de noviembre de 2026, al revisar lo publicado en Render, se vio que el frontend ya enviaba eventos de uso de todas las personas con sesión y que no existía ni un aviso ni una política que lo explicara. Se agregó:
 
-- **Aviso en el dashboard (`ExperimentNotice`).** La primera vez que un jugador entra a la aplicación, justo después de registrarse o iniciar sesión, ve una tarjeta que dice qué se registra (pantallas vistas, avance de las simulaciones y el motivo de abandono, con una clave seudónima y sin nombre ni correo), para qué se usa (mejorar el producto, incluso mostrar una pantalla distinta a algunas personas), cuándo se eliminan los registros (90 días después de cerrar el experimento) y cómo pedir que se borren antes, con un enlace a la sección de privacidad de los términos. Tiene dos botones: «Entendido» y «No quiero participar». No bloquea nada: es una tarjeta en la página, no una ventana.
+- **Aviso en el dashboard (`ExperimentNotice`).** La primera vez que un jugador entra a la aplicación, justo después de registrarse o iniciar sesión, ve una tarjeta que dice qué se registra (pantallas vistas, avance de las simulaciones y el motivo de abandono, con una clave seudónima y sin nombre ni correo), para qué se usa (mejorar el producto, incluso mostrar una pantalla distinta a algunas personas), cuándo se eliminan los registros (90 días después de cerrar el experimento) y cómo pedir que se borren antes, con un enlace a la sección de privacidad de los términos. Tiene dos botones: «Entendido» y «No quiero participar». No bloquea nada: es una tarjeta en la página, no una ventana (Figura 8.3.7).
 - **Qué hace «No quiero participar».** `ConsentStore` guarda la decisión por cuenta en el navegador. Desde ese momento `EventTracker` deja de registrar eventos, se descartan los que estaban en cola y `ExperimentStore` deja de mostrar la guía de bienvenida. Las cuentas de administración nunca ven el aviso porque no se registran.
 - **Términos y condiciones, versión 1.1.** La sección 9 (Privacidad) agrega tres filas: *registro de uso y experimentos*, *participación voluntaria* y *plazo de eliminación*. El enlace del aviso lleva directo a esa sección (`#privacidad`), y la casilla de registro de la pantalla de acceso ahora menciona el registro de uso.
 - **Pruebas.** 10 pruebas unitarias nuevas (el almacén de la decisión, el componente y el rastreador, que no registra nada tras rechazar) y 2 escenarios de sistema (aceptar el aviso; rechazarlo y dejar de ver la guía). La suite quedó en 43 pruebas unitarias y 31 escenarios de sistema, todos aprobados.
@@ -450,7 +465,7 @@ Motivos de rechazo de un evento: `missing-event-id`, `unknown-event`, `missing-u
 
 <div align="center">
   <img src="../../assets/images/chapter-8/swagger-experimentos.png" alt="Swagger de los endpoints de experimentos" width="760"/>
-  <p><i><b>Figura 8.3.7.</b> Documentación Swagger de los endpoints de eventos, variantes y avance de los experimentos. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 8.3.10.</b> Documentación Swagger de los endpoints de eventos, variantes y avance de los experimentos. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 #### Hallazgo de calidad: Checkstyle del monitoreo
@@ -532,14 +547,32 @@ Las entrevistas de validación To-Be comprueban con personas de los tres segment
 
 ### 8.3.4.2. Registro de Entrevistas
 
-Para cada segmento se requieren de 3 a 5 entrevistas, con nombres y apellidos, edad, distrito, una captura del video, el URL del video en Microsoft Stream o Clipchamp (un solo video editado) con su minuto de inicio y duración, y un resumen de las principales respuestas.
+Para cada segmento se piden de 3 a 5 entrevistas, con nombres y apellidos, edad, distrito, una captura del video, el URL del video con su duración y un resumen de las principales respuestas.
 
-**Estado: pendiente de realizar.** Las entrevistas necesitan personas reales y su grabación en video, y por eso no se simulan: inventar entrevistados o respuestas sería fabricar evidencia. El equipo debe completarlas tras publicar la versión con experimentos. La plantilla de registro es la siguiente:
+**Fuente del registro.** Para esta entrega se usan las **cuatro entrevistas de validación de 6.3.2**, hechas con personas de los tres segmentos. Son las mismas entrevistas, con su video y su transcripción completa en 6.3.2; aquí se registran con el formato que pide 8.3.4. No se hicieron entrevistas nuevas para los experimentos.
 
-| Segmento | Entrevistado (nombres y apellidos) | Edad | Distrito | Fecha | Captura del video | URL del video y minuto de inicio (duración) | Resumen de la entrevista |
-| --- | --- | :-: | --- | --- | --- | --- | --- |
-| Estudiantes universitarios | Pendiente | — | — | — | [CAPTURA PENDIENTE C-804] | Pendiente | Pendiente |
-| Comunidades vecinales | Pendiente | — | — | — | [CAPTURA PENDIENTE C-805] | Pendiente | Pendiente |
-| Brigadistas | Pendiente | — | — | — | [CAPTURA PENDIENTE C-806] | Pendiente | Pendiente |
+| N.° (en 6.3.2) | Segmento | Entrevistado | Edad | Distrito | Entrevistador | Captura del video | Video (duración) | Resumen de la entrevista |
+| :-: | --- | --- | :-: | --- | --- | --- | --- | --- |
+| 2 | Estudiantes universitarios | Vivian Paredes | 22 | Chorrillos | Josep Melgarejo | <img src="../../assets/images/chapter-5/VivianInterview.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCL5jTx-skXTo0-TpL3it1kAe_J86duOpp7QmsUrMbwsUg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BcA9Ee) (12:34) | Impresión positiva y navegación sencilla. Dijo que al inicio la parte de monedas y recompensas «podría explicarse un poco más», aunque «después de usarla se entiende mejor». Cree que la gamificación vuelve el aprendizaje más dinámico. Calificó la utilidad con 5, la facilidad con 4 y la confianza con 4, y la usaría y la recomendaría. |
+| 1 | Comunidades vecinales | Luciana Celeste Sanchez Silva | 21 | San Miguel | Josep Melgarejo | <img src="../../assets/images/chapter-5/LucianaInterview.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAyHQ9zYCXpTK-6YH-8ZX6DAaCHFlV8RjsE_FTgyGTXgyg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XugCte) (14:07) | Entendió la propuesta con claridad y recorrió la aplicación sin dificultad. Lo más útil le pareció las simulaciones y su retroalimentación. Señaló que la parte de recompensas y monedas «podría necesitar una pequeña explicación» al inicio, para saber cómo se ganan y para qué sirven. Dijo que las misiones y las monedas dan sentido de avance, que la tienda es útil y que la usaría y la recomendaría; sugirió más respaldo de instituciones. |
+| 3 | Comunidades vecinales | Rodrigo Andres Gonzales Portugal | 20 | Lima | Angel Thyago Flores Eusebio | <img src="../../assets/images/chapter-5/validation-entrevista-rodrigo2.png" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b781_upc_edu_pe/IQB9y3zKDB4MQ6OIm5edG54IAYUEwJSO7r1IzjdVk2xAfb4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Wcf3ss) (6:24) | Impresión positiva; necesitó unos minutos para familiarizarse. Señaló que los puntos, las monedas y las recompensas podrían explicarse mejor y que sería útil indicar desde el comienzo cómo se consiguen y para qué sirven; también, que algunas opciones de las simulaciones podrían usar palabras más sencillas. Cree que las misiones motivarían a jóvenes y familias y que la tienda ayuda a saber qué botiquines tener en casa. |
+| 4 | Brigadistas | Juan Miguel Barrios Casanova | 20 | Lima - San Miguel | Mathias Enrique Sánchez Espinoza | <img src="../../assets/images/chapter-5/JuanInterview.jpg" width="150"/> | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c524_upc_edu_pe/IQBUW35fykXxQa3Zw5aIlyysAZ9SJmB69--ppxUl8eElCLQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VIEHA9) (09:38) | Se presentó como persona que se especializa en primeros auxilios y trabaja con la Municipalidad de Lima. No encontró nada confuso. Valoró las simulaciones como bien centradas en lo que se necesita aprender, y opinó que las misiones y los objetos que se pueden conseguir despiertan la competitividad y mantienen a la gente usando la aplicación. Dijo que la usaría y la recomendaría. |
 
-Los resúmenes deben recoger, además de las respuestas, las características objetivas y subjetivas de cada persona (dispositivo, navegador, canal de uso y actitud ante las monedas) y deben contrastarse con los resultados de 8.4 en el análisis de las entrevistas.
+**Cobertura por segmento.**
+
+| Segmento | Entrevistas pedidas | Entrevistas registradas | Estado |
+| --- | :-: | :-: | --- |
+| Estudiantes universitarios | 3 a 5 | 1 | Por debajo del mínimo |
+| Comunidades vecinales | 3 a 5 | 2 | Por debajo del mínimo |
+| Brigadistas | 3 a 5 | 1 | Por debajo del mínimo |
+
+Ningún segmento llega a las tres entrevistas mínimas; con cuatro entrevistas en total, el registro es **más pequeño de lo que pide el curso**. Los videos están en 6.3.2 como entrevistas separadas, no como un solo video editado.
+
+**Qué responden estas entrevistas y qué no.**
+
+- **Q1, guía de bienvenida (objetivo 1 de 8.3.4.1).** Tres de las cuatro personas (una estudiante y dos de comunidades vecinales) dijeron, sin que se les preguntara por las monedas, que esa parte «podría explicarse mejor» al inicio; la cuarta, el brigadista, no la encontró confusa. Es el mismo hallazgo que el problema #1 de 6.3.3 y el motivo por el que se construyó la guía. Sirve como **antecedente** de Q1: nadie vio la guía.
+- **Pregunta de salida y precio del cupón (objetivos 2 y 3).** No se cubren: las entrevistas se hicieron antes de construir la pregunta de salida y la página de cupones con precios por variante, y no se les preguntó por ellas.
+- **Motivos de abandono (Q5, objetivo 4).** No se cubren: nadie de los entrevistados abandonó una simulación en la sesión, y las 8 entrevistas breves que pide Q5 no se hicieron.
+- **Contraste con 8.4.** El sentido del hallazgo (explicar las monedas al empezar ayuda) coincide con el efecto que muestra el experimento Q1 con datos simulados (+16.5 puntos de activación). Como esos datos son simulados y las cuatro entrevistas son un registro pequeño, no se confirman una a otra: la coincidencia sugiere una dirección, no la demuestra.
+
+Las características de cada persona (dispositivo, navegador y actitud ante las monedas) no se registraron en 6.3.2, de modo que este registro no las incluye.

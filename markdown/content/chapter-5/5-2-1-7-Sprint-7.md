@@ -99,7 +99,7 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 - **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.8 con el estado real de los eventos.
 - **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
 - **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
-- **Entrevistas del capítulo 8.** Se dejan como están: el diseño está en 8.3.4.1 y el registro de 8.3.4.2 sigue como plantilla, porque requiere personas reales; no se inventan entrevistados.
+- **Entrevistas del capítulo 8.** El diseño está en 8.3.4.1 y el registro de 8.3.4.2 usa las cuatro entrevistas de validación de 6.3.2 (1 de estudiantes, 2 de comunidades vecinales y 1 de brigadistas), por debajo de las tres mínimas por segmento; no se hicieron entrevistas nuevas ni se inventaron entrevistados.
 - **Base de datos de Render.** La base gratuita se recreó a comienzos de noviembre y, según el panel de Render, caduca el **7 de diciembre de 2026**; el informe se actualizó en 5.1, 5.2.4, 7.3 y en las conclusiones.
 
 #### 5.2.1.7.5. Hallazgos y lecciones
@@ -115,12 +115,12 @@ Como el profesor permitió simular los datos, se escribieron scripts (`safestept
 
 #### 5.2.1.7.6. Qué no se hizo
 
-- **Entrevistas del capítulo 8 y video de 8.6.1:** requieren personas reales y grabación; quedan como plantilla y guion.
+- **Entrevistas nuevas del capítulo 8 y video de 8.6.1:** las entrevistas de 8.3.4 reutilizan las de 6.3.2 y no cubren la pregunta de salida ni el precio del cupón; el video requiere grabación y queda como guion.
 - **Eliminación automática de los registros de uso a los 90 días:** hoy se haría a pedido de la persona.
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
 - **Monitoreo del backend de Render** (no se pidió) y una etapa de `promtool` en Jenkins.
-- **Evidencias del equipo:** captura del despliegue de los experimentos en Render (C-802) y de los analíticos de colaboración de GitHub (C-803).
+- **Evidencia del equipo:** los analíticos de colaboración de GitHub (C-803).
 - **Experimentos con datos reales:** la fase 2 (precio del cupón) está apagada por defecto en producción.
 
 #### 5.2.1.7.7. Trazabilidad con las historias de usuario
