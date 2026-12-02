@@ -47,10 +47,6 @@
         <td align="center">U202113310</td>
         <td align="center">Tello Palacios, Fabrizio Rafael</td>
       </tr>
-      <tr>
-        <td align="center">U20181D263</td>
-        <td align="center">Aylas De La Cruz, Paulo Smit</td>
-      </tr>
     </tbody>
   </table>
 </div>
@@ -498,7 +494,7 @@
     <tr>
         <td align="center">3.8</td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
+        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado), y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
     </tr>
     <tr>
         <td align="center">3.9</td>
@@ -507,8 +503,8 @@
     </tr>
     <tr>
         <td align="center">3.10</td>
-        <td>Aylas De La Cruz, Paulo Smit</td>
-        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema) y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
+        <td>Sanchez Arenas, Manuel Angel</td>
+        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema).</td>
     </tr>
     <tr>
         <td align="center">3.11</td>
@@ -537,7 +533,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <td align="center"><b>Conclusiones</b></td>
     </tr>
     <tr>
-        <td rowspan="5">
+        <td rowspan="4">
             <b>4.c.1. Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software.</b>
         </td>
         <td>
@@ -549,9 +545,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 formateé el backend con google-java-format, separé las declaraciones y mejoré los nombres hasta pasar de 8,128 observaciones de estilo a 0, y dejé escrito en el informe lo que ese resultado no cubre: Checkstyle no revisa los 54 archivos de pruebas. Reparé además los datos semilla, que tenían tildes dañadas por una codificación incorrecta, y agregué una prueba que falla si reaparecen, para que las personas hispanohablantes lean los escenarios de primeros auxilios sin errores que cambien su sentido. Redacté la planificación de los experimentos (8.1) a partir de preguntas y no de soluciones, para no probar ideas cuyas premisas nadie contrastó.</p>
             <i>TB2</i>
-            <p>En el TB2 construí el registro de eventos de uso de los experimentos (T-701 a T-703): un catálogo cerrado con solo los 12 eventos que las preguntas necesitan, que rechaza propiedades fuera del esquema, ignora duplicados y no pierde el lote por un evento inválido. El texto libre del motivo de abandono (T-716) no se guarda en la tabla de eventos sino aparte, solo con la clave seudónima, para que un comentario escrito a mano no quede mezclado con los datos de uso. En el monitoreo escribí las reglas de alerta y su envío a Discord; la URL del canal quedó en un archivo <code>.env</code> que Git ignora y comprobé que ningún commit la contiene.</p>
+            <p>En el TB2 construí el registro de eventos de uso de los experimentos (T-701 a T-703): un catálogo cerrado con solo los 12 eventos que las preguntas necesitan, que rechaza propiedades fuera del esquema, ignora duplicados y no pierde el lote por un evento inválido. El texto libre del motivo de abandono (T-716) no se guarda en la tabla de eventos sino aparte, solo con la clave seudónima, para que un comentario escrito a mano no quede mezclado con los datos de uso. En el monitoreo escribí las reglas de alerta y su envío a Discord; la URL del canal quedó en un archivo <code>.env</code> que Git ignora y comprobé que ningún commit la contiene. También construí el servicio de eventos del frontend (T-708): descarta en silencio los envíos que fallan, de modo que el seguimiento nunca bloquea ni retrasa a la persona.</p>
         </td>
-        <td rowspan="5">
+        <td rowspan="4">
             <i>AV1</i>
             <p>El equipo reconoció que trabajar sobre un dominio sensible como primeros auxilios exige límites éticos explícitos en el propio producto y en el informe: deslindar responsabilidad médica, no presentar el modelo de negocio como validado cuando aún es una hipótesis, tratar los datos de las personas entrevistadas con consentimiento y resguardo de su identidad, y documentar honestamente las limitaciones técnicas y de seguridad detectadas en lugar de ocultarlas para mostrar un avance más completo del que realmente existe. Estas decisiones se reflejan de forma trazable en los capítulos I a V del informe y en el código de los repositorios de SafeStep.</p>
             <i>TB1</i>
@@ -590,19 +586,6 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
         <td>
-            <b>Aylas De La Cruz, Paulo Smit</b> <br/>
-            <i>AV1</i>
-            <p>Al diseñar el modelo de base de datos (capítulo IV) apliqué las tres formas de normalización y documenté los archivos SQL como artefactos de diseño, no como scripts de migración listos para producción, para no dar a entender que existe una base de datos productiva con información real de usuarios.</p>
-            <i>TB1</i>
-            <p>En el TB1 implementé la gestión de roles con las reglas que evitan abusos de poder: un administrador no puede quitarse su propio rol, el sistema siempre conserva al menos un administrador y el registro público siempre asigna el rol de usuario. Protegí el panel con la guardia de administrador en el frontend y con autorización por rol en el backend, y validé el rediseño del cupón (porcentaje entre 1 y 100 y compra mínima solo en el tipo que la usa) para que no se definan descuentos con datos inválidos.</p>
-            <i>AV2</i>
-            <p>En el AV2 reconstruí en SonarQube la evolución de la calidad del backend y del frontend y la presenté como lo que es, una reconstrucción ejecutada el 30 de octubre sobre commits reales y no el orden cronológico original. Al escribir la sección de revisiones (6.2.2) declaré que los repositorios de producto no tienen pull requests ni revisiones por pares, y que la única revisión técnica documentada la hizo su autor con apoyo de una herramienta de inteligencia artificial, en lugar de presentarla como una revisión independiente.</p>
-            <i>TB2</i>
-            <p>En el TB2 construí el servicio de eventos y el panel de experimentos del frontend (T-708, T-709, T-718 y T-720). El rastreador descarta en silencio los envíos que fallan, de modo que el seguimiento nunca bloquea ni retrasa a la persona, y el panel de administración muestra solo cuántas personas hay en cada variante, sin resultados, para que nadie decida con una muestra incompleta. En el monitoreo configuré Prometheus y los dashboards de Grafana, con la contraseña de Grafana fuera del repositorio.</p>
-        </td>
-    </tr>
-    <tr>
-        <td>
             <b>Melgarejo Quiroz, Josep Eliu</b> <br/>
             <i>AV1</i>
             <p>Al preparar la configuración y el despliegue (capítulo V), identifiqué una credencial de base de datos que había quedado versionada en el historial de Git y documenté que debe rotarse en el proveedor en lugar de solo eliminarla del archivo actual; también detecté que cuentas con rol de usuario común podían ver controles de administración en la web y agregué restricciones de rol (<code>@PreAuthorize</code> en el backend y un <code>adminGuard</code> en el frontend) antes de reportar el avance como funcional.</p>
@@ -615,7 +598,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         </td>
     </tr>
     <tr>
-        <td rowspan="5">
+        <td rowspan="4">
             <b>4.c.2. Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales.</b>
         </td>
         <td>
@@ -629,7 +612,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>TB2</i>
             <p>En el TB2 consideré el impacto del registro de datos sobre las personas y sobre la infraestructura: los eventos se envían en lotes de hasta 50 y solo se emiten los necesarios, y se eliminan a los 90 días, lo que reduce el almacenamiento y la energía que consume el seguimiento. Las alertas que configuré protegen la disponibilidad del servicio para quien lo usa para aprender, y las cinco reglas se validaron con pruebas unitarias de <code>promtool</code> antes de confiar en ellas.</p>
         </td>
-        <td rowspan="5">
+        <td rowspan="4">
             <i>AV1</i>
             <p>El equipo emitió juicios informados al reconocer que el modelo de negocio de SafeStep todavía es una hipótesis económica sin validar, que los segmentos de usuario (estudiantes, comunidades vecinales y brigadistas) enfrentan contextos sociales y de acceso distintos entre sí, que el idioma por defecto debe ampliarse a inglés para no limitar el alcance social del producto, y que el diseño de datos debe evitar exponer información personal entre bounded contexts. En conjunto, estas decisiones muestran que el equipo considera el impacto económico, social y de protección de datos de sus decisiones de ingeniería antes de presentarlas como parte del producto, en lugar de evaluarlas únicamente desde un criterio técnico.</p>
             <i>TB1</i>
@@ -650,7 +633,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>Al escribir las pruebas de la regla de recompensa cubrí los límites (69 % no paga monedas y 70 % sí) porque un error en ese borde habría dado o negado descuentos reales a las personas. En las historias To-Be de los experimentos (8.3.1) incluí escenarios de error para que ningún cambio de la experiencia deje a la persona sin salida, y consideré el impacto económico de los cupones, cuyo costo es el objeto de uno de los experimentos (Q7).</p>
             <i>TB2</i>
-            <p>En el TB2 consideré el impacto de que un cambio de la experiencia deje a alguien sin salida: las pruebas de sistema recorren simulaciones, monedas y cupones con cada variante y comprueban que el flujo central siga funcionando para todas. También consideré el impacto de una conclusión equivocada: las pruebas de asignación fijan que las variantes se repartan en la proporción prevista, porque un reparto sesgado haría que el equipo decidiera con datos que no corresponden a su población.</p>
+            <p>En el TB2 consideré el impacto de que un cambio de la experiencia deje a alguien sin salida: las pruebas de sistema recorren simulaciones, monedas y cupones con cada variante y comprueban que el flujo central siga funcionando para todas. También consideré el impacto de una conclusión equivocada: las pruebas de asignación fijan que las variantes se repartan en la proporción prevista, porque un reparto sesgado haría que el equipo decidiera con datos que no corresponden a su población. También conecté la página de cupones con el precio de cada variante (T-718): la lista se recarga al abrir la página para que la persona vea el precio que realmente se le va a cobrar.</p>
         </td>
     </tr>
     <tr>
@@ -663,20 +646,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>Al construir el pipeline y la tienda de la aplicación Android consideré el impacto económico y de seguridad: la imagen se publica en Docker Hub y cualquier integrante puede levantar el sistema con un comando, sin servicios pagados, y las claves se entregan al contenedor por variables de entorno y no dentro de la imagen. En la aplicación, el pago se completa en la página de Stripe, de modo que la aplicación nunca ve los datos de la tarjeta de la persona.</p>
             <i>TB2</i>
-            <p>En el TB2 consideré el impacto económico del experimento de precio (Q7): las SafeCoins no tienen valor monetario y el experimento no toca los pagos con Stripe ni los precios en soles, pero un precio mal calibrado puede dejar las monedas sin valor para quien las ganó con esfuerzo. Por eso el precio se limita a un cupón de 5 % y a tres valores (100, 150 y 200), y la matriz ética compromete devolver en SafeCoins la diferencia a quienes pagaron más, así nadie sale perjudicado por haber caído en una variante.</p>
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <b>Aylas De La Cruz, Paulo Smit</b> <br/>
-            <i>AV1</i>
-            <p>Al diseñar el diagrama de base de datos evité incluir columnas o relaciones que expusieran innecesariamente datos personales entre bounded contexts (por ejemplo, referencias lógicas en vez de llaves foráneas físicas entre usuario y otros contextos), como medida orientada a la protección de datos de los futuros usuarios.</p>
-            <i>TB1</i>
-            <p>Al definir las reglas de roles consideré el impacto de que un error de configuración deje a la plataforma sin administración o con privilegios indebidos: el primer administrador se crea solo si no existe ninguno y con credenciales tomadas de variables de entorno, no del repositorio, y solo un administrador puede cambiar los roles de otras personas.</p>
-            <i>AV2</i>
-            <p>Al llevar la regla de recompensa al servidor consideré su efecto económico y social: las monedas se canjean por descuentos reales, así que solo pagan los intentos aprobados (70 % o más), cada repetición aprobada paga la mitad para que no se acumulen descuentos repitiendo una simulación, y la experiencia se otorga aunque no se apruebe para no desalentar a quien está aprendiendo. En los términos y condiciones retiré una cifra que el producto no podía sostener («+50,000 estudiantes capacitados») y declaré que SafeStep es un piloto académico que no sustituye la atención médica, para no generar una confianza indebida en una situación de emergencia.</p>
-            <i>TB2</i>
-            <p>En el TB2 consideré el impacto de decidir demasiado pronto: el panel de experimentos que construí cuenta personas por variante y no muestra ningún resultado hasta alcanzar la muestra, una regla que fijamos antes de empezar. En el monitoreo comparé dos dashboards de Grafana y elegí el que mostraba más paneles con datos reales para la JVM, y convertí a paneles actuales cuatro indicadores que mostraban «N/A», porque un panel vacío da una falsa sensación de que el servicio está sano.</p>
+            <p>En el TB2 consideré el impacto económico del experimento de precio (Q7): las SafeCoins no tienen valor monetario y el experimento no toca los pagos con Stripe ni los precios en soles, pero un precio mal calibrado puede dejar las monedas sin valor para quien las ganó con esfuerzo. Por eso el precio se limita a un cupón de 5 % y a tres valores (100, 150 y 200), y la matriz ética compromete devolver en SafeCoins la diferencia a quienes pagaron más, así nadie sale perjudicado por haber caído en una variante. También construí el panel de experimentos (T-720), que cuenta personas por variante y no muestra ningún resultado hasta alcanzar la muestra, una regla fijada antes de empezar para que nadie decida con datos incompletos.</p>
         </td>
     </tr>
     <tr>
@@ -689,7 +659,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>Al diseñar las métricas y el plan de seguimiento de los experimentos (8.2) consideré el impacto sobre las personas: se registra solo un identificador seudónimo, el texto libre del motivo de abandono no se guarda en la tabla de eventos, los datos se eliminan a los 90 días y no se ejecutan dos experimentos sobre el mismo tema con la misma persona. Los cálculos de escala fijan antes de empezar la significancia, la potencia y el efecto mínimo detectable, para no exponer a más personas de las necesarias.</p>
             <i>TB2</i>
-            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: la devolución de SafeCoins y la eliminación automática de los registros. Al revisar la aplicación publicada vimos que se registraban eventos sin aviso, y lo corregimos con un aviso de participación voluntaria, términos actualizados y un interruptor general. Declaré que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra.</p>
+            <p>En el TB2 evalué los experimentos con las siete dimensiones de la matriz ética del curso y marqué como pendientes (○) los compromisos que todavía no están en el código: la devolución de SafeCoins y la eliminación automática de los registros. Al revisar la aplicación publicada vimos que se registraban eventos sin aviso, y lo corregimos con un aviso de participación voluntaria, términos actualizados y un interruptor general. Declaré que las tasas base son supuestos que deben medirse, y en la matriz GEES dejé escrito «no se midió» donde no se midió (huella de carbono, costo total de propiedad, accesibilidad con WCAG 2.2) en lugar de inventar una cifra. En el monitoreo configuré Prometheus y los dashboards de Grafana, con la contraseña de Grafana fuera del repositorio, y convertí a paneles actuales cuatro indicadores que mostraban «N/A», porque un panel vacío da una falsa sensación de que el servicio está sano.</p>
         </td>
     </tr>
 </table>
@@ -787,19 +757,6 @@ Ser una plataforma latinoamericana de referencia en educación preventiva digita
     <td width="70%">
       <h3>Desarrollador de Base de Datos</h3>
       <h4>Tello Palacios, Fabrizio Rafael U202113310</h4>
-      <p>
-        Soy estudiante de la carrera de ingenieria de software de la UPC, soy el encargado de diseñar el modelo de base de datos para nuestro proyecto SafeStep aplicando las 3 principales formas de normalizacion. 
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%" align="center">
-      <img src="markdown/assets/images/chapter-1/paulointegrante.jpg" width="180">
-    </td>
-    <td width="70%">
-      <h3>Desarrollador de Base de Datos</h3>
-      <h4>Aylas De La Cruz, Paulo Smit U20181D263</h4>
       <p>
         Soy estudiante de la carrera de ingenieria de software de la UPC, soy el encargado de diseñar el modelo de base de datos para nuestro proyecto SafeStep aplicando las 3 principales formas de normalizacion. 
       </p>
@@ -12804,15 +12761,14 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 <a id="toc-5-2-1-7-3-reparto-de-responsabilidades"></a>
 #### 5.2.1.7.3. Reparto de responsabilidades
 
-El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3.3.1) entre los cinco integrantes, con una carga parecida, y repartir los tres frentes del monitoreo.
+El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3.3.1) entre los cuatro integrantes, con una carga parecida, y repartir los tres frentes del monitoreo.
 
 | Integrante | Tareas de los experimentos | Horas | Frente del monitoreo |
 | --- | --- | :-: | --- |
-| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716: registro de eventos y texto libre aparte | 12 | Reglas de alerta con sus pruebas y envío a Discord |
-| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema | 13 | Redacción de 7.4 y verificación de las capturas |
-| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719: asignación de variantes, precio del cupón, eventos de simulación y avance | 13 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
-| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720: rastreador de eventos, variantes y panel de experimentos en el frontend | 12 | Prometheus, Grafana y sus dashboards |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis de los experimentos | 13 | Integración, prueba de la caída real y revisión final |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703, T-708 y T-716: registro de eventos, servicio de eventos del frontend y texto libre aparte | 16 | Reglas de alerta con sus pruebas y envío a Discord |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-718, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema, y cupones por usuario | 16 | Redacción de 7.4 y verificación de las capturas |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717, T-719 y T-720: asignación de variantes, precio del cupón, eventos de simulación, avance y panel de experimentos | 16 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
+| Melgarejo Quiroz, Josep Eliu | T-709, T-711, T-712, T-714 y T-723: variantes en el frontend, guía de bienvenida, pregunta de salida y análisis de los experimentos | 15 | Prometheus, Grafana y sus dashboards; integración, prueba de la caída real y revisión final |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git no lo refleja: los commits de este Sprint figuran todos con la cuenta de Melgarejo Quiroz, Josep Eliu (véase 8.3.3.6), de modo que quien quiera comprobar la autoría por commit no la encontrará repartida.
 
@@ -17815,7 +17771,7 @@ Esta sección documenta cómo las historias To-Be de 8.3.1 y 8.3.2 se convirtier
 
 **Sprint 7 (To-Be) — del 11 al 30 de noviembre de 2026 (los experimentos se construyeron el 26 y el aviso de uso de datos, el 30).** *Objetivo:* construir lo mínimo que permite ejecutar los experimentos Q5, Q7 y Q1: registrar eventos de uso, asignar variantes de forma estable y presentar a los usuarios la guía de bienvenida, la pregunta de salida y el precio de cupón de su variante, sin romper el recorrido de simulaciones, SafeCoins y cupones. El Sprint toma los 8 elementos #89 a #96 del Product Backlog To-Be (32 puntos de historia).
 
-Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*. Las tareas se repartieron entre los cinco integrantes con una carga parecida (de 12 a 13 horas cada uno). El Sprint se documenta sin tablero de Trello: su narración, igual que la del Sprint 6, está en 5.2.1.7.
+Las estimaciones son las horas que el equipo calculó al planificar el Sprint; todas las tareas quedaron en *Done*. Las tareas se repartieron entre los cuatro integrantes con una carga parecida (de 15 a 16 horas cada uno). El Sprint se documenta sin tablero de Trello: su narración, igual que la del Sprint 6, está en 5.2.1.7.
 
 | Sprint | Historia | Título | Tarea | Título de la tarea | Descripción | Estimación (h) | Asignado a | Estado |
 | --- | --- | --- | --- | --- | --- | :-: | --- | --- |
@@ -17826,8 +17782,8 @@ Las estimaciones son las horas que el equipo calculó al planificar el Sprint; t
 | 7 | TS33 | Asignar variantes de experimento de forma estable | T-705 | Asignación determinista y clave seudónima | `VariantAssigner` (SHA-256 del experimento y la clave) y `UserKeyService` (huella con sal del usuario) | 3 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | TS33 | Asignar variantes de experimento de forma estable | T-706 | Variantes del usuario | `GET /api/v1/experiments/me`, registro de la asignación y exclusión de administradores | 2 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | TS33 | Asignar variantes de experimento de forma estable | T-707 | Pruebas de asignación | Estabilidad, proporción (30,000 usuarios), independencia entre experimentos y experimento cerrado | 2 | Sanchez Arenas, Manuel Angel | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Aylas De La Cruz, Paulo Smit | Done |
-| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-708 | Servicio de eventos | `EventTracker`: cola, envío en lotes, un reintento, descarte silencioso y envío inmediato de los eventos de cierre | 4 | Palacios Jáuregui, Kalid Jesus | Done |
+| 7 | TS34 | Enviar eventos desde el frontend | T-709 | Variantes en el frontend | `ExperimentStore`, registro de la cuenta y de cada sesión | 2 | Melgarejo Quiroz, Josep Eliu | Done |
 | 7 | TS34 | Enviar eventos desde el frontend | T-710 | Pruebas del servicio | Pruebas unitarias del rastreador y del almacén de variantes | 2 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-711 | Componente de la guía | Tarjeta de tres pasos (XP, SafeCoins y misiones) con omitir, atrás y siguiente | 3 | Melgarejo Quiroz, Josep Eliu | Done |
 | 7 | US64 | Ver una guía de bienvenida | T-712 | Integración en el dashboard | Solo para el usuario nuevo de la variante con guía; no reaparece al cerrarla | 2 | Melgarejo Quiroz, Josep Eliu | Done |
@@ -17836,9 +17792,9 @@ Las estimaciones son las horas que el equipo calculó al planificar el Sprint; t
 | 7 | US62 | Indicar por qué abandono una simulación | T-715 | Eventos de la simulación | Inicio, paso respondido, fin, mensaje mostrado y motivo elegido | 2 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | US62 | Indicar por qué abandono una simulación | T-716 | Texto libre aparte | El backend saca el texto libre del evento y lo guarda en una tabla propia, solo con la clave seudónima | 2 | Palacios Jáuregui, Kalid Jesus | Done |
 | 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-717 | Precio por variante | `CouponPricing`: 100, 150 o 200 SafeCoins para el primer cupón; el canje cobra ese precio | 3 | Tello Palacios, Fabrizio Rafael | Done |
-| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | US63 | Ver el precio del cupón de mi variante de experimento | T-718 | Cupones por usuario | La lista se recarga al abrir la página y se registran la vista y el canje | 3 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | US65 | Consultar el avance de recolección de un experimento | T-719 | Avance en el backend | `GET /api/v1/experiments/progress` (solo administrador): usuarios por variante, sin resultados | 2 | Tello Palacios, Fabrizio Rafael | Done |
-| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Aylas De La Cruz, Paulo Smit | Done |
+| 7 | US65 | Consultar el avance de recolección de un experimento | T-720 | Panel de experimentos | Vista de administración con barras de avance y exportación CSV de los conteos al cerrar | 3 | Tello Palacios, Fabrizio Rafael | Done |
 | 7 | TS35 | Probar automáticamente cada variante | T-721 | Escenarios Selenium y Cucumber | 14 escenarios que recorren el flujo central con cada variante | 5 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | TS35 | Probar automáticamente cada variante | T-722 | Entorno de pruebas de sistema | Puerto del backend de pruebas movido a 8095 y esperas explícitas en los pasos | 1 | Sanchez Arenas, Manuel Angel | Done |
 | 7 | (todas) | Análisis de los experimentos | T-723 | Generación de datos y análisis | Scripts que generan un registro de eventos y calculan métricas, pruebas y decisiones (8.4) | 4 | Melgarejo Quiroz, Josep Eliu | Done |
@@ -18105,15 +18061,14 @@ Al empezar a trabajar en el Sprint 7 se ejecutó `mvn checkstyle:check` y se enc
 <a id="toc-8-3-3-6-team-collaboration-insights"></a>
 ### 8.3.3.6. Team Collaboration Insights
 
-El Sprint 7 se narra completo en 5.2.1.7. Las 23 tareas de 8.3.3.1 (63 horas) se repartieron entre los cinco integrantes con una carga parecida, y los tres frentes del monitoreo de 7.4 también se repartieron:
+El Sprint 7 se narra completo en 5.2.1.7. Las 23 tareas de 8.3.3.1 (63 horas) se repartieron entre los cuatro integrantes con una carga parecida, y los tres frentes del monitoreo de 7.4 también se repartieron:
 
 | Integrante | Tareas del Sprint 7 | Horas |
 | --- | --- | :-: |
-| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716 (registro de eventos y texto libre aparte) | 12 |
-| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722 (pruebas del registro, de la asignación, del rastreador y de sistema) | 13 |
-| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719 (asignación de variantes, precio del cupón, eventos de simulación y avance) | 13 |
-| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720 (rastreador, variantes y panel de experimentos en el frontend) | 12 |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723 (guía de bienvenida, pregunta de salida y análisis de los experimentos) | 13 |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703, T-708 y T-716 (registro de eventos, servicio de eventos del frontend y texto libre aparte) | 16 |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-718, T-721 y T-722 (pruebas del registro, de la asignación, del rastreador y de sistema, y cupones por usuario) | 16 |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717, T-719 y T-720 (asignación de variantes, precio del cupón, eventos de simulación, avance y panel de experimentos) | 16 |
+| Melgarejo Quiroz, Josep Eliu | T-709, T-711, T-712, T-714 y T-723 (variantes en el frontend, guía de bienvenida, pregunta de salida y análisis de los experimentos) | 15 |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git de esta iteración no lo refleja: todos los commits de las ramas de código y del informe figuran con la cuenta de **Melgarejo Quiroz, Josep Eliu**, porque las ramas se integraron desde un solo equipo de trabajo; la autoría por persona no se puede comprobar con los commits.
 

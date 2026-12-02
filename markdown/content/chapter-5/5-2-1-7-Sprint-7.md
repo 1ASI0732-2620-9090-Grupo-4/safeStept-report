@@ -43,15 +43,14 @@ Este documento cuenta, igual que el del Sprint 6 y sin seguir la plantilla de lo
 
 #### 5.2.1.7.3. Reparto de responsabilidades
 
-El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3.3.1) entre los cinco integrantes, con una carga parecida, y repartir los tres frentes del monitoreo.
+El equipo acordó repartir las 23 tareas del Sprint 7 (63 horas, listadas en 8.3.3.1) entre los cuatro integrantes, con una carga parecida, y repartir los tres frentes del monitoreo.
 
 | Integrante | Tareas de los experimentos | Horas | Frente del monitoreo |
 | --- | --- | :-: | --- |
-| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703 y T-716: registro de eventos y texto libre aparte | 12 | Reglas de alerta con sus pruebas y envío a Discord |
-| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema | 13 | Redacción de 7.4 y verificación de las capturas |
-| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717 y T-719: asignación de variantes, precio del cupón, eventos de simulación y avance | 13 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
-| Aylas De La Cruz, Paulo Smit | T-708, T-709, T-718 y T-720: rastreador de eventos, variantes y panel de experimentos en el frontend | 12 | Prometheus, Grafana y sus dashboards |
-| Melgarejo Quiroz, Josep Eliu | T-711, T-712, T-714 y T-723: guía de bienvenida, pregunta de salida y análisis de los experimentos | 13 | Integración, prueba de la caída real y revisión final |
+| Palacios Jáuregui, Kalid Jesus | T-701, T-702, T-703, T-708 y T-716: registro de eventos, servicio de eventos del frontend y texto libre aparte | 16 | Reglas de alerta con sus pruebas y envío a Discord |
+| Sanchez Arenas, Manuel Angel | T-704, T-707, T-710, T-718, T-721 y T-722: pruebas del registro, de la asignación, del rastreador y de sistema, y cupones por usuario | 16 | Redacción de 7.4 y verificación de las capturas |
+| Tello Palacios, Fabrizio Rafael | T-705, T-706, T-713, T-715, T-717, T-719 y T-720: asignación de variantes, precio del cupón, eventos de simulación, avance y panel de experimentos | 16 | Métricas con Actuator y Micrometer y seguridad del puerto de gestión |
+| Melgarejo Quiroz, Josep Eliu | T-709, T-711, T-712, T-714 y T-723: variantes en el frontend, guía de bienvenida, pregunta de salida y análisis de los experimentos | 15 | Prometheus, Grafana y sus dashboards; integración, prueba de la caída real y revisión final |
 
 Este reparto es el **acuerdo de responsabilidades** del equipo. El historial de Git no lo refleja: los commits de este Sprint figuran todos con la cuenta de Melgarejo Quiroz, Josep Eliu (véase 8.3.3.6), de modo que quien quiera comprobar la autoría por commit no la encontrará repartida.
 

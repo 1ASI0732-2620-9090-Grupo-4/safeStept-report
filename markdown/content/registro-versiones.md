@@ -109,7 +109,7 @@
     <tr>
         <td align="center">3.8</td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado).</td>
+        <td>Capítulo VIII: 8.3.3.5 (evidencia del backend de los experimentos: contexto de experimentación, eventos, variantes y precio del cupón) y 8.4 Experiment Aftermath &amp; Analysis (resultados de Q1, Q7 y Q5 y backlog de preguntas re-puntuado), y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
     </tr>
     <tr>
         <td align="center">3.9</td>
@@ -118,8 +118,8 @@
     </tr>
     <tr>
         <td align="center">3.10</td>
-        <td>Aylas De La Cruz, Paulo Smit</td>
-        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema) y 8.5 Continuous Learning (flujo de aprendizaje, sesión de shareback, tarjetas de aprendizaje y registro de decisiones).</td>
+        <td>Sanchez Arenas, Manuel Angel</td>
+        <td>Capítulo VIII: 8.3.3.3 (evidencia del frontend de los experimentos, pruebas unitarias y de sistema).</td>
     </tr>
     <tr>
         <td align="center">3.11</td>
