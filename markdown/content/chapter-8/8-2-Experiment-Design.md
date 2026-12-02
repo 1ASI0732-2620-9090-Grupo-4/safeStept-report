@@ -2,7 +2,7 @@
 
 La fase de diseño convierte cada pregunta de 8.1 en un experimento confiable. Siguiendo a Rissen, el diseño descansa en tres pilares: las **hipótesis** (qué creemos que pasará), las **medidas** (cómo detectaremos la evidencia) y las **condiciones** (en qué entorno lo probaremos), y se completa con la **escala** (cuánta evidencia hace falta) y el **método** (con qué técnica se recogerá). Todo se decide antes de escribir una sola línea de código.
 
-Siguiendo el plan de experimentación de la clase, esos elementos **no se reparten en secciones separadas**: el diseño completo de cada experimento está reunido en los campos 3 a 7 de su **tarjeta autosuficiente** (8.1.5), de modo que se lee en un solo lugar. Por eso las secciones del enunciado *Hypotheses*, *Measures* y *Conditions* se integran en las tarjetas y esta sección se renumera. Aquí queda lo que es común a todos los experimentos:
+El diseño completo de cada experimento está en los campos 3 a 7 de su **tarjeta** (8.1.5). Esta sección reúne lo que es común a todos los experimentos:
 
 | Sección | Qué reúne |
 | --- | --- |
