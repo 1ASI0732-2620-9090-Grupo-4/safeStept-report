@@ -138,7 +138,7 @@ Tres paneles del 4701 no muestran datos por razones propias de la aplicación: *
 
 <div align="center">
   <img src="../../assets/images/chapter-7/grafana-safestep-api.png" alt="Dashboard SafeStep API en Grafana" width="900"/>
-  <p><i><b>Figura 7.4.2.</b> Dashboard <i>SafeStep API</i> en Grafana tras una ráfaga de prueba: disponibilidad, tráfico por endpoint, respuestas con error, latencia p95, memoria heap, conexiones a la base de datos y CPU. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.4.2.</b> Dashboard <i>SafeStep API</i> en Grafana durante oleadas de tráfico de carga generado con un script contra la API local (últimos 15 minutos): disponibilidad, peticiones por segundo y por endpoint, errores 5xx (0), respuestas 4xx provocadas por el propio script, latencia p95 (más alta en el registro y el inicio de sesión, por el cifrado BCrypt), memoria heap, conexiones a la base de datos y CPU. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 <div align="center">
