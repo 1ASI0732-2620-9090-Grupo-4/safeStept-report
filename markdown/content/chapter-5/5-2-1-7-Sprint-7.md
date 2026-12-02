@@ -96,7 +96,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
 
-- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.5 con el estado real de los eventos.
+- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño y registro de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), con las capturas de la aplicación publicada, y se actualizó 8.2.5 con el estado real de los eventos.
 - **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
 - **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
 - **Entrevistas del capítulo 8.** El diseño está en 8.3.4.1 y el registro de 8.3.4.2 usa las cuatro entrevistas de validación de 6.3.2 (1 de estudiantes, 2 de comunidades vecinales y 1 de brigadistas), por debajo de las tres mínimas por segmento; no se hicieron entrevistas nuevas ni se inventaron entrevistados.

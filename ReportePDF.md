@@ -458,12 +458,12 @@
     <tr>
         <td align="center">3.0</td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Capítulo VIII: 8.1 Experiment Planning (resumen del estado actual, material bruto, preguntas listas para el experimento, backlog de preguntas con su matriz de priorización y diez tarjetas de experimento).</td>
+        <td>Capítulo VIII: 8.1 Experiment Planning (resumen del estado actual, material bruto, preguntas listas para el experimento, backlog de preguntas con su matriz de priorización, diagramas del proceso y diez tarjetas de experimento autosuficientes, cada una con sus siete campos: pregunta, motivación, lo más simple útil, hipótesis, medidas, condiciones y escala).</td>
     </tr>
     <tr>
         <td align="center">3.1</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento) y, en 8.1.5, las tarjetas autosuficientes con las hipótesis, medidas, condiciones y escala de cada experimento.</td>
+        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento).</td>
     </tr>
     <tr>
         <td align="center">3.2</td>
@@ -513,7 +513,7 @@
     <tr>
         <td align="center">3.11</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4.1 (diseño de las entrevistas) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
+        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4 (diseño y registro de las entrevistas de validación) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
     </tr>
 </table>
 
@@ -12577,8 +12577,8 @@ Se redactaron las secciones que faltaban de la parte móvil:
 
 Se aplicó el proceso de diseño de experimentos del curso (XDPD) al ciclo central del producto: ganar SafeCoins con las simulaciones y cambiarlas por cupones.
 
-- **8.1 Planificación:** resumen del estado actual, material bruto (ideas, afirmaciones, suposiciones y brechas de conocimiento), 10 preguntas listas para el experimento, un backlog priorizado con confianza, riesgo, impacto e interés (desempata el riesgo) y **10 tarjetas de experimento**. Las tres de mayor prioridad: motivo del abandono de una simulación (Q5), costo del primer cupón (Q7) y guía de bienvenida (Q1).
-- **8.2 Diseño:** hipótesis alternativa y nula para cada pregunta, un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, medidas, condiciones de control y experimentales, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
+- **8.1 Planificación:** resumen del estado actual, material bruto (ideas, afirmaciones, suposiciones y brechas de conocimiento), 10 preguntas listas para el experimento, un backlog priorizado con confianza, riesgo, impacto e interés (desempata el riesgo) y **10 tarjetas de experimento autosuficientes**, cada una con sus siete campos numerados (pregunta, motivación, lo más simple útil, hipótesis, medidas, condiciones y escala). Las tres de mayor prioridad: motivo del abandono de una simulación (Q5), costo del primer cupón (Q7) y guía de bienvenida (Q1).
+- **8.2 Diseño:** un **catálogo cerrado de 24 métricas** (M1 a M24) que las tarjetas deben citar, y cálculos de escala con significancia de 0.05, potencia de 0.8, efecto mínimo detectable y corrección de Bonferroni cuando hay tres brazos. Tamaños de muestra, por ejemplo: 91 personas para Q1, 115 para Q7 y 197 para Q6. También se comparan herramientas de recolección y se justifica la elección de un registro propio de eventos, con un plan de seguimiento de 17 eventos.
 - **8.3.1 y 8.3.2:** historias To-Be (US62 a US65 y TS32 a TS35, con escenarios de error) y backlog To-Be (elementos #89 a #96, 32 puntos). Las siete tarjetas restantes quedan diseñadas y en espera.
 
 **Estado al cierre de este Sprint (10 de noviembre).** Los experimentos **no se ejecutaron** y el seguimiento de eventos **no se construyó**. Eso se hizo después, en el Sprint 7 (To-Be) del 26 de noviembre de 2026, que está documentado en 8.3.3: se implementaron los eventos, la asignación de variantes y los experimentos Q5, Q7 y Q1, y el análisis de 8.4 reúne sus resultados. El alcance sigue siendo solo la aplicación web: la aplicación móvil no emite eventos.
@@ -12863,7 +12863,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 <a id="toc-5-2-1-7-4-5-informe-y-decisiones-del-equipo"></a>
 ##### 5.2.1.7.4.5. Informe y decisiones del equipo
 
-- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), y se actualizó 8.2.5 con el estado real de los eventos.
+- **Capítulos 7 y 8.** Se redactaron 7.4 (monitoreo) y 8.3.3 a 8.6 (sprint To-Be, matriz de evaluación ética y de impacto, diseño y registro de las entrevistas, análisis, aprendizaje continuo, guion del video y matriz GEES), con las capturas de la aplicación publicada, y se actualizó 8.2.5 con el estado real de los eventos.
 - **Se retira 6.4.** La auditoría de experiencias de usuario exige a otro grupo y el equipo decidió no incluirla.
 - **Se retira el video del TB1.** El anexo A mencionaba un video de exposición del TB1 «pendiente de grabar»; no fue solicitado, así que se eliminó la mención.
 - **Entrevistas del capítulo 8.** El diseño está en 8.3.4.1 y el registro de 8.3.4.2 usa las cuatro entrevistas de validación de 6.3.2 (1 de estudiantes, 2 de comunidades vecinales y 1 de brigadistas), por debajo de las tres mínimas por segmento; no se hicieron entrevistas nuevas ni se inventaron entrevistados.

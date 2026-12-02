@@ -69,12 +69,12 @@
     <tr>
         <td align="center">3.0</td>
         <td>Palacios Jáuregui, Kalid Jesus</td>
-        <td>Capítulo VIII: 8.1 Experiment Planning (resumen del estado actual, material bruto, preguntas listas para el experimento, backlog de preguntas con su matriz de priorización y diez tarjetas de experimento).</td>
+        <td>Capítulo VIII: 8.1 Experiment Planning (resumen del estado actual, material bruto, preguntas listas para el experimento, backlog de preguntas con su matriz de priorización, diagramas del proceso y diez tarjetas de experimento autosuficientes, cada una con sus siete campos: pregunta, motivación, lo más simple útil, hipótesis, medidas, condiciones y escala).</td>
     </tr>
     <tr>
         <td align="center">3.1</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento) y, en 8.1.5, las tarjetas autosuficientes con las hipótesis, medidas, condiciones y escala de cada experimento.</td>
+        <td>Capítulo VIII: 8.2 Experiment Design (catálogo cerrado de 24 métricas, cálculos de escala y reglas de decisión, selección de métodos, metas y KPIs, y plan de seguimiento).</td>
     </tr>
     <tr>
         <td align="center">3.2</td>
@@ -124,6 +124,6 @@
     <tr>
         <td align="center">3.11</td>
         <td>Melgarejo Quiroz, Josep Eliu</td>
-        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4.1 (diseño de las entrevistas) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
+        <td>Capítulo V: Sprint 7 (5.2.1.7) y actualización de 5.1, 5.2.4 y 7.3 con la nueva fecha de caducidad de la base de datos. Capítulo VIII: 8.3.3 (introducción y 8.3.3.6), 8.3.4 (diseño y registro de las entrevistas de validación) y 8.6.1 (guion del video). Se retiran la sección 6.4 y la mención del video del TB1 en los anexos. Actualización del Student Outcome 4 para el TB2, de las conclusiones y de este registro.</td>
     </tr>
 </table>
