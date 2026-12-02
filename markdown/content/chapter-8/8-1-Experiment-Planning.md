@@ -211,19 +211,19 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Por qué abandonan los usuarios una simulación después de iniciarla y antes de completar sus cuatro pasos?
 2. **WHY.** Cada simulación abandonada es práctica perdida y recompensa que nunca se cobra. Si el abandono se debe a la dificultad, a la duración o a no entender el sistema de monedas, las soluciones son distintas; sin saber la causa, cualquier cambio al bucle de incentivos es una apuesta.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* las causas del abandono de una simulación. *Método:* un mensaje no bloqueante de una pregunta que aparece cuando la persona sale de una simulación a medias, con cinco opciones fijas y un campo de texto libre opcional, más entrevistas breves a quienes acepten (método mixto). *Por qué es lo más simple útil:* pregunta en el momento exacto del abandono, cuando el motivo está fresco, y las entrevistas profundizan. *Alternativa descartada:* encuesta posterior por correo, con menor respuesta y recuerdo impreciso.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** las causas del abandono de una simulación. **Método:** un mensaje no bloqueante de una pregunta que aparece cuando la persona sale de una simulación a medias, con cinco opciones fijas y un campo de texto libre opcional, más entrevistas breves a quienes acepten (método mixto). **Por qué es lo más simple útil:** pregunta en el momento exacto del abandono, cuando el motivo está fresco, y las entrevistas profundizan. **Alternativa descartada:** encuesta posterior por correo, con menor respuesta y recuerdo impreciso.
 4. **HYPOTHESIS.**
    - **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre los motivos del abandono. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta.
-   - *Qué se espera descubrir:* las causas del abandono (duración, dificultad, falta de comprensión del sistema, interrupción u otras).
-   - *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
+   - **Qué se espera descubrir:** las causas del abandono (duración, dificultad, falta de comprensión del sistema, interrupción u otras).
+   - **Decisión:** no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M10 (motivos de abandono, porcentaje por motivo).
-   - *Métricas complementarias:* M11 (respuesta al mensaje de salida) y M12 (paso de abandono).
-   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): el mensaje no debe empeorarlo más de 5 puntos frente a la línea base; M11 ≥ 50 % (supuesto): si cae por debajo, el mensaje resulta intrusivo y se rediseña.
-6. **CONDITIONS.** *Criterio de inclusión (gatillo):* persona que sale de una simulación después de responder al menos un paso y sin terminarla. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; entran todos los que cumplen el gatillo. *Herramienta:* una pregunta con cinco opciones (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y texto libre opcional.
+   - **Métrica primaria representativa:** M10 (motivos de abandono, porcentaje por motivo).
+   - **Métricas complementarias:** M11 (respuesta al mensaje de salida) y M12 (paso de abandono).
+   - **Métricas de salud (Do No Harm):** M9 (abandono de simulaciones): el mensaje no debe empeorarlo más de 5 puntos frente a la línea base; M11 ≥ 50 % (supuesto): si cae por debajo, el mensaje resulta intrusivo y se rediseña.
+6. **CONDITIONS.** **Criterio de inclusión (gatillo):** persona que sale de una simulación después de responder al menos un paso y sin terminarla. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Control:** no aplica; entran todos los que cumplen el gatillo. **Herramienta:** una pregunta con cinco opciones (muy larga, muy difícil, no entendí cómo funcionan las monedas, me interrumpieron, otro) y texto libre opcional.
 7. **SCALE & RIGOR.**
    - **Muestra y granularidad:** 30 respuestas y 8 entrevistas breves, o hasta que las respuestas nuevas dejen de aportar categorías (saturación).
    - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
@@ -239,22 +239,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Qué costo del cupón de 5 % en toda la tienda (100, 150 o 200 SafeCoins) maximiza la proporción de usuarios elegibles que canjean su primer cupón en 30 días?
 2. **WHY.** Las monedas solo motivan si tienen un destino alcanzable. El costo actual de 150 monedas se fijó sin datos: si es muy alto, nadie canjea y las monedas pierden sentido; si es muy bajo, los cupones se regalan.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto del precio del cupón sobre el canje. *Método:* asignar al azar a cada usuario nuevo uno de tres precios para el cupón de 5 % (prueba A/B/C) y medir cuántos canjean su primer cupón. *Por qué es lo más simple útil:* el precio es un parámetro del backend; una prueba controlada aísla su efecto. *Alternativa descartada:* preguntar a los usuarios cuánto pagarían, porque las respuestas declaradas no predicen la conducta.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto del precio del cupón sobre el canje. **Método:** asignar al azar a cada usuario nuevo uno de tres precios para el cupón de 5 % (prueba A/B/C) y medir cuántos canjean su primer cupón. **Por qué es lo más simple útil:** el precio es un parámetro del backend; una prueba controlada aísla su efecto. **Alternativa descartada:** preguntar a los usuarios cuánto pagarían, porque las respuestas declaradas no predicen la conducta.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* A3, el precio del cupón decide si las monedas se perciben alcanzables y motivan a seguir practicando.
+   - **Premisa (belief):** A3, el precio del cupón decide si las monedas se perciben alcanzables y motivan a seguir practicando.
    - **H1:** el precio de 100 SafeCoins aumentará la proporción de usuarios elegibles que canjean su primer cupón en 30 días de 40 % a 60 % (supuesto) frente al precio actual de 150, y el de 200 la reducirá.
    - **H0:** el precio del cupón no produce diferencias significativas en la proporción de canje en 30 días (p ≥ α).
-   - *Plantilla XDPD:* creemos que un precio menor para el primer cupón aumenta el canje; la evidencia se reflejará en la proporción de usuarios elegibles que canjean en 30 días (M6), bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
-   - *Verificación:* testeable (la asignación aleatoria de precio es una configuración del backend), falseable (si la proporción de canje no difiere, se mantiene H0) y medible (canje registrado en 30 días).
-   - *Decisión si se rechaza H0:* fijar como precio estándar del primer cupón el de la variante ganadora y recalibrar los demás cupones.
+   - **Plantilla XDPD:** creemos que un precio menor para el primer cupón aumenta el canje; la evidencia se reflejará en la proporción de usuarios elegibles que canjean en 30 días (M6), bajo las circunstancias de usuarios nuevos asignados al azar a 100, 150 o 200 monedas.
+   - **Verificación:** testeable (la asignación aleatoria de precio es una configuración del backend), falseable (si la proporción de canje no difiere, se mantiene H0) y medible (canje registrado en 30 días).
+   - **Decisión si se rechaza H0:** fijar como precio estándar del primer cupón el de la variante ganadora y recalibrar los demás cupones.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M6 (canje del primer cupón).
-   - *Métricas complementarias:* M18 (monedas ganadas por usuario) y M19 (saldo sin gastar).
-   - *Métricas de salud (Do No Harm):* M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0; M4 (retención) no debe bajar más de 5 puntos frente al control.
-6. **CONDITIONS.** *Control (B):* 150 monedas, el precio actual. *Tratamiento 1 (A):* 100 monedas. *Tratamiento 2 (C):* 200 monedas. *Criterio de inclusión:* usuarios nuevos que ganaron al menos 100 monedas. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, un tercio por variante, fija desde el registro.
+   - **Métrica primaria representativa:** M6 (canje del primer cupón).
+   - **Métricas complementarias:** M18 (monedas ganadas por usuario) y M19 (saldo sin gastar).
+   - **Métricas de salud (Do No Harm):** M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0; M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** **Control (B):** 150 monedas, el precio actual. **Tratamiento 1 (A):** 100 monedas. **Tratamiento 2 (C):** 200 monedas. **Criterio de inclusión:** usuarios nuevos que ganaron al menos 100 monedas. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, un tercio por variante, fija desde el registro.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.025 por comparación (corrección de Bonferroni para dos comparaciones con el mismo control).
    - **Poder estadístico (1 − β):** 0.80.
@@ -273,22 +273,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Cómo afecta mostrar una guía de bienvenida de tres pasos sobre XP, SafeCoins y misiones a la proporción de usuarios nuevos que terminan su primera simulación en los primeros 7 días?
 2. **WHY.** La validación (6.3) mostró que el sistema de monedas no se entiende bien al principio. Si esa falta de comprensión frena la primera simulación, es el punto de mayor pérdida de todo el embudo.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la guía de bienvenida sobre la activación. *Método:* mostrar a la mitad de los usuarios nuevos una tarjeta breve en el dashboard, con tres pasos y un botón para omitirla; la otra mitad ve el dashboard actual (prueba A/B). *Por qué es lo más simple útil:* una tarjeta con interruptor de variante; no cambia la lógica de negocio. *Alternativa descartada:* entrevistas de usabilidad, que no estiman proporciones.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto de la guía de bienvenida sobre la activación. **Método:** mostrar a la mitad de los usuarios nuevos una tarjeta breve en el dashboard, con tres pasos y un botón para omitirla; la otra mitad ve el dashboard actual (prueba A/B). **Por qué es lo más simple útil:** una tarjeta con interruptor de variante; no cambia la lógica de negocio. **Alternativa descartada:** entrevistas de usabilidad, que no estiman proporciones.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* I1 y A1, quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones.
+   - **Premisa (belief):** I1 y A1, quien entiende cómo se ganan y se gastan las monedas empieza y termina más simulaciones.
    - **H1:** los usuarios nuevos que ven la guía de tres pasos terminarán su primera simulación en los primeros 7 días en una proporción 20 puntos mayor (50 % → 70 %, supuesto) que quienes no la ven.
    - **H0:** la guía no produce diferencias significativas en la proporción de primera simulación terminada en 7 días (p ≥ α).
-   - *Plantilla XDPD:* creemos que explicar XP, SafeCoins y misiones al inicio ayuda a terminar la primera simulación; la evidencia se reflejará en la proporción de usuarios nuevos que la terminan en 7 días (M1), bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
-   - *Verificación:* testeable (una tarjeta en el dashboard con interruptor de variante), falseable (igual proporción en ambos grupos refuta H1) y medible (primera simulación terminada en 7 días).
-   - *Decisión si se rechaza H0:* mostrar la guía de bienvenida a todos los usuarios nuevos.
+   - **Plantilla XDPD:** creemos que explicar XP, SafeCoins y misiones al inicio ayuda a terminar la primera simulación; la evidencia se reflejará en la proporción de usuarios nuevos que la terminan en 7 días (M1), bajo las circunstancias de usuarios nuevos asignados al azar a ver o no la guía.
+   - **Verificación:** testeable (una tarjeta en el dashboard con interruptor de variante), falseable (igual proporción en ambos grupos refuta H1) y medible (primera simulación terminada en 7 días).
+   - **Decisión si se rechaza H0:** mostrar la guía de bienvenida a todos los usuarios nuevos.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M1 (activación).
-   - *Métricas complementarias:* M13 (tiempo hasta la primera simulación) y M14 (omisión de la guía).
-   - *Métricas de salud (Do No Harm):* M4 (retención) no debe bajar más de 5 puntos frente al control.
-6. **CONDITIONS.** *Control (A):* dashboard actual. *Tratamiento (B):* dashboard con la guía de tres pasos. *Criterio de inclusión:* usuarios nuevos registrados desde el inicio del experimento. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+   - **Métrica primaria representativa:** M1 (activación).
+   - **Métricas complementarias:** M13 (tiempo hasta la primera simulación) y M14 (omisión de la guía).
+   - **Métricas de salud (Do No Harm):** M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** **Control (A):** dashboard actual. **Tratamiento (B):** dashboard con la guía de tres pasos. **Criterio de inclusión:** usuarios nuevos registrados desde el inicio del experimento. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, la mitad por variante.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.05.
    - **Poder estadístico (1 − β):** 0.80.
@@ -307,22 +307,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Qué impacto tiene una bonificación de +20 % de monedas al practicar tres días consecutivos sobre el número de días con práctica en 14 días?
 2. **WHY.** SafeStep ya tiene insignias de racha, pero no premia la continuidad con monedas. Los antecedentes (1.2) indican que el aprendizaje de primeros auxilios requiere refuerzo repetido; premiar la regularidad podría sostenerlo.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la bonificación por racha sobre la regularidad. *Método:* activar a la mitad de los usuarios un contador de racha con la bonificación y comparar los días activos (prueba A/B de reglas de gamificación). *Por qué es lo más simple útil:* la bonificación es una regla de cálculo de monedas. *Alternativa descartada:* simular el efecto con datos sembrados, que no refleja el comportamiento real.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto de la bonificación por racha sobre la regularidad. **Método:** activar a la mitad de los usuarios un contador de racha con la bonificación y comparar los días activos (prueba A/B de reglas de gamificación). **Por qué es lo más simple útil:** la bonificación es una regla de cálculo de monedas. **Alternativa descartada:** simular el efecto con datos sembrados, que no refleja el comportamiento real.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* I5, premiar la continuidad aumenta los días de práctica.
+   - **Premisa (belief):** I5, premiar la continuidad aumenta los días de práctica.
    - **H1:** los usuarios con bonificación de +20 % por tres días consecutivos practicarán un día más en 14 días (3 → 4, supuesto).
    - **H0:** la bonificación no produce diferencias significativas en los días con práctica en 14 días (p ≥ α).
-   - *Plantilla XDPD:* creemos que premiar la continuidad aumenta la regularidad; la evidencia se reflejará en los días con al menos una simulación completada en 14 días (M3), bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
-   - *Verificación:* testeable (una regla de bonificación y un contador), falseable (igual cantidad de días activos refuta H1) y medible (días con simulación completada).
-   - *Decisión si se rechaza H0:* activar la bonificación por racha para todos los usuarios.
+   - **Plantilla XDPD:** creemos que premiar la continuidad aumenta la regularidad; la evidencia se reflejará en los días con al menos una simulación completada en 14 días (M3), bajo las circunstancias de usuarios con una simulación completada asignados al azar a tener o no la bonificación.
+   - **Verificación:** testeable (una regla de bonificación y un contador), falseable (igual cantidad de días activos refuta H1) y medible (días con simulación completada).
+   - **Decisión si se rechaza H0:** activar la bonificación por racha para todos los usuarios.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M3 (regularidad), calculada sobre los primeros 14 días de cada usuario.
-   - *Métricas complementarias:* M15 (racha de tres días) y M18 (monedas ganadas por usuario).
-   - *Métricas de salud (Do No Harm):* M16 (precisión promedio) no debe bajar más de 3 puntos frente al control, para detectar práctica más frecuente pero peor.
-6. **CONDITIONS.** *Control (A):* sin bonificación. *Tratamiento (B):* contador de racha y bonificación de +20 %. *Criterio de inclusión:* usuarios con al menos una simulación completada. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+   - **Métrica primaria representativa:** M3 (regularidad), calculada sobre los primeros 14 días de cada usuario.
+   - **Métricas complementarias:** M15 (racha de tres días) y M18 (monedas ganadas por usuario).
+   - **Métricas de salud (Do No Harm):** M16 (precisión promedio) no debe bajar más de 3 puntos frente al control, para detectar práctica más frecuente pero peor.
+6. **CONDITIONS.** **Control (A):** sin bonificación. **Tratamiento (B):** contador de racha y bonificación de +20 %. **Criterio de inclusión:** usuarios con al menos una simulación completada. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, la mitad por variante.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.05.
    - **Poder estadístico (1 − β):** 0.80.
@@ -341,22 +341,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Quiénes abandonan antes una simulación de nivel Básico: las personas con experiencia previa en primeros auxilios o las que no la tienen?
 2. **WHY.** Si quienes ya saben primeros auxilios abandonan lo básico, un modo avanzado (hallazgo 2 de 6.3) retiene a un segmento valioso (brigadistas); si no, no hace falta construirlo.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* la diferencia de abandono entre dos grupos de usuarios. *Método:* preguntar en el registro «¿tienes experiencia previa en primeros auxilios?» y comparar el abandono entre ambos grupos en simulaciones de nivel Básico (estudio comparativo de cohortes, observacional). *Por qué es lo más simple útil:* no se puede asignar la experiencia previa; basta clasificar y comparar. *Alternativa descartada:* un experimento que asigne la experiencia, que es imposible.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** la diferencia de abandono entre dos grupos de usuarios. **Método:** preguntar en el registro «¿tienes experiencia previa en primeros auxilios?» y comparar el abandono entre ambos grupos en simulaciones de nivel Básico (estudio comparativo de cohortes, observacional). **Por qué es lo más simple útil:** no se puede asignar la experiencia previa; basta clasificar y comparar. **Alternativa descartada:** un experimento que asigne la experiencia, que es imposible.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* A4, las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico.
+   - **Premisa (belief):** A4, las personas con experiencia previa encuentran básicas las simulaciones de nivel Básico.
    - **H1:** las personas con experiencia previa declarada abandonarán las simulaciones de nivel Básico el doble que las que no la tienen (40 % frente a 20 %, supuesto).
    - **H0:** la experiencia previa no se asocia a diferencias significativas en el abandono de las simulaciones de nivel Básico (p ≥ α).
-   - *Plantilla XDPD:* creemos que quienes ya saben primeros auxilios abandonan lo básico; la evidencia se reflejará en la proporción de simulaciones de nivel Básico iniciadas y no terminadas (M9), bajo las circunstancias de usuarios que declaran o no experiencia previa.
-   - *Verificación:* testeable (una pregunta en el registro y datos de abandono), falseable (igual abandono entre grupos refuta H1) y medible (simulaciones iniciadas y no terminadas).
-   - *Decisión si se rechaza H0:* construir el modo avanzado para quienes tienen experiencia.
+   - **Plantilla XDPD:** creemos que quienes ya saben primeros auxilios abandonan lo básico; la evidencia se reflejará en la proporción de simulaciones de nivel Básico iniciadas y no terminadas (M9), bajo las circunstancias de usuarios que declaran o no experiencia previa.
+   - **Verificación:** testeable (una pregunta en el registro y datos de abandono), falseable (igual abandono entre grupos refuta H1) y medible (simulaciones iniciadas y no terminadas).
+   - **Decisión si se rechaza H0:** construir el modo avanzado para quienes tienen experiencia.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M9 (abandono de simulaciones), solo en el nivel Básico.
-   - *Métricas complementarias:* M16 (precisión promedio de quienes terminan).
-   - *Métricas de salud (Do No Harm):* M4 (retención): la pregunta nueva del registro no debe hacer que menos personas vuelvan; no se acepta un empeoramiento de más de 5 puntos frente a la línea base.
-6. **CONDITIONS.** *Grupo 1:* con experiencia previa declarada. *Grupo 2:* sin experiencia declarada. *Criterio de inclusión:* usuarios que inician al menos una simulación de nivel Básico. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* autodeclarada en el registro; es observacional y no se asigna el grupo.
+   - **Métrica primaria representativa:** M9 (abandono de simulaciones), solo en el nivel Básico.
+   - **Métricas complementarias:** M16 (precisión promedio de quienes terminan).
+   - **Métricas de salud (Do No Harm):** M4 (retención): la pregunta nueva del registro no debe hacer que menos personas vuelvan; no se acepta un empeoramiento de más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** **Grupo 1:** con experiencia previa declarada. **Grupo 2:** sin experiencia declarada. **Criterio de inclusión:** usuarios que inician al menos una simulación de nivel Básico. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** autodeclarada en el registro; es observacional y no se asigna el grupo.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.05.
    - **Poder estadístico (1 − β):** 0.80.
@@ -375,22 +375,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Cómo cambia la mejora de precisión entre el primer y el segundo intento de una misma simulación si el umbral de aprobación es de 60 %, 70 % o 80 %?
 2. **WHY.** El umbral de 70 % decide quién cobra monedas. Si es muy bajo, se aprueba sin aprender; si es muy alto, se desanima. Es una decisión educativa y económica a la vez.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto del umbral de aprobación sobre el aprendizaje entre intentos. *Método:* asignar al azar uno de tres umbrales a cada usuario nuevo y comparar cuánto mejora entre el primer y el segundo intento (prueba A/B/C). *Por qué es lo más simple útil:* el umbral es un parámetro de la regla de recompensa. *Alternativa descartada:* cambiar el umbral para todos y comparar antes y después, que confunde el efecto con el paso del tiempo.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto del umbral de aprobación sobre el aprendizaje entre intentos. **Método:** asignar al azar uno de tres umbrales a cada usuario nuevo y comparar cuánto mejora entre el primer y el segundo intento (prueba A/B/C). **Por qué es lo más simple útil:** el umbral es un parámetro de la regla de recompensa. **Alternativa descartada:** cambiar el umbral para todos y comparar antes y después, que confunde el efecto con el paso del tiempo.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* A2, el umbral de aprobación decide cuánto se aprende del primer error.
+   - **Premisa (belief):** A2, el umbral de aprobación decide cuánto se aprende del primer error.
    - **H1:** con un umbral de 80 % la mejora de precisión entre el primer y el segundo intento de una misma simulación será 5 puntos mayor que con el umbral actual de 70 % (supuesto).
    - **H0:** el umbral de aprobación no produce diferencias significativas en la mejora de precisión entre intentos (p ≥ α).
-   - *Plantilla XDPD:* creemos que un umbral más exigente impulsa a aprender más del primer error; la evidencia se reflejará en la diferencia de precisión entre el segundo y el primer intento (M8), bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
-   - *Verificación:* testeable (el umbral es un parámetro de la regla de recompensa), falseable (igual mejora entre intentos refuta H1) y medible (precisión del segundo menos la del primer intento).
-   - *Decisión si se rechaza H0:* cambiar el umbral de aprobación por el de la variante ganadora, con revisión educativa previa.
+   - **Plantilla XDPD:** creemos que un umbral más exigente impulsa a aprender más del primer error; la evidencia se reflejará en la diferencia de precisión entre el segundo y el primer intento (M8), bajo las circunstancias de usuarios nuevos asignados al azar a 60, 70 u 80 %.
+   - **Verificación:** testeable (el umbral es un parámetro de la regla de recompensa), falseable (igual mejora entre intentos refuta H1) y medible (precisión del segundo menos la del primer intento).
+   - **Decisión si se rechaza H0:** cambiar el umbral de aprobación por el de la variante ganadora, con revisión educativa previa.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M8 (aprendizaje observable).
-   - *Métricas complementarias:* M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
-   - *Métricas de salud (Do No Harm):* M20 (abandono tras un intento no aprobado) no debe empeorar más de 5 puntos frente al control; M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0.
-6. **CONDITIONS.** *Control (B):* umbral de 70 %. *Tratamiento 1 (A):* 60 %. *Tratamiento 2 (C):* 80 %. *Criterio de inclusión:* usuarios nuevos que completan dos intentos de una misma simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, un tercio por variante, fija desde el registro. Por modificar una regla educativa, exige además una revisión previa del equipo.
+   - **Métrica primaria representativa:** M8 (aprendizaje observable).
+   - **Métricas complementarias:** M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
+   - **Métricas de salud (Do No Harm):** M20 (abandono tras un intento no aprobado) no debe empeorar más de 5 puntos frente al control; M5 (economía de monedas) debe mantenerse entre 1.0 y 3.0.
+6. **CONDITIONS.** **Control (B):** umbral de 70 %. **Tratamiento 1 (A):** 60 %. **Tratamiento 2 (C):** 80 %. **Criterio de inclusión:** usuarios nuevos que completan dos intentos de una misma simulación. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, un tercio por variante, fija desde el registro. Por modificar una regla educativa, exige además una revisión previa del equipo.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.025 por comparación (corrección de Bonferroni).
    - **Poder estadístico (1 − β):** 0.80.
@@ -409,22 +409,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Qué efecto tiene mostrar antes de empezar una simulación cuántas monedas pagará ese intento (y que repetir paga la mitad) sobre el número de simulaciones distintas que una persona completa en 14 días?
 2. **WHY.** Hoy el multiplicador `1 / 2^k` solo se descubre al terminar. Si las personas lo conocen antes, podrían explorar más simulaciones en lugar de repetir la misma, lo que amplía lo que practican.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de ver la recompensa sobre la amplitud de la práctica. *Método:* mostrar a la mitad de los usuarios, en la tarjeta de cada simulación, la recompensa que pagaría el siguiente intento (prueba A/B). *Por qué es lo más simple útil:* un texto adicional en la tarjeta. *Alternativa descartada:* un prototipo en papel, que no mide conducta repetida.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto de ver la recompensa sobre la amplitud de la práctica. **Método:** mostrar a la mitad de los usuarios, en la tarjeta de cada simulación, la recompensa que pagaría el siguiente intento (prueba A/B). **Por qué es lo más simple útil:** un texto adicional en la tarjeta. **Alternativa descartada:** un prototipo en papel, que no mide conducta repetida.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* I4, conocer la regla de recompensa orienta a probar simulaciones distintas en lugar de repetir una sola.
+   - **Premisa (belief):** I4, conocer la regla de recompensa orienta a probar simulaciones distintas en lugar de repetir una sola.
    - **H1:** mostrar antes de empezar cuánto pagará el intento aumentará en 0.75 las simulaciones distintas completadas en 14 días (2.0 → 2.75, supuesto).
    - **H0:** mostrar la recompensa no produce diferencias significativas en las simulaciones distintas completadas (p ≥ α).
-   - *Plantilla XDPD:* creemos que conocer la regla de recompensa orienta a probar simulaciones distintas; la evidencia se reflejará en el número de simulaciones distintas completadas en 14 días (M2), bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa del próximo intento.
-   - *Verificación:* testeable (un texto adicional en la tarjeta de simulación), falseable (igual cantidad de simulaciones distintas refuta H1) y medible (simulaciones distintas completadas).
-   - *Decisión si se rechaza H0:* mostrar la recompensa del próximo intento en todas las tarjetas de simulación.
+   - **Plantilla XDPD:** creemos que conocer la regla de recompensa orienta a probar simulaciones distintas; la evidencia se reflejará en el número de simulaciones distintas completadas en 14 días (M2), bajo las circunstancias de usuarios con una simulación completada asignados al azar a ver o no la recompensa del próximo intento.
+   - **Verificación:** testeable (un texto adicional en la tarjeta de simulación), falseable (igual cantidad de simulaciones distintas refuta H1) y medible (simulaciones distintas completadas).
+   - **Decisión si se rechaza H0:** mostrar la recompensa del próximo intento en todas las tarjetas de simulación.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M2 (amplitud de práctica).
-   - *Métricas complementarias:* M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
-   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones) no debe empeorar más de 5 puntos frente al control.
-6. **CONDITIONS.** *Control (A):* tarjeta actual. *Tratamiento (B):* tarjeta con la recompensa del próximo intento. *Criterio de inclusión:* usuarios con al menos una simulación completada. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+   - **Métrica primaria representativa:** M2 (amplitud de práctica).
+   - **Métricas complementarias:** M17 (tasa de reintento) y M18 (monedas ganadas por usuario).
+   - **Métricas de salud (Do No Harm):** M9 (abandono de simulaciones) no debe empeorar más de 5 puntos frente al control.
+6. **CONDITIONS.** **Control (A):** tarjeta actual. **Tratamiento (B):** tarjeta con la recompensa del próximo intento. **Criterio de inclusión:** usuarios con al menos una simulación completada. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, la mitad por variante.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.05.
    - **Poder estadístico (1 − β):** 0.80.
@@ -443,22 +443,22 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Cómo influye mostrar, tras una simulación aprobada, un producto sugerido con una frase contextual en lugar de la lista genérica sobre la proporción de personas que abren la ficha de un producto?
 2. **WHY.** La evaluación 6.3 pidió conectar mejor lo practicado con la tienda. Si la frase contextual aumenta el interés, la tienda deja de ser un anexo y pasa a ser parte del aprendizaje.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el efecto de la frase contextual sobre el interés por la tienda. *Método:* cambiar, para la mitad de los usuarios, el encabezado de la sugerencia por una frase del tipo «Producto recomendado para practicar lo aprendido en RCP» (prueba A/B de contenido). *Por qué es lo más simple útil:* cambia únicamente un texto. *Alternativa descartada:* entrevistas, que no miden clics reales.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el efecto de la frase contextual sobre el interés por la tienda. **Método:** cambiar, para la mitad de los usuarios, el encabezado de la sugerencia por una frase del tipo «Producto recomendado para practicar lo aprendido en RCP» (prueba A/B de contenido). **Por qué es lo más simple útil:** cambia únicamente un texto. **Alternativa descartada:** entrevistas, que no miden clics reales.
 4. **HYPOTHESIS.**
-   - *Premisa (belief):* I3, un producto relacionado con lo practicado despierta más interés que una lista genérica.
+   - **Premisa (belief):** I3, un producto relacionado con lo practicado despierta más interés que una lista genérica.
    - **H1:** la frase contextual aumentará en 10 puntos porcentuales (10 % → 20 %, supuesto) la proporción de simulaciones aprobadas tras las cuales se abre la ficha de un producto.
    - **H0:** la frase contextual no produce diferencias significativas en la apertura de fichas (p ≥ α).
-   - *Plantilla XDPD:* creemos que relacionar el producto con lo practicado despierta interés; la evidencia se reflejará en la proporción de aperturas de ficha tras una simulación aprobada (M7), bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
-   - *Verificación:* testeable (un cambio de texto en la sugerencia), falseable (igual apertura de fichas refuta H1) y medible (apertura de ficha tras una simulación aprobada).
-   - *Decisión si se rechaza H0:* usar la frase contextual en todas las sugerencias de producto.
+   - **Plantilla XDPD:** creemos que relacionar el producto con lo practicado despierta interés; la evidencia se reflejará en la proporción de aperturas de ficha tras una simulación aprobada (M7), bajo las circunstancias de usuarios asignados al azar a la sugerencia genérica o contextual.
+   - **Verificación:** testeable (un cambio de texto en la sugerencia), falseable (igual apertura de fichas refuta H1) y medible (apertura de ficha tras una simulación aprobada).
+   - **Decisión si se rechaza H0:** usar la frase contextual en todas las sugerencias de producto.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M7 (interés por la tienda).
-   - *Métricas complementarias:* M21 (conversión a carrito desde la sugerencia).
-   - *Métricas de salud (Do No Harm):* M4 (retención) no debe bajar más de 5 puntos frente al control.
-6. **CONDITIONS.** *Control (A):* sugerencia genérica actual. *Tratamiento (B):* sugerencia con frase contextual. *Criterio de inclusión:* usuarios que aprueban una simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Asignación:* al azar, la mitad por variante.
+   - **Métrica primaria representativa:** M7 (interés por la tienda).
+   - **Métricas complementarias:** M21 (conversión a carrito desde la sugerencia).
+   - **Métricas de salud (Do No Harm):** M4 (retención) no debe bajar más de 5 puntos frente al control.
+6. **CONDITIONS.** **Control (A):** sugerencia genérica actual. **Tratamiento (B):** sugerencia con frase contextual. **Criterio de inclusión:** usuarios que aprueban una simulación. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Asignación:** al azar, la mitad por variante.
 7. **SCALE & RIGOR.**
    - **Significancia (α):** 0.05.
    - **Poder estadístico (1 − β):** 0.80.
@@ -477,19 +477,19 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿En qué tipo de emergencia y desde qué punto de entrada (catálogo, filtro, tarjeta «continuar» del dashboard) inician su primera simulación los usuarios nuevos?
 2. **WHY.** Saber qué atrae primero permite ordenar el catálogo, decidir qué mostrar en el dashboard y elegir con qué contenido empezar una campaña.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* la distribución real de la primera simulación por tipo de emergencia y punto de entrada. *Método:* registrar el tipo de emergencia y el punto de entrada de la primera simulación de cada usuario nuevo (análisis exploratorio de eventos). *Por qué es lo más simple útil:* el evento de inicio de simulación ya basta. *Alternativa descartada:* una encuesta de preferencias, con sesgo de deseabilidad.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** la distribución real de la primera simulación por tipo de emergencia y punto de entrada. **Método:** registrar el tipo de emergencia y el punto de entrada de la primera simulación de cada usuario nuevo (análisis exploratorio de eventos). **Por qué es lo más simple útil:** el evento de inicio de simulación ya basta. **Alternativa descartada:** una encuesta de preferencias, con sesgo de deseabilidad.
 4. **HYPOTHESIS.**
    - **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre las preferencias reales de los usuarios nuevos. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta.
-   - *Qué se espera descubrir:* la distribución de la primera simulación por tipo de emergencia, por punto de entrada y por dificultad.
-   - *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
+   - **Qué se espera descubrir:** la distribución de la primera simulación por tipo de emergencia, por punto de entrada y por dificultad.
+   - **Decisión:** no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M22 (distribución de la primera simulación por tipo de emergencia, punto de entrada y dificultad, en porcentaje).
-   - *Métricas complementarias:* Ninguna.
-   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): registrar el evento no debe aumentarlo más de 5 puntos frente a la línea base.
-6. **CONDITIONS.** *Criterio de inclusión:* usuarios nuevos que inician al menos una simulación. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; es una observación sin intervención.
+   - **Métrica primaria representativa:** M22 (distribución de la primera simulación por tipo de emergencia, punto de entrada y dificultad, en porcentaje).
+   - **Métricas complementarias:** Ninguna.
+   - **Métricas de salud (Do No Harm):** M9 (abandono de simulaciones): registrar el evento no debe aumentarlo más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** **Criterio de inclusión:** usuarios nuevos que inician al menos una simulación. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Control:** no aplica; es una observación sin intervención.
 7. **SCALE & RIGOR.**
    - **Muestra y granularidad:** al menos 97 primeras simulaciones (margen de error de ±10 puntos al 95 % de confianza).
    - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
@@ -505,19 +505,19 @@ La tarjeta de experimento es el artefacto que reúne todo lo necesario antes de 
 
 1. **QUESTION.** ¿Cada cuánto tiempo vuelven los usuarios a practicar y qué relación existe entre el intervalo entre sesiones y la precisión de la sesión siguiente?
 2. **WHY.** La retención de habilidades de primeros auxilios decae con el tiempo (1.2). Conocer los intervalos reales indica cuándo conviene recordar a una persona que practique.
-3. **WHAT (lo más simple útil).** *Objeto de indagación:* el intervalo entre sesiones y su relación con la precisión. *Método:* registrar las sesiones de cada usuario durante 45 días y cruzar el intervalo entre sesiones con la precisión de la sesión siguiente (análisis exploratorio de cohorte). *Por qué es lo más simple útil:* los eventos de sesión y de simulación ya permiten el cruce. *Alternativa descartada:* un diario del usuario, por su carga excesiva.
+3. **WHAT (lo más simple útil).** **Objeto de indagación:** el intervalo entre sesiones y su relación con la precisión. **Método:** registrar las sesiones de cada usuario durante 45 días y cruzar el intervalo entre sesiones con la precisión de la sesión siguiente (análisis exploratorio de cohorte). **Por qué es lo más simple útil:** los eventos de sesión y de simulación ya permiten el cruce. **Alternativa descartada:** un diario del usuario, por su carga excesiva.
 4. **HYPOTHESIS.**
    - **SIN HIPÓTESIS.** Es una pregunta exploratoria: no existe una creencia previa probada sobre la relación entre la separación de las sesiones y el desempeño. Forzar una hipótesis contaminaría la recolección con sesgos de confirmación (creencias latentes) y provocaría un bucle método-pregunta, en el que el método elegido terminaría definiendo la pregunta.
-   - *Qué se espera descubrir:* el intervalo típico entre sesiones y su relación con la precisión de la sesión siguiente.
-   - *Decisión:* no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
+   - **Qué se espera descubrir:** el intervalo típico entre sesiones y su relación con la precisión de la sesión siguiente.
+   - **Decisión:** no tiene decisión de adopción; sus resultados alimentan la matriz de 8.4.2 y las preguntas nuevas.
 
 **Reverso (Reverse Side)**
 
 5. **MEASURES.**
-   - *Métrica primaria representativa:* M23 (intervalo entre sesiones).
-   - *Métricas complementarias:* M24 (correlación entre el intervalo y la precisión de la sesión siguiente).
-   - *Métricas de salud (Do No Harm):* M9 (abandono de simulaciones): registrar las sesiones no debe aumentarlo más de 5 puntos frente a la línea base.
-6. **CONDITIONS.** *Criterio de inclusión:* usuarios con al menos tres sesiones. *Criterio de exclusión:* cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). *Control:* no aplica; es una observación sin intervención.
+   - **Métrica primaria representativa:** M23 (intervalo entre sesiones).
+   - **Métricas complementarias:** M24 (correlación entre el intervalo y la precisión de la sesión siguiente).
+   - **Métricas de salud (Do No Harm):** M9 (abandono de simulaciones): registrar las sesiones no debe aumentarlo más de 5 puntos frente a la línea base.
+6. **CONDITIONS.** **Criterio de inclusión:** usuarios con al menos tres sesiones. **Criterio de exclusión:** cuentas de administración, cuentas de prueba y usuarios inscritos en otro experimento que modifique el mismo recorrido (8.2.3). **Control:** no aplica; es una observación sin intervención.
 7. **SCALE & RIGOR.**
    - **Muestra y granularidad:** al menos 100 usuarios con tres o más sesiones.
    - **Poder estadístico:** no se calcula; no hay hipótesis que falsear.
