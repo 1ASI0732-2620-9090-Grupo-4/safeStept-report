@@ -4,33 +4,18 @@ Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeS
 
 ## 8.6.1. About-the-Product Intro Video
 
-**Propósito y público.** Un video corto de presentación de SafeStep para quien visita la Landing Page o abre la aplicación por primera vez, antes del lanzamiento a los tres segmentos objetivo (estudiantes universitarios, comunidades vecinales y brigadistas). Complementa el video *About-the-Product* de 5.3, que explica el producto completo en 19 minutos; este lo resume y muestra además lo nuevo: la guía de bienvenida, el sistema de monedas explicado y los cupones. El tono es el del producto: cercano, claro y sin tecnicismos.
-
-**Datos del video (por completar al publicarlo).**
-
 | Elemento | Información |
 | --- | --- |
-| Título | Video About-the-Product (Intro) — SafeStep |
-| Duración prevista | 3 minutos |
-| Estado | **Pendiente de grabar** |
-| URL en OneDrive del docente | Pendiente |
-| URL en YouTube (para incrustarlo en la Landing Page) | Pendiente |
-| Duración final | Pendiente |
+| Título | Video About-the-Product - SafeStep |
+| Duración | 7:40 minutos |
+| Público objetivo | Estudiantes, comunidades vecinales, brigadistas y usuarios interesados en primeros auxilios |
+| URL publicado en YouTube | <a href="https://youtu.be/YlQcjqJU7ko">https://youtu.be/YlQcjqJU7ko</a> |
+| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAHdIbJiOywRZgck14ta4UsAcVItcjMUbz4GL6lP3_yqe0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MBRI2m">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/</a> |
 
-[CAPTURA PENDIENTE C-807 · chapter-8/video-intro-producto.png: captura de un cuadro representativo del video con su URL y su duración]
-
-**Guion previsto.** La grabación sigue este guion; los tiempos son referenciales y los responsables siguen el reparto del video de 5.3.
-
-| Escena | Tiempo | Responsable | Imagen | Narración |
-| :-: | :-: | --- | --- | --- |
-| 1 | 0:00 – 0:25 | Melgarejo Quiroz, Josep Eliu | Titulares y estadísticas de emergencias cotidianas; logotipo de SafeStep | «Un atragantamiento, una quemadura, una persona que se desmaya: la mayoría no sabe qué hacer en los primeros minutos. SafeStep nace para cambiar eso practicando.» |
-| 2 | 0:25 – 0:55 | Ayala Fernandez, Jorge Brayan | Landing Page: propuesta de valor y botón «Empezar» | «SafeStep es una plataforma para aprender primeros auxilios con simulaciones guiadas, pensada para estudiantes, vecinos y brigadistas.» |
-| 3 | 0:55 – 1:35 | Flores Eusebio, Angel Thyago | Registro, dashboard con la guía de bienvenida de tres pasos (Figura 8.3.1) y primera simulación | «Al entrar, una guía de tres pasos te explica cómo ganar XP, qué son las SafeCoins y cómo funcionan las misiones. Después eliges una simulación y practicas con retroalimentación inmediata.» |
-| 4 | 1:35 – 2:15 | Sanchez Espinoza, Mathias Enrique | Resultado de una simulación, saldo de SafeCoins y página de cupones (Figura 8.3.3) | «Cada simulación aprobada te da SafeCoins. Las cambias por cupones de descuento en la tienda, para armar tu botiquín gastando menos.» |
-| 5 | 2:15 – 2:45 | Todo el equipo | Testimonio de una persona entrevistada en la validación | Testimonio positivo grabado en las entrevistas de validación (6.3 u 8.3.4) |
-| 6 | 2:45 – 3:00 | Melgarejo Quiroz, Josep Eliu | Pantalla final con la dirección de la aplicación | «Practica hoy, ayuda mañana. Entra a SafeStep.» |
-
-**Requisitos de la entrega del video** (según el Anexo C del enunciado): grabar con voz clara, mostrar la interfaz real con datos de ejemplo, incluir **al menos un testimonio positivo** de una persona que participó en las entrevistas de validación, subir una versión al OneDrive del docente y otra a YouTube para incrustarla en la Landing Page, e indicar en esta sección el cuadro de video, ambas direcciones y la duración. El testimonio debe ser real y con permiso de la persona; mientras no se grabe, el video no se publica.
+<div align="center">
+    <img src="../../assets/images/chapter-5/about-the-product-tb2.png" width="700">
+    <p><i><b>Fuente</b>: Elaboración propia. Screenshot representativo del Video About-the-Product.</i></p>
+</div>
 
 ## 8.6.2. Resumen usando Gees Framework
 

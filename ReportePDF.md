@@ -555,7 +555,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 el equipo sostuvo el criterio del AV1 y del TB1 y lo llevó a los resultados desfavorables y a las correcciones propias: el estilo del backend pasó de 8,128 observaciones a 0 con sus límites declarados, SonarQube en perfil extendido mostró 97 incidencias que el Quality Gate no veía y se corrigieron, la evolución de la calidad se presentó como reconstrucción y la sección de revisiones declaró que no hay revisiones por pares en los repositorios de producto. También se corrigieron afirmaciones inexactas del propio informe (el curso de una sección, la inexistencia de la aplicación nativa y las cifras desactualizadas) tras contrastarlo con el enunciado, y los experimentos figuran como planificados y diseñados, no como ejecutados.</p>
             <i>TB2</i>
-            <p>En el TB2 el equipo llevó el criterio a la ejecución de los experimentos: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; las entrevistas reutilizadas de 6.3.2 se declaran como tales y por debajo del mínimo, y el video no se presenta como hecho cuando no se ha grabado; y las acciones éticas que faltan (devolución de monedas y eliminación automática de los registros) figuran como compromisos pendientes y no como cumplidas; las que ya estaban en el código (aviso de participación voluntaria y política de privacidad) se verificaron en la aplicación. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
+            <p>En el TB2 el equipo llevó el criterio a la ejecución de los experimentos: se registran solo identificadores seudónimos y el texto libre se guarda aparte; las piezas de los experimentos se pueden omitir y no bloquean el aprendizaje; las entrevistas reutilizadas de 6.3.2 se declaran como tales y por debajo del mínimo; y las acciones éticas que faltan (devolución de monedas y eliminación automática de los registros) figuran como compromisos pendientes y no como cumplidas; las que ya estaban en el código (aviso de participación voluntaria y política de privacidad) se verificaron en la aplicación. También se corrigió a tiempo un defecto que habría roto el pipeline de estilo, y se declaró el límite del monitoreo (solo el entorno local).</p>
         </td>
     </tr>
     <tr>
@@ -594,7 +594,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <i>AV2</i>
             <p>En el AV2 reconstruí la aplicación Android con la seguridad como requisito: los tokens se guardan cifrados con una clave del Android Keystore, se desactivó la copia de seguridad, el tráfico sin cifrar solo se permite en la variante de depuración y la aplicación no contiene claves de Stripe ni credenciales. Documenté sus límites sin maquillarlos: el pago real con Stripe se verificó solo con un servidor simulado, no hay APK firmado y las imágenes dependen de un origen que falta definir para la publicación. También corregí en el informe afirmaciones que ya no eran ciertas, como que no existía una aplicación nativa.</p>
             <i>TB2</i>
-            <p>En el TB2 construí la guía de bienvenida y la pregunta de salida (T-711, T-712 y T-714): ambas se pueden omitir y la pregunta nunca bloquea la salida de una simulación, para que un experimento no estorbe a quien está aprendiendo. Hice el análisis de los experimentos (T-723) y dejé los scripts reproducibles con una semilla fija y las reglas de decisión fijadas antes de mirar los datos. Al correr <code>checkstyle:check</code> encontré dos líneas de 7.4 que habrían puesto en rojo el pipeline y las corregí antes de continuar; registré las entrevistas de 8.3.4 con las cuatro de 6.3.2 y dije que quedan por debajo del mínimo de tres por segmento y que no cubren la pregunta de salida ni el precio del cupón; el video lo dejé como guion y no como si existiera.</p>
+            <p>En el TB2 construí la guía de bienvenida y la pregunta de salida (T-711, T-712 y T-714): ambas se pueden omitir y la pregunta nunca bloquea la salida de una simulación, para que un experimento no estorbe a quien está aprendiendo. Hice el análisis de los experimentos (T-723) y dejé los scripts reproducibles con una semilla fija y las reglas de decisión fijadas antes de mirar los datos. Al correr <code>checkstyle:check</code> encontré dos líneas de 7.4 que habrían puesto en rojo el pipeline y las corregí antes de continuar; registré las entrevistas de 8.3.4 con las cuatro de 6.3.2 y dije que quedan por debajo del mínimo de tres por segmento y que no cubren la pregunta de salida ni el precio del cupón.</p>
         </td>
     </tr>
     <tr>
@@ -664,7 +664,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
 </table>
 
-Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1, en el AV2 y en el TB2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. En el TB2 esa autocrítica se aplicó a los experimentos, donde declaró que las tasas base son supuestos, que las entrevistas son pocas y que el video queda pendiente. Se mantendrá y profundizará en la sustentación final conforme el producto y sus validaciones avancen.
+Como conclusión general, el equipo SafeStep evidencia el cumplimiento del ABET – EAC - Student Outcome 4 en el Avance 1 y lo sostiene en el TB1, en el AV2 y en el TB2 porque, al documentar el estado real del producto y del informe, reconoció límites éticos y profesionales propios de un dominio sensible (primeros auxilios) y evitó presentar como validado, seguro o terminado aquello que todavía es una hipótesis, una limitación conocida o un riesgo pendiente de resolver. En el TB2 esa autocrítica se aplicó a los experimentos, donde declaró que las tasas base son supuestos y que las entrevistas son pocas. Se mantendrá y profundizará en la sustentación final conforme el producto y sus validaciones avancen.
 
 <div style="page-break-before: always;"></div>
 
@@ -12839,7 +12839,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 <a id="toc-5-2-1-7-6-que-no-se-hizo"></a>
 #### 5.2.1.7.6. Qué no se hizo
 
-- **Entrevistas nuevas del capítulo 8 y video de 8.6.1:** las entrevistas de 8.3.4 reutilizan las de 6.3.2 y no cubren la pregunta de salida ni el precio del cupón; el video requiere grabación y queda como guion.
+- **Entrevistas nuevas del capítulo 8:** las entrevistas de 8.3.4 reutilizan las de 6.3.2 y no cubren la pregunta de salida ni el precio del cupón.
 - **Eliminación automática de los registros de uso a los 90 días:** hoy se haría a pedido de la persona.
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
@@ -14070,48 +14070,18 @@ Commits de la rama `develop` que modificaron la configuración de OpenAPI o los 
 <a id="toc-5-3-video-about-the-product"></a>
 # 5.3. Video About-the-Product
 
-En esta sección se presenta el video About-the-Product de SafeStep, elaborado para explicar la propuesta de valor del producto, el problema que busca resolver y las principales funcionalidades implementadas en la landing page, la aplicación web y los servicios backend. El video está dirigido a estudiantes, familias, comunidades vecinales, brigadistas y usuarios interesados en aprender primeros auxilios de manera práctica, accesible y guiada.
-
-El video muestra cómo SafeStep ayuda a las personas a prepararse frente a emergencias cotidianas mediante simulaciones médicas, retroalimentación inmediata, progreso del usuario, gamificación, estadísticas personales y una tienda de productos y kits de emergencia. Asimismo, evidencia los avances logrados durante el proyecto, incluyendo la landing page desplegada, el frontend funcional, la integración con backend, autenticación, pagos y persistencia de información.
-
-**Datos del video:**
-
 | Elemento | Información |
-| -------- | ----------- |
+| --- | --- |
 | Título | Video About-the-Product - SafeStep |
-| Duración | 19:24 minutos |
-| Público objetivo | Estudiantes, familias, comunidades vecinales, brigadistas y usuarios interesados en primeros auxilios |
-| URL publicado en YouTube | <a href="https://youtu.be/-RuGA9r1EsM">https://youtu.be/-RuGA9r1EsM</a> |
-| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/</a> |
-| Uso en landing page | El video puede utilizarse como material explicativo del producto dentro de la landing page o como evidencia de presentación del avance final. |
-
-**Referencia de evidencia visual:**
+| Duración | 7:40 minutos |
+| Público objetivo | Estudiantes, comunidades vecinales, brigadistas y usuarios interesados en primeros auxilios |
+| URL publicado en YouTube | <a href="https://youtu.be/YlQcjqJU7ko">https://youtu.be/YlQcjqJU7ko</a> |
+| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAHdIbJiOywRZgck14ta4UsAcVItcjMUbz4GL6lP3_yqe0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MBRI2m">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/</a> |
 
 <div align="center">
-    <img src="markdown/assets/images/chapter-5/videoabouttheproduct.png" width="700">
+    <img src="markdown/assets/images/chapter-5/about-the-product-tb2.png" width="700">
     <p><i><b>Fuente</b>: Elaboración propia. Screenshot representativo del Video About-the-Product.</i></p>
 </div>
-
-**Estructura del contenido del video:**
-
-| Parte | Responsable | Timing en el video | Contenido explicado | Duración referencial |
-| ----- | ----------- | ------------------- | ------------------- | -------------------- |
-| Parte 1: Introducción y problema | Josep Melgarejo | 00:00 - 04:40 | Presentación de SafeStep, explicación del problema relacionado con la falta de preparación práctica ante emergencias y descripción del público objetivo. Se explica que muchas personas no saben cómo actuar en situaciones críticas y que SafeStep busca apoyar el aprendizaje de primeros auxilios mediante simulaciones, progreso y recomendaciones. | 4:40 min |
-| Parte 2: Landing page y modelo de negocio | Jorge | 04:40 - 09:20 | Recorrido por la landing page, presentación de la propuesta de valor, beneficios, funcionalidades principales, segmentos objetivo y llamados a la acción. También se explica cómo la landing page comunica el valor de SafeStep y dirige al usuario hacia la aplicación web. | 4:40 min |
-| Parte 3: Web application y funcionalidades principales | Angel | 09:20 - 14:30 | Demostración del acceso a la aplicación web, login, dashboard, listado de simulaciones médicas y detalle de una simulación. Se explica cómo el usuario aprende mediante preguntas, recibe retroalimentación después de responder y obtiene progreso o recompensas por su desempeño. | 5:10 min |
-| Parte 4: Gamificación, tienda, validación y cierre | Mathias | 14:30 - 19:24 | Presentación de gamificación, estadísticas, tienda de productos y kits de emergencia, recomendaciones y funcionalidades complementarias. También se incluye un testimonio positivo obtenido en las entrevistas de validación y se cierra explicando el valor de SafeStep para sus usuarios. | 4:54 min |
-
-**Testimonio incluido:**
-
-Durante el cierre del video se incluye un testimonio positivo tomado como referencia de las entrevistas de validación. El testimonio resume la percepción de utilidad del producto:
-
-> "SafeStep me parece útil porque permite practicar primeros auxilios de forma clara, con simulaciones y retroalimentación que ayudan a entender mejor qué hacer en una emergencia."
-
-Este testimonio refuerza que SafeStep responde a una necesidad identificada en los segmentos objetivo: contar con una herramienta accesible que permita aprender, practicar y reforzar conocimientos de primeros auxilios antes de enfrentar una situación real.
-
-**Resumen del valor comunicado:**
-
-El video concluye destacando que SafeStep busca mejorar la preparación de las personas ante emergencias mediante una experiencia digital completa. Para ello, conecta una landing page informativa, una aplicación web con simulaciones, progreso, gamificación y tienda, además de un backend real que permite gestionar autenticación, datos de usuario, pagos y persistencia. De esta manera, SafeStep aporta valor al convertir el aprendizaje de primeros auxilios en una experiencia práctica, motivadora y orientada a la acción.
 
 <div style="page-break-before: always;"></div>
 
@@ -18580,33 +18550,18 @@ Esta sección prepara el lanzamiento de la plataforma «To-Be», es decir, SafeS
 <a id="toc-8-6-1-about-the-product-intro-video"></a>
 ## 8.6.1. About-the-Product Intro Video
 
-**Propósito y público.** Un video corto de presentación de SafeStep para quien visita la Landing Page o abre la aplicación por primera vez, antes del lanzamiento a los tres segmentos objetivo (estudiantes universitarios, comunidades vecinales y brigadistas). Complementa el video *About-the-Product* de 5.3, que explica el producto completo en 19 minutos; este lo resume y muestra además lo nuevo: la guía de bienvenida, el sistema de monedas explicado y los cupones. El tono es el del producto: cercano, claro y sin tecnicismos.
-
-**Datos del video (por completar al publicarlo).**
-
 | Elemento | Información |
 | --- | --- |
-| Título | Video About-the-Product (Intro) — SafeStep |
-| Duración prevista | 3 minutos |
-| Estado | **Pendiente de grabar** |
-| URL en OneDrive del docente | Pendiente |
-| URL en YouTube (para incrustarlo en la Landing Page) | Pendiente |
-| Duración final | Pendiente |
+| Título | Video About-the-Product - SafeStep |
+| Duración | 7:40 minutos |
+| Público objetivo | Estudiantes, comunidades vecinales, brigadistas y usuarios interesados en primeros auxilios |
+| URL publicado en YouTube | <a href="https://youtu.be/YlQcjqJU7ko">https://youtu.be/YlQcjqJU7ko</a> |
+| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAHdIbJiOywRZgck14ta4UsAcVItcjMUbz4GL6lP3_yqe0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MBRI2m">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/</a> |
 
-[CAPTURA PENDIENTE C-807 · chapter-8/video-intro-producto.png: captura de un cuadro representativo del video con su URL y su duración]
-
-**Guion previsto.** La grabación sigue este guion; los tiempos son referenciales y los responsables siguen el reparto del video de 5.3.
-
-| Escena | Tiempo | Responsable | Imagen | Narración |
-| :-: | :-: | --- | --- | --- |
-| 1 | 0:00 – 0:25 | Melgarejo Quiroz, Josep Eliu | Titulares y estadísticas de emergencias cotidianas; logotipo de SafeStep | «Un atragantamiento, una quemadura, una persona que se desmaya: la mayoría no sabe qué hacer en los primeros minutos. SafeStep nace para cambiar eso practicando.» |
-| 2 | 0:25 – 0:55 | Ayala Fernandez, Jorge Brayan | Landing Page: propuesta de valor y botón «Empezar» | «SafeStep es una plataforma para aprender primeros auxilios con simulaciones guiadas, pensada para estudiantes, vecinos y brigadistas.» |
-| 3 | 0:55 – 1:35 | Flores Eusebio, Angel Thyago | Registro, dashboard con la guía de bienvenida de tres pasos (Figura 8.3.1) y primera simulación | «Al entrar, una guía de tres pasos te explica cómo ganar XP, qué son las SafeCoins y cómo funcionan las misiones. Después eliges una simulación y practicas con retroalimentación inmediata.» |
-| 4 | 1:35 – 2:15 | Sanchez Espinoza, Mathias Enrique | Resultado de una simulación, saldo de SafeCoins y página de cupones (Figura 8.3.3) | «Cada simulación aprobada te da SafeCoins. Las cambias por cupones de descuento en la tienda, para armar tu botiquín gastando menos.» |
-| 5 | 2:15 – 2:45 | Todo el equipo | Testimonio de una persona entrevistada en la validación | Testimonio positivo grabado en las entrevistas de validación (6.3 u 8.3.4) |
-| 6 | 2:45 – 3:00 | Melgarejo Quiroz, Josep Eliu | Pantalla final con la dirección de la aplicación | «Practica hoy, ayuda mañana. Entra a SafeStep.» |
-
-**Requisitos de la entrega del video** (según el Anexo C del enunciado): grabar con voz clara, mostrar la interfaz real con datos de ejemplo, incluir **al menos un testimonio positivo** de una persona que participó en las entrevistas de validación, subir una versión al OneDrive del docente y otra a YouTube para incrustarla en la Landing Page, e indicar en esta sección el cuadro de video, ambas direcciones y la duración. El testimonio debe ser real y con permiso de la persona; mientras no se grabe, el video no se publica.
+<div align="center">
+    <img src="markdown/assets/images/chapter-5/about-the-product-tb2.png" width="700">
+    <p><i><b>Fuente</b>: Elaboración propia. Screenshot representativo del Video About-the-Product.</i></p>
+</div>
 
 <a id="toc-8-6-2-resumen-usando-gees-framework"></a>
 ## 8.6.2. Resumen usando Gees Framework
@@ -18822,8 +18777,8 @@ En esta seccion se incluyen materiales complementarios del proyecto SafeStep, ta
 Este anexo reune de forma progresiva los videos de exposicion correspondientes a las entregas del proyecto. La relacion de titulos y enlaces se ira expandiendo conforme se publiquen nuevas evidencias audiovisuales.
 
 
-- Video About-the-Product - SafeStep: <a href="https://youtu.be/-RuGA9r1EsM" style="word-break: break-all; overflow-wrap: anywhere;">https://youtu.be/-RuGA9r1EsM</a>
-- Video About-the-Product - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V</a>
+- Video About-the-Product - SafeStep: <a href="https://youtu.be/YlQcjqJU7ko" style="word-break: break-all; overflow-wrap: anywhere;">https://youtu.be/YlQcjqJU7ko</a>
+- Video About-the-Product - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAHdIbJiOywRZgck14ta4UsAcVItcjMUbz4GL6lP3_yqe0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MBRI2m" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQAHdIbJiOywRZgck14ta4UsAcVItcjMUbz4GL6lP3_yqe0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MBRI2m</a>
 - Video About-the-Team - SafeStep: <a href="https://youtu.be/KxPv_-5rWFI" style="word-break: break-all; overflow-wrap: anywhere;">https://youtu.be/KxPv_-5rWFI</a>
 - Video About-the-Team - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCnM4mFPGTuRJ8rBJZ1XMQ4Addhnz8ur4OO80EJ9gEAJBE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C7oKSj" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCnM4mFPGTuRJ8rBJZ1XMQ4Addhnz8ur4OO80EJ9gEAJBE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C7oKSj</a>
 

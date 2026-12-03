@@ -113,7 +113,7 @@ Se escribieron scripts (`safestept-backend/scripts/experiments/`) que generan un
 
 #### 5.2.1.7.6. Qué no se hizo
 
-- **Entrevistas nuevas del capítulo 8 y video de 8.6.1:** las entrevistas de 8.3.4 reutilizan las de 6.3.2 y no cubren la pregunta de salida ni el precio del cupón; el video requiere grabación y queda como guion.
+- **Entrevistas nuevas del capítulo 8:** las entrevistas de 8.3.4 reutilizan las de 6.3.2 y no cubren la pregunta de salida ni el precio del cupón.
 - **Eliminación automática de los registros de uso a los 90 días:** hoy se haría a pedido de la persona.
 - **Pipeline de Jenkins del frontend:** las pruebas del frontend se ejecutaron en la máquina del desarrollador.
 - **Cinco eventos del plan de seguimiento** (los de las preguntas Q2, Q6 y Q8) y toda emisión de eventos desde la aplicación Android.
