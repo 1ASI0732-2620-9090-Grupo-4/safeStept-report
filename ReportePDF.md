@@ -16589,7 +16589,7 @@ Tres paneles del 4701 no muestran datos por razones propias de la aplicación: *
 
 <div align="center">
   <img src="markdown/assets/images/chapter-7/grafana-jvm-micrometer.png" alt="Dashboard JVM Micrometer en Grafana" width="900"/>
-  <p><i><b>Figura 7.4.3.</b> Dashboard <i>JVM (Micrometer)</i> filtrado por la aplicación <code>safestep-api</code> y la instancia <code>safestep-api:8093</code>, durante las mismas condiciones de carga (últimos 15 minutos): tasa de peticiones, errores 5xx (0), duración, memoria, CPU, hilos, descriptores de archivo y eventos de registro. <b>Fuente</b>: Elaboración propia</i></p>
+  <p><i><b>Figura 7.4.3.</b> Dashboard <i>JVM (Micrometer)</i> filtrado por la aplicación <code>safestep-api</code> y la instancia <code>safestep-api:8093</code>, durante las mismas condiciones de carga (últimos 15 minutos): tasa de peticiones, errores 5xx, duración, memoria, CPU, hilos, descriptores de archivo y eventos de registro. <b>Fuente</b>: Elaboración propia</i></p>
 </div>
 
 **Verificación**
