@@ -18703,38 +18703,20 @@ En sintesis, el contraste entre Lean UX y los resultados obtenidos muestra que S
 <a id="toc-video-about-the-team"></a>
 ## Video About The Team
 
-El video About The Team presenta la participacion de los cuatro integrantes activos del equipo Chronos durante el desarrollo de SafeStep. En el video se explica como se organizo el trabajo, que responsabilidades asumio cada integrante y como el equipo logro construir la Landing Page, la Web Application, el backend, la integracion con IAM, el sistema de pagos con Stripe y la documentacion del proyecto.
-
-**Datos del video:**
-
 | Elemento | Informacion |
 | -------- | ----------- |
 | Titulo | Video About The Team - SafeStep |
-| Duracion | 10:07 minutos |
-| Participantes | Jorge, Mathias, Josep y Angel |
+| Duracion | 4:27 minutos |
+| Participantes | Palacios Jáuregui, Sanchez Arenas, Tello Palacios y Melgarejo Quiroz |
 | Publico objetivo | Docente del curso, usuarios interesados en SafeStep y visitantes de la Landing Page |
-| URL publicado en YouTube | <a href="https://www.youtube.com/watch?v=jmA1L_1_8bk">https://www.youtube.com/watch?v=jmA1L_1_8bk</a> |
-| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/</a> |
+| URL publicado en YouTube | <a href="https://youtu.be/KxPv_-5rWFI">https://youtu.be/KxPv_-5rWFI</a> |
+| URL publicado en Microsoft Stream | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCnM4mFPGTuRJ8rBJZ1XMQ4Addhnz8ur4OO80EJ9gEAJBE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C7oKSj">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/</a> |
 | Uso en Landing Page | El video se utiliza como evidencia publica del trabajo colaborativo del equipo y del proceso de desarrollo del producto. |
 
-
 <div align="center">
-    <img src="markdown/assets/images/chapter-5/videoaboutheteam.png" width="700">
+    <img src="markdown/assets/images/chapter-5/about-the-team-tb2.png" width="700">
     <p><i><b>Fuente</b>: Elaboracion propia.</i></p>
 </div>
-
-**Pauta de secuencias del video:**
-
-| Seccion | Timing de inicio | Contenido |
-| ------- | ---------------- | --------- |
-| Introduccion del equipo y presentacion de SafeStep | 00:00 | Presentacion general del equipo Chronos, del objetivo del proyecto y del problema que busca resolver SafeStep. |
-| Organizacion del trabajo y roles del equipo | 01:20 | Explicacion de la distribucion de responsabilidades entre Jorge, Mathias, Josep y Angel durante los sprints del proyecto. |
-| Landing Page y comunicacion del producto | 03:00 | Resumen del trabajo realizado en la Landing Page, propuesta de valor, secciones visuales, llamados a la accion y videos publicados. |
-| Web Application y experiencia principal | 04:40 | Presentacion del frontend, dashboard, simulaciones, gamificacion, progreso, tienda y flujo general de usuario. |
-| Backend, IAM, Stripe y despliegue | 06:30 | Explicacion de la API REST, Swagger, PostgreSQL en Render, autenticacion con JWT, perfiles de usuario y sistema de pagos con Stripe. |
-| Aprendizajes, colaboracion y cierre | 08:30 | Reflexion final sobre el trabajo colaborativo, los aprendizajes del equipo, el Student Outcome y el valor de SafeStep como producto digital. |
-
-El contenido del video complementa la seccion Student Outcome porque evidencia la comunicacion oral del equipo, la coordinacion interna y la capacidad de presentar resultados tecnicos y funcionales de manera comprensible. Ademas, funciona como soporte publico para mostrar el proceso de construccion de SafeStep y el aporte de cada integrante durante el trabajo final.
 
 <div style="page-break-before: always;"></div>
 
@@ -18842,8 +18824,8 @@ Este anexo reune de forma progresiva los videos de exposicion correspondientes a
 
 - Video About-the-Product - SafeStep: <a href="https://youtu.be/-RuGA9r1EsM" style="word-break: break-all; overflow-wrap: anywhere;">https://youtu.be/-RuGA9r1EsM</a>
 - Video About-the-Product - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQDvVbtNWnjaSbps57LyCEffAaNalKhJfT0l982IFtfNBuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6okM5V</a>
-- Video About-the-Team - SafeStep: <a href="https://www.youtube.com/watch?v=jmA1L_1_8bk" style="word-break: break-all; overflow-wrap: anywhere;">https://www.youtube.com/watch?v=jmA1L_1_8bk</a>
-- Video About-the-Team - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c030_upc_edu_pe/IQA4urSyPkX-QLZVQSOsKYhzAax2ZRFU7R0_nyz0d4gm7Tk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7O4QqF</a>
+- Video About-the-Team - SafeStep: <a href="https://youtu.be/KxPv_-5rWFI" style="word-break: break-all; overflow-wrap: anywhere;">https://youtu.be/KxPv_-5rWFI</a>
+- Video About-the-Team - SafeStep Microsoft Stream: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCnM4mFPGTuRJ8rBJZ1XMQ4Addhnz8ur4OO80EJ9gEAJBE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C7oKSj" style="word-break: break-all; overflow-wrap: anywhere;">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315165_upc_edu_pe/IQCnM4mFPGTuRJ8rBJZ1XMQ4Addhnz8ur4OO80EJ9gEAJBE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=C7oKSj</a>
 
 <div style="page-break-before: always;"></div>
 
